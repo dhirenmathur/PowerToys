@@ -1,0 +1,88 @@
+CREATE TABLE IF NOT EXISTS pack_interactive_02_dataset_console_00 (
+    id INTEGER PRIMARY KEY,
+    pack_id TEXT NOT NULL,
+    noun TEXT NOT NULL,
+    verb TEXT NOT NULL,
+    weight INTEGER NOT NULL
+);
+
+INSERT INTO pack_interactive_02_dataset_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-dataset-console', 'dataset', 'forecast', 1);
+INSERT INTO pack_interactive_02_dataset_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-dataset-console', 'experiment', 'segment', 2);
+INSERT INTO pack_interactive_02_dataset_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-dataset-console', 'series', 'report', 3);
+INSERT INTO pack_interactive_02_dataset_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-dataset-console', 'forecast', 'materialize', 4);
+INSERT INTO pack_interactive_02_dataset_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-dataset-console', 'dashboard', 'normalize', 5);
+INSERT INTO pack_interactive_02_dataset_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-dataset-console', 'model', 'sample', 6);
+INSERT INTO pack_interactive_02_dataset_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-dataset-console', 'dataset', 'forecast', 7);
+INSERT INTO pack_interactive_02_dataset_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-dataset-console', 'experiment', 'segment', 8);
+INSERT INTO pack_interactive_02_dataset_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-dataset-console', 'series', 'report', 9);
+INSERT INTO pack_interactive_02_dataset_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-dataset-console', 'forecast', 'materialize', 10);
+INSERT INTO pack_interactive_02_dataset_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-dataset-console', 'dashboard', 'normalize', 11);
+INSERT INTO pack_interactive_02_dataset_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-dataset-console', 'model', 'sample', 12);
+INSERT INTO pack_interactive_02_dataset_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-dataset-console', 'dataset', 'forecast', 13);
+INSERT INTO pack_interactive_02_dataset_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-dataset-console', 'experiment', 'segment', 14);
+INSERT INTO pack_interactive_02_dataset_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-dataset-console', 'series', 'report', 15);
+INSERT INTO pack_interactive_02_dataset_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-dataset-console', 'forecast', 'materialize', 16);
+INSERT INTO pack_interactive_02_dataset_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-dataset-console', 'dashboard', 'normalize', 17);
+INSERT INTO pack_interactive_02_dataset_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-dataset-console', 'model', 'sample', 1);
+INSERT INTO pack_interactive_02_dataset_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-dataset-console', 'dataset', 'forecast', 2);
+INSERT INTO pack_interactive_02_dataset_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-dataset-console', 'experiment', 'segment', 3);
+INSERT INTO pack_interactive_02_dataset_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-dataset-console', 'series', 'report', 4);
+INSERT INTO pack_interactive_02_dataset_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-dataset-console', 'forecast', 'materialize', 5);
+INSERT INTO pack_interactive_02_dataset_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-dataset-console', 'dashboard', 'normalize', 6);
+INSERT INTO pack_interactive_02_dataset_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-dataset-console', 'model', 'sample', 7);
+INSERT INTO pack_interactive_02_dataset_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-dataset-console', 'dataset', 'forecast', 8);
+INSERT INTO pack_interactive_02_dataset_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-dataset-console', 'experiment', 'segment', 9);
+INSERT INTO pack_interactive_02_dataset_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-dataset-console', 'series', 'report', 10);
+INSERT INTO pack_interactive_02_dataset_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-dataset-console', 'forecast', 'materialize', 11);
+INSERT INTO pack_interactive_02_dataset_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-dataset-console', 'dashboard', 'normalize', 12);
+INSERT INTO pack_interactive_02_dataset_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-dataset-console', 'model', 'sample', 13);
+INSERT INTO pack_interactive_02_dataset_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-dataset-console', 'dataset', 'forecast', 14);
+INSERT INTO pack_interactive_02_dataset_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-dataset-console', 'experiment', 'segment', 15);
+INSERT INTO pack_interactive_02_dataset_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-dataset-console', 'series', 'report', 16);
+INSERT INTO pack_interactive_02_dataset_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-dataset-console', 'forecast', 'materialize', 17);
+INSERT INTO pack_interactive_02_dataset_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-dataset-console', 'dashboard', 'normalize', 1);
+INSERT INTO pack_interactive_02_dataset_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-dataset-console', 'model', 'sample', 2);
+INSERT INTO pack_interactive_02_dataset_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-dataset-console', 'dataset', 'forecast', 3);
+INSERT INTO pack_interactive_02_dataset_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-dataset-console', 'experiment', 'segment', 4);
+INSERT INTO pack_interactive_02_dataset_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-dataset-console', 'series', 'report', 5);
+INSERT INTO pack_interactive_02_dataset_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-dataset-console', 'forecast', 'materialize', 6);
+INSERT INTO pack_interactive_02_dataset_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-dataset-console', 'dashboard', 'normalize', 7);
+INSERT INTO pack_interactive_02_dataset_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-dataset-console', 'model', 'sample', 8);
+INSERT INTO pack_interactive_02_dataset_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-dataset-console', 'dataset', 'forecast', 9);
+INSERT INTO pack_interactive_02_dataset_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-dataset-console', 'experiment', 'segment', 10);
+INSERT INTO pack_interactive_02_dataset_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-dataset-console', 'series', 'report', 11);
+INSERT INTO pack_interactive_02_dataset_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-dataset-console', 'forecast', 'materialize', 12);
+INSERT INTO pack_interactive_02_dataset_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-dataset-console', 'dashboard', 'normalize', 13);
+INSERT INTO pack_interactive_02_dataset_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-dataset-console', 'model', 'sample', 14);
+INSERT INTO pack_interactive_02_dataset_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-dataset-console', 'dataset', 'forecast', 15);
+INSERT INTO pack_interactive_02_dataset_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-dataset-console', 'experiment', 'segment', 16);
+INSERT INTO pack_interactive_02_dataset_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-dataset-console', 'series', 'report', 17);
+INSERT INTO pack_interactive_02_dataset_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-dataset-console', 'forecast', 'materialize', 1);
+INSERT INTO pack_interactive_02_dataset_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-dataset-console', 'dashboard', 'normalize', 2);
+INSERT INTO pack_interactive_02_dataset_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-dataset-console', 'model', 'sample', 3);
+INSERT INTO pack_interactive_02_dataset_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-dataset-console', 'dataset', 'forecast', 4);
+INSERT INTO pack_interactive_02_dataset_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-dataset-console', 'experiment', 'segment', 5);
+INSERT INTO pack_interactive_02_dataset_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-dataset-console', 'series', 'report', 6);
+INSERT INTO pack_interactive_02_dataset_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-dataset-console', 'forecast', 'materialize', 7);
+INSERT INTO pack_interactive_02_dataset_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-dataset-console', 'dashboard', 'normalize', 8);
+INSERT INTO pack_interactive_02_dataset_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-dataset-console', 'model', 'sample', 9);
+INSERT INTO pack_interactive_02_dataset_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-dataset-console', 'dataset', 'forecast', 10);
+INSERT INTO pack_interactive_02_dataset_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-dataset-console', 'experiment', 'segment', 11);
+INSERT INTO pack_interactive_02_dataset_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-dataset-console', 'series', 'report', 12);
+INSERT INTO pack_interactive_02_dataset_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-dataset-console', 'forecast', 'materialize', 13);
+INSERT INTO pack_interactive_02_dataset_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-dataset-console', 'dashboard', 'normalize', 14);
+INSERT INTO pack_interactive_02_dataset_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-dataset-console', 'model', 'sample', 15);
+INSERT INTO pack_interactive_02_dataset_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-dataset-console', 'dataset', 'forecast', 16);
+INSERT INTO pack_interactive_02_dataset_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-dataset-console', 'experiment', 'segment', 17);
+INSERT INTO pack_interactive_02_dataset_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-dataset-console', 'series', 'report', 1);
+INSERT INTO pack_interactive_02_dataset_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-dataset-console', 'forecast', 'materialize', 2);
+INSERT INTO pack_interactive_02_dataset_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-dataset-console', 'dashboard', 'normalize', 3);
+INSERT INTO pack_interactive_02_dataset_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-dataset-console', 'model', 'sample', 4);
+INSERT INTO pack_interactive_02_dataset_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-dataset-console', 'dataset', 'forecast', 5);
+INSERT INTO pack_interactive_02_dataset_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-dataset-console', 'experiment', 'segment', 6);
+INSERT INTO pack_interactive_02_dataset_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-dataset-console', 'series', 'report', 7);
+INSERT INTO pack_interactive_02_dataset_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-dataset-console', 'forecast', 'materialize', 8);
+INSERT INTO pack_interactive_02_dataset_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-dataset-console', 'dashboard', 'normalize', 9);
+INSERT INTO pack_interactive_02_dataset_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-dataset-console', 'model', 'sample', 10);
+INSERT INTO pack_interactive_02_dataset_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-dataset-console', 'dataset', 'forecast', 11);
+INSERT INTO pack_interactive_02_dataset_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-dataset-console', 'experiment', 'segment', 12);

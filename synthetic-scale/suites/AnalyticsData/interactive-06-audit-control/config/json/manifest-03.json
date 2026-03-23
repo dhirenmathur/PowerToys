@@ -1,0 +1,117 @@
+{
+  "packId": "interactive-06-audit-control",
+  "rules": [
+    {
+      "id": "interactive-06-audit-control-03-000",
+      "handler": "SyntheticScale.AnalyticsData.Interactive06AuditControl.Services.DashboardService00",
+      "strategy": "SyntheticScale.AnalyticsData.Interactive06AuditControl.Strategies.DashboardStrategy00",
+      "action": "normalize",
+      "priority": 1,
+      "enabled": false
+    },
+    {
+      "id": "interactive-06-audit-control-03-001",
+      "handler": "SyntheticScale.AnalyticsData.Interactive06AuditControl.Services.ModelService01",
+      "strategy": "SyntheticScale.AnalyticsData.Interactive06AuditControl.Strategies.ModelStrategy01",
+      "action": "sample",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "interactive-06-audit-control-03-002",
+      "handler": "SyntheticScale.AnalyticsData.Interactive06AuditControl.Services.BaselineService02",
+      "strategy": "SyntheticScale.AnalyticsData.Interactive06AuditControl.Strategies.BaselineStrategy02",
+      "action": "compare",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "interactive-06-audit-control-03-003",
+      "handler": "SyntheticScale.AnalyticsData.Interactive06AuditControl.Services.SignalService03",
+      "strategy": "SyntheticScale.AnalyticsData.Interactive06AuditControl.Strategies.SignalStrategy03",
+      "action": "aggregate",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "interactive-06-audit-control-03-004",
+      "handler": "SyntheticScale.AnalyticsData.Interactive06AuditControl.Services.TraceService04",
+      "strategy": "SyntheticScale.AnalyticsData.Interactive06AuditControl.Strategies.TraceStrategy04",
+      "action": "forecast",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "interactive-06-audit-control-03-005",
+      "handler": "SyntheticScale.AnalyticsData.Interactive06AuditControl.Services.AuditService05",
+      "strategy": "SyntheticScale.AnalyticsData.Interactive06AuditControl.Strategies.AuditStrategy05",
+      "action": "segment",
+      "priority": 6,
+      "enabled": false
+    },
+    {
+      "id": "interactive-06-audit-control-03-006",
+      "handler": "SyntheticScale.AnalyticsData.Interactive06AuditControl.Services.DashboardService06",
+      "strategy": "SyntheticScale.AnalyticsData.Interactive06AuditControl.Strategies.DashboardStrategy06",
+      "action": "normalize",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "interactive-06-audit-control-03-007",
+      "handler": "SyntheticScale.AnalyticsData.Interactive06AuditControl.Services.ModelService07",
+      "strategy": "SyntheticScale.AnalyticsData.Interactive06AuditControl.Strategies.ModelStrategy07",
+      "action": "sample",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "interactive-06-audit-control-03-008",
+      "handler": "SyntheticScale.AnalyticsData.Interactive06AuditControl.Services.BaselineService08",
+      "strategy": "SyntheticScale.AnalyticsData.Interactive06AuditControl.Strategies.BaselineStrategy08",
+      "action": "compare",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "interactive-06-audit-control-03-009",
+      "handler": "SyntheticScale.AnalyticsData.Interactive06AuditControl.Services.SignalService09",
+      "strategy": "SyntheticScale.AnalyticsData.Interactive06AuditControl.Strategies.SignalStrategy09",
+      "action": "aggregate",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "interactive-06-audit-control-03-010",
+      "handler": "SyntheticScale.AnalyticsData.Interactive06AuditControl.Services.TraceService10",
+      "strategy": "SyntheticScale.AnalyticsData.Interactive06AuditControl.Strategies.TraceStrategy10",
+      "action": "forecast",
+      "priority": 4,
+      "enabled": false
+    },
+    {
+      "id": "interactive-06-audit-control-03-011",
+      "handler": "SyntheticScale.AnalyticsData.Interactive06AuditControl.Services.AuditService11",
+      "strategy": "SyntheticScale.AnalyticsData.Interactive06AuditControl.Strategies.AuditStrategy11",
+      "action": "segment",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "interactive-06-audit-control-03-012",
+      "handler": "SyntheticScale.AnalyticsData.Interactive06AuditControl.Services.DashboardService12",
+      "strategy": "SyntheticScale.AnalyticsData.Interactive06AuditControl.Strategies.DashboardStrategy12",
+      "action": "normalize",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "interactive-06-audit-control-03-013",
+      "handler": "SyntheticScale.AnalyticsData.Interactive06AuditControl.Services.ModelService13",
+      "strategy": "SyntheticScale.AnalyticsData.Interactive06AuditControl.Strategies.ModelStrategy13",
+      "action": "sample",
+      "priority": 7,
+      "enabled": true
+    }
+  ]
+}

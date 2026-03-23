@@ -1,0 +1,783 @@
+<catalog name="connector-03-metrics-connector-workflow-050" namespace="SyntheticScale.AnalyticsData.Connector03MetricsConnector">
+  <entry id="0000" noun="experiment" verb="segment">
+    <handler type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Services.ExperimentService00" />
+    <validator type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Strategies.ExperimentStrategy00" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Telemetry.ExperimentSignal00" />
+    <resource key="Experiment.Resource.00" culture="en-US" />
+    <steps>
+      <step order="1" action="segment" />
+      <step order="2" action="validate-experiment" />
+      <step order="3" action="commit-experiment" />
+    </steps>
+  </entry>
+  <entry id="0001" noun="series" verb="report">
+    <handler type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Services.SeriesService01" />
+    <validator type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Strategies.SeriesStrategy01" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Telemetry.SeriesSignal01" />
+    <resource key="Series.Resource.01" culture="en-US" />
+    <steps>
+      <step order="1" action="report" />
+      <step order="2" action="validate-series" />
+      <step order="3" action="commit-series" />
+    </steps>
+  </entry>
+  <entry id="0002" noun="forecast" verb="materialize">
+    <handler type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Services.ForecastService02" />
+    <validator type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Strategies.ForecastStrategy02" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Telemetry.ForecastSignal02" />
+    <resource key="Forecast.Resource.02" culture="en-US" />
+    <steps>
+      <step order="1" action="materialize" />
+      <step order="2" action="validate-forecast" />
+      <step order="3" action="commit-forecast" />
+    </steps>
+  </entry>
+  <entry id="0003" noun="dashboard" verb="normalize">
+    <handler type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Services.DashboardService03" />
+    <validator type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Strategies.DashboardStrategy03" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Telemetry.DashboardSignal03" />
+    <resource key="Dashboard.Resource.03" culture="en-US" />
+    <steps>
+      <step order="1" action="normalize" />
+      <step order="2" action="validate-dashboard" />
+      <step order="3" action="commit-dashboard" />
+    </steps>
+  </entry>
+  <entry id="0004" noun="model" verb="sample">
+    <handler type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Services.ModelService04" />
+    <validator type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Strategies.ModelStrategy04" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Telemetry.ModelSignal04" />
+    <resource key="Model.Resource.04" culture="en-US" />
+    <steps>
+      <step order="1" action="sample" />
+      <step order="2" action="validate-model" />
+      <step order="3" action="commit-model" />
+    </steps>
+  </entry>
+  <entry id="0005" noun="baseline" verb="compare">
+    <handler type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Services.BaselineService05" />
+    <validator type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Strategies.BaselineStrategy05" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Telemetry.BaselineSignal05" />
+    <resource key="Baseline.Resource.05" culture="en-US" />
+    <steps>
+      <step order="1" action="compare" />
+      <step order="2" action="validate-baseline" />
+      <step order="3" action="commit-baseline" />
+    </steps>
+  </entry>
+  <entry id="0006" noun="experiment" verb="segment">
+    <handler type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Services.ExperimentService06" />
+    <validator type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Strategies.ExperimentStrategy06" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Telemetry.ExperimentSignal06" />
+    <resource key="Experiment.Resource.06" culture="en-US" />
+    <steps>
+      <step order="1" action="segment" />
+      <step order="2" action="validate-experiment" />
+      <step order="3" action="commit-experiment" />
+    </steps>
+  </entry>
+  <entry id="0007" noun="series" verb="report">
+    <handler type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Services.SeriesService07" />
+    <validator type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Strategies.SeriesStrategy07" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Telemetry.SeriesSignal07" />
+    <resource key="Series.Resource.07" culture="en-US" />
+    <steps>
+      <step order="1" action="report" />
+      <step order="2" action="validate-series" />
+      <step order="3" action="commit-series" />
+    </steps>
+  </entry>
+  <entry id="0008" noun="forecast" verb="materialize">
+    <handler type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Services.ForecastService08" />
+    <validator type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Strategies.ForecastStrategy08" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Telemetry.ForecastSignal08" />
+    <resource key="Forecast.Resource.08" culture="en-US" />
+    <steps>
+      <step order="1" action="materialize" />
+      <step order="2" action="validate-forecast" />
+      <step order="3" action="commit-forecast" />
+    </steps>
+  </entry>
+  <entry id="0009" noun="dashboard" verb="normalize">
+    <handler type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Services.DashboardService09" />
+    <validator type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Strategies.DashboardStrategy09" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Telemetry.DashboardSignal09" />
+    <resource key="Dashboard.Resource.09" culture="en-US" />
+    <steps>
+      <step order="1" action="normalize" />
+      <step order="2" action="validate-dashboard" />
+      <step order="3" action="commit-dashboard" />
+    </steps>
+  </entry>
+  <entry id="0010" noun="model" verb="sample">
+    <handler type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Services.ModelService10" />
+    <validator type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Strategies.ModelStrategy10" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Telemetry.ModelSignal10" />
+    <resource key="Model.Resource.10" culture="en-US" />
+    <steps>
+      <step order="1" action="sample" />
+      <step order="2" action="validate-model" />
+      <step order="3" action="commit-model" />
+    </steps>
+  </entry>
+  <entry id="0011" noun="baseline" verb="compare">
+    <handler type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Services.BaselineService11" />
+    <validator type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Strategies.BaselineStrategy11" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Telemetry.BaselineSignal11" />
+    <resource key="Baseline.Resource.11" culture="en-US" />
+    <steps>
+      <step order="1" action="compare" />
+      <step order="2" action="validate-baseline" />
+      <step order="3" action="commit-baseline" />
+    </steps>
+  </entry>
+  <entry id="0012" noun="experiment" verb="segment">
+    <handler type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Services.ExperimentService12" />
+    <validator type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Strategies.ExperimentStrategy12" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Telemetry.ExperimentSignal12" />
+    <resource key="Experiment.Resource.12" culture="en-US" />
+    <steps>
+      <step order="1" action="segment" />
+      <step order="2" action="validate-experiment" />
+      <step order="3" action="commit-experiment" />
+    </steps>
+  </entry>
+  <entry id="0013" noun="series" verb="report">
+    <handler type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Services.SeriesService13" />
+    <validator type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Strategies.SeriesStrategy13" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Telemetry.SeriesSignal13" />
+    <resource key="Series.Resource.13" culture="en-US" />
+    <steps>
+      <step order="1" action="report" />
+      <step order="2" action="validate-series" />
+      <step order="3" action="commit-series" />
+    </steps>
+  </entry>
+  <entry id="0014" noun="forecast" verb="materialize">
+    <handler type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Services.ForecastService14" />
+    <validator type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Strategies.ForecastStrategy14" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Telemetry.ForecastSignal14" />
+    <resource key="Forecast.Resource.14" culture="en-US" />
+    <steps>
+      <step order="1" action="materialize" />
+      <step order="2" action="validate-forecast" />
+      <step order="3" action="commit-forecast" />
+    </steps>
+  </entry>
+  <entry id="0015" noun="dashboard" verb="normalize">
+    <handler type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Services.DashboardService15" />
+    <validator type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Strategies.DashboardStrategy15" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Telemetry.DashboardSignal15" />
+    <resource key="Dashboard.Resource.15" culture="en-US" />
+    <steps>
+      <step order="1" action="normalize" />
+      <step order="2" action="validate-dashboard" />
+      <step order="3" action="commit-dashboard" />
+    </steps>
+  </entry>
+  <entry id="0016" noun="model" verb="sample">
+    <handler type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Services.ModelService16" />
+    <validator type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Strategies.ModelStrategy16" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Telemetry.ModelSignal16" />
+    <resource key="Model.Resource.16" culture="en-US" />
+    <steps>
+      <step order="1" action="sample" />
+      <step order="2" action="validate-model" />
+      <step order="3" action="commit-model" />
+    </steps>
+  </entry>
+  <entry id="0017" noun="baseline" verb="compare">
+    <handler type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Services.BaselineService17" />
+    <validator type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Strategies.BaselineStrategy17" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Telemetry.BaselineSignal17" />
+    <resource key="Baseline.Resource.17" culture="en-US" />
+    <steps>
+      <step order="1" action="compare" />
+      <step order="2" action="validate-baseline" />
+      <step order="3" action="commit-baseline" />
+    </steps>
+  </entry>
+  <entry id="0018" noun="experiment" verb="segment">
+    <handler type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Services.ExperimentService18" />
+    <validator type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Strategies.ExperimentStrategy18" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Telemetry.ExperimentSignal18" />
+    <resource key="Experiment.Resource.18" culture="en-US" />
+    <steps>
+      <step order="1" action="segment" />
+      <step order="2" action="validate-experiment" />
+      <step order="3" action="commit-experiment" />
+    </steps>
+  </entry>
+  <entry id="0019" noun="series" verb="report">
+    <handler type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Services.SeriesService19" />
+    <validator type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Strategies.SeriesStrategy19" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Telemetry.SeriesSignal19" />
+    <resource key="Series.Resource.19" culture="en-US" />
+    <steps>
+      <step order="1" action="report" />
+      <step order="2" action="validate-series" />
+      <step order="3" action="commit-series" />
+    </steps>
+  </entry>
+  <entry id="0020" noun="forecast" verb="materialize">
+    <handler type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Services.ForecastService20" />
+    <validator type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Strategies.ForecastStrategy20" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Telemetry.ForecastSignal20" />
+    <resource key="Forecast.Resource.20" culture="en-US" />
+    <steps>
+      <step order="1" action="materialize" />
+      <step order="2" action="validate-forecast" />
+      <step order="3" action="commit-forecast" />
+    </steps>
+  </entry>
+  <entry id="0021" noun="dashboard" verb="normalize">
+    <handler type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Services.DashboardService21" />
+    <validator type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Strategies.DashboardStrategy21" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Telemetry.DashboardSignal21" />
+    <resource key="Dashboard.Resource.21" culture="en-US" />
+    <steps>
+      <step order="1" action="normalize" />
+      <step order="2" action="validate-dashboard" />
+      <step order="3" action="commit-dashboard" />
+    </steps>
+  </entry>
+  <entry id="0022" noun="model" verb="sample">
+    <handler type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Services.ModelService22" />
+    <validator type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Strategies.ModelStrategy22" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Telemetry.ModelSignal22" />
+    <resource key="Model.Resource.22" culture="en-US" />
+    <steps>
+      <step order="1" action="sample" />
+      <step order="2" action="validate-model" />
+      <step order="3" action="commit-model" />
+    </steps>
+  </entry>
+  <entry id="0023" noun="baseline" verb="compare">
+    <handler type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Services.BaselineService23" />
+    <validator type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Strategies.BaselineStrategy23" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Telemetry.BaselineSignal23" />
+    <resource key="Baseline.Resource.23" culture="en-US" />
+    <steps>
+      <step order="1" action="compare" />
+      <step order="2" action="validate-baseline" />
+      <step order="3" action="commit-baseline" />
+    </steps>
+  </entry>
+  <entry id="0024" noun="experiment" verb="segment">
+    <handler type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Services.ExperimentService24" />
+    <validator type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Strategies.ExperimentStrategy24" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Telemetry.ExperimentSignal24" />
+    <resource key="Experiment.Resource.24" culture="en-US" />
+    <steps>
+      <step order="1" action="segment" />
+      <step order="2" action="validate-experiment" />
+      <step order="3" action="commit-experiment" />
+    </steps>
+  </entry>
+  <entry id="0025" noun="series" verb="report">
+    <handler type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Services.SeriesService25" />
+    <validator type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Strategies.SeriesStrategy25" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Telemetry.SeriesSignal25" />
+    <resource key="Series.Resource.25" culture="en-US" />
+    <steps>
+      <step order="1" action="report" />
+      <step order="2" action="validate-series" />
+      <step order="3" action="commit-series" />
+    </steps>
+  </entry>
+  <entry id="0026" noun="forecast" verb="materialize">
+    <handler type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Services.ForecastService26" />
+    <validator type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Strategies.ForecastStrategy26" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Telemetry.ForecastSignal26" />
+    <resource key="Forecast.Resource.26" culture="en-US" />
+    <steps>
+      <step order="1" action="materialize" />
+      <step order="2" action="validate-forecast" />
+      <step order="3" action="commit-forecast" />
+    </steps>
+  </entry>
+  <entry id="0027" noun="dashboard" verb="normalize">
+    <handler type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Services.DashboardService27" />
+    <validator type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Strategies.DashboardStrategy27" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Telemetry.DashboardSignal27" />
+    <resource key="Dashboard.Resource.27" culture="en-US" />
+    <steps>
+      <step order="1" action="normalize" />
+      <step order="2" action="validate-dashboard" />
+      <step order="3" action="commit-dashboard" />
+    </steps>
+  </entry>
+  <entry id="0028" noun="model" verb="sample">
+    <handler type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Services.ModelService28" />
+    <validator type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Strategies.ModelStrategy28" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Telemetry.ModelSignal28" />
+    <resource key="Model.Resource.28" culture="en-US" />
+    <steps>
+      <step order="1" action="sample" />
+      <step order="2" action="validate-model" />
+      <step order="3" action="commit-model" />
+    </steps>
+  </entry>
+  <entry id="0029" noun="baseline" verb="compare">
+    <handler type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Services.BaselineService29" />
+    <validator type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Strategies.BaselineStrategy29" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Telemetry.BaselineSignal29" />
+    <resource key="Baseline.Resource.29" culture="en-US" />
+    <steps>
+      <step order="1" action="compare" />
+      <step order="2" action="validate-baseline" />
+      <step order="3" action="commit-baseline" />
+    </steps>
+  </entry>
+  <entry id="0030" noun="experiment" verb="segment">
+    <handler type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Services.ExperimentService30" />
+    <validator type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Strategies.ExperimentStrategy30" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Telemetry.ExperimentSignal30" />
+    <resource key="Experiment.Resource.30" culture="en-US" />
+    <steps>
+      <step order="1" action="segment" />
+      <step order="2" action="validate-experiment" />
+      <step order="3" action="commit-experiment" />
+    </steps>
+  </entry>
+  <entry id="0031" noun="series" verb="report">
+    <handler type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Services.SeriesService31" />
+    <validator type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Strategies.SeriesStrategy31" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Telemetry.SeriesSignal31" />
+    <resource key="Series.Resource.31" culture="en-US" />
+    <steps>
+      <step order="1" action="report" />
+      <step order="2" action="validate-series" />
+      <step order="3" action="commit-series" />
+    </steps>
+  </entry>
+  <entry id="0032" noun="forecast" verb="materialize">
+    <handler type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Services.ForecastService32" />
+    <validator type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Strategies.ForecastStrategy32" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Telemetry.ForecastSignal32" />
+    <resource key="Forecast.Resource.32" culture="en-US" />
+    <steps>
+      <step order="1" action="materialize" />
+      <step order="2" action="validate-forecast" />
+      <step order="3" action="commit-forecast" />
+    </steps>
+  </entry>
+  <entry id="0033" noun="dashboard" verb="normalize">
+    <handler type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Services.DashboardService33" />
+    <validator type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Strategies.DashboardStrategy33" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Telemetry.DashboardSignal33" />
+    <resource key="Dashboard.Resource.33" culture="en-US" />
+    <steps>
+      <step order="1" action="normalize" />
+      <step order="2" action="validate-dashboard" />
+      <step order="3" action="commit-dashboard" />
+    </steps>
+  </entry>
+  <entry id="0034" noun="model" verb="sample">
+    <handler type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Services.ModelService34" />
+    <validator type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Strategies.ModelStrategy34" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Telemetry.ModelSignal34" />
+    <resource key="Model.Resource.34" culture="en-US" />
+    <steps>
+      <step order="1" action="sample" />
+      <step order="2" action="validate-model" />
+      <step order="3" action="commit-model" />
+    </steps>
+  </entry>
+  <entry id="0035" noun="baseline" verb="compare">
+    <handler type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Services.BaselineService35" />
+    <validator type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Strategies.BaselineStrategy35" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Telemetry.BaselineSignal35" />
+    <resource key="Baseline.Resource.35" culture="en-US" />
+    <steps>
+      <step order="1" action="compare" />
+      <step order="2" action="validate-baseline" />
+      <step order="3" action="commit-baseline" />
+    </steps>
+  </entry>
+  <entry id="0036" noun="experiment" verb="segment">
+    <handler type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Services.ExperimentService36" />
+    <validator type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Strategies.ExperimentStrategy36" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Telemetry.ExperimentSignal36" />
+    <resource key="Experiment.Resource.36" culture="en-US" />
+    <steps>
+      <step order="1" action="segment" />
+      <step order="2" action="validate-experiment" />
+      <step order="3" action="commit-experiment" />
+    </steps>
+  </entry>
+  <entry id="0037" noun="series" verb="report">
+    <handler type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Services.SeriesService37" />
+    <validator type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Strategies.SeriesStrategy37" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Telemetry.SeriesSignal37" />
+    <resource key="Series.Resource.37" culture="en-US" />
+    <steps>
+      <step order="1" action="report" />
+      <step order="2" action="validate-series" />
+      <step order="3" action="commit-series" />
+    </steps>
+  </entry>
+  <entry id="0038" noun="forecast" verb="materialize">
+    <handler type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Services.ForecastService38" />
+    <validator type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Strategies.ForecastStrategy38" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Telemetry.ForecastSignal38" />
+    <resource key="Forecast.Resource.38" culture="en-US" />
+    <steps>
+      <step order="1" action="materialize" />
+      <step order="2" action="validate-forecast" />
+      <step order="3" action="commit-forecast" />
+    </steps>
+  </entry>
+  <entry id="0039" noun="dashboard" verb="normalize">
+    <handler type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Services.DashboardService39" />
+    <validator type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Strategies.DashboardStrategy39" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Telemetry.DashboardSignal39" />
+    <resource key="Dashboard.Resource.39" culture="en-US" />
+    <steps>
+      <step order="1" action="normalize" />
+      <step order="2" action="validate-dashboard" />
+      <step order="3" action="commit-dashboard" />
+    </steps>
+  </entry>
+  <entry id="0040" noun="model" verb="sample">
+    <handler type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Services.ModelService40" />
+    <validator type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Strategies.ModelStrategy40" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Telemetry.ModelSignal40" />
+    <resource key="Model.Resource.40" culture="en-US" />
+    <steps>
+      <step order="1" action="sample" />
+      <step order="2" action="validate-model" />
+      <step order="3" action="commit-model" />
+    </steps>
+  </entry>
+  <entry id="0041" noun="baseline" verb="compare">
+    <handler type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Services.BaselineService41" />
+    <validator type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Strategies.BaselineStrategy41" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Telemetry.BaselineSignal41" />
+    <resource key="Baseline.Resource.41" culture="en-US" />
+    <steps>
+      <step order="1" action="compare" />
+      <step order="2" action="validate-baseline" />
+      <step order="3" action="commit-baseline" />
+    </steps>
+  </entry>
+  <entry id="0042" noun="experiment" verb="segment">
+    <handler type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Services.ExperimentService42" />
+    <validator type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Strategies.ExperimentStrategy42" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Telemetry.ExperimentSignal42" />
+    <resource key="Experiment.Resource.42" culture="en-US" />
+    <steps>
+      <step order="1" action="segment" />
+      <step order="2" action="validate-experiment" />
+      <step order="3" action="commit-experiment" />
+    </steps>
+  </entry>
+  <entry id="0043" noun="series" verb="report">
+    <handler type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Services.SeriesService43" />
+    <validator type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Strategies.SeriesStrategy43" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Telemetry.SeriesSignal43" />
+    <resource key="Series.Resource.43" culture="en-US" />
+    <steps>
+      <step order="1" action="report" />
+      <step order="2" action="validate-series" />
+      <step order="3" action="commit-series" />
+    </steps>
+  </entry>
+  <entry id="0044" noun="forecast" verb="materialize">
+    <handler type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Services.ForecastService44" />
+    <validator type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Strategies.ForecastStrategy44" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Telemetry.ForecastSignal44" />
+    <resource key="Forecast.Resource.44" culture="en-US" />
+    <steps>
+      <step order="1" action="materialize" />
+      <step order="2" action="validate-forecast" />
+      <step order="3" action="commit-forecast" />
+    </steps>
+  </entry>
+  <entry id="0045" noun="dashboard" verb="normalize">
+    <handler type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Services.DashboardService45" />
+    <validator type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Strategies.DashboardStrategy45" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Telemetry.DashboardSignal45" />
+    <resource key="Dashboard.Resource.45" culture="en-US" />
+    <steps>
+      <step order="1" action="normalize" />
+      <step order="2" action="validate-dashboard" />
+      <step order="3" action="commit-dashboard" />
+    </steps>
+  </entry>
+  <entry id="0046" noun="model" verb="sample">
+    <handler type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Services.ModelService46" />
+    <validator type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Strategies.ModelStrategy46" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Telemetry.ModelSignal46" />
+    <resource key="Model.Resource.46" culture="en-US" />
+    <steps>
+      <step order="1" action="sample" />
+      <step order="2" action="validate-model" />
+      <step order="3" action="commit-model" />
+    </steps>
+  </entry>
+  <entry id="0047" noun="baseline" verb="compare">
+    <handler type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Services.BaselineService47" />
+    <validator type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Strategies.BaselineStrategy47" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Telemetry.BaselineSignal47" />
+    <resource key="Baseline.Resource.47" culture="en-US" />
+    <steps>
+      <step order="1" action="compare" />
+      <step order="2" action="validate-baseline" />
+      <step order="3" action="commit-baseline" />
+    </steps>
+  </entry>
+  <entry id="0048" noun="experiment" verb="segment">
+    <handler type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Services.ExperimentService48" />
+    <validator type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Strategies.ExperimentStrategy48" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Telemetry.ExperimentSignal48" />
+    <resource key="Experiment.Resource.48" culture="en-US" />
+    <steps>
+      <step order="1" action="segment" />
+      <step order="2" action="validate-experiment" />
+      <step order="3" action="commit-experiment" />
+    </steps>
+  </entry>
+  <entry id="0049" noun="series" verb="report">
+    <handler type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Services.SeriesService49" />
+    <validator type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Strategies.SeriesStrategy49" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Telemetry.SeriesSignal49" />
+    <resource key="Series.Resource.49" culture="en-US" />
+    <steps>
+      <step order="1" action="report" />
+      <step order="2" action="validate-series" />
+      <step order="3" action="commit-series" />
+    </steps>
+  </entry>
+  <entry id="0050" noun="forecast" verb="materialize">
+    <handler type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Services.ForecastService50" />
+    <validator type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Strategies.ForecastStrategy50" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Telemetry.ForecastSignal50" />
+    <resource key="Forecast.Resource.50" culture="en-US" />
+    <steps>
+      <step order="1" action="materialize" />
+      <step order="2" action="validate-forecast" />
+      <step order="3" action="commit-forecast" />
+    </steps>
+  </entry>
+  <entry id="0051" noun="dashboard" verb="normalize">
+    <handler type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Services.DashboardService51" />
+    <validator type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Strategies.DashboardStrategy51" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Telemetry.DashboardSignal51" />
+    <resource key="Dashboard.Resource.51" culture="en-US" />
+    <steps>
+      <step order="1" action="normalize" />
+      <step order="2" action="validate-dashboard" />
+      <step order="3" action="commit-dashboard" />
+    </steps>
+  </entry>
+  <entry id="0052" noun="model" verb="sample">
+    <handler type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Services.ModelService52" />
+    <validator type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Strategies.ModelStrategy52" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Telemetry.ModelSignal52" />
+    <resource key="Model.Resource.52" culture="en-US" />
+    <steps>
+      <step order="1" action="sample" />
+      <step order="2" action="validate-model" />
+      <step order="3" action="commit-model" />
+    </steps>
+  </entry>
+  <entry id="0053" noun="baseline" verb="compare">
+    <handler type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Services.BaselineService53" />
+    <validator type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Strategies.BaselineStrategy53" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Telemetry.BaselineSignal53" />
+    <resource key="Baseline.Resource.53" culture="en-US" />
+    <steps>
+      <step order="1" action="compare" />
+      <step order="2" action="validate-baseline" />
+      <step order="3" action="commit-baseline" />
+    </steps>
+  </entry>
+  <entry id="0054" noun="experiment" verb="segment">
+    <handler type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Services.ExperimentService54" />
+    <validator type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Strategies.ExperimentStrategy54" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Telemetry.ExperimentSignal54" />
+    <resource key="Experiment.Resource.54" culture="en-US" />
+    <steps>
+      <step order="1" action="segment" />
+      <step order="2" action="validate-experiment" />
+      <step order="3" action="commit-experiment" />
+    </steps>
+  </entry>
+  <entry id="0055" noun="series" verb="report">
+    <handler type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Services.SeriesService55" />
+    <validator type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Strategies.SeriesStrategy55" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Telemetry.SeriesSignal55" />
+    <resource key="Series.Resource.55" culture="en-US" />
+    <steps>
+      <step order="1" action="report" />
+      <step order="2" action="validate-series" />
+      <step order="3" action="commit-series" />
+    </steps>
+  </entry>
+  <entry id="0056" noun="forecast" verb="materialize">
+    <handler type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Services.ForecastService56" />
+    <validator type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Strategies.ForecastStrategy56" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Telemetry.ForecastSignal56" />
+    <resource key="Forecast.Resource.56" culture="en-US" />
+    <steps>
+      <step order="1" action="materialize" />
+      <step order="2" action="validate-forecast" />
+      <step order="3" action="commit-forecast" />
+    </steps>
+  </entry>
+  <entry id="0057" noun="dashboard" verb="normalize">
+    <handler type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Services.DashboardService57" />
+    <validator type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Strategies.DashboardStrategy57" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Telemetry.DashboardSignal57" />
+    <resource key="Dashboard.Resource.57" culture="en-US" />
+    <steps>
+      <step order="1" action="normalize" />
+      <step order="2" action="validate-dashboard" />
+      <step order="3" action="commit-dashboard" />
+    </steps>
+  </entry>
+  <entry id="0058" noun="model" verb="sample">
+    <handler type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Services.ModelService58" />
+    <validator type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Strategies.ModelStrategy58" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Telemetry.ModelSignal58" />
+    <resource key="Model.Resource.58" culture="en-US" />
+    <steps>
+      <step order="1" action="sample" />
+      <step order="2" action="validate-model" />
+      <step order="3" action="commit-model" />
+    </steps>
+  </entry>
+  <entry id="0059" noun="baseline" verb="compare">
+    <handler type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Services.BaselineService59" />
+    <validator type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Strategies.BaselineStrategy59" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Telemetry.BaselineSignal59" />
+    <resource key="Baseline.Resource.59" culture="en-US" />
+    <steps>
+      <step order="1" action="compare" />
+      <step order="2" action="validate-baseline" />
+      <step order="3" action="commit-baseline" />
+    </steps>
+  </entry>
+  <entry id="0060" noun="experiment" verb="segment">
+    <handler type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Services.ExperimentService60" />
+    <validator type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Strategies.ExperimentStrategy60" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Telemetry.ExperimentSignal60" />
+    <resource key="Experiment.Resource.60" culture="en-US" />
+    <steps>
+      <step order="1" action="segment" />
+      <step order="2" action="validate-experiment" />
+      <step order="3" action="commit-experiment" />
+    </steps>
+  </entry>
+  <entry id="0061" noun="series" verb="report">
+    <handler type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Services.SeriesService61" />
+    <validator type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Strategies.SeriesStrategy61" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Telemetry.SeriesSignal61" />
+    <resource key="Series.Resource.61" culture="en-US" />
+    <steps>
+      <step order="1" action="report" />
+      <step order="2" action="validate-series" />
+      <step order="3" action="commit-series" />
+    </steps>
+  </entry>
+  <entry id="0062" noun="forecast" verb="materialize">
+    <handler type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Services.ForecastService62" />
+    <validator type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Strategies.ForecastStrategy62" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Telemetry.ForecastSignal62" />
+    <resource key="Forecast.Resource.62" culture="en-US" />
+    <steps>
+      <step order="1" action="materialize" />
+      <step order="2" action="validate-forecast" />
+      <step order="3" action="commit-forecast" />
+    </steps>
+  </entry>
+  <entry id="0063" noun="dashboard" verb="normalize">
+    <handler type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Services.DashboardService63" />
+    <validator type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Strategies.DashboardStrategy63" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Telemetry.DashboardSignal63" />
+    <resource key="Dashboard.Resource.63" culture="en-US" />
+    <steps>
+      <step order="1" action="normalize" />
+      <step order="2" action="validate-dashboard" />
+      <step order="3" action="commit-dashboard" />
+    </steps>
+  </entry>
+  <entry id="0064" noun="model" verb="sample">
+    <handler type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Services.ModelService64" />
+    <validator type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Strategies.ModelStrategy64" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Telemetry.ModelSignal64" />
+    <resource key="Model.Resource.64" culture="en-US" />
+    <steps>
+      <step order="1" action="sample" />
+      <step order="2" action="validate-model" />
+      <step order="3" action="commit-model" />
+    </steps>
+  </entry>
+  <entry id="0065" noun="baseline" verb="compare">
+    <handler type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Services.BaselineService65" />
+    <validator type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Strategies.BaselineStrategy65" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Telemetry.BaselineSignal65" />
+    <resource key="Baseline.Resource.65" culture="en-US" />
+    <steps>
+      <step order="1" action="compare" />
+      <step order="2" action="validate-baseline" />
+      <step order="3" action="commit-baseline" />
+    </steps>
+  </entry>
+  <entry id="0066" noun="experiment" verb="segment">
+    <handler type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Services.ExperimentService66" />
+    <validator type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Strategies.ExperimentStrategy66" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Telemetry.ExperimentSignal66" />
+    <resource key="Experiment.Resource.66" culture="en-US" />
+    <steps>
+      <step order="1" action="segment" />
+      <step order="2" action="validate-experiment" />
+      <step order="3" action="commit-experiment" />
+    </steps>
+  </entry>
+  <entry id="0067" noun="series" verb="report">
+    <handler type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Services.SeriesService67" />
+    <validator type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Strategies.SeriesStrategy67" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Telemetry.SeriesSignal67" />
+    <resource key="Series.Resource.67" culture="en-US" />
+    <steps>
+      <step order="1" action="report" />
+      <step order="2" action="validate-series" />
+      <step order="3" action="commit-series" />
+    </steps>
+  </entry>
+  <entry id="0068" noun="forecast" verb="materialize">
+    <handler type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Services.ForecastService68" />
+    <validator type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Strategies.ForecastStrategy68" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Telemetry.ForecastSignal68" />
+    <resource key="Forecast.Resource.68" culture="en-US" />
+    <steps>
+      <step order="1" action="materialize" />
+      <step order="2" action="validate-forecast" />
+      <step order="3" action="commit-forecast" />
+    </steps>
+  </entry>
+  <entry id="0069" noun="dashboard" verb="normalize">
+    <handler type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Services.DashboardService69" />
+    <validator type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Strategies.DashboardStrategy69" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Telemetry.DashboardSignal69" />
+    <resource key="Dashboard.Resource.69" culture="en-US" />
+    <steps>
+      <step order="1" action="normalize" />
+      <step order="2" action="validate-dashboard" />
+      <step order="3" action="commit-dashboard" />
+    </steps>
+  </entry>
+  <entry id="0070" noun="model" verb="sample">
+    <handler type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Services.ModelService70" />
+    <validator type="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Strategies.ModelStrategy70" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector03MetricsConnector.Telemetry.ModelSignal70" />
+    <resource key="Model.Resource.70" culture="en-US" />
+    <steps>
+      <step order="1" action="sample" />
+      <step order="2" action="validate-model" />
+      <step order="3" action="commit-model" />
+    </steps>
+  </entry>
+</catalog>

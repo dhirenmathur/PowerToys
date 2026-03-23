@@ -1,0 +1,119 @@
+{
+  "contract": "PackManifest",
+  "schemaVersion": "1.0",
+  "suite": "AnalyticsData",
+  "packId": "connector-07-trace-broker",
+  "displayName": "Connector 07 Trace Broker",
+  "description": "Connector 07 Trace Broker handles metrics pipelines, experiment analysis, datasets, and reporting workflows flows centered on model, baseline, signal.",
+  "archetype": "ConnectorPack",
+  "integrationMode": "isolated",
+  "sizeBudget": {
+    "targetFiles": 260,
+    "targetLines": 120000
+  },
+  "domainNouns": [
+    "Model",
+    "Baseline",
+    "Signal",
+    "Trace",
+    "Audit",
+    "Warehouse"
+  ],
+  "behaviors": [
+    "sample",
+    "compare",
+    "aggregate",
+    "forecast",
+    "segment",
+    "report"
+  ],
+  "inheritanceTree": {
+    "csharp": [
+      "PackAgentBase<TContext, TResult>",
+      "ExecutionCoordinatorBase",
+      "PipelineStrategyBase<TState>"
+    ],
+    "native": [
+      "pack_runtime_state",
+      "pack_provider_vtable",
+      "pack_module_adapter"
+    ]
+  },
+  "settings": [
+    {
+      "name": "modelPolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how model data is processed during sample flows."
+    },
+    {
+      "name": "baselinePolicy",
+      "type": "int",
+      "default": 13,
+      "description": "Controls how baseline data is processed during compare flows."
+    },
+    {
+      "name": "signalPolicy",
+      "type": "string",
+      "default": "signal",
+      "description": "Controls how signal data is processed during aggregate flows."
+    },
+    {
+      "name": "tracePolicy",
+      "type": "enum",
+      "default": "TraceMode",
+      "description": "Controls how trace data is processed during forecast flows."
+    },
+    {
+      "name": "auditPolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how audit data is processed during segment flows."
+    },
+    {
+      "name": "warehousePolicy",
+      "type": "int",
+      "default": 17,
+      "description": "Controls how warehouse data is processed during report flows."
+    }
+  ],
+  "resources": [
+    "ModelResource",
+    "BaselineResource",
+    "SignalResource",
+    "TraceResource",
+    "AuditResource",
+    "WarehouseResource"
+  ],
+  "dependencies": [
+    "analyticsdata.shared.contracts",
+    "analyticsdata.shared.telemetry",
+    "connector-06-signal-extension"
+  ],
+  "tests": [
+    "Validate model reconciliation under sample flows",
+    "Validate baseline reconciliation under compare flows",
+    "Validate signal reconciliation under aggregate flows",
+    "Validate trace reconciliation under forecast flows"
+  ],
+  "schemas": [
+    "ModelSchema",
+    "BaselineSchema",
+    "SignalSchema",
+    "TraceSchema"
+  ],
+  "generatedArtifacts": {
+    "expectedFiles": 260,
+    "targetLines": 120000,
+    "templateRef": "templates/ConnectorPack.template.json",
+    "graphStressors": [
+      "duplicate-type-names",
+      "partial-classes",
+      "generic-repositories",
+      "xaml-code-behind",
+      "com-style-idl",
+      "schema-to-code-links",
+      "test-production-mirror"
+    ]
+  }
+}

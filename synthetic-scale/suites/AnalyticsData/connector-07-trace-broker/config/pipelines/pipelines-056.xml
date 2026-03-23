@@ -1,0 +1,783 @@
+<catalog name="connector-07-trace-broker-pipelines-056" namespace="SyntheticScale.AnalyticsData.Connector07TraceBroker">
+  <entry id="0000" noun="model" verb="sample">
+    <handler type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Services.ModelService00" />
+    <validator type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Strategies.ModelStrategy00" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector07TraceBroker.Telemetry.ModelSignal00" />
+    <resource key="Model.Resource.00" culture="en-US" />
+    <steps>
+      <step order="1" action="sample" />
+      <step order="2" action="validate-model" />
+      <step order="3" action="commit-model" />
+    </steps>
+  </entry>
+  <entry id="0001" noun="baseline" verb="compare">
+    <handler type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Services.BaselineService01" />
+    <validator type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Strategies.BaselineStrategy01" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector07TraceBroker.Telemetry.BaselineSignal01" />
+    <resource key="Baseline.Resource.01" culture="en-US" />
+    <steps>
+      <step order="1" action="compare" />
+      <step order="2" action="validate-baseline" />
+      <step order="3" action="commit-baseline" />
+    </steps>
+  </entry>
+  <entry id="0002" noun="signal" verb="aggregate">
+    <handler type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Services.SignalService02" />
+    <validator type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Strategies.SignalStrategy02" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector07TraceBroker.Telemetry.SignalSignal02" />
+    <resource key="Signal.Resource.02" culture="en-US" />
+    <steps>
+      <step order="1" action="aggregate" />
+      <step order="2" action="validate-signal" />
+      <step order="3" action="commit-signal" />
+    </steps>
+  </entry>
+  <entry id="0003" noun="trace" verb="forecast">
+    <handler type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Services.TraceService03" />
+    <validator type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Strategies.TraceStrategy03" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector07TraceBroker.Telemetry.TraceSignal03" />
+    <resource key="Trace.Resource.03" culture="en-US" />
+    <steps>
+      <step order="1" action="forecast" />
+      <step order="2" action="validate-trace" />
+      <step order="3" action="commit-trace" />
+    </steps>
+  </entry>
+  <entry id="0004" noun="audit" verb="segment">
+    <handler type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Services.AuditService04" />
+    <validator type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Strategies.AuditStrategy04" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector07TraceBroker.Telemetry.AuditSignal04" />
+    <resource key="Audit.Resource.04" culture="en-US" />
+    <steps>
+      <step order="1" action="segment" />
+      <step order="2" action="validate-audit" />
+      <step order="3" action="commit-audit" />
+    </steps>
+  </entry>
+  <entry id="0005" noun="warehouse" verb="report">
+    <handler type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Services.WarehouseService05" />
+    <validator type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Strategies.WarehouseStrategy05" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector07TraceBroker.Telemetry.WarehouseSignal05" />
+    <resource key="Warehouse.Resource.05" culture="en-US" />
+    <steps>
+      <step order="1" action="report" />
+      <step order="2" action="validate-warehouse" />
+      <step order="3" action="commit-warehouse" />
+    </steps>
+  </entry>
+  <entry id="0006" noun="model" verb="sample">
+    <handler type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Services.ModelService06" />
+    <validator type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Strategies.ModelStrategy06" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector07TraceBroker.Telemetry.ModelSignal06" />
+    <resource key="Model.Resource.06" culture="en-US" />
+    <steps>
+      <step order="1" action="sample" />
+      <step order="2" action="validate-model" />
+      <step order="3" action="commit-model" />
+    </steps>
+  </entry>
+  <entry id="0007" noun="baseline" verb="compare">
+    <handler type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Services.BaselineService07" />
+    <validator type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Strategies.BaselineStrategy07" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector07TraceBroker.Telemetry.BaselineSignal07" />
+    <resource key="Baseline.Resource.07" culture="en-US" />
+    <steps>
+      <step order="1" action="compare" />
+      <step order="2" action="validate-baseline" />
+      <step order="3" action="commit-baseline" />
+    </steps>
+  </entry>
+  <entry id="0008" noun="signal" verb="aggregate">
+    <handler type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Services.SignalService08" />
+    <validator type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Strategies.SignalStrategy08" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector07TraceBroker.Telemetry.SignalSignal08" />
+    <resource key="Signal.Resource.08" culture="en-US" />
+    <steps>
+      <step order="1" action="aggregate" />
+      <step order="2" action="validate-signal" />
+      <step order="3" action="commit-signal" />
+    </steps>
+  </entry>
+  <entry id="0009" noun="trace" verb="forecast">
+    <handler type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Services.TraceService09" />
+    <validator type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Strategies.TraceStrategy09" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector07TraceBroker.Telemetry.TraceSignal09" />
+    <resource key="Trace.Resource.09" culture="en-US" />
+    <steps>
+      <step order="1" action="forecast" />
+      <step order="2" action="validate-trace" />
+      <step order="3" action="commit-trace" />
+    </steps>
+  </entry>
+  <entry id="0010" noun="audit" verb="segment">
+    <handler type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Services.AuditService10" />
+    <validator type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Strategies.AuditStrategy10" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector07TraceBroker.Telemetry.AuditSignal10" />
+    <resource key="Audit.Resource.10" culture="en-US" />
+    <steps>
+      <step order="1" action="segment" />
+      <step order="2" action="validate-audit" />
+      <step order="3" action="commit-audit" />
+    </steps>
+  </entry>
+  <entry id="0011" noun="warehouse" verb="report">
+    <handler type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Services.WarehouseService11" />
+    <validator type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Strategies.WarehouseStrategy11" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector07TraceBroker.Telemetry.WarehouseSignal11" />
+    <resource key="Warehouse.Resource.11" culture="en-US" />
+    <steps>
+      <step order="1" action="report" />
+      <step order="2" action="validate-warehouse" />
+      <step order="3" action="commit-warehouse" />
+    </steps>
+  </entry>
+  <entry id="0012" noun="model" verb="sample">
+    <handler type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Services.ModelService12" />
+    <validator type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Strategies.ModelStrategy12" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector07TraceBroker.Telemetry.ModelSignal12" />
+    <resource key="Model.Resource.12" culture="en-US" />
+    <steps>
+      <step order="1" action="sample" />
+      <step order="2" action="validate-model" />
+      <step order="3" action="commit-model" />
+    </steps>
+  </entry>
+  <entry id="0013" noun="baseline" verb="compare">
+    <handler type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Services.BaselineService13" />
+    <validator type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Strategies.BaselineStrategy13" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector07TraceBroker.Telemetry.BaselineSignal13" />
+    <resource key="Baseline.Resource.13" culture="en-US" />
+    <steps>
+      <step order="1" action="compare" />
+      <step order="2" action="validate-baseline" />
+      <step order="3" action="commit-baseline" />
+    </steps>
+  </entry>
+  <entry id="0014" noun="signal" verb="aggregate">
+    <handler type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Services.SignalService14" />
+    <validator type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Strategies.SignalStrategy14" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector07TraceBroker.Telemetry.SignalSignal14" />
+    <resource key="Signal.Resource.14" culture="en-US" />
+    <steps>
+      <step order="1" action="aggregate" />
+      <step order="2" action="validate-signal" />
+      <step order="3" action="commit-signal" />
+    </steps>
+  </entry>
+  <entry id="0015" noun="trace" verb="forecast">
+    <handler type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Services.TraceService15" />
+    <validator type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Strategies.TraceStrategy15" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector07TraceBroker.Telemetry.TraceSignal15" />
+    <resource key="Trace.Resource.15" culture="en-US" />
+    <steps>
+      <step order="1" action="forecast" />
+      <step order="2" action="validate-trace" />
+      <step order="3" action="commit-trace" />
+    </steps>
+  </entry>
+  <entry id="0016" noun="audit" verb="segment">
+    <handler type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Services.AuditService16" />
+    <validator type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Strategies.AuditStrategy16" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector07TraceBroker.Telemetry.AuditSignal16" />
+    <resource key="Audit.Resource.16" culture="en-US" />
+    <steps>
+      <step order="1" action="segment" />
+      <step order="2" action="validate-audit" />
+      <step order="3" action="commit-audit" />
+    </steps>
+  </entry>
+  <entry id="0017" noun="warehouse" verb="report">
+    <handler type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Services.WarehouseService17" />
+    <validator type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Strategies.WarehouseStrategy17" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector07TraceBroker.Telemetry.WarehouseSignal17" />
+    <resource key="Warehouse.Resource.17" culture="en-US" />
+    <steps>
+      <step order="1" action="report" />
+      <step order="2" action="validate-warehouse" />
+      <step order="3" action="commit-warehouse" />
+    </steps>
+  </entry>
+  <entry id="0018" noun="model" verb="sample">
+    <handler type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Services.ModelService18" />
+    <validator type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Strategies.ModelStrategy18" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector07TraceBroker.Telemetry.ModelSignal18" />
+    <resource key="Model.Resource.18" culture="en-US" />
+    <steps>
+      <step order="1" action="sample" />
+      <step order="2" action="validate-model" />
+      <step order="3" action="commit-model" />
+    </steps>
+  </entry>
+  <entry id="0019" noun="baseline" verb="compare">
+    <handler type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Services.BaselineService19" />
+    <validator type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Strategies.BaselineStrategy19" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector07TraceBroker.Telemetry.BaselineSignal19" />
+    <resource key="Baseline.Resource.19" culture="en-US" />
+    <steps>
+      <step order="1" action="compare" />
+      <step order="2" action="validate-baseline" />
+      <step order="3" action="commit-baseline" />
+    </steps>
+  </entry>
+  <entry id="0020" noun="signal" verb="aggregate">
+    <handler type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Services.SignalService20" />
+    <validator type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Strategies.SignalStrategy20" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector07TraceBroker.Telemetry.SignalSignal20" />
+    <resource key="Signal.Resource.20" culture="en-US" />
+    <steps>
+      <step order="1" action="aggregate" />
+      <step order="2" action="validate-signal" />
+      <step order="3" action="commit-signal" />
+    </steps>
+  </entry>
+  <entry id="0021" noun="trace" verb="forecast">
+    <handler type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Services.TraceService21" />
+    <validator type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Strategies.TraceStrategy21" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector07TraceBroker.Telemetry.TraceSignal21" />
+    <resource key="Trace.Resource.21" culture="en-US" />
+    <steps>
+      <step order="1" action="forecast" />
+      <step order="2" action="validate-trace" />
+      <step order="3" action="commit-trace" />
+    </steps>
+  </entry>
+  <entry id="0022" noun="audit" verb="segment">
+    <handler type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Services.AuditService22" />
+    <validator type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Strategies.AuditStrategy22" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector07TraceBroker.Telemetry.AuditSignal22" />
+    <resource key="Audit.Resource.22" culture="en-US" />
+    <steps>
+      <step order="1" action="segment" />
+      <step order="2" action="validate-audit" />
+      <step order="3" action="commit-audit" />
+    </steps>
+  </entry>
+  <entry id="0023" noun="warehouse" verb="report">
+    <handler type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Services.WarehouseService23" />
+    <validator type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Strategies.WarehouseStrategy23" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector07TraceBroker.Telemetry.WarehouseSignal23" />
+    <resource key="Warehouse.Resource.23" culture="en-US" />
+    <steps>
+      <step order="1" action="report" />
+      <step order="2" action="validate-warehouse" />
+      <step order="3" action="commit-warehouse" />
+    </steps>
+  </entry>
+  <entry id="0024" noun="model" verb="sample">
+    <handler type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Services.ModelService24" />
+    <validator type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Strategies.ModelStrategy24" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector07TraceBroker.Telemetry.ModelSignal24" />
+    <resource key="Model.Resource.24" culture="en-US" />
+    <steps>
+      <step order="1" action="sample" />
+      <step order="2" action="validate-model" />
+      <step order="3" action="commit-model" />
+    </steps>
+  </entry>
+  <entry id="0025" noun="baseline" verb="compare">
+    <handler type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Services.BaselineService25" />
+    <validator type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Strategies.BaselineStrategy25" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector07TraceBroker.Telemetry.BaselineSignal25" />
+    <resource key="Baseline.Resource.25" culture="en-US" />
+    <steps>
+      <step order="1" action="compare" />
+      <step order="2" action="validate-baseline" />
+      <step order="3" action="commit-baseline" />
+    </steps>
+  </entry>
+  <entry id="0026" noun="signal" verb="aggregate">
+    <handler type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Services.SignalService26" />
+    <validator type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Strategies.SignalStrategy26" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector07TraceBroker.Telemetry.SignalSignal26" />
+    <resource key="Signal.Resource.26" culture="en-US" />
+    <steps>
+      <step order="1" action="aggregate" />
+      <step order="2" action="validate-signal" />
+      <step order="3" action="commit-signal" />
+    </steps>
+  </entry>
+  <entry id="0027" noun="trace" verb="forecast">
+    <handler type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Services.TraceService27" />
+    <validator type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Strategies.TraceStrategy27" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector07TraceBroker.Telemetry.TraceSignal27" />
+    <resource key="Trace.Resource.27" culture="en-US" />
+    <steps>
+      <step order="1" action="forecast" />
+      <step order="2" action="validate-trace" />
+      <step order="3" action="commit-trace" />
+    </steps>
+  </entry>
+  <entry id="0028" noun="audit" verb="segment">
+    <handler type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Services.AuditService28" />
+    <validator type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Strategies.AuditStrategy28" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector07TraceBroker.Telemetry.AuditSignal28" />
+    <resource key="Audit.Resource.28" culture="en-US" />
+    <steps>
+      <step order="1" action="segment" />
+      <step order="2" action="validate-audit" />
+      <step order="3" action="commit-audit" />
+    </steps>
+  </entry>
+  <entry id="0029" noun="warehouse" verb="report">
+    <handler type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Services.WarehouseService29" />
+    <validator type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Strategies.WarehouseStrategy29" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector07TraceBroker.Telemetry.WarehouseSignal29" />
+    <resource key="Warehouse.Resource.29" culture="en-US" />
+    <steps>
+      <step order="1" action="report" />
+      <step order="2" action="validate-warehouse" />
+      <step order="3" action="commit-warehouse" />
+    </steps>
+  </entry>
+  <entry id="0030" noun="model" verb="sample">
+    <handler type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Services.ModelService30" />
+    <validator type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Strategies.ModelStrategy30" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector07TraceBroker.Telemetry.ModelSignal30" />
+    <resource key="Model.Resource.30" culture="en-US" />
+    <steps>
+      <step order="1" action="sample" />
+      <step order="2" action="validate-model" />
+      <step order="3" action="commit-model" />
+    </steps>
+  </entry>
+  <entry id="0031" noun="baseline" verb="compare">
+    <handler type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Services.BaselineService31" />
+    <validator type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Strategies.BaselineStrategy31" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector07TraceBroker.Telemetry.BaselineSignal31" />
+    <resource key="Baseline.Resource.31" culture="en-US" />
+    <steps>
+      <step order="1" action="compare" />
+      <step order="2" action="validate-baseline" />
+      <step order="3" action="commit-baseline" />
+    </steps>
+  </entry>
+  <entry id="0032" noun="signal" verb="aggregate">
+    <handler type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Services.SignalService32" />
+    <validator type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Strategies.SignalStrategy32" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector07TraceBroker.Telemetry.SignalSignal32" />
+    <resource key="Signal.Resource.32" culture="en-US" />
+    <steps>
+      <step order="1" action="aggregate" />
+      <step order="2" action="validate-signal" />
+      <step order="3" action="commit-signal" />
+    </steps>
+  </entry>
+  <entry id="0033" noun="trace" verb="forecast">
+    <handler type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Services.TraceService33" />
+    <validator type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Strategies.TraceStrategy33" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector07TraceBroker.Telemetry.TraceSignal33" />
+    <resource key="Trace.Resource.33" culture="en-US" />
+    <steps>
+      <step order="1" action="forecast" />
+      <step order="2" action="validate-trace" />
+      <step order="3" action="commit-trace" />
+    </steps>
+  </entry>
+  <entry id="0034" noun="audit" verb="segment">
+    <handler type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Services.AuditService34" />
+    <validator type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Strategies.AuditStrategy34" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector07TraceBroker.Telemetry.AuditSignal34" />
+    <resource key="Audit.Resource.34" culture="en-US" />
+    <steps>
+      <step order="1" action="segment" />
+      <step order="2" action="validate-audit" />
+      <step order="3" action="commit-audit" />
+    </steps>
+  </entry>
+  <entry id="0035" noun="warehouse" verb="report">
+    <handler type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Services.WarehouseService35" />
+    <validator type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Strategies.WarehouseStrategy35" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector07TraceBroker.Telemetry.WarehouseSignal35" />
+    <resource key="Warehouse.Resource.35" culture="en-US" />
+    <steps>
+      <step order="1" action="report" />
+      <step order="2" action="validate-warehouse" />
+      <step order="3" action="commit-warehouse" />
+    </steps>
+  </entry>
+  <entry id="0036" noun="model" verb="sample">
+    <handler type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Services.ModelService36" />
+    <validator type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Strategies.ModelStrategy36" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector07TraceBroker.Telemetry.ModelSignal36" />
+    <resource key="Model.Resource.36" culture="en-US" />
+    <steps>
+      <step order="1" action="sample" />
+      <step order="2" action="validate-model" />
+      <step order="3" action="commit-model" />
+    </steps>
+  </entry>
+  <entry id="0037" noun="baseline" verb="compare">
+    <handler type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Services.BaselineService37" />
+    <validator type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Strategies.BaselineStrategy37" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector07TraceBroker.Telemetry.BaselineSignal37" />
+    <resource key="Baseline.Resource.37" culture="en-US" />
+    <steps>
+      <step order="1" action="compare" />
+      <step order="2" action="validate-baseline" />
+      <step order="3" action="commit-baseline" />
+    </steps>
+  </entry>
+  <entry id="0038" noun="signal" verb="aggregate">
+    <handler type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Services.SignalService38" />
+    <validator type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Strategies.SignalStrategy38" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector07TraceBroker.Telemetry.SignalSignal38" />
+    <resource key="Signal.Resource.38" culture="en-US" />
+    <steps>
+      <step order="1" action="aggregate" />
+      <step order="2" action="validate-signal" />
+      <step order="3" action="commit-signal" />
+    </steps>
+  </entry>
+  <entry id="0039" noun="trace" verb="forecast">
+    <handler type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Services.TraceService39" />
+    <validator type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Strategies.TraceStrategy39" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector07TraceBroker.Telemetry.TraceSignal39" />
+    <resource key="Trace.Resource.39" culture="en-US" />
+    <steps>
+      <step order="1" action="forecast" />
+      <step order="2" action="validate-trace" />
+      <step order="3" action="commit-trace" />
+    </steps>
+  </entry>
+  <entry id="0040" noun="audit" verb="segment">
+    <handler type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Services.AuditService40" />
+    <validator type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Strategies.AuditStrategy40" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector07TraceBroker.Telemetry.AuditSignal40" />
+    <resource key="Audit.Resource.40" culture="en-US" />
+    <steps>
+      <step order="1" action="segment" />
+      <step order="2" action="validate-audit" />
+      <step order="3" action="commit-audit" />
+    </steps>
+  </entry>
+  <entry id="0041" noun="warehouse" verb="report">
+    <handler type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Services.WarehouseService41" />
+    <validator type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Strategies.WarehouseStrategy41" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector07TraceBroker.Telemetry.WarehouseSignal41" />
+    <resource key="Warehouse.Resource.41" culture="en-US" />
+    <steps>
+      <step order="1" action="report" />
+      <step order="2" action="validate-warehouse" />
+      <step order="3" action="commit-warehouse" />
+    </steps>
+  </entry>
+  <entry id="0042" noun="model" verb="sample">
+    <handler type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Services.ModelService42" />
+    <validator type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Strategies.ModelStrategy42" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector07TraceBroker.Telemetry.ModelSignal42" />
+    <resource key="Model.Resource.42" culture="en-US" />
+    <steps>
+      <step order="1" action="sample" />
+      <step order="2" action="validate-model" />
+      <step order="3" action="commit-model" />
+    </steps>
+  </entry>
+  <entry id="0043" noun="baseline" verb="compare">
+    <handler type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Services.BaselineService43" />
+    <validator type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Strategies.BaselineStrategy43" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector07TraceBroker.Telemetry.BaselineSignal43" />
+    <resource key="Baseline.Resource.43" culture="en-US" />
+    <steps>
+      <step order="1" action="compare" />
+      <step order="2" action="validate-baseline" />
+      <step order="3" action="commit-baseline" />
+    </steps>
+  </entry>
+  <entry id="0044" noun="signal" verb="aggregate">
+    <handler type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Services.SignalService44" />
+    <validator type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Strategies.SignalStrategy44" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector07TraceBroker.Telemetry.SignalSignal44" />
+    <resource key="Signal.Resource.44" culture="en-US" />
+    <steps>
+      <step order="1" action="aggregate" />
+      <step order="2" action="validate-signal" />
+      <step order="3" action="commit-signal" />
+    </steps>
+  </entry>
+  <entry id="0045" noun="trace" verb="forecast">
+    <handler type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Services.TraceService45" />
+    <validator type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Strategies.TraceStrategy45" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector07TraceBroker.Telemetry.TraceSignal45" />
+    <resource key="Trace.Resource.45" culture="en-US" />
+    <steps>
+      <step order="1" action="forecast" />
+      <step order="2" action="validate-trace" />
+      <step order="3" action="commit-trace" />
+    </steps>
+  </entry>
+  <entry id="0046" noun="audit" verb="segment">
+    <handler type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Services.AuditService46" />
+    <validator type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Strategies.AuditStrategy46" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector07TraceBroker.Telemetry.AuditSignal46" />
+    <resource key="Audit.Resource.46" culture="en-US" />
+    <steps>
+      <step order="1" action="segment" />
+      <step order="2" action="validate-audit" />
+      <step order="3" action="commit-audit" />
+    </steps>
+  </entry>
+  <entry id="0047" noun="warehouse" verb="report">
+    <handler type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Services.WarehouseService47" />
+    <validator type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Strategies.WarehouseStrategy47" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector07TraceBroker.Telemetry.WarehouseSignal47" />
+    <resource key="Warehouse.Resource.47" culture="en-US" />
+    <steps>
+      <step order="1" action="report" />
+      <step order="2" action="validate-warehouse" />
+      <step order="3" action="commit-warehouse" />
+    </steps>
+  </entry>
+  <entry id="0048" noun="model" verb="sample">
+    <handler type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Services.ModelService48" />
+    <validator type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Strategies.ModelStrategy48" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector07TraceBroker.Telemetry.ModelSignal48" />
+    <resource key="Model.Resource.48" culture="en-US" />
+    <steps>
+      <step order="1" action="sample" />
+      <step order="2" action="validate-model" />
+      <step order="3" action="commit-model" />
+    </steps>
+  </entry>
+  <entry id="0049" noun="baseline" verb="compare">
+    <handler type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Services.BaselineService49" />
+    <validator type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Strategies.BaselineStrategy49" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector07TraceBroker.Telemetry.BaselineSignal49" />
+    <resource key="Baseline.Resource.49" culture="en-US" />
+    <steps>
+      <step order="1" action="compare" />
+      <step order="2" action="validate-baseline" />
+      <step order="3" action="commit-baseline" />
+    </steps>
+  </entry>
+  <entry id="0050" noun="signal" verb="aggregate">
+    <handler type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Services.SignalService50" />
+    <validator type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Strategies.SignalStrategy50" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector07TraceBroker.Telemetry.SignalSignal50" />
+    <resource key="Signal.Resource.50" culture="en-US" />
+    <steps>
+      <step order="1" action="aggregate" />
+      <step order="2" action="validate-signal" />
+      <step order="3" action="commit-signal" />
+    </steps>
+  </entry>
+  <entry id="0051" noun="trace" verb="forecast">
+    <handler type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Services.TraceService51" />
+    <validator type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Strategies.TraceStrategy51" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector07TraceBroker.Telemetry.TraceSignal51" />
+    <resource key="Trace.Resource.51" culture="en-US" />
+    <steps>
+      <step order="1" action="forecast" />
+      <step order="2" action="validate-trace" />
+      <step order="3" action="commit-trace" />
+    </steps>
+  </entry>
+  <entry id="0052" noun="audit" verb="segment">
+    <handler type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Services.AuditService52" />
+    <validator type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Strategies.AuditStrategy52" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector07TraceBroker.Telemetry.AuditSignal52" />
+    <resource key="Audit.Resource.52" culture="en-US" />
+    <steps>
+      <step order="1" action="segment" />
+      <step order="2" action="validate-audit" />
+      <step order="3" action="commit-audit" />
+    </steps>
+  </entry>
+  <entry id="0053" noun="warehouse" verb="report">
+    <handler type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Services.WarehouseService53" />
+    <validator type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Strategies.WarehouseStrategy53" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector07TraceBroker.Telemetry.WarehouseSignal53" />
+    <resource key="Warehouse.Resource.53" culture="en-US" />
+    <steps>
+      <step order="1" action="report" />
+      <step order="2" action="validate-warehouse" />
+      <step order="3" action="commit-warehouse" />
+    </steps>
+  </entry>
+  <entry id="0054" noun="model" verb="sample">
+    <handler type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Services.ModelService54" />
+    <validator type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Strategies.ModelStrategy54" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector07TraceBroker.Telemetry.ModelSignal54" />
+    <resource key="Model.Resource.54" culture="en-US" />
+    <steps>
+      <step order="1" action="sample" />
+      <step order="2" action="validate-model" />
+      <step order="3" action="commit-model" />
+    </steps>
+  </entry>
+  <entry id="0055" noun="baseline" verb="compare">
+    <handler type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Services.BaselineService55" />
+    <validator type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Strategies.BaselineStrategy55" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector07TraceBroker.Telemetry.BaselineSignal55" />
+    <resource key="Baseline.Resource.55" culture="en-US" />
+    <steps>
+      <step order="1" action="compare" />
+      <step order="2" action="validate-baseline" />
+      <step order="3" action="commit-baseline" />
+    </steps>
+  </entry>
+  <entry id="0056" noun="signal" verb="aggregate">
+    <handler type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Services.SignalService56" />
+    <validator type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Strategies.SignalStrategy56" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector07TraceBroker.Telemetry.SignalSignal56" />
+    <resource key="Signal.Resource.56" culture="en-US" />
+    <steps>
+      <step order="1" action="aggregate" />
+      <step order="2" action="validate-signal" />
+      <step order="3" action="commit-signal" />
+    </steps>
+  </entry>
+  <entry id="0057" noun="trace" verb="forecast">
+    <handler type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Services.TraceService57" />
+    <validator type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Strategies.TraceStrategy57" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector07TraceBroker.Telemetry.TraceSignal57" />
+    <resource key="Trace.Resource.57" culture="en-US" />
+    <steps>
+      <step order="1" action="forecast" />
+      <step order="2" action="validate-trace" />
+      <step order="3" action="commit-trace" />
+    </steps>
+  </entry>
+  <entry id="0058" noun="audit" verb="segment">
+    <handler type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Services.AuditService58" />
+    <validator type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Strategies.AuditStrategy58" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector07TraceBroker.Telemetry.AuditSignal58" />
+    <resource key="Audit.Resource.58" culture="en-US" />
+    <steps>
+      <step order="1" action="segment" />
+      <step order="2" action="validate-audit" />
+      <step order="3" action="commit-audit" />
+    </steps>
+  </entry>
+  <entry id="0059" noun="warehouse" verb="report">
+    <handler type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Services.WarehouseService59" />
+    <validator type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Strategies.WarehouseStrategy59" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector07TraceBroker.Telemetry.WarehouseSignal59" />
+    <resource key="Warehouse.Resource.59" culture="en-US" />
+    <steps>
+      <step order="1" action="report" />
+      <step order="2" action="validate-warehouse" />
+      <step order="3" action="commit-warehouse" />
+    </steps>
+  </entry>
+  <entry id="0060" noun="model" verb="sample">
+    <handler type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Services.ModelService60" />
+    <validator type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Strategies.ModelStrategy60" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector07TraceBroker.Telemetry.ModelSignal60" />
+    <resource key="Model.Resource.60" culture="en-US" />
+    <steps>
+      <step order="1" action="sample" />
+      <step order="2" action="validate-model" />
+      <step order="3" action="commit-model" />
+    </steps>
+  </entry>
+  <entry id="0061" noun="baseline" verb="compare">
+    <handler type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Services.BaselineService61" />
+    <validator type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Strategies.BaselineStrategy61" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector07TraceBroker.Telemetry.BaselineSignal61" />
+    <resource key="Baseline.Resource.61" culture="en-US" />
+    <steps>
+      <step order="1" action="compare" />
+      <step order="2" action="validate-baseline" />
+      <step order="3" action="commit-baseline" />
+    </steps>
+  </entry>
+  <entry id="0062" noun="signal" verb="aggregate">
+    <handler type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Services.SignalService62" />
+    <validator type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Strategies.SignalStrategy62" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector07TraceBroker.Telemetry.SignalSignal62" />
+    <resource key="Signal.Resource.62" culture="en-US" />
+    <steps>
+      <step order="1" action="aggregate" />
+      <step order="2" action="validate-signal" />
+      <step order="3" action="commit-signal" />
+    </steps>
+  </entry>
+  <entry id="0063" noun="trace" verb="forecast">
+    <handler type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Services.TraceService63" />
+    <validator type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Strategies.TraceStrategy63" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector07TraceBroker.Telemetry.TraceSignal63" />
+    <resource key="Trace.Resource.63" culture="en-US" />
+    <steps>
+      <step order="1" action="forecast" />
+      <step order="2" action="validate-trace" />
+      <step order="3" action="commit-trace" />
+    </steps>
+  </entry>
+  <entry id="0064" noun="audit" verb="segment">
+    <handler type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Services.AuditService64" />
+    <validator type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Strategies.AuditStrategy64" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector07TraceBroker.Telemetry.AuditSignal64" />
+    <resource key="Audit.Resource.64" culture="en-US" />
+    <steps>
+      <step order="1" action="segment" />
+      <step order="2" action="validate-audit" />
+      <step order="3" action="commit-audit" />
+    </steps>
+  </entry>
+  <entry id="0065" noun="warehouse" verb="report">
+    <handler type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Services.WarehouseService65" />
+    <validator type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Strategies.WarehouseStrategy65" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector07TraceBroker.Telemetry.WarehouseSignal65" />
+    <resource key="Warehouse.Resource.65" culture="en-US" />
+    <steps>
+      <step order="1" action="report" />
+      <step order="2" action="validate-warehouse" />
+      <step order="3" action="commit-warehouse" />
+    </steps>
+  </entry>
+  <entry id="0066" noun="model" verb="sample">
+    <handler type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Services.ModelService66" />
+    <validator type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Strategies.ModelStrategy66" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector07TraceBroker.Telemetry.ModelSignal66" />
+    <resource key="Model.Resource.66" culture="en-US" />
+    <steps>
+      <step order="1" action="sample" />
+      <step order="2" action="validate-model" />
+      <step order="3" action="commit-model" />
+    </steps>
+  </entry>
+  <entry id="0067" noun="baseline" verb="compare">
+    <handler type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Services.BaselineService67" />
+    <validator type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Strategies.BaselineStrategy67" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector07TraceBroker.Telemetry.BaselineSignal67" />
+    <resource key="Baseline.Resource.67" culture="en-US" />
+    <steps>
+      <step order="1" action="compare" />
+      <step order="2" action="validate-baseline" />
+      <step order="3" action="commit-baseline" />
+    </steps>
+  </entry>
+  <entry id="0068" noun="signal" verb="aggregate">
+    <handler type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Services.SignalService68" />
+    <validator type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Strategies.SignalStrategy68" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector07TraceBroker.Telemetry.SignalSignal68" />
+    <resource key="Signal.Resource.68" culture="en-US" />
+    <steps>
+      <step order="1" action="aggregate" />
+      <step order="2" action="validate-signal" />
+      <step order="3" action="commit-signal" />
+    </steps>
+  </entry>
+  <entry id="0069" noun="trace" verb="forecast">
+    <handler type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Services.TraceService69" />
+    <validator type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Strategies.TraceStrategy69" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector07TraceBroker.Telemetry.TraceSignal69" />
+    <resource key="Trace.Resource.69" culture="en-US" />
+    <steps>
+      <step order="1" action="forecast" />
+      <step order="2" action="validate-trace" />
+      <step order="3" action="commit-trace" />
+    </steps>
+  </entry>
+  <entry id="0070" noun="audit" verb="segment">
+    <handler type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Services.AuditService70" />
+    <validator type="SyntheticScale.AnalyticsData.Connector07TraceBroker.Strategies.AuditStrategy70" />
+    <telemetry event="SyntheticScale.AnalyticsData.Connector07TraceBroker.Telemetry.AuditSignal70" />
+    <resource key="Audit.Resource.70" culture="en-US" />
+    <steps>
+      <step order="1" action="segment" />
+      <step order="2" action="validate-audit" />
+      <step order="3" action="commit-audit" />
+    </steps>
+  </entry>
+</catalog>

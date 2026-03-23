@@ -1,0 +1,117 @@
+{
+  "packId": "interactive-03-experiment-board",
+  "rules": [
+    {
+      "id": "interactive-03-experiment-board-07-000",
+      "handler": "SyntheticScale.AnalyticsData.Interactive03ExperimentBoard.Services.ExperimentService00",
+      "strategy": "SyntheticScale.AnalyticsData.Interactive03ExperimentBoard.Strategies.ExperimentStrategy00",
+      "action": "segment",
+      "priority": 1,
+      "enabled": false
+    },
+    {
+      "id": "interactive-03-experiment-board-07-001",
+      "handler": "SyntheticScale.AnalyticsData.Interactive03ExperimentBoard.Services.SeriesService01",
+      "strategy": "SyntheticScale.AnalyticsData.Interactive03ExperimentBoard.Strategies.SeriesStrategy01",
+      "action": "report",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "interactive-03-experiment-board-07-002",
+      "handler": "SyntheticScale.AnalyticsData.Interactive03ExperimentBoard.Services.ForecastService02",
+      "strategy": "SyntheticScale.AnalyticsData.Interactive03ExperimentBoard.Strategies.ForecastStrategy02",
+      "action": "materialize",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "interactive-03-experiment-board-07-003",
+      "handler": "SyntheticScale.AnalyticsData.Interactive03ExperimentBoard.Services.DashboardService03",
+      "strategy": "SyntheticScale.AnalyticsData.Interactive03ExperimentBoard.Strategies.DashboardStrategy03",
+      "action": "normalize",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "interactive-03-experiment-board-07-004",
+      "handler": "SyntheticScale.AnalyticsData.Interactive03ExperimentBoard.Services.ModelService04",
+      "strategy": "SyntheticScale.AnalyticsData.Interactive03ExperimentBoard.Strategies.ModelStrategy04",
+      "action": "sample",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "interactive-03-experiment-board-07-005",
+      "handler": "SyntheticScale.AnalyticsData.Interactive03ExperimentBoard.Services.BaselineService05",
+      "strategy": "SyntheticScale.AnalyticsData.Interactive03ExperimentBoard.Strategies.BaselineStrategy05",
+      "action": "compare",
+      "priority": 6,
+      "enabled": false
+    },
+    {
+      "id": "interactive-03-experiment-board-07-006",
+      "handler": "SyntheticScale.AnalyticsData.Interactive03ExperimentBoard.Services.ExperimentService06",
+      "strategy": "SyntheticScale.AnalyticsData.Interactive03ExperimentBoard.Strategies.ExperimentStrategy06",
+      "action": "segment",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "interactive-03-experiment-board-07-007",
+      "handler": "SyntheticScale.AnalyticsData.Interactive03ExperimentBoard.Services.SeriesService07",
+      "strategy": "SyntheticScale.AnalyticsData.Interactive03ExperimentBoard.Strategies.SeriesStrategy07",
+      "action": "report",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "interactive-03-experiment-board-07-008",
+      "handler": "SyntheticScale.AnalyticsData.Interactive03ExperimentBoard.Services.ForecastService08",
+      "strategy": "SyntheticScale.AnalyticsData.Interactive03ExperimentBoard.Strategies.ForecastStrategy08",
+      "action": "materialize",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "interactive-03-experiment-board-07-009",
+      "handler": "SyntheticScale.AnalyticsData.Interactive03ExperimentBoard.Services.DashboardService09",
+      "strategy": "SyntheticScale.AnalyticsData.Interactive03ExperimentBoard.Strategies.DashboardStrategy09",
+      "action": "normalize",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "interactive-03-experiment-board-07-010",
+      "handler": "SyntheticScale.AnalyticsData.Interactive03ExperimentBoard.Services.ModelService10",
+      "strategy": "SyntheticScale.AnalyticsData.Interactive03ExperimentBoard.Strategies.ModelStrategy10",
+      "action": "sample",
+      "priority": 4,
+      "enabled": false
+    },
+    {
+      "id": "interactive-03-experiment-board-07-011",
+      "handler": "SyntheticScale.AnalyticsData.Interactive03ExperimentBoard.Services.BaselineService11",
+      "strategy": "SyntheticScale.AnalyticsData.Interactive03ExperimentBoard.Strategies.BaselineStrategy11",
+      "action": "compare",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "interactive-03-experiment-board-07-012",
+      "handler": "SyntheticScale.AnalyticsData.Interactive03ExperimentBoard.Services.ExperimentService12",
+      "strategy": "SyntheticScale.AnalyticsData.Interactive03ExperimentBoard.Strategies.ExperimentStrategy12",
+      "action": "segment",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "interactive-03-experiment-board-07-013",
+      "handler": "SyntheticScale.AnalyticsData.Interactive03ExperimentBoard.Services.SeriesService13",
+      "strategy": "SyntheticScale.AnalyticsData.Interactive03ExperimentBoard.Strategies.SeriesStrategy13",
+      "action": "report",
+      "priority": 7,
+      "enabled": true
+    }
+  ]
+}

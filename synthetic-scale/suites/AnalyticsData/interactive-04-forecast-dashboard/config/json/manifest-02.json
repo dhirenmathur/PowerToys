@@ -1,0 +1,117 @@
+{
+  "packId": "interactive-04-forecast-dashboard",
+  "rules": [
+    {
+      "id": "interactive-04-forecast-dashboard-02-000",
+      "handler": "SyntheticScale.AnalyticsData.Interactive04ForecastDashboard.Services.SeriesService00",
+      "strategy": "SyntheticScale.AnalyticsData.Interactive04ForecastDashboard.Strategies.SeriesStrategy00",
+      "action": "report",
+      "priority": 1,
+      "enabled": false
+    },
+    {
+      "id": "interactive-04-forecast-dashboard-02-001",
+      "handler": "SyntheticScale.AnalyticsData.Interactive04ForecastDashboard.Services.ForecastService01",
+      "strategy": "SyntheticScale.AnalyticsData.Interactive04ForecastDashboard.Strategies.ForecastStrategy01",
+      "action": "materialize",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "interactive-04-forecast-dashboard-02-002",
+      "handler": "SyntheticScale.AnalyticsData.Interactive04ForecastDashboard.Services.DashboardService02",
+      "strategy": "SyntheticScale.AnalyticsData.Interactive04ForecastDashboard.Strategies.DashboardStrategy02",
+      "action": "normalize",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "interactive-04-forecast-dashboard-02-003",
+      "handler": "SyntheticScale.AnalyticsData.Interactive04ForecastDashboard.Services.ModelService03",
+      "strategy": "SyntheticScale.AnalyticsData.Interactive04ForecastDashboard.Strategies.ModelStrategy03",
+      "action": "sample",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "interactive-04-forecast-dashboard-02-004",
+      "handler": "SyntheticScale.AnalyticsData.Interactive04ForecastDashboard.Services.BaselineService04",
+      "strategy": "SyntheticScale.AnalyticsData.Interactive04ForecastDashboard.Strategies.BaselineStrategy04",
+      "action": "compare",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "interactive-04-forecast-dashboard-02-005",
+      "handler": "SyntheticScale.AnalyticsData.Interactive04ForecastDashboard.Services.SignalService05",
+      "strategy": "SyntheticScale.AnalyticsData.Interactive04ForecastDashboard.Strategies.SignalStrategy05",
+      "action": "aggregate",
+      "priority": 6,
+      "enabled": false
+    },
+    {
+      "id": "interactive-04-forecast-dashboard-02-006",
+      "handler": "SyntheticScale.AnalyticsData.Interactive04ForecastDashboard.Services.SeriesService06",
+      "strategy": "SyntheticScale.AnalyticsData.Interactive04ForecastDashboard.Strategies.SeriesStrategy06",
+      "action": "report",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "interactive-04-forecast-dashboard-02-007",
+      "handler": "SyntheticScale.AnalyticsData.Interactive04ForecastDashboard.Services.ForecastService07",
+      "strategy": "SyntheticScale.AnalyticsData.Interactive04ForecastDashboard.Strategies.ForecastStrategy07",
+      "action": "materialize",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "interactive-04-forecast-dashboard-02-008",
+      "handler": "SyntheticScale.AnalyticsData.Interactive04ForecastDashboard.Services.DashboardService08",
+      "strategy": "SyntheticScale.AnalyticsData.Interactive04ForecastDashboard.Strategies.DashboardStrategy08",
+      "action": "normalize",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "interactive-04-forecast-dashboard-02-009",
+      "handler": "SyntheticScale.AnalyticsData.Interactive04ForecastDashboard.Services.ModelService09",
+      "strategy": "SyntheticScale.AnalyticsData.Interactive04ForecastDashboard.Strategies.ModelStrategy09",
+      "action": "sample",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "interactive-04-forecast-dashboard-02-010",
+      "handler": "SyntheticScale.AnalyticsData.Interactive04ForecastDashboard.Services.BaselineService10",
+      "strategy": "SyntheticScale.AnalyticsData.Interactive04ForecastDashboard.Strategies.BaselineStrategy10",
+      "action": "compare",
+      "priority": 4,
+      "enabled": false
+    },
+    {
+      "id": "interactive-04-forecast-dashboard-02-011",
+      "handler": "SyntheticScale.AnalyticsData.Interactive04ForecastDashboard.Services.SignalService11",
+      "strategy": "SyntheticScale.AnalyticsData.Interactive04ForecastDashboard.Strategies.SignalStrategy11",
+      "action": "aggregate",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "interactive-04-forecast-dashboard-02-012",
+      "handler": "SyntheticScale.AnalyticsData.Interactive04ForecastDashboard.Services.SeriesService12",
+      "strategy": "SyntheticScale.AnalyticsData.Interactive04ForecastDashboard.Strategies.SeriesStrategy12",
+      "action": "report",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "interactive-04-forecast-dashboard-02-013",
+      "handler": "SyntheticScale.AnalyticsData.Interactive04ForecastDashboard.Services.ForecastService13",
+      "strategy": "SyntheticScale.AnalyticsData.Interactive04ForecastDashboard.Strategies.ForecastStrategy13",
+      "action": "materialize",
+      "priority": 7,
+      "enabled": true
+    }
+  ]
+}

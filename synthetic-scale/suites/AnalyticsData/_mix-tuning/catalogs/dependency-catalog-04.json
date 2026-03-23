@@ -1,0 +1,605 @@
+{
+  "packId": "analyticsdata-catalog-04",
+  "rules": [
+    {
+      "id": "analyticsdata-catalog-04-04-000",
+      "handler": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Services.MetricService00",
+      "strategy": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Strategies.MetricStrategy00",
+      "action": "aggregate",
+      "priority": 1,
+      "enabled": false
+    },
+    {
+      "id": "analyticsdata-catalog-04-04-001",
+      "handler": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Services.DatasetService01",
+      "strategy": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Strategies.DatasetStrategy01",
+      "action": "forecast",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "analyticsdata-catalog-04-04-002",
+      "handler": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Services.ExperimentService02",
+      "strategy": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Strategies.ExperimentStrategy02",
+      "action": "segment",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "analyticsdata-catalog-04-04-003",
+      "handler": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Services.SeriesService03",
+      "strategy": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Strategies.SeriesStrategy03",
+      "action": "report",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "analyticsdata-catalog-04-04-004",
+      "handler": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Services.ForecastService04",
+      "strategy": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Strategies.ForecastStrategy04",
+      "action": "materialize",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "analyticsdata-catalog-04-04-005",
+      "handler": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Services.DashboardService05",
+      "strategy": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Strategies.DashboardStrategy05",
+      "action": "normalize",
+      "priority": 6,
+      "enabled": false
+    },
+    {
+      "id": "analyticsdata-catalog-04-04-006",
+      "handler": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Services.ModelService06",
+      "strategy": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Strategies.ModelStrategy06",
+      "action": "sample",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "analyticsdata-catalog-04-04-007",
+      "handler": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Services.BaselineService07",
+      "strategy": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Strategies.BaselineStrategy07",
+      "action": "compare",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "analyticsdata-catalog-04-04-008",
+      "handler": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Services.SignalService08",
+      "strategy": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Strategies.SignalStrategy08",
+      "action": "aggregate",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "analyticsdata-catalog-04-04-009",
+      "handler": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Services.TraceService09",
+      "strategy": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Strategies.TraceStrategy09",
+      "action": "forecast",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "analyticsdata-catalog-04-04-010",
+      "handler": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Services.AuditService10",
+      "strategy": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Strategies.AuditStrategy10",
+      "action": "segment",
+      "priority": 4,
+      "enabled": false
+    },
+    {
+      "id": "analyticsdata-catalog-04-04-011",
+      "handler": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Services.WarehouseService11",
+      "strategy": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Strategies.WarehouseStrategy11",
+      "action": "report",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "analyticsdata-catalog-04-04-012",
+      "handler": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Services.MetricService12",
+      "strategy": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Strategies.MetricStrategy12",
+      "action": "materialize",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "analyticsdata-catalog-04-04-013",
+      "handler": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Services.DatasetService13",
+      "strategy": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Strategies.DatasetStrategy13",
+      "action": "normalize",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "analyticsdata-catalog-04-04-014",
+      "handler": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Services.ExperimentService14",
+      "strategy": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Strategies.ExperimentStrategy14",
+      "action": "sample",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "analyticsdata-catalog-04-04-015",
+      "handler": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Services.SeriesService15",
+      "strategy": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Strategies.SeriesStrategy15",
+      "action": "compare",
+      "priority": 2,
+      "enabled": false
+    },
+    {
+      "id": "analyticsdata-catalog-04-04-016",
+      "handler": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Services.ForecastService16",
+      "strategy": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Strategies.ForecastStrategy16",
+      "action": "aggregate",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "analyticsdata-catalog-04-04-017",
+      "handler": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Services.DashboardService17",
+      "strategy": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Strategies.DashboardStrategy17",
+      "action": "forecast",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "analyticsdata-catalog-04-04-018",
+      "handler": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Services.ModelService18",
+      "strategy": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Strategies.ModelStrategy18",
+      "action": "segment",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "analyticsdata-catalog-04-04-019",
+      "handler": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Services.BaselineService19",
+      "strategy": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Strategies.BaselineStrategy19",
+      "action": "report",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "analyticsdata-catalog-04-04-020",
+      "handler": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Services.SignalService20",
+      "strategy": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Strategies.SignalStrategy20",
+      "action": "materialize",
+      "priority": 7,
+      "enabled": false
+    },
+    {
+      "id": "analyticsdata-catalog-04-04-021",
+      "handler": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Services.TraceService21",
+      "strategy": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Strategies.TraceStrategy21",
+      "action": "normalize",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "analyticsdata-catalog-04-04-022",
+      "handler": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Services.AuditService22",
+      "strategy": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Strategies.AuditStrategy22",
+      "action": "sample",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "analyticsdata-catalog-04-04-023",
+      "handler": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Services.WarehouseService23",
+      "strategy": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Strategies.WarehouseStrategy23",
+      "action": "compare",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "analyticsdata-catalog-04-04-024",
+      "handler": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Services.MetricService24",
+      "strategy": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Strategies.MetricStrategy24",
+      "action": "aggregate",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "analyticsdata-catalog-04-04-025",
+      "handler": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Services.DatasetService25",
+      "strategy": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Strategies.DatasetStrategy25",
+      "action": "forecast",
+      "priority": 5,
+      "enabled": false
+    },
+    {
+      "id": "analyticsdata-catalog-04-04-026",
+      "handler": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Services.ExperimentService26",
+      "strategy": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Strategies.ExperimentStrategy26",
+      "action": "segment",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "analyticsdata-catalog-04-04-027",
+      "handler": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Services.SeriesService27",
+      "strategy": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Strategies.SeriesStrategy27",
+      "action": "report",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "analyticsdata-catalog-04-04-028",
+      "handler": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Services.ForecastService28",
+      "strategy": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Strategies.ForecastStrategy28",
+      "action": "materialize",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "analyticsdata-catalog-04-04-029",
+      "handler": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Services.DashboardService29",
+      "strategy": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Strategies.DashboardStrategy29",
+      "action": "normalize",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "analyticsdata-catalog-04-04-030",
+      "handler": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Services.ModelService30",
+      "strategy": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Strategies.ModelStrategy30",
+      "action": "sample",
+      "priority": 3,
+      "enabled": false
+    },
+    {
+      "id": "analyticsdata-catalog-04-04-031",
+      "handler": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Services.BaselineService31",
+      "strategy": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Strategies.BaselineStrategy31",
+      "action": "compare",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "analyticsdata-catalog-04-04-032",
+      "handler": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Services.SignalService32",
+      "strategy": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Strategies.SignalStrategy32",
+      "action": "aggregate",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "analyticsdata-catalog-04-04-033",
+      "handler": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Services.TraceService33",
+      "strategy": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Strategies.TraceStrategy33",
+      "action": "forecast",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "analyticsdata-catalog-04-04-034",
+      "handler": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Services.AuditService34",
+      "strategy": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Strategies.AuditStrategy34",
+      "action": "segment",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "analyticsdata-catalog-04-04-035",
+      "handler": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Services.WarehouseService35",
+      "strategy": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Strategies.WarehouseStrategy35",
+      "action": "report",
+      "priority": 1,
+      "enabled": false
+    },
+    {
+      "id": "analyticsdata-catalog-04-04-036",
+      "handler": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Services.MetricService36",
+      "strategy": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Strategies.MetricStrategy36",
+      "action": "materialize",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "analyticsdata-catalog-04-04-037",
+      "handler": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Services.DatasetService37",
+      "strategy": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Strategies.DatasetStrategy37",
+      "action": "normalize",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "analyticsdata-catalog-04-04-038",
+      "handler": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Services.ExperimentService38",
+      "strategy": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Strategies.ExperimentStrategy38",
+      "action": "sample",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "analyticsdata-catalog-04-04-039",
+      "handler": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Services.SeriesService39",
+      "strategy": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Strategies.SeriesStrategy39",
+      "action": "compare",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "analyticsdata-catalog-04-04-040",
+      "handler": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Services.ForecastService40",
+      "strategy": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Strategies.ForecastStrategy40",
+      "action": "aggregate",
+      "priority": 6,
+      "enabled": false
+    },
+    {
+      "id": "analyticsdata-catalog-04-04-041",
+      "handler": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Services.DashboardService41",
+      "strategy": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Strategies.DashboardStrategy41",
+      "action": "forecast",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "analyticsdata-catalog-04-04-042",
+      "handler": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Services.ModelService42",
+      "strategy": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Strategies.ModelStrategy42",
+      "action": "segment",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "analyticsdata-catalog-04-04-043",
+      "handler": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Services.BaselineService43",
+      "strategy": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Strategies.BaselineStrategy43",
+      "action": "report",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "analyticsdata-catalog-04-04-044",
+      "handler": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Services.SignalService44",
+      "strategy": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Strategies.SignalStrategy44",
+      "action": "materialize",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "analyticsdata-catalog-04-04-045",
+      "handler": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Services.TraceService45",
+      "strategy": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Strategies.TraceStrategy45",
+      "action": "normalize",
+      "priority": 4,
+      "enabled": false
+    },
+    {
+      "id": "analyticsdata-catalog-04-04-046",
+      "handler": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Services.AuditService46",
+      "strategy": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Strategies.AuditStrategy46",
+      "action": "sample",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "analyticsdata-catalog-04-04-047",
+      "handler": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Services.WarehouseService47",
+      "strategy": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Strategies.WarehouseStrategy47",
+      "action": "compare",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "analyticsdata-catalog-04-04-048",
+      "handler": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Services.MetricService48",
+      "strategy": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Strategies.MetricStrategy48",
+      "action": "aggregate",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "analyticsdata-catalog-04-04-049",
+      "handler": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Services.DatasetService49",
+      "strategy": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Strategies.DatasetStrategy49",
+      "action": "forecast",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "analyticsdata-catalog-04-04-050",
+      "handler": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Services.ExperimentService50",
+      "strategy": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Strategies.ExperimentStrategy50",
+      "action": "segment",
+      "priority": 2,
+      "enabled": false
+    },
+    {
+      "id": "analyticsdata-catalog-04-04-051",
+      "handler": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Services.SeriesService51",
+      "strategy": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Strategies.SeriesStrategy51",
+      "action": "report",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "analyticsdata-catalog-04-04-052",
+      "handler": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Services.ForecastService52",
+      "strategy": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Strategies.ForecastStrategy52",
+      "action": "materialize",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "analyticsdata-catalog-04-04-053",
+      "handler": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Services.DashboardService53",
+      "strategy": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Strategies.DashboardStrategy53",
+      "action": "normalize",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "analyticsdata-catalog-04-04-054",
+      "handler": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Services.ModelService54",
+      "strategy": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Strategies.ModelStrategy54",
+      "action": "sample",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "analyticsdata-catalog-04-04-055",
+      "handler": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Services.BaselineService55",
+      "strategy": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Strategies.BaselineStrategy55",
+      "action": "compare",
+      "priority": 7,
+      "enabled": false
+    },
+    {
+      "id": "analyticsdata-catalog-04-04-056",
+      "handler": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Services.SignalService56",
+      "strategy": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Strategies.SignalStrategy56",
+      "action": "aggregate",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "analyticsdata-catalog-04-04-057",
+      "handler": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Services.TraceService57",
+      "strategy": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Strategies.TraceStrategy57",
+      "action": "forecast",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "analyticsdata-catalog-04-04-058",
+      "handler": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Services.AuditService58",
+      "strategy": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Strategies.AuditStrategy58",
+      "action": "segment",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "analyticsdata-catalog-04-04-059",
+      "handler": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Services.WarehouseService59",
+      "strategy": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Strategies.WarehouseStrategy59",
+      "action": "report",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "analyticsdata-catalog-04-04-060",
+      "handler": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Services.MetricService60",
+      "strategy": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Strategies.MetricStrategy60",
+      "action": "materialize",
+      "priority": 5,
+      "enabled": false
+    },
+    {
+      "id": "analyticsdata-catalog-04-04-061",
+      "handler": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Services.DatasetService61",
+      "strategy": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Strategies.DatasetStrategy61",
+      "action": "normalize",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "analyticsdata-catalog-04-04-062",
+      "handler": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Services.ExperimentService62",
+      "strategy": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Strategies.ExperimentStrategy62",
+      "action": "sample",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "analyticsdata-catalog-04-04-063",
+      "handler": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Services.SeriesService63",
+      "strategy": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Strategies.SeriesStrategy63",
+      "action": "compare",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "analyticsdata-catalog-04-04-064",
+      "handler": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Services.ForecastService64",
+      "strategy": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Strategies.ForecastStrategy64",
+      "action": "aggregate",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "analyticsdata-catalog-04-04-065",
+      "handler": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Services.DashboardService65",
+      "strategy": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Strategies.DashboardStrategy65",
+      "action": "forecast",
+      "priority": 3,
+      "enabled": false
+    },
+    {
+      "id": "analyticsdata-catalog-04-04-066",
+      "handler": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Services.ModelService66",
+      "strategy": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Strategies.ModelStrategy66",
+      "action": "segment",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "analyticsdata-catalog-04-04-067",
+      "handler": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Services.BaselineService67",
+      "strategy": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Strategies.BaselineStrategy67",
+      "action": "report",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "analyticsdata-catalog-04-04-068",
+      "handler": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Services.SignalService68",
+      "strategy": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Strategies.SignalStrategy68",
+      "action": "materialize",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "analyticsdata-catalog-04-04-069",
+      "handler": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Services.TraceService69",
+      "strategy": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Strategies.TraceStrategy69",
+      "action": "normalize",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "analyticsdata-catalog-04-04-070",
+      "handler": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Services.AuditService70",
+      "strategy": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Strategies.AuditStrategy70",
+      "action": "sample",
+      "priority": 1,
+      "enabled": false
+    },
+    {
+      "id": "analyticsdata-catalog-04-04-071",
+      "handler": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Services.WarehouseService71",
+      "strategy": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Strategies.WarehouseStrategy71",
+      "action": "compare",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "analyticsdata-catalog-04-04-072",
+      "handler": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Services.MetricService72",
+      "strategy": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Strategies.MetricStrategy72",
+      "action": "aggregate",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "analyticsdata-catalog-04-04-073",
+      "handler": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Services.DatasetService73",
+      "strategy": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Strategies.DatasetStrategy73",
+      "action": "forecast",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "analyticsdata-catalog-04-04-074",
+      "handler": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Services.ExperimentService74",
+      "strategy": "SyntheticScale.AnalyticsData.AnalyticsdataCatalog04.Strategies.ExperimentStrategy74",
+      "action": "segment",
+      "priority": 5,
+      "enabled": true
+    }
+  ]
+}

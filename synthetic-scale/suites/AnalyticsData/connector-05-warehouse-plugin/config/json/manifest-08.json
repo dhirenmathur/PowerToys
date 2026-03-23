@@ -1,0 +1,205 @@
+{
+  "packId": "connector-05-warehouse-plugin",
+  "rules": [
+    {
+      "id": "connector-05-warehouse-plugin-08-000",
+      "handler": "SyntheticScale.AnalyticsData.Connector05WarehousePlugin.Services.ForecastService00",
+      "strategy": "SyntheticScale.AnalyticsData.Connector05WarehousePlugin.Strategies.ForecastStrategy00",
+      "action": "materialize",
+      "priority": 1,
+      "enabled": false
+    },
+    {
+      "id": "connector-05-warehouse-plugin-08-001",
+      "handler": "SyntheticScale.AnalyticsData.Connector05WarehousePlugin.Services.DashboardService01",
+      "strategy": "SyntheticScale.AnalyticsData.Connector05WarehousePlugin.Strategies.DashboardStrategy01",
+      "action": "normalize",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "connector-05-warehouse-plugin-08-002",
+      "handler": "SyntheticScale.AnalyticsData.Connector05WarehousePlugin.Services.ModelService02",
+      "strategy": "SyntheticScale.AnalyticsData.Connector05WarehousePlugin.Strategies.ModelStrategy02",
+      "action": "sample",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "connector-05-warehouse-plugin-08-003",
+      "handler": "SyntheticScale.AnalyticsData.Connector05WarehousePlugin.Services.BaselineService03",
+      "strategy": "SyntheticScale.AnalyticsData.Connector05WarehousePlugin.Strategies.BaselineStrategy03",
+      "action": "compare",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "connector-05-warehouse-plugin-08-004",
+      "handler": "SyntheticScale.AnalyticsData.Connector05WarehousePlugin.Services.SignalService04",
+      "strategy": "SyntheticScale.AnalyticsData.Connector05WarehousePlugin.Strategies.SignalStrategy04",
+      "action": "aggregate",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "connector-05-warehouse-plugin-08-005",
+      "handler": "SyntheticScale.AnalyticsData.Connector05WarehousePlugin.Services.TraceService05",
+      "strategy": "SyntheticScale.AnalyticsData.Connector05WarehousePlugin.Strategies.TraceStrategy05",
+      "action": "forecast",
+      "priority": 6,
+      "enabled": false
+    },
+    {
+      "id": "connector-05-warehouse-plugin-08-006",
+      "handler": "SyntheticScale.AnalyticsData.Connector05WarehousePlugin.Services.ForecastService06",
+      "strategy": "SyntheticScale.AnalyticsData.Connector05WarehousePlugin.Strategies.ForecastStrategy06",
+      "action": "materialize",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "connector-05-warehouse-plugin-08-007",
+      "handler": "SyntheticScale.AnalyticsData.Connector05WarehousePlugin.Services.DashboardService07",
+      "strategy": "SyntheticScale.AnalyticsData.Connector05WarehousePlugin.Strategies.DashboardStrategy07",
+      "action": "normalize",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "connector-05-warehouse-plugin-08-008",
+      "handler": "SyntheticScale.AnalyticsData.Connector05WarehousePlugin.Services.ModelService08",
+      "strategy": "SyntheticScale.AnalyticsData.Connector05WarehousePlugin.Strategies.ModelStrategy08",
+      "action": "sample",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "connector-05-warehouse-plugin-08-009",
+      "handler": "SyntheticScale.AnalyticsData.Connector05WarehousePlugin.Services.BaselineService09",
+      "strategy": "SyntheticScale.AnalyticsData.Connector05WarehousePlugin.Strategies.BaselineStrategy09",
+      "action": "compare",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "connector-05-warehouse-plugin-08-010",
+      "handler": "SyntheticScale.AnalyticsData.Connector05WarehousePlugin.Services.SignalService10",
+      "strategy": "SyntheticScale.AnalyticsData.Connector05WarehousePlugin.Strategies.SignalStrategy10",
+      "action": "aggregate",
+      "priority": 4,
+      "enabled": false
+    },
+    {
+      "id": "connector-05-warehouse-plugin-08-011",
+      "handler": "SyntheticScale.AnalyticsData.Connector05WarehousePlugin.Services.TraceService11",
+      "strategy": "SyntheticScale.AnalyticsData.Connector05WarehousePlugin.Strategies.TraceStrategy11",
+      "action": "forecast",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "connector-05-warehouse-plugin-08-012",
+      "handler": "SyntheticScale.AnalyticsData.Connector05WarehousePlugin.Services.ForecastService12",
+      "strategy": "SyntheticScale.AnalyticsData.Connector05WarehousePlugin.Strategies.ForecastStrategy12",
+      "action": "materialize",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "connector-05-warehouse-plugin-08-013",
+      "handler": "SyntheticScale.AnalyticsData.Connector05WarehousePlugin.Services.DashboardService13",
+      "strategy": "SyntheticScale.AnalyticsData.Connector05WarehousePlugin.Strategies.DashboardStrategy13",
+      "action": "normalize",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "connector-05-warehouse-plugin-08-014",
+      "handler": "SyntheticScale.AnalyticsData.Connector05WarehousePlugin.Services.ModelService14",
+      "strategy": "SyntheticScale.AnalyticsData.Connector05WarehousePlugin.Strategies.ModelStrategy14",
+      "action": "sample",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "connector-05-warehouse-plugin-08-015",
+      "handler": "SyntheticScale.AnalyticsData.Connector05WarehousePlugin.Services.BaselineService15",
+      "strategy": "SyntheticScale.AnalyticsData.Connector05WarehousePlugin.Strategies.BaselineStrategy15",
+      "action": "compare",
+      "priority": 2,
+      "enabled": false
+    },
+    {
+      "id": "connector-05-warehouse-plugin-08-016",
+      "handler": "SyntheticScale.AnalyticsData.Connector05WarehousePlugin.Services.SignalService16",
+      "strategy": "SyntheticScale.AnalyticsData.Connector05WarehousePlugin.Strategies.SignalStrategy16",
+      "action": "aggregate",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "connector-05-warehouse-plugin-08-017",
+      "handler": "SyntheticScale.AnalyticsData.Connector05WarehousePlugin.Services.TraceService17",
+      "strategy": "SyntheticScale.AnalyticsData.Connector05WarehousePlugin.Strategies.TraceStrategy17",
+      "action": "forecast",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "connector-05-warehouse-plugin-08-018",
+      "handler": "SyntheticScale.AnalyticsData.Connector05WarehousePlugin.Services.ForecastService18",
+      "strategy": "SyntheticScale.AnalyticsData.Connector05WarehousePlugin.Strategies.ForecastStrategy18",
+      "action": "materialize",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "connector-05-warehouse-plugin-08-019",
+      "handler": "SyntheticScale.AnalyticsData.Connector05WarehousePlugin.Services.DashboardService19",
+      "strategy": "SyntheticScale.AnalyticsData.Connector05WarehousePlugin.Strategies.DashboardStrategy19",
+      "action": "normalize",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "connector-05-warehouse-plugin-08-020",
+      "handler": "SyntheticScale.AnalyticsData.Connector05WarehousePlugin.Services.ModelService20",
+      "strategy": "SyntheticScale.AnalyticsData.Connector05WarehousePlugin.Strategies.ModelStrategy20",
+      "action": "sample",
+      "priority": 7,
+      "enabled": false
+    },
+    {
+      "id": "connector-05-warehouse-plugin-08-021",
+      "handler": "SyntheticScale.AnalyticsData.Connector05WarehousePlugin.Services.BaselineService21",
+      "strategy": "SyntheticScale.AnalyticsData.Connector05WarehousePlugin.Strategies.BaselineStrategy21",
+      "action": "compare",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "connector-05-warehouse-plugin-08-022",
+      "handler": "SyntheticScale.AnalyticsData.Connector05WarehousePlugin.Services.SignalService22",
+      "strategy": "SyntheticScale.AnalyticsData.Connector05WarehousePlugin.Strategies.SignalStrategy22",
+      "action": "aggregate",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "connector-05-warehouse-plugin-08-023",
+      "handler": "SyntheticScale.AnalyticsData.Connector05WarehousePlugin.Services.TraceService23",
+      "strategy": "SyntheticScale.AnalyticsData.Connector05WarehousePlugin.Strategies.TraceStrategy23",
+      "action": "forecast",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "connector-05-warehouse-plugin-08-024",
+      "handler": "SyntheticScale.AnalyticsData.Connector05WarehousePlugin.Services.ForecastService24",
+      "strategy": "SyntheticScale.AnalyticsData.Connector05WarehousePlugin.Strategies.ForecastStrategy24",
+      "action": "materialize",
+      "priority": 4,
+      "enabled": true
+    }
+  ]
+}

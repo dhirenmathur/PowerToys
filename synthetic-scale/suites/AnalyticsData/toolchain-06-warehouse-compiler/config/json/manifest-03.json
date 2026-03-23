@@ -1,0 +1,189 @@
+{
+  "packId": "toolchain-06-warehouse-compiler",
+  "rules": [
+    {
+      "id": "toolchain-06-warehouse-compiler-03-000",
+      "handler": "SyntheticScale.AnalyticsData.Toolchain06WarehouseCompiler.Services.DashboardService00",
+      "strategy": "SyntheticScale.AnalyticsData.Toolchain06WarehouseCompiler.Strategies.DashboardStrategy00",
+      "action": "normalize",
+      "priority": 1,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-06-warehouse-compiler-03-001",
+      "handler": "SyntheticScale.AnalyticsData.Toolchain06WarehouseCompiler.Services.ModelService01",
+      "strategy": "SyntheticScale.AnalyticsData.Toolchain06WarehouseCompiler.Strategies.ModelStrategy01",
+      "action": "sample",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-06-warehouse-compiler-03-002",
+      "handler": "SyntheticScale.AnalyticsData.Toolchain06WarehouseCompiler.Services.BaselineService02",
+      "strategy": "SyntheticScale.AnalyticsData.Toolchain06WarehouseCompiler.Strategies.BaselineStrategy02",
+      "action": "compare",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-06-warehouse-compiler-03-003",
+      "handler": "SyntheticScale.AnalyticsData.Toolchain06WarehouseCompiler.Services.SignalService03",
+      "strategy": "SyntheticScale.AnalyticsData.Toolchain06WarehouseCompiler.Strategies.SignalStrategy03",
+      "action": "aggregate",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-06-warehouse-compiler-03-004",
+      "handler": "SyntheticScale.AnalyticsData.Toolchain06WarehouseCompiler.Services.TraceService04",
+      "strategy": "SyntheticScale.AnalyticsData.Toolchain06WarehouseCompiler.Strategies.TraceStrategy04",
+      "action": "forecast",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-06-warehouse-compiler-03-005",
+      "handler": "SyntheticScale.AnalyticsData.Toolchain06WarehouseCompiler.Services.AuditService05",
+      "strategy": "SyntheticScale.AnalyticsData.Toolchain06WarehouseCompiler.Strategies.AuditStrategy05",
+      "action": "segment",
+      "priority": 6,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-06-warehouse-compiler-03-006",
+      "handler": "SyntheticScale.AnalyticsData.Toolchain06WarehouseCompiler.Services.DashboardService06",
+      "strategy": "SyntheticScale.AnalyticsData.Toolchain06WarehouseCompiler.Strategies.DashboardStrategy06",
+      "action": "normalize",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-06-warehouse-compiler-03-007",
+      "handler": "SyntheticScale.AnalyticsData.Toolchain06WarehouseCompiler.Services.ModelService07",
+      "strategy": "SyntheticScale.AnalyticsData.Toolchain06WarehouseCompiler.Strategies.ModelStrategy07",
+      "action": "sample",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-06-warehouse-compiler-03-008",
+      "handler": "SyntheticScale.AnalyticsData.Toolchain06WarehouseCompiler.Services.BaselineService08",
+      "strategy": "SyntheticScale.AnalyticsData.Toolchain06WarehouseCompiler.Strategies.BaselineStrategy08",
+      "action": "compare",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-06-warehouse-compiler-03-009",
+      "handler": "SyntheticScale.AnalyticsData.Toolchain06WarehouseCompiler.Services.SignalService09",
+      "strategy": "SyntheticScale.AnalyticsData.Toolchain06WarehouseCompiler.Strategies.SignalStrategy09",
+      "action": "aggregate",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-06-warehouse-compiler-03-010",
+      "handler": "SyntheticScale.AnalyticsData.Toolchain06WarehouseCompiler.Services.TraceService10",
+      "strategy": "SyntheticScale.AnalyticsData.Toolchain06WarehouseCompiler.Strategies.TraceStrategy10",
+      "action": "forecast",
+      "priority": 4,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-06-warehouse-compiler-03-011",
+      "handler": "SyntheticScale.AnalyticsData.Toolchain06WarehouseCompiler.Services.AuditService11",
+      "strategy": "SyntheticScale.AnalyticsData.Toolchain06WarehouseCompiler.Strategies.AuditStrategy11",
+      "action": "segment",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-06-warehouse-compiler-03-012",
+      "handler": "SyntheticScale.AnalyticsData.Toolchain06WarehouseCompiler.Services.DashboardService12",
+      "strategy": "SyntheticScale.AnalyticsData.Toolchain06WarehouseCompiler.Strategies.DashboardStrategy12",
+      "action": "normalize",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-06-warehouse-compiler-03-013",
+      "handler": "SyntheticScale.AnalyticsData.Toolchain06WarehouseCompiler.Services.ModelService13",
+      "strategy": "SyntheticScale.AnalyticsData.Toolchain06WarehouseCompiler.Strategies.ModelStrategy13",
+      "action": "sample",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-06-warehouse-compiler-03-014",
+      "handler": "SyntheticScale.AnalyticsData.Toolchain06WarehouseCompiler.Services.BaselineService14",
+      "strategy": "SyntheticScale.AnalyticsData.Toolchain06WarehouseCompiler.Strategies.BaselineStrategy14",
+      "action": "compare",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-06-warehouse-compiler-03-015",
+      "handler": "SyntheticScale.AnalyticsData.Toolchain06WarehouseCompiler.Services.SignalService15",
+      "strategy": "SyntheticScale.AnalyticsData.Toolchain06WarehouseCompiler.Strategies.SignalStrategy15",
+      "action": "aggregate",
+      "priority": 2,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-06-warehouse-compiler-03-016",
+      "handler": "SyntheticScale.AnalyticsData.Toolchain06WarehouseCompiler.Services.TraceService16",
+      "strategy": "SyntheticScale.AnalyticsData.Toolchain06WarehouseCompiler.Strategies.TraceStrategy16",
+      "action": "forecast",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-06-warehouse-compiler-03-017",
+      "handler": "SyntheticScale.AnalyticsData.Toolchain06WarehouseCompiler.Services.AuditService17",
+      "strategy": "SyntheticScale.AnalyticsData.Toolchain06WarehouseCompiler.Strategies.AuditStrategy17",
+      "action": "segment",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-06-warehouse-compiler-03-018",
+      "handler": "SyntheticScale.AnalyticsData.Toolchain06WarehouseCompiler.Services.DashboardService18",
+      "strategy": "SyntheticScale.AnalyticsData.Toolchain06WarehouseCompiler.Strategies.DashboardStrategy18",
+      "action": "normalize",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-06-warehouse-compiler-03-019",
+      "handler": "SyntheticScale.AnalyticsData.Toolchain06WarehouseCompiler.Services.ModelService19",
+      "strategy": "SyntheticScale.AnalyticsData.Toolchain06WarehouseCompiler.Strategies.ModelStrategy19",
+      "action": "sample",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-06-warehouse-compiler-03-020",
+      "handler": "SyntheticScale.AnalyticsData.Toolchain06WarehouseCompiler.Services.BaselineService20",
+      "strategy": "SyntheticScale.AnalyticsData.Toolchain06WarehouseCompiler.Strategies.BaselineStrategy20",
+      "action": "compare",
+      "priority": 7,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-06-warehouse-compiler-03-021",
+      "handler": "SyntheticScale.AnalyticsData.Toolchain06WarehouseCompiler.Services.SignalService21",
+      "strategy": "SyntheticScale.AnalyticsData.Toolchain06WarehouseCompiler.Strategies.SignalStrategy21",
+      "action": "aggregate",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-06-warehouse-compiler-03-022",
+      "handler": "SyntheticScale.AnalyticsData.Toolchain06WarehouseCompiler.Services.TraceService22",
+      "strategy": "SyntheticScale.AnalyticsData.Toolchain06WarehouseCompiler.Strategies.TraceStrategy22",
+      "action": "forecast",
+      "priority": 2,
+      "enabled": true
+    }
+  ]
+}

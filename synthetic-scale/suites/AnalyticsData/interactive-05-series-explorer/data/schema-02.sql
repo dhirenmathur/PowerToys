@@ -1,0 +1,88 @@
+CREATE TABLE IF NOT EXISTS pack_interactive_05_series_explorer_02 (
+    id INTEGER PRIMARY KEY,
+    pack_id TEXT NOT NULL,
+    noun TEXT NOT NULL,
+    verb TEXT NOT NULL,
+    weight INTEGER NOT NULL
+);
+
+INSERT INTO pack_interactive_05_series_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-series-explorer', 'forecast', 'materialize', 1);
+INSERT INTO pack_interactive_05_series_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-series-explorer', 'dashboard', 'normalize', 2);
+INSERT INTO pack_interactive_05_series_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-series-explorer', 'model', 'sample', 3);
+INSERT INTO pack_interactive_05_series_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-series-explorer', 'baseline', 'compare', 4);
+INSERT INTO pack_interactive_05_series_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-series-explorer', 'signal', 'aggregate', 5);
+INSERT INTO pack_interactive_05_series_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-series-explorer', 'trace', 'forecast', 6);
+INSERT INTO pack_interactive_05_series_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-series-explorer', 'forecast', 'materialize', 7);
+INSERT INTO pack_interactive_05_series_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-series-explorer', 'dashboard', 'normalize', 8);
+INSERT INTO pack_interactive_05_series_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-series-explorer', 'model', 'sample', 9);
+INSERT INTO pack_interactive_05_series_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-series-explorer', 'baseline', 'compare', 10);
+INSERT INTO pack_interactive_05_series_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-series-explorer', 'signal', 'aggregate', 11);
+INSERT INTO pack_interactive_05_series_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-series-explorer', 'trace', 'forecast', 12);
+INSERT INTO pack_interactive_05_series_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-series-explorer', 'forecast', 'materialize', 13);
+INSERT INTO pack_interactive_05_series_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-series-explorer', 'dashboard', 'normalize', 14);
+INSERT INTO pack_interactive_05_series_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-series-explorer', 'model', 'sample', 15);
+INSERT INTO pack_interactive_05_series_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-series-explorer', 'baseline', 'compare', 16);
+INSERT INTO pack_interactive_05_series_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-series-explorer', 'signal', 'aggregate', 17);
+INSERT INTO pack_interactive_05_series_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-series-explorer', 'trace', 'forecast', 1);
+INSERT INTO pack_interactive_05_series_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-series-explorer', 'forecast', 'materialize', 2);
+INSERT INTO pack_interactive_05_series_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-series-explorer', 'dashboard', 'normalize', 3);
+INSERT INTO pack_interactive_05_series_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-series-explorer', 'model', 'sample', 4);
+INSERT INTO pack_interactive_05_series_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-series-explorer', 'baseline', 'compare', 5);
+INSERT INTO pack_interactive_05_series_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-series-explorer', 'signal', 'aggregate', 6);
+INSERT INTO pack_interactive_05_series_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-series-explorer', 'trace', 'forecast', 7);
+INSERT INTO pack_interactive_05_series_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-series-explorer', 'forecast', 'materialize', 8);
+INSERT INTO pack_interactive_05_series_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-series-explorer', 'dashboard', 'normalize', 9);
+INSERT INTO pack_interactive_05_series_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-series-explorer', 'model', 'sample', 10);
+INSERT INTO pack_interactive_05_series_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-series-explorer', 'baseline', 'compare', 11);
+INSERT INTO pack_interactive_05_series_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-series-explorer', 'signal', 'aggregate', 12);
+INSERT INTO pack_interactive_05_series_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-series-explorer', 'trace', 'forecast', 13);
+INSERT INTO pack_interactive_05_series_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-series-explorer', 'forecast', 'materialize', 14);
+INSERT INTO pack_interactive_05_series_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-series-explorer', 'dashboard', 'normalize', 15);
+INSERT INTO pack_interactive_05_series_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-series-explorer', 'model', 'sample', 16);
+INSERT INTO pack_interactive_05_series_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-series-explorer', 'baseline', 'compare', 17);
+INSERT INTO pack_interactive_05_series_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-series-explorer', 'signal', 'aggregate', 1);
+INSERT INTO pack_interactive_05_series_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-series-explorer', 'trace', 'forecast', 2);
+INSERT INTO pack_interactive_05_series_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-series-explorer', 'forecast', 'materialize', 3);
+INSERT INTO pack_interactive_05_series_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-series-explorer', 'dashboard', 'normalize', 4);
+INSERT INTO pack_interactive_05_series_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-series-explorer', 'model', 'sample', 5);
+INSERT INTO pack_interactive_05_series_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-series-explorer', 'baseline', 'compare', 6);
+INSERT INTO pack_interactive_05_series_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-series-explorer', 'signal', 'aggregate', 7);
+INSERT INTO pack_interactive_05_series_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-series-explorer', 'trace', 'forecast', 8);
+INSERT INTO pack_interactive_05_series_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-series-explorer', 'forecast', 'materialize', 9);
+INSERT INTO pack_interactive_05_series_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-series-explorer', 'dashboard', 'normalize', 10);
+INSERT INTO pack_interactive_05_series_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-series-explorer', 'model', 'sample', 11);
+INSERT INTO pack_interactive_05_series_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-series-explorer', 'baseline', 'compare', 12);
+INSERT INTO pack_interactive_05_series_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-series-explorer', 'signal', 'aggregate', 13);
+INSERT INTO pack_interactive_05_series_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-series-explorer', 'trace', 'forecast', 14);
+INSERT INTO pack_interactive_05_series_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-series-explorer', 'forecast', 'materialize', 15);
+INSERT INTO pack_interactive_05_series_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-series-explorer', 'dashboard', 'normalize', 16);
+INSERT INTO pack_interactive_05_series_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-series-explorer', 'model', 'sample', 17);
+INSERT INTO pack_interactive_05_series_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-series-explorer', 'baseline', 'compare', 1);
+INSERT INTO pack_interactive_05_series_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-series-explorer', 'signal', 'aggregate', 2);
+INSERT INTO pack_interactive_05_series_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-series-explorer', 'trace', 'forecast', 3);
+INSERT INTO pack_interactive_05_series_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-series-explorer', 'forecast', 'materialize', 4);
+INSERT INTO pack_interactive_05_series_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-series-explorer', 'dashboard', 'normalize', 5);
+INSERT INTO pack_interactive_05_series_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-series-explorer', 'model', 'sample', 6);
+INSERT INTO pack_interactive_05_series_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-series-explorer', 'baseline', 'compare', 7);
+INSERT INTO pack_interactive_05_series_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-series-explorer', 'signal', 'aggregate', 8);
+INSERT INTO pack_interactive_05_series_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-series-explorer', 'trace', 'forecast', 9);
+INSERT INTO pack_interactive_05_series_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-series-explorer', 'forecast', 'materialize', 10);
+INSERT INTO pack_interactive_05_series_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-series-explorer', 'dashboard', 'normalize', 11);
+INSERT INTO pack_interactive_05_series_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-series-explorer', 'model', 'sample', 12);
+INSERT INTO pack_interactive_05_series_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-series-explorer', 'baseline', 'compare', 13);
+INSERT INTO pack_interactive_05_series_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-series-explorer', 'signal', 'aggregate', 14);
+INSERT INTO pack_interactive_05_series_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-series-explorer', 'trace', 'forecast', 15);
+INSERT INTO pack_interactive_05_series_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-series-explorer', 'forecast', 'materialize', 16);
+INSERT INTO pack_interactive_05_series_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-series-explorer', 'dashboard', 'normalize', 17);
+INSERT INTO pack_interactive_05_series_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-series-explorer', 'model', 'sample', 1);
+INSERT INTO pack_interactive_05_series_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-series-explorer', 'baseline', 'compare', 2);
+INSERT INTO pack_interactive_05_series_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-series-explorer', 'signal', 'aggregate', 3);
+INSERT INTO pack_interactive_05_series_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-series-explorer', 'trace', 'forecast', 4);
+INSERT INTO pack_interactive_05_series_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-series-explorer', 'forecast', 'materialize', 5);
+INSERT INTO pack_interactive_05_series_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-series-explorer', 'dashboard', 'normalize', 6);
+INSERT INTO pack_interactive_05_series_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-series-explorer', 'model', 'sample', 7);
+INSERT INTO pack_interactive_05_series_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-series-explorer', 'baseline', 'compare', 8);
+INSERT INTO pack_interactive_05_series_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-series-explorer', 'signal', 'aggregate', 9);
+INSERT INTO pack_interactive_05_series_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-series-explorer', 'trace', 'forecast', 10);
+INSERT INTO pack_interactive_05_series_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-series-explorer', 'forecast', 'materialize', 11);
+INSERT INTO pack_interactive_05_series_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-series-explorer', 'dashboard', 'normalize', 12);

@@ -1,0 +1,189 @@
+{
+  "packId": "toolchain-04-metrics-toolkit",
+  "rules": [
+    {
+      "id": "toolchain-04-metrics-toolkit-02-000",
+      "handler": "SyntheticScale.AnalyticsData.Toolchain04MetricsToolkit.Services.SeriesService00",
+      "strategy": "SyntheticScale.AnalyticsData.Toolchain04MetricsToolkit.Strategies.SeriesStrategy00",
+      "action": "report",
+      "priority": 1,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-04-metrics-toolkit-02-001",
+      "handler": "SyntheticScale.AnalyticsData.Toolchain04MetricsToolkit.Services.ForecastService01",
+      "strategy": "SyntheticScale.AnalyticsData.Toolchain04MetricsToolkit.Strategies.ForecastStrategy01",
+      "action": "materialize",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-04-metrics-toolkit-02-002",
+      "handler": "SyntheticScale.AnalyticsData.Toolchain04MetricsToolkit.Services.DashboardService02",
+      "strategy": "SyntheticScale.AnalyticsData.Toolchain04MetricsToolkit.Strategies.DashboardStrategy02",
+      "action": "normalize",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-04-metrics-toolkit-02-003",
+      "handler": "SyntheticScale.AnalyticsData.Toolchain04MetricsToolkit.Services.ModelService03",
+      "strategy": "SyntheticScale.AnalyticsData.Toolchain04MetricsToolkit.Strategies.ModelStrategy03",
+      "action": "sample",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-04-metrics-toolkit-02-004",
+      "handler": "SyntheticScale.AnalyticsData.Toolchain04MetricsToolkit.Services.BaselineService04",
+      "strategy": "SyntheticScale.AnalyticsData.Toolchain04MetricsToolkit.Strategies.BaselineStrategy04",
+      "action": "compare",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-04-metrics-toolkit-02-005",
+      "handler": "SyntheticScale.AnalyticsData.Toolchain04MetricsToolkit.Services.SignalService05",
+      "strategy": "SyntheticScale.AnalyticsData.Toolchain04MetricsToolkit.Strategies.SignalStrategy05",
+      "action": "aggregate",
+      "priority": 6,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-04-metrics-toolkit-02-006",
+      "handler": "SyntheticScale.AnalyticsData.Toolchain04MetricsToolkit.Services.SeriesService06",
+      "strategy": "SyntheticScale.AnalyticsData.Toolchain04MetricsToolkit.Strategies.SeriesStrategy06",
+      "action": "report",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-04-metrics-toolkit-02-007",
+      "handler": "SyntheticScale.AnalyticsData.Toolchain04MetricsToolkit.Services.ForecastService07",
+      "strategy": "SyntheticScale.AnalyticsData.Toolchain04MetricsToolkit.Strategies.ForecastStrategy07",
+      "action": "materialize",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-04-metrics-toolkit-02-008",
+      "handler": "SyntheticScale.AnalyticsData.Toolchain04MetricsToolkit.Services.DashboardService08",
+      "strategy": "SyntheticScale.AnalyticsData.Toolchain04MetricsToolkit.Strategies.DashboardStrategy08",
+      "action": "normalize",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-04-metrics-toolkit-02-009",
+      "handler": "SyntheticScale.AnalyticsData.Toolchain04MetricsToolkit.Services.ModelService09",
+      "strategy": "SyntheticScale.AnalyticsData.Toolchain04MetricsToolkit.Strategies.ModelStrategy09",
+      "action": "sample",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-04-metrics-toolkit-02-010",
+      "handler": "SyntheticScale.AnalyticsData.Toolchain04MetricsToolkit.Services.BaselineService10",
+      "strategy": "SyntheticScale.AnalyticsData.Toolchain04MetricsToolkit.Strategies.BaselineStrategy10",
+      "action": "compare",
+      "priority": 4,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-04-metrics-toolkit-02-011",
+      "handler": "SyntheticScale.AnalyticsData.Toolchain04MetricsToolkit.Services.SignalService11",
+      "strategy": "SyntheticScale.AnalyticsData.Toolchain04MetricsToolkit.Strategies.SignalStrategy11",
+      "action": "aggregate",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-04-metrics-toolkit-02-012",
+      "handler": "SyntheticScale.AnalyticsData.Toolchain04MetricsToolkit.Services.SeriesService12",
+      "strategy": "SyntheticScale.AnalyticsData.Toolchain04MetricsToolkit.Strategies.SeriesStrategy12",
+      "action": "report",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-04-metrics-toolkit-02-013",
+      "handler": "SyntheticScale.AnalyticsData.Toolchain04MetricsToolkit.Services.ForecastService13",
+      "strategy": "SyntheticScale.AnalyticsData.Toolchain04MetricsToolkit.Strategies.ForecastStrategy13",
+      "action": "materialize",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-04-metrics-toolkit-02-014",
+      "handler": "SyntheticScale.AnalyticsData.Toolchain04MetricsToolkit.Services.DashboardService14",
+      "strategy": "SyntheticScale.AnalyticsData.Toolchain04MetricsToolkit.Strategies.DashboardStrategy14",
+      "action": "normalize",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-04-metrics-toolkit-02-015",
+      "handler": "SyntheticScale.AnalyticsData.Toolchain04MetricsToolkit.Services.ModelService15",
+      "strategy": "SyntheticScale.AnalyticsData.Toolchain04MetricsToolkit.Strategies.ModelStrategy15",
+      "action": "sample",
+      "priority": 2,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-04-metrics-toolkit-02-016",
+      "handler": "SyntheticScale.AnalyticsData.Toolchain04MetricsToolkit.Services.BaselineService16",
+      "strategy": "SyntheticScale.AnalyticsData.Toolchain04MetricsToolkit.Strategies.BaselineStrategy16",
+      "action": "compare",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-04-metrics-toolkit-02-017",
+      "handler": "SyntheticScale.AnalyticsData.Toolchain04MetricsToolkit.Services.SignalService17",
+      "strategy": "SyntheticScale.AnalyticsData.Toolchain04MetricsToolkit.Strategies.SignalStrategy17",
+      "action": "aggregate",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-04-metrics-toolkit-02-018",
+      "handler": "SyntheticScale.AnalyticsData.Toolchain04MetricsToolkit.Services.SeriesService18",
+      "strategy": "SyntheticScale.AnalyticsData.Toolchain04MetricsToolkit.Strategies.SeriesStrategy18",
+      "action": "report",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-04-metrics-toolkit-02-019",
+      "handler": "SyntheticScale.AnalyticsData.Toolchain04MetricsToolkit.Services.ForecastService19",
+      "strategy": "SyntheticScale.AnalyticsData.Toolchain04MetricsToolkit.Strategies.ForecastStrategy19",
+      "action": "materialize",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-04-metrics-toolkit-02-020",
+      "handler": "SyntheticScale.AnalyticsData.Toolchain04MetricsToolkit.Services.DashboardService20",
+      "strategy": "SyntheticScale.AnalyticsData.Toolchain04MetricsToolkit.Strategies.DashboardStrategy20",
+      "action": "normalize",
+      "priority": 7,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-04-metrics-toolkit-02-021",
+      "handler": "SyntheticScale.AnalyticsData.Toolchain04MetricsToolkit.Services.ModelService21",
+      "strategy": "SyntheticScale.AnalyticsData.Toolchain04MetricsToolkit.Strategies.ModelStrategy21",
+      "action": "sample",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-04-metrics-toolkit-02-022",
+      "handler": "SyntheticScale.AnalyticsData.Toolchain04MetricsToolkit.Services.BaselineService22",
+      "strategy": "SyntheticScale.AnalyticsData.Toolchain04MetricsToolkit.Strategies.BaselineStrategy22",
+      "action": "compare",
+      "priority": 2,
+      "enabled": true
+    }
+  ]
+}

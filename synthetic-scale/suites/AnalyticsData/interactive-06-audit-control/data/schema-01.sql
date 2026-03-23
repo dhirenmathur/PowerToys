@@ -1,0 +1,88 @@
+CREATE TABLE IF NOT EXISTS pack_interactive_06_audit_control_01 (
+    id INTEGER PRIMARY KEY,
+    pack_id TEXT NOT NULL,
+    noun TEXT NOT NULL,
+    verb TEXT NOT NULL,
+    weight INTEGER NOT NULL
+);
+
+INSERT INTO pack_interactive_06_audit_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-audit-control', 'dashboard', 'normalize', 1);
+INSERT INTO pack_interactive_06_audit_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-audit-control', 'model', 'sample', 2);
+INSERT INTO pack_interactive_06_audit_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-audit-control', 'baseline', 'compare', 3);
+INSERT INTO pack_interactive_06_audit_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-audit-control', 'signal', 'aggregate', 4);
+INSERT INTO pack_interactive_06_audit_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-audit-control', 'trace', 'forecast', 5);
+INSERT INTO pack_interactive_06_audit_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-audit-control', 'audit', 'segment', 6);
+INSERT INTO pack_interactive_06_audit_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-audit-control', 'dashboard', 'normalize', 7);
+INSERT INTO pack_interactive_06_audit_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-audit-control', 'model', 'sample', 8);
+INSERT INTO pack_interactive_06_audit_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-audit-control', 'baseline', 'compare', 9);
+INSERT INTO pack_interactive_06_audit_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-audit-control', 'signal', 'aggregate', 10);
+INSERT INTO pack_interactive_06_audit_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-audit-control', 'trace', 'forecast', 11);
+INSERT INTO pack_interactive_06_audit_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-audit-control', 'audit', 'segment', 12);
+INSERT INTO pack_interactive_06_audit_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-audit-control', 'dashboard', 'normalize', 13);
+INSERT INTO pack_interactive_06_audit_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-audit-control', 'model', 'sample', 14);
+INSERT INTO pack_interactive_06_audit_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-audit-control', 'baseline', 'compare', 15);
+INSERT INTO pack_interactive_06_audit_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-audit-control', 'signal', 'aggregate', 16);
+INSERT INTO pack_interactive_06_audit_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-audit-control', 'trace', 'forecast', 17);
+INSERT INTO pack_interactive_06_audit_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-audit-control', 'audit', 'segment', 1);
+INSERT INTO pack_interactive_06_audit_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-audit-control', 'dashboard', 'normalize', 2);
+INSERT INTO pack_interactive_06_audit_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-audit-control', 'model', 'sample', 3);
+INSERT INTO pack_interactive_06_audit_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-audit-control', 'baseline', 'compare', 4);
+INSERT INTO pack_interactive_06_audit_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-audit-control', 'signal', 'aggregate', 5);
+INSERT INTO pack_interactive_06_audit_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-audit-control', 'trace', 'forecast', 6);
+INSERT INTO pack_interactive_06_audit_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-audit-control', 'audit', 'segment', 7);
+INSERT INTO pack_interactive_06_audit_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-audit-control', 'dashboard', 'normalize', 8);
+INSERT INTO pack_interactive_06_audit_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-audit-control', 'model', 'sample', 9);
+INSERT INTO pack_interactive_06_audit_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-audit-control', 'baseline', 'compare', 10);
+INSERT INTO pack_interactive_06_audit_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-audit-control', 'signal', 'aggregate', 11);
+INSERT INTO pack_interactive_06_audit_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-audit-control', 'trace', 'forecast', 12);
+INSERT INTO pack_interactive_06_audit_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-audit-control', 'audit', 'segment', 13);
+INSERT INTO pack_interactive_06_audit_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-audit-control', 'dashboard', 'normalize', 14);
+INSERT INTO pack_interactive_06_audit_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-audit-control', 'model', 'sample', 15);
+INSERT INTO pack_interactive_06_audit_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-audit-control', 'baseline', 'compare', 16);
+INSERT INTO pack_interactive_06_audit_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-audit-control', 'signal', 'aggregate', 17);
+INSERT INTO pack_interactive_06_audit_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-audit-control', 'trace', 'forecast', 1);
+INSERT INTO pack_interactive_06_audit_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-audit-control', 'audit', 'segment', 2);
+INSERT INTO pack_interactive_06_audit_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-audit-control', 'dashboard', 'normalize', 3);
+INSERT INTO pack_interactive_06_audit_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-audit-control', 'model', 'sample', 4);
+INSERT INTO pack_interactive_06_audit_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-audit-control', 'baseline', 'compare', 5);
+INSERT INTO pack_interactive_06_audit_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-audit-control', 'signal', 'aggregate', 6);
+INSERT INTO pack_interactive_06_audit_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-audit-control', 'trace', 'forecast', 7);
+INSERT INTO pack_interactive_06_audit_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-audit-control', 'audit', 'segment', 8);
+INSERT INTO pack_interactive_06_audit_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-audit-control', 'dashboard', 'normalize', 9);
+INSERT INTO pack_interactive_06_audit_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-audit-control', 'model', 'sample', 10);
+INSERT INTO pack_interactive_06_audit_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-audit-control', 'baseline', 'compare', 11);
+INSERT INTO pack_interactive_06_audit_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-audit-control', 'signal', 'aggregate', 12);
+INSERT INTO pack_interactive_06_audit_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-audit-control', 'trace', 'forecast', 13);
+INSERT INTO pack_interactive_06_audit_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-audit-control', 'audit', 'segment', 14);
+INSERT INTO pack_interactive_06_audit_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-audit-control', 'dashboard', 'normalize', 15);
+INSERT INTO pack_interactive_06_audit_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-audit-control', 'model', 'sample', 16);
+INSERT INTO pack_interactive_06_audit_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-audit-control', 'baseline', 'compare', 17);
+INSERT INTO pack_interactive_06_audit_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-audit-control', 'signal', 'aggregate', 1);
+INSERT INTO pack_interactive_06_audit_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-audit-control', 'trace', 'forecast', 2);
+INSERT INTO pack_interactive_06_audit_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-audit-control', 'audit', 'segment', 3);
+INSERT INTO pack_interactive_06_audit_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-audit-control', 'dashboard', 'normalize', 4);
+INSERT INTO pack_interactive_06_audit_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-audit-control', 'model', 'sample', 5);
+INSERT INTO pack_interactive_06_audit_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-audit-control', 'baseline', 'compare', 6);
+INSERT INTO pack_interactive_06_audit_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-audit-control', 'signal', 'aggregate', 7);
+INSERT INTO pack_interactive_06_audit_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-audit-control', 'trace', 'forecast', 8);
+INSERT INTO pack_interactive_06_audit_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-audit-control', 'audit', 'segment', 9);
+INSERT INTO pack_interactive_06_audit_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-audit-control', 'dashboard', 'normalize', 10);
+INSERT INTO pack_interactive_06_audit_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-audit-control', 'model', 'sample', 11);
+INSERT INTO pack_interactive_06_audit_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-audit-control', 'baseline', 'compare', 12);
+INSERT INTO pack_interactive_06_audit_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-audit-control', 'signal', 'aggregate', 13);
+INSERT INTO pack_interactive_06_audit_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-audit-control', 'trace', 'forecast', 14);
+INSERT INTO pack_interactive_06_audit_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-audit-control', 'audit', 'segment', 15);
+INSERT INTO pack_interactive_06_audit_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-audit-control', 'dashboard', 'normalize', 16);
+INSERT INTO pack_interactive_06_audit_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-audit-control', 'model', 'sample', 17);
+INSERT INTO pack_interactive_06_audit_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-audit-control', 'baseline', 'compare', 1);
+INSERT INTO pack_interactive_06_audit_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-audit-control', 'signal', 'aggregate', 2);
+INSERT INTO pack_interactive_06_audit_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-audit-control', 'trace', 'forecast', 3);
+INSERT INTO pack_interactive_06_audit_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-audit-control', 'audit', 'segment', 4);
+INSERT INTO pack_interactive_06_audit_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-audit-control', 'dashboard', 'normalize', 5);
+INSERT INTO pack_interactive_06_audit_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-audit-control', 'model', 'sample', 6);
+INSERT INTO pack_interactive_06_audit_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-audit-control', 'baseline', 'compare', 7);
+INSERT INTO pack_interactive_06_audit_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-audit-control', 'signal', 'aggregate', 8);
+INSERT INTO pack_interactive_06_audit_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-audit-control', 'trace', 'forecast', 9);
+INSERT INTO pack_interactive_06_audit_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-audit-control', 'audit', 'segment', 10);
+INSERT INTO pack_interactive_06_audit_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-audit-control', 'dashboard', 'normalize', 11);
+INSERT INTO pack_interactive_06_audit_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-audit-control', 'model', 'sample', 12);

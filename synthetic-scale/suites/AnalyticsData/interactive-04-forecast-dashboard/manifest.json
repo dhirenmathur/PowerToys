@@ -1,0 +1,119 @@
+{
+  "contract": "PackManifest",
+  "schemaVersion": "1.0",
+  "suite": "AnalyticsData",
+  "packId": "interactive-04-forecast-dashboard",
+  "displayName": "Interactive 04 Forecast Dashboard",
+  "description": "Interactive 04 Forecast Dashboard handles metrics pipelines, experiment analysis, datasets, and reporting workflows flows centered on series, forecast, dashboard.",
+  "archetype": "InteractiveModule",
+  "integrationMode": "isolated",
+  "sizeBudget": {
+    "targetFiles": 220,
+    "targetLines": 90000
+  },
+  "domainNouns": [
+    "Series",
+    "Forecast",
+    "Dashboard",
+    "Model",
+    "Baseline",
+    "Signal"
+  ],
+  "behaviors": [
+    "report",
+    "materialize",
+    "normalize",
+    "sample",
+    "compare",
+    "aggregate"
+  ],
+  "inheritanceTree": {
+    "csharp": [
+      "PackAgentBase<TContext, TResult>",
+      "ExecutionCoordinatorBase",
+      "PipelineStrategyBase<TState>"
+    ],
+    "native": [
+      "pack_runtime_state",
+      "pack_provider_vtable",
+      "pack_module_adapter"
+    ]
+  },
+  "settings": [
+    {
+      "name": "seriesPolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how series data is processed during report flows."
+    },
+    {
+      "name": "forecastPolicy",
+      "type": "int",
+      "default": 13,
+      "description": "Controls how forecast data is processed during materialize flows."
+    },
+    {
+      "name": "dashboardPolicy",
+      "type": "string",
+      "default": "dashboard",
+      "description": "Controls how dashboard data is processed during normalize flows."
+    },
+    {
+      "name": "modelPolicy",
+      "type": "enum",
+      "default": "ModelMode",
+      "description": "Controls how model data is processed during sample flows."
+    },
+    {
+      "name": "baselinePolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how baseline data is processed during compare flows."
+    },
+    {
+      "name": "signalPolicy",
+      "type": "int",
+      "default": 17,
+      "description": "Controls how signal data is processed during aggregate flows."
+    }
+  ],
+  "resources": [
+    "SeriesResource",
+    "ForecastResource",
+    "DashboardResource",
+    "ModelResource",
+    "BaselineResource",
+    "SignalResource"
+  ],
+  "dependencies": [
+    "analyticsdata.shared.contracts",
+    "analyticsdata.shared.telemetry",
+    "interactive-03-experiment-board"
+  ],
+  "tests": [
+    "Validate series reconciliation under report flows",
+    "Validate forecast reconciliation under materialize flows",
+    "Validate dashboard reconciliation under normalize flows",
+    "Validate model reconciliation under sample flows"
+  ],
+  "schemas": [
+    "SeriesSchema",
+    "ForecastSchema",
+    "DashboardSchema",
+    "ModelSchema"
+  ],
+  "generatedArtifacts": {
+    "expectedFiles": 220,
+    "targetLines": 90000,
+    "templateRef": "templates/InteractiveModule.template.json",
+    "graphStressors": [
+      "duplicate-type-names",
+      "partial-classes",
+      "generic-repositories",
+      "xaml-code-behind",
+      "com-style-idl",
+      "schema-to-code-links",
+      "test-production-mirror"
+    ]
+  }
+}

@@ -1,0 +1,189 @@
+{
+  "packId": "toolchain-05-trace-audit",
+  "rules": [
+    {
+      "id": "toolchain-05-trace-audit-06-000",
+      "handler": "SyntheticScale.AnalyticsData.Toolchain05TraceAudit.Services.ForecastService00",
+      "strategy": "SyntheticScale.AnalyticsData.Toolchain05TraceAudit.Strategies.ForecastStrategy00",
+      "action": "materialize",
+      "priority": 1,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-05-trace-audit-06-001",
+      "handler": "SyntheticScale.AnalyticsData.Toolchain05TraceAudit.Services.DashboardService01",
+      "strategy": "SyntheticScale.AnalyticsData.Toolchain05TraceAudit.Strategies.DashboardStrategy01",
+      "action": "normalize",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-trace-audit-06-002",
+      "handler": "SyntheticScale.AnalyticsData.Toolchain05TraceAudit.Services.ModelService02",
+      "strategy": "SyntheticScale.AnalyticsData.Toolchain05TraceAudit.Strategies.ModelStrategy02",
+      "action": "sample",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-trace-audit-06-003",
+      "handler": "SyntheticScale.AnalyticsData.Toolchain05TraceAudit.Services.BaselineService03",
+      "strategy": "SyntheticScale.AnalyticsData.Toolchain05TraceAudit.Strategies.BaselineStrategy03",
+      "action": "compare",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-trace-audit-06-004",
+      "handler": "SyntheticScale.AnalyticsData.Toolchain05TraceAudit.Services.SignalService04",
+      "strategy": "SyntheticScale.AnalyticsData.Toolchain05TraceAudit.Strategies.SignalStrategy04",
+      "action": "aggregate",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-trace-audit-06-005",
+      "handler": "SyntheticScale.AnalyticsData.Toolchain05TraceAudit.Services.TraceService05",
+      "strategy": "SyntheticScale.AnalyticsData.Toolchain05TraceAudit.Strategies.TraceStrategy05",
+      "action": "forecast",
+      "priority": 6,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-05-trace-audit-06-006",
+      "handler": "SyntheticScale.AnalyticsData.Toolchain05TraceAudit.Services.ForecastService06",
+      "strategy": "SyntheticScale.AnalyticsData.Toolchain05TraceAudit.Strategies.ForecastStrategy06",
+      "action": "materialize",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-trace-audit-06-007",
+      "handler": "SyntheticScale.AnalyticsData.Toolchain05TraceAudit.Services.DashboardService07",
+      "strategy": "SyntheticScale.AnalyticsData.Toolchain05TraceAudit.Strategies.DashboardStrategy07",
+      "action": "normalize",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-trace-audit-06-008",
+      "handler": "SyntheticScale.AnalyticsData.Toolchain05TraceAudit.Services.ModelService08",
+      "strategy": "SyntheticScale.AnalyticsData.Toolchain05TraceAudit.Strategies.ModelStrategy08",
+      "action": "sample",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-trace-audit-06-009",
+      "handler": "SyntheticScale.AnalyticsData.Toolchain05TraceAudit.Services.BaselineService09",
+      "strategy": "SyntheticScale.AnalyticsData.Toolchain05TraceAudit.Strategies.BaselineStrategy09",
+      "action": "compare",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-trace-audit-06-010",
+      "handler": "SyntheticScale.AnalyticsData.Toolchain05TraceAudit.Services.SignalService10",
+      "strategy": "SyntheticScale.AnalyticsData.Toolchain05TraceAudit.Strategies.SignalStrategy10",
+      "action": "aggregate",
+      "priority": 4,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-05-trace-audit-06-011",
+      "handler": "SyntheticScale.AnalyticsData.Toolchain05TraceAudit.Services.TraceService11",
+      "strategy": "SyntheticScale.AnalyticsData.Toolchain05TraceAudit.Strategies.TraceStrategy11",
+      "action": "forecast",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-trace-audit-06-012",
+      "handler": "SyntheticScale.AnalyticsData.Toolchain05TraceAudit.Services.ForecastService12",
+      "strategy": "SyntheticScale.AnalyticsData.Toolchain05TraceAudit.Strategies.ForecastStrategy12",
+      "action": "materialize",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-trace-audit-06-013",
+      "handler": "SyntheticScale.AnalyticsData.Toolchain05TraceAudit.Services.DashboardService13",
+      "strategy": "SyntheticScale.AnalyticsData.Toolchain05TraceAudit.Strategies.DashboardStrategy13",
+      "action": "normalize",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-trace-audit-06-014",
+      "handler": "SyntheticScale.AnalyticsData.Toolchain05TraceAudit.Services.ModelService14",
+      "strategy": "SyntheticScale.AnalyticsData.Toolchain05TraceAudit.Strategies.ModelStrategy14",
+      "action": "sample",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-trace-audit-06-015",
+      "handler": "SyntheticScale.AnalyticsData.Toolchain05TraceAudit.Services.BaselineService15",
+      "strategy": "SyntheticScale.AnalyticsData.Toolchain05TraceAudit.Strategies.BaselineStrategy15",
+      "action": "compare",
+      "priority": 2,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-05-trace-audit-06-016",
+      "handler": "SyntheticScale.AnalyticsData.Toolchain05TraceAudit.Services.SignalService16",
+      "strategy": "SyntheticScale.AnalyticsData.Toolchain05TraceAudit.Strategies.SignalStrategy16",
+      "action": "aggregate",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-trace-audit-06-017",
+      "handler": "SyntheticScale.AnalyticsData.Toolchain05TraceAudit.Services.TraceService17",
+      "strategy": "SyntheticScale.AnalyticsData.Toolchain05TraceAudit.Strategies.TraceStrategy17",
+      "action": "forecast",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-trace-audit-06-018",
+      "handler": "SyntheticScale.AnalyticsData.Toolchain05TraceAudit.Services.ForecastService18",
+      "strategy": "SyntheticScale.AnalyticsData.Toolchain05TraceAudit.Strategies.ForecastStrategy18",
+      "action": "materialize",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-trace-audit-06-019",
+      "handler": "SyntheticScale.AnalyticsData.Toolchain05TraceAudit.Services.DashboardService19",
+      "strategy": "SyntheticScale.AnalyticsData.Toolchain05TraceAudit.Strategies.DashboardStrategy19",
+      "action": "normalize",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-trace-audit-06-020",
+      "handler": "SyntheticScale.AnalyticsData.Toolchain05TraceAudit.Services.ModelService20",
+      "strategy": "SyntheticScale.AnalyticsData.Toolchain05TraceAudit.Strategies.ModelStrategy20",
+      "action": "sample",
+      "priority": 7,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-05-trace-audit-06-021",
+      "handler": "SyntheticScale.AnalyticsData.Toolchain05TraceAudit.Services.BaselineService21",
+      "strategy": "SyntheticScale.AnalyticsData.Toolchain05TraceAudit.Strategies.BaselineStrategy21",
+      "action": "compare",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-trace-audit-06-022",
+      "handler": "SyntheticScale.AnalyticsData.Toolchain05TraceAudit.Services.SignalService22",
+      "strategy": "SyntheticScale.AnalyticsData.Toolchain05TraceAudit.Strategies.SignalStrategy22",
+      "action": "aggregate",
+      "priority": 2,
+      "enabled": true
+    }
+  ]
+}

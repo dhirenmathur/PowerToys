@@ -1,0 +1,205 @@
+{
+  "packId": "connector-02-dataset-bridge",
+  "rules": [
+    {
+      "id": "connector-02-dataset-bridge-10-000",
+      "handler": "SyntheticScale.AnalyticsData.Connector02DatasetBridge.Services.DatasetService00",
+      "strategy": "SyntheticScale.AnalyticsData.Connector02DatasetBridge.Strategies.DatasetStrategy00",
+      "action": "forecast",
+      "priority": 1,
+      "enabled": false
+    },
+    {
+      "id": "connector-02-dataset-bridge-10-001",
+      "handler": "SyntheticScale.AnalyticsData.Connector02DatasetBridge.Services.ExperimentService01",
+      "strategy": "SyntheticScale.AnalyticsData.Connector02DatasetBridge.Strategies.ExperimentStrategy01",
+      "action": "segment",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "connector-02-dataset-bridge-10-002",
+      "handler": "SyntheticScale.AnalyticsData.Connector02DatasetBridge.Services.SeriesService02",
+      "strategy": "SyntheticScale.AnalyticsData.Connector02DatasetBridge.Strategies.SeriesStrategy02",
+      "action": "report",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "connector-02-dataset-bridge-10-003",
+      "handler": "SyntheticScale.AnalyticsData.Connector02DatasetBridge.Services.ForecastService03",
+      "strategy": "SyntheticScale.AnalyticsData.Connector02DatasetBridge.Strategies.ForecastStrategy03",
+      "action": "materialize",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "connector-02-dataset-bridge-10-004",
+      "handler": "SyntheticScale.AnalyticsData.Connector02DatasetBridge.Services.DashboardService04",
+      "strategy": "SyntheticScale.AnalyticsData.Connector02DatasetBridge.Strategies.DashboardStrategy04",
+      "action": "normalize",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "connector-02-dataset-bridge-10-005",
+      "handler": "SyntheticScale.AnalyticsData.Connector02DatasetBridge.Services.ModelService05",
+      "strategy": "SyntheticScale.AnalyticsData.Connector02DatasetBridge.Strategies.ModelStrategy05",
+      "action": "sample",
+      "priority": 6,
+      "enabled": false
+    },
+    {
+      "id": "connector-02-dataset-bridge-10-006",
+      "handler": "SyntheticScale.AnalyticsData.Connector02DatasetBridge.Services.DatasetService06",
+      "strategy": "SyntheticScale.AnalyticsData.Connector02DatasetBridge.Strategies.DatasetStrategy06",
+      "action": "forecast",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "connector-02-dataset-bridge-10-007",
+      "handler": "SyntheticScale.AnalyticsData.Connector02DatasetBridge.Services.ExperimentService07",
+      "strategy": "SyntheticScale.AnalyticsData.Connector02DatasetBridge.Strategies.ExperimentStrategy07",
+      "action": "segment",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "connector-02-dataset-bridge-10-008",
+      "handler": "SyntheticScale.AnalyticsData.Connector02DatasetBridge.Services.SeriesService08",
+      "strategy": "SyntheticScale.AnalyticsData.Connector02DatasetBridge.Strategies.SeriesStrategy08",
+      "action": "report",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "connector-02-dataset-bridge-10-009",
+      "handler": "SyntheticScale.AnalyticsData.Connector02DatasetBridge.Services.ForecastService09",
+      "strategy": "SyntheticScale.AnalyticsData.Connector02DatasetBridge.Strategies.ForecastStrategy09",
+      "action": "materialize",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "connector-02-dataset-bridge-10-010",
+      "handler": "SyntheticScale.AnalyticsData.Connector02DatasetBridge.Services.DashboardService10",
+      "strategy": "SyntheticScale.AnalyticsData.Connector02DatasetBridge.Strategies.DashboardStrategy10",
+      "action": "normalize",
+      "priority": 4,
+      "enabled": false
+    },
+    {
+      "id": "connector-02-dataset-bridge-10-011",
+      "handler": "SyntheticScale.AnalyticsData.Connector02DatasetBridge.Services.ModelService11",
+      "strategy": "SyntheticScale.AnalyticsData.Connector02DatasetBridge.Strategies.ModelStrategy11",
+      "action": "sample",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "connector-02-dataset-bridge-10-012",
+      "handler": "SyntheticScale.AnalyticsData.Connector02DatasetBridge.Services.DatasetService12",
+      "strategy": "SyntheticScale.AnalyticsData.Connector02DatasetBridge.Strategies.DatasetStrategy12",
+      "action": "forecast",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "connector-02-dataset-bridge-10-013",
+      "handler": "SyntheticScale.AnalyticsData.Connector02DatasetBridge.Services.ExperimentService13",
+      "strategy": "SyntheticScale.AnalyticsData.Connector02DatasetBridge.Strategies.ExperimentStrategy13",
+      "action": "segment",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "connector-02-dataset-bridge-10-014",
+      "handler": "SyntheticScale.AnalyticsData.Connector02DatasetBridge.Services.SeriesService14",
+      "strategy": "SyntheticScale.AnalyticsData.Connector02DatasetBridge.Strategies.SeriesStrategy14",
+      "action": "report",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "connector-02-dataset-bridge-10-015",
+      "handler": "SyntheticScale.AnalyticsData.Connector02DatasetBridge.Services.ForecastService15",
+      "strategy": "SyntheticScale.AnalyticsData.Connector02DatasetBridge.Strategies.ForecastStrategy15",
+      "action": "materialize",
+      "priority": 2,
+      "enabled": false
+    },
+    {
+      "id": "connector-02-dataset-bridge-10-016",
+      "handler": "SyntheticScale.AnalyticsData.Connector02DatasetBridge.Services.DashboardService16",
+      "strategy": "SyntheticScale.AnalyticsData.Connector02DatasetBridge.Strategies.DashboardStrategy16",
+      "action": "normalize",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "connector-02-dataset-bridge-10-017",
+      "handler": "SyntheticScale.AnalyticsData.Connector02DatasetBridge.Services.ModelService17",
+      "strategy": "SyntheticScale.AnalyticsData.Connector02DatasetBridge.Strategies.ModelStrategy17",
+      "action": "sample",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "connector-02-dataset-bridge-10-018",
+      "handler": "SyntheticScale.AnalyticsData.Connector02DatasetBridge.Services.DatasetService18",
+      "strategy": "SyntheticScale.AnalyticsData.Connector02DatasetBridge.Strategies.DatasetStrategy18",
+      "action": "forecast",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "connector-02-dataset-bridge-10-019",
+      "handler": "SyntheticScale.AnalyticsData.Connector02DatasetBridge.Services.ExperimentService19",
+      "strategy": "SyntheticScale.AnalyticsData.Connector02DatasetBridge.Strategies.ExperimentStrategy19",
+      "action": "segment",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "connector-02-dataset-bridge-10-020",
+      "handler": "SyntheticScale.AnalyticsData.Connector02DatasetBridge.Services.SeriesService20",
+      "strategy": "SyntheticScale.AnalyticsData.Connector02DatasetBridge.Strategies.SeriesStrategy20",
+      "action": "report",
+      "priority": 7,
+      "enabled": false
+    },
+    {
+      "id": "connector-02-dataset-bridge-10-021",
+      "handler": "SyntheticScale.AnalyticsData.Connector02DatasetBridge.Services.ForecastService21",
+      "strategy": "SyntheticScale.AnalyticsData.Connector02DatasetBridge.Strategies.ForecastStrategy21",
+      "action": "materialize",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "connector-02-dataset-bridge-10-022",
+      "handler": "SyntheticScale.AnalyticsData.Connector02DatasetBridge.Services.DashboardService22",
+      "strategy": "SyntheticScale.AnalyticsData.Connector02DatasetBridge.Strategies.DashboardStrategy22",
+      "action": "normalize",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "connector-02-dataset-bridge-10-023",
+      "handler": "SyntheticScale.AnalyticsData.Connector02DatasetBridge.Services.ModelService23",
+      "strategy": "SyntheticScale.AnalyticsData.Connector02DatasetBridge.Strategies.ModelStrategy23",
+      "action": "sample",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "connector-02-dataset-bridge-10-024",
+      "handler": "SyntheticScale.AnalyticsData.Connector02DatasetBridge.Services.DatasetService24",
+      "strategy": "SyntheticScale.AnalyticsData.Connector02DatasetBridge.Strategies.DatasetStrategy24",
+      "action": "forecast",
+      "priority": 4,
+      "enabled": true
+    }
+  ]
+}

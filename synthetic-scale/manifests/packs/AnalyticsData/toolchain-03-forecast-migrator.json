@@ -1,0 +1,119 @@
+{
+  "contract": "PackManifest",
+  "schemaVersion": "1.0",
+  "suite": "AnalyticsData",
+  "packId": "toolchain-03-forecast-migrator",
+  "displayName": "Toolchain 03 Forecast Migrator",
+  "description": "Toolchain 03 Forecast Migrator handles metrics pipelines, experiment analysis, datasets, and reporting workflows flows centered on experiment, series, forecast.",
+  "archetype": "ToolchainPack",
+  "integrationMode": "isolated",
+  "sizeBudget": {
+    "targetFiles": 320,
+    "targetLines": 150000
+  },
+  "domainNouns": [
+    "Experiment",
+    "Series",
+    "Forecast",
+    "Dashboard",
+    "Model",
+    "Baseline"
+  ],
+  "behaviors": [
+    "segment",
+    "report",
+    "materialize",
+    "normalize",
+    "sample",
+    "compare"
+  ],
+  "inheritanceTree": {
+    "csharp": [
+      "PackAgentBase<TContext, TResult>",
+      "ExecutionCoordinatorBase",
+      "PipelineStrategyBase<TState>"
+    ],
+    "native": [
+      "pack_runtime_state",
+      "pack_provider_vtable",
+      "pack_module_adapter"
+    ]
+  },
+  "settings": [
+    {
+      "name": "experimentPolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how experiment data is processed during segment flows."
+    },
+    {
+      "name": "seriesPolicy",
+      "type": "int",
+      "default": 13,
+      "description": "Controls how series data is processed during report flows."
+    },
+    {
+      "name": "forecastPolicy",
+      "type": "string",
+      "default": "forecast",
+      "description": "Controls how forecast data is processed during materialize flows."
+    },
+    {
+      "name": "dashboardPolicy",
+      "type": "enum",
+      "default": "DashboardMode",
+      "description": "Controls how dashboard data is processed during normalize flows."
+    },
+    {
+      "name": "modelPolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how model data is processed during sample flows."
+    },
+    {
+      "name": "baselinePolicy",
+      "type": "int",
+      "default": 17,
+      "description": "Controls how baseline data is processed during compare flows."
+    }
+  ],
+  "resources": [
+    "ExperimentResource",
+    "SeriesResource",
+    "ForecastResource",
+    "DashboardResource",
+    "ModelResource",
+    "BaselineResource"
+  ],
+  "dependencies": [
+    "analyticsdata.shared.contracts",
+    "analyticsdata.shared.telemetry",
+    "toolchain-02-dataset-assembler"
+  ],
+  "tests": [
+    "Validate experiment reconciliation under segment flows",
+    "Validate series reconciliation under report flows",
+    "Validate forecast reconciliation under materialize flows",
+    "Validate dashboard reconciliation under normalize flows"
+  ],
+  "schemas": [
+    "ExperimentSchema",
+    "SeriesSchema",
+    "ForecastSchema",
+    "DashboardSchema"
+  ],
+  "generatedArtifacts": {
+    "expectedFiles": 320,
+    "targetLines": 150000,
+    "templateRef": "templates/ToolchainPack.template.json",
+    "graphStressors": [
+      "duplicate-type-names",
+      "partial-classes",
+      "generic-repositories",
+      "xaml-code-behind",
+      "com-style-idl",
+      "schema-to-code-links",
+      "test-production-mirror"
+    ]
+  }
+}

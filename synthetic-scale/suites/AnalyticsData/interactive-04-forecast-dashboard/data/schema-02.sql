@@ -1,0 +1,88 @@
+CREATE TABLE IF NOT EXISTS pack_interactive_04_forecast_dashboard_02 (
+    id INTEGER PRIMARY KEY,
+    pack_id TEXT NOT NULL,
+    noun TEXT NOT NULL,
+    verb TEXT NOT NULL,
+    weight INTEGER NOT NULL
+);
+
+INSERT INTO pack_interactive_04_forecast_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-forecast-dashboard', 'series', 'report', 1);
+INSERT INTO pack_interactive_04_forecast_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-forecast-dashboard', 'forecast', 'materialize', 2);
+INSERT INTO pack_interactive_04_forecast_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-forecast-dashboard', 'dashboard', 'normalize', 3);
+INSERT INTO pack_interactive_04_forecast_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-forecast-dashboard', 'model', 'sample', 4);
+INSERT INTO pack_interactive_04_forecast_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-forecast-dashboard', 'baseline', 'compare', 5);
+INSERT INTO pack_interactive_04_forecast_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-forecast-dashboard', 'signal', 'aggregate', 6);
+INSERT INTO pack_interactive_04_forecast_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-forecast-dashboard', 'series', 'report', 7);
+INSERT INTO pack_interactive_04_forecast_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-forecast-dashboard', 'forecast', 'materialize', 8);
+INSERT INTO pack_interactive_04_forecast_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-forecast-dashboard', 'dashboard', 'normalize', 9);
+INSERT INTO pack_interactive_04_forecast_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-forecast-dashboard', 'model', 'sample', 10);
+INSERT INTO pack_interactive_04_forecast_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-forecast-dashboard', 'baseline', 'compare', 11);
+INSERT INTO pack_interactive_04_forecast_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-forecast-dashboard', 'signal', 'aggregate', 12);
+INSERT INTO pack_interactive_04_forecast_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-forecast-dashboard', 'series', 'report', 13);
+INSERT INTO pack_interactive_04_forecast_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-forecast-dashboard', 'forecast', 'materialize', 14);
+INSERT INTO pack_interactive_04_forecast_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-forecast-dashboard', 'dashboard', 'normalize', 15);
+INSERT INTO pack_interactive_04_forecast_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-forecast-dashboard', 'model', 'sample', 16);
+INSERT INTO pack_interactive_04_forecast_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-forecast-dashboard', 'baseline', 'compare', 17);
+INSERT INTO pack_interactive_04_forecast_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-forecast-dashboard', 'signal', 'aggregate', 1);
+INSERT INTO pack_interactive_04_forecast_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-forecast-dashboard', 'series', 'report', 2);
+INSERT INTO pack_interactive_04_forecast_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-forecast-dashboard', 'forecast', 'materialize', 3);
+INSERT INTO pack_interactive_04_forecast_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-forecast-dashboard', 'dashboard', 'normalize', 4);
+INSERT INTO pack_interactive_04_forecast_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-forecast-dashboard', 'model', 'sample', 5);
+INSERT INTO pack_interactive_04_forecast_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-forecast-dashboard', 'baseline', 'compare', 6);
+INSERT INTO pack_interactive_04_forecast_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-forecast-dashboard', 'signal', 'aggregate', 7);
+INSERT INTO pack_interactive_04_forecast_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-forecast-dashboard', 'series', 'report', 8);
+INSERT INTO pack_interactive_04_forecast_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-forecast-dashboard', 'forecast', 'materialize', 9);
+INSERT INTO pack_interactive_04_forecast_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-forecast-dashboard', 'dashboard', 'normalize', 10);
+INSERT INTO pack_interactive_04_forecast_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-forecast-dashboard', 'model', 'sample', 11);
+INSERT INTO pack_interactive_04_forecast_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-forecast-dashboard', 'baseline', 'compare', 12);
+INSERT INTO pack_interactive_04_forecast_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-forecast-dashboard', 'signal', 'aggregate', 13);
+INSERT INTO pack_interactive_04_forecast_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-forecast-dashboard', 'series', 'report', 14);
+INSERT INTO pack_interactive_04_forecast_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-forecast-dashboard', 'forecast', 'materialize', 15);
+INSERT INTO pack_interactive_04_forecast_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-forecast-dashboard', 'dashboard', 'normalize', 16);
+INSERT INTO pack_interactive_04_forecast_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-forecast-dashboard', 'model', 'sample', 17);
+INSERT INTO pack_interactive_04_forecast_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-forecast-dashboard', 'baseline', 'compare', 1);
+INSERT INTO pack_interactive_04_forecast_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-forecast-dashboard', 'signal', 'aggregate', 2);
+INSERT INTO pack_interactive_04_forecast_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-forecast-dashboard', 'series', 'report', 3);
+INSERT INTO pack_interactive_04_forecast_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-forecast-dashboard', 'forecast', 'materialize', 4);
+INSERT INTO pack_interactive_04_forecast_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-forecast-dashboard', 'dashboard', 'normalize', 5);
+INSERT INTO pack_interactive_04_forecast_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-forecast-dashboard', 'model', 'sample', 6);
+INSERT INTO pack_interactive_04_forecast_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-forecast-dashboard', 'baseline', 'compare', 7);
+INSERT INTO pack_interactive_04_forecast_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-forecast-dashboard', 'signal', 'aggregate', 8);
+INSERT INTO pack_interactive_04_forecast_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-forecast-dashboard', 'series', 'report', 9);
+INSERT INTO pack_interactive_04_forecast_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-forecast-dashboard', 'forecast', 'materialize', 10);
+INSERT INTO pack_interactive_04_forecast_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-forecast-dashboard', 'dashboard', 'normalize', 11);
+INSERT INTO pack_interactive_04_forecast_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-forecast-dashboard', 'model', 'sample', 12);
+INSERT INTO pack_interactive_04_forecast_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-forecast-dashboard', 'baseline', 'compare', 13);
+INSERT INTO pack_interactive_04_forecast_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-forecast-dashboard', 'signal', 'aggregate', 14);
+INSERT INTO pack_interactive_04_forecast_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-forecast-dashboard', 'series', 'report', 15);
+INSERT INTO pack_interactive_04_forecast_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-forecast-dashboard', 'forecast', 'materialize', 16);
+INSERT INTO pack_interactive_04_forecast_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-forecast-dashboard', 'dashboard', 'normalize', 17);
+INSERT INTO pack_interactive_04_forecast_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-forecast-dashboard', 'model', 'sample', 1);
+INSERT INTO pack_interactive_04_forecast_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-forecast-dashboard', 'baseline', 'compare', 2);
+INSERT INTO pack_interactive_04_forecast_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-forecast-dashboard', 'signal', 'aggregate', 3);
+INSERT INTO pack_interactive_04_forecast_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-forecast-dashboard', 'series', 'report', 4);
+INSERT INTO pack_interactive_04_forecast_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-forecast-dashboard', 'forecast', 'materialize', 5);
+INSERT INTO pack_interactive_04_forecast_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-forecast-dashboard', 'dashboard', 'normalize', 6);
+INSERT INTO pack_interactive_04_forecast_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-forecast-dashboard', 'model', 'sample', 7);
+INSERT INTO pack_interactive_04_forecast_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-forecast-dashboard', 'baseline', 'compare', 8);
+INSERT INTO pack_interactive_04_forecast_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-forecast-dashboard', 'signal', 'aggregate', 9);
+INSERT INTO pack_interactive_04_forecast_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-forecast-dashboard', 'series', 'report', 10);
+INSERT INTO pack_interactive_04_forecast_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-forecast-dashboard', 'forecast', 'materialize', 11);
+INSERT INTO pack_interactive_04_forecast_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-forecast-dashboard', 'dashboard', 'normalize', 12);
+INSERT INTO pack_interactive_04_forecast_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-forecast-dashboard', 'model', 'sample', 13);
+INSERT INTO pack_interactive_04_forecast_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-forecast-dashboard', 'baseline', 'compare', 14);
+INSERT INTO pack_interactive_04_forecast_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-forecast-dashboard', 'signal', 'aggregate', 15);
+INSERT INTO pack_interactive_04_forecast_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-forecast-dashboard', 'series', 'report', 16);
+INSERT INTO pack_interactive_04_forecast_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-forecast-dashboard', 'forecast', 'materialize', 17);
+INSERT INTO pack_interactive_04_forecast_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-forecast-dashboard', 'dashboard', 'normalize', 1);
+INSERT INTO pack_interactive_04_forecast_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-forecast-dashboard', 'model', 'sample', 2);
+INSERT INTO pack_interactive_04_forecast_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-forecast-dashboard', 'baseline', 'compare', 3);
+INSERT INTO pack_interactive_04_forecast_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-forecast-dashboard', 'signal', 'aggregate', 4);
+INSERT INTO pack_interactive_04_forecast_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-forecast-dashboard', 'series', 'report', 5);
+INSERT INTO pack_interactive_04_forecast_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-forecast-dashboard', 'forecast', 'materialize', 6);
+INSERT INTO pack_interactive_04_forecast_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-forecast-dashboard', 'dashboard', 'normalize', 7);
+INSERT INTO pack_interactive_04_forecast_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-forecast-dashboard', 'model', 'sample', 8);
+INSERT INTO pack_interactive_04_forecast_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-forecast-dashboard', 'baseline', 'compare', 9);
+INSERT INTO pack_interactive_04_forecast_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-forecast-dashboard', 'signal', 'aggregate', 10);
+INSERT INTO pack_interactive_04_forecast_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-forecast-dashboard', 'series', 'report', 11);
+INSERT INTO pack_interactive_04_forecast_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-forecast-dashboard', 'forecast', 'materialize', 12);

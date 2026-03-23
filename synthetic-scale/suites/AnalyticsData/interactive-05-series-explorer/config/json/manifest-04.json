@@ -1,0 +1,117 @@
+{
+  "packId": "interactive-05-series-explorer",
+  "rules": [
+    {
+      "id": "interactive-05-series-explorer-04-000",
+      "handler": "SyntheticScale.AnalyticsData.Interactive05SeriesExplorer.Services.ForecastService00",
+      "strategy": "SyntheticScale.AnalyticsData.Interactive05SeriesExplorer.Strategies.ForecastStrategy00",
+      "action": "materialize",
+      "priority": 1,
+      "enabled": false
+    },
+    {
+      "id": "interactive-05-series-explorer-04-001",
+      "handler": "SyntheticScale.AnalyticsData.Interactive05SeriesExplorer.Services.DashboardService01",
+      "strategy": "SyntheticScale.AnalyticsData.Interactive05SeriesExplorer.Strategies.DashboardStrategy01",
+      "action": "normalize",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "interactive-05-series-explorer-04-002",
+      "handler": "SyntheticScale.AnalyticsData.Interactive05SeriesExplorer.Services.ModelService02",
+      "strategy": "SyntheticScale.AnalyticsData.Interactive05SeriesExplorer.Strategies.ModelStrategy02",
+      "action": "sample",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "interactive-05-series-explorer-04-003",
+      "handler": "SyntheticScale.AnalyticsData.Interactive05SeriesExplorer.Services.BaselineService03",
+      "strategy": "SyntheticScale.AnalyticsData.Interactive05SeriesExplorer.Strategies.BaselineStrategy03",
+      "action": "compare",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "interactive-05-series-explorer-04-004",
+      "handler": "SyntheticScale.AnalyticsData.Interactive05SeriesExplorer.Services.SignalService04",
+      "strategy": "SyntheticScale.AnalyticsData.Interactive05SeriesExplorer.Strategies.SignalStrategy04",
+      "action": "aggregate",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "interactive-05-series-explorer-04-005",
+      "handler": "SyntheticScale.AnalyticsData.Interactive05SeriesExplorer.Services.TraceService05",
+      "strategy": "SyntheticScale.AnalyticsData.Interactive05SeriesExplorer.Strategies.TraceStrategy05",
+      "action": "forecast",
+      "priority": 6,
+      "enabled": false
+    },
+    {
+      "id": "interactive-05-series-explorer-04-006",
+      "handler": "SyntheticScale.AnalyticsData.Interactive05SeriesExplorer.Services.ForecastService06",
+      "strategy": "SyntheticScale.AnalyticsData.Interactive05SeriesExplorer.Strategies.ForecastStrategy06",
+      "action": "materialize",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "interactive-05-series-explorer-04-007",
+      "handler": "SyntheticScale.AnalyticsData.Interactive05SeriesExplorer.Services.DashboardService07",
+      "strategy": "SyntheticScale.AnalyticsData.Interactive05SeriesExplorer.Strategies.DashboardStrategy07",
+      "action": "normalize",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "interactive-05-series-explorer-04-008",
+      "handler": "SyntheticScale.AnalyticsData.Interactive05SeriesExplorer.Services.ModelService08",
+      "strategy": "SyntheticScale.AnalyticsData.Interactive05SeriesExplorer.Strategies.ModelStrategy08",
+      "action": "sample",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "interactive-05-series-explorer-04-009",
+      "handler": "SyntheticScale.AnalyticsData.Interactive05SeriesExplorer.Services.BaselineService09",
+      "strategy": "SyntheticScale.AnalyticsData.Interactive05SeriesExplorer.Strategies.BaselineStrategy09",
+      "action": "compare",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "interactive-05-series-explorer-04-010",
+      "handler": "SyntheticScale.AnalyticsData.Interactive05SeriesExplorer.Services.SignalService10",
+      "strategy": "SyntheticScale.AnalyticsData.Interactive05SeriesExplorer.Strategies.SignalStrategy10",
+      "action": "aggregate",
+      "priority": 4,
+      "enabled": false
+    },
+    {
+      "id": "interactive-05-series-explorer-04-011",
+      "handler": "SyntheticScale.AnalyticsData.Interactive05SeriesExplorer.Services.TraceService11",
+      "strategy": "SyntheticScale.AnalyticsData.Interactive05SeriesExplorer.Strategies.TraceStrategy11",
+      "action": "forecast",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "interactive-05-series-explorer-04-012",
+      "handler": "SyntheticScale.AnalyticsData.Interactive05SeriesExplorer.Services.ForecastService12",
+      "strategy": "SyntheticScale.AnalyticsData.Interactive05SeriesExplorer.Strategies.ForecastStrategy12",
+      "action": "materialize",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "interactive-05-series-explorer-04-013",
+      "handler": "SyntheticScale.AnalyticsData.Interactive05SeriesExplorer.Services.DashboardService13",
+      "strategy": "SyntheticScale.AnalyticsData.Interactive05SeriesExplorer.Strategies.DashboardStrategy13",
+      "action": "normalize",
+      "priority": 7,
+      "enabled": true
+    }
+  ]
+}

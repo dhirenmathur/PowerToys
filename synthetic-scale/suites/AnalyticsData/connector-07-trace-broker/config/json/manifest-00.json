@@ -1,0 +1,205 @@
+{
+  "packId": "connector-07-trace-broker",
+  "rules": [
+    {
+      "id": "connector-07-trace-broker-00-000",
+      "handler": "SyntheticScale.AnalyticsData.Connector07TraceBroker.Services.ModelService00",
+      "strategy": "SyntheticScale.AnalyticsData.Connector07TraceBroker.Strategies.ModelStrategy00",
+      "action": "sample",
+      "priority": 1,
+      "enabled": false
+    },
+    {
+      "id": "connector-07-trace-broker-00-001",
+      "handler": "SyntheticScale.AnalyticsData.Connector07TraceBroker.Services.BaselineService01",
+      "strategy": "SyntheticScale.AnalyticsData.Connector07TraceBroker.Strategies.BaselineStrategy01",
+      "action": "compare",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "connector-07-trace-broker-00-002",
+      "handler": "SyntheticScale.AnalyticsData.Connector07TraceBroker.Services.SignalService02",
+      "strategy": "SyntheticScale.AnalyticsData.Connector07TraceBroker.Strategies.SignalStrategy02",
+      "action": "aggregate",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "connector-07-trace-broker-00-003",
+      "handler": "SyntheticScale.AnalyticsData.Connector07TraceBroker.Services.TraceService03",
+      "strategy": "SyntheticScale.AnalyticsData.Connector07TraceBroker.Strategies.TraceStrategy03",
+      "action": "forecast",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "connector-07-trace-broker-00-004",
+      "handler": "SyntheticScale.AnalyticsData.Connector07TraceBroker.Services.AuditService04",
+      "strategy": "SyntheticScale.AnalyticsData.Connector07TraceBroker.Strategies.AuditStrategy04",
+      "action": "segment",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "connector-07-trace-broker-00-005",
+      "handler": "SyntheticScale.AnalyticsData.Connector07TraceBroker.Services.WarehouseService05",
+      "strategy": "SyntheticScale.AnalyticsData.Connector07TraceBroker.Strategies.WarehouseStrategy05",
+      "action": "report",
+      "priority": 6,
+      "enabled": false
+    },
+    {
+      "id": "connector-07-trace-broker-00-006",
+      "handler": "SyntheticScale.AnalyticsData.Connector07TraceBroker.Services.ModelService06",
+      "strategy": "SyntheticScale.AnalyticsData.Connector07TraceBroker.Strategies.ModelStrategy06",
+      "action": "sample",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "connector-07-trace-broker-00-007",
+      "handler": "SyntheticScale.AnalyticsData.Connector07TraceBroker.Services.BaselineService07",
+      "strategy": "SyntheticScale.AnalyticsData.Connector07TraceBroker.Strategies.BaselineStrategy07",
+      "action": "compare",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "connector-07-trace-broker-00-008",
+      "handler": "SyntheticScale.AnalyticsData.Connector07TraceBroker.Services.SignalService08",
+      "strategy": "SyntheticScale.AnalyticsData.Connector07TraceBroker.Strategies.SignalStrategy08",
+      "action": "aggregate",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "connector-07-trace-broker-00-009",
+      "handler": "SyntheticScale.AnalyticsData.Connector07TraceBroker.Services.TraceService09",
+      "strategy": "SyntheticScale.AnalyticsData.Connector07TraceBroker.Strategies.TraceStrategy09",
+      "action": "forecast",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "connector-07-trace-broker-00-010",
+      "handler": "SyntheticScale.AnalyticsData.Connector07TraceBroker.Services.AuditService10",
+      "strategy": "SyntheticScale.AnalyticsData.Connector07TraceBroker.Strategies.AuditStrategy10",
+      "action": "segment",
+      "priority": 4,
+      "enabled": false
+    },
+    {
+      "id": "connector-07-trace-broker-00-011",
+      "handler": "SyntheticScale.AnalyticsData.Connector07TraceBroker.Services.WarehouseService11",
+      "strategy": "SyntheticScale.AnalyticsData.Connector07TraceBroker.Strategies.WarehouseStrategy11",
+      "action": "report",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "connector-07-trace-broker-00-012",
+      "handler": "SyntheticScale.AnalyticsData.Connector07TraceBroker.Services.ModelService12",
+      "strategy": "SyntheticScale.AnalyticsData.Connector07TraceBroker.Strategies.ModelStrategy12",
+      "action": "sample",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "connector-07-trace-broker-00-013",
+      "handler": "SyntheticScale.AnalyticsData.Connector07TraceBroker.Services.BaselineService13",
+      "strategy": "SyntheticScale.AnalyticsData.Connector07TraceBroker.Strategies.BaselineStrategy13",
+      "action": "compare",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "connector-07-trace-broker-00-014",
+      "handler": "SyntheticScale.AnalyticsData.Connector07TraceBroker.Services.SignalService14",
+      "strategy": "SyntheticScale.AnalyticsData.Connector07TraceBroker.Strategies.SignalStrategy14",
+      "action": "aggregate",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "connector-07-trace-broker-00-015",
+      "handler": "SyntheticScale.AnalyticsData.Connector07TraceBroker.Services.TraceService15",
+      "strategy": "SyntheticScale.AnalyticsData.Connector07TraceBroker.Strategies.TraceStrategy15",
+      "action": "forecast",
+      "priority": 2,
+      "enabled": false
+    },
+    {
+      "id": "connector-07-trace-broker-00-016",
+      "handler": "SyntheticScale.AnalyticsData.Connector07TraceBroker.Services.AuditService16",
+      "strategy": "SyntheticScale.AnalyticsData.Connector07TraceBroker.Strategies.AuditStrategy16",
+      "action": "segment",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "connector-07-trace-broker-00-017",
+      "handler": "SyntheticScale.AnalyticsData.Connector07TraceBroker.Services.WarehouseService17",
+      "strategy": "SyntheticScale.AnalyticsData.Connector07TraceBroker.Strategies.WarehouseStrategy17",
+      "action": "report",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "connector-07-trace-broker-00-018",
+      "handler": "SyntheticScale.AnalyticsData.Connector07TraceBroker.Services.ModelService18",
+      "strategy": "SyntheticScale.AnalyticsData.Connector07TraceBroker.Strategies.ModelStrategy18",
+      "action": "sample",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "connector-07-trace-broker-00-019",
+      "handler": "SyntheticScale.AnalyticsData.Connector07TraceBroker.Services.BaselineService19",
+      "strategy": "SyntheticScale.AnalyticsData.Connector07TraceBroker.Strategies.BaselineStrategy19",
+      "action": "compare",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "connector-07-trace-broker-00-020",
+      "handler": "SyntheticScale.AnalyticsData.Connector07TraceBroker.Services.SignalService20",
+      "strategy": "SyntheticScale.AnalyticsData.Connector07TraceBroker.Strategies.SignalStrategy20",
+      "action": "aggregate",
+      "priority": 7,
+      "enabled": false
+    },
+    {
+      "id": "connector-07-trace-broker-00-021",
+      "handler": "SyntheticScale.AnalyticsData.Connector07TraceBroker.Services.TraceService21",
+      "strategy": "SyntheticScale.AnalyticsData.Connector07TraceBroker.Strategies.TraceStrategy21",
+      "action": "forecast",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "connector-07-trace-broker-00-022",
+      "handler": "SyntheticScale.AnalyticsData.Connector07TraceBroker.Services.AuditService22",
+      "strategy": "SyntheticScale.AnalyticsData.Connector07TraceBroker.Strategies.AuditStrategy22",
+      "action": "segment",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "connector-07-trace-broker-00-023",
+      "handler": "SyntheticScale.AnalyticsData.Connector07TraceBroker.Services.WarehouseService23",
+      "strategy": "SyntheticScale.AnalyticsData.Connector07TraceBroker.Strategies.WarehouseStrategy23",
+      "action": "report",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "connector-07-trace-broker-00-024",
+      "handler": "SyntheticScale.AnalyticsData.Connector07TraceBroker.Services.ModelService24",
+      "strategy": "SyntheticScale.AnalyticsData.Connector07TraceBroker.Strategies.ModelStrategy24",
+      "action": "sample",
+      "priority": 4,
+      "enabled": true
+    }
+  ]
+}

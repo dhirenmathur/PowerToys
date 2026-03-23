@@ -1,0 +1,88 @@
+CREATE TABLE IF NOT EXISTS pack_interactive_03_experiment_board_00 (
+    id INTEGER PRIMARY KEY,
+    pack_id TEXT NOT NULL,
+    noun TEXT NOT NULL,
+    verb TEXT NOT NULL,
+    weight INTEGER NOT NULL
+);
+
+INSERT INTO pack_interactive_03_experiment_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-experiment-board', 'experiment', 'segment', 1);
+INSERT INTO pack_interactive_03_experiment_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-experiment-board', 'series', 'report', 2);
+INSERT INTO pack_interactive_03_experiment_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-experiment-board', 'forecast', 'materialize', 3);
+INSERT INTO pack_interactive_03_experiment_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-experiment-board', 'dashboard', 'normalize', 4);
+INSERT INTO pack_interactive_03_experiment_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-experiment-board', 'model', 'sample', 5);
+INSERT INTO pack_interactive_03_experiment_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-experiment-board', 'baseline', 'compare', 6);
+INSERT INTO pack_interactive_03_experiment_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-experiment-board', 'experiment', 'segment', 7);
+INSERT INTO pack_interactive_03_experiment_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-experiment-board', 'series', 'report', 8);
+INSERT INTO pack_interactive_03_experiment_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-experiment-board', 'forecast', 'materialize', 9);
+INSERT INTO pack_interactive_03_experiment_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-experiment-board', 'dashboard', 'normalize', 10);
+INSERT INTO pack_interactive_03_experiment_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-experiment-board', 'model', 'sample', 11);
+INSERT INTO pack_interactive_03_experiment_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-experiment-board', 'baseline', 'compare', 12);
+INSERT INTO pack_interactive_03_experiment_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-experiment-board', 'experiment', 'segment', 13);
+INSERT INTO pack_interactive_03_experiment_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-experiment-board', 'series', 'report', 14);
+INSERT INTO pack_interactive_03_experiment_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-experiment-board', 'forecast', 'materialize', 15);
+INSERT INTO pack_interactive_03_experiment_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-experiment-board', 'dashboard', 'normalize', 16);
+INSERT INTO pack_interactive_03_experiment_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-experiment-board', 'model', 'sample', 17);
+INSERT INTO pack_interactive_03_experiment_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-experiment-board', 'baseline', 'compare', 1);
+INSERT INTO pack_interactive_03_experiment_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-experiment-board', 'experiment', 'segment', 2);
+INSERT INTO pack_interactive_03_experiment_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-experiment-board', 'series', 'report', 3);
+INSERT INTO pack_interactive_03_experiment_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-experiment-board', 'forecast', 'materialize', 4);
+INSERT INTO pack_interactive_03_experiment_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-experiment-board', 'dashboard', 'normalize', 5);
+INSERT INTO pack_interactive_03_experiment_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-experiment-board', 'model', 'sample', 6);
+INSERT INTO pack_interactive_03_experiment_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-experiment-board', 'baseline', 'compare', 7);
+INSERT INTO pack_interactive_03_experiment_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-experiment-board', 'experiment', 'segment', 8);
+INSERT INTO pack_interactive_03_experiment_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-experiment-board', 'series', 'report', 9);
+INSERT INTO pack_interactive_03_experiment_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-experiment-board', 'forecast', 'materialize', 10);
+INSERT INTO pack_interactive_03_experiment_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-experiment-board', 'dashboard', 'normalize', 11);
+INSERT INTO pack_interactive_03_experiment_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-experiment-board', 'model', 'sample', 12);
+INSERT INTO pack_interactive_03_experiment_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-experiment-board', 'baseline', 'compare', 13);
+INSERT INTO pack_interactive_03_experiment_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-experiment-board', 'experiment', 'segment', 14);
+INSERT INTO pack_interactive_03_experiment_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-experiment-board', 'series', 'report', 15);
+INSERT INTO pack_interactive_03_experiment_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-experiment-board', 'forecast', 'materialize', 16);
+INSERT INTO pack_interactive_03_experiment_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-experiment-board', 'dashboard', 'normalize', 17);
+INSERT INTO pack_interactive_03_experiment_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-experiment-board', 'model', 'sample', 1);
+INSERT INTO pack_interactive_03_experiment_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-experiment-board', 'baseline', 'compare', 2);
+INSERT INTO pack_interactive_03_experiment_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-experiment-board', 'experiment', 'segment', 3);
+INSERT INTO pack_interactive_03_experiment_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-experiment-board', 'series', 'report', 4);
+INSERT INTO pack_interactive_03_experiment_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-experiment-board', 'forecast', 'materialize', 5);
+INSERT INTO pack_interactive_03_experiment_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-experiment-board', 'dashboard', 'normalize', 6);
+INSERT INTO pack_interactive_03_experiment_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-experiment-board', 'model', 'sample', 7);
+INSERT INTO pack_interactive_03_experiment_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-experiment-board', 'baseline', 'compare', 8);
+INSERT INTO pack_interactive_03_experiment_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-experiment-board', 'experiment', 'segment', 9);
+INSERT INTO pack_interactive_03_experiment_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-experiment-board', 'series', 'report', 10);
+INSERT INTO pack_interactive_03_experiment_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-experiment-board', 'forecast', 'materialize', 11);
+INSERT INTO pack_interactive_03_experiment_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-experiment-board', 'dashboard', 'normalize', 12);
+INSERT INTO pack_interactive_03_experiment_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-experiment-board', 'model', 'sample', 13);
+INSERT INTO pack_interactive_03_experiment_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-experiment-board', 'baseline', 'compare', 14);
+INSERT INTO pack_interactive_03_experiment_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-experiment-board', 'experiment', 'segment', 15);
+INSERT INTO pack_interactive_03_experiment_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-experiment-board', 'series', 'report', 16);
+INSERT INTO pack_interactive_03_experiment_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-experiment-board', 'forecast', 'materialize', 17);
+INSERT INTO pack_interactive_03_experiment_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-experiment-board', 'dashboard', 'normalize', 1);
+INSERT INTO pack_interactive_03_experiment_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-experiment-board', 'model', 'sample', 2);
+INSERT INTO pack_interactive_03_experiment_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-experiment-board', 'baseline', 'compare', 3);
+INSERT INTO pack_interactive_03_experiment_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-experiment-board', 'experiment', 'segment', 4);
+INSERT INTO pack_interactive_03_experiment_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-experiment-board', 'series', 'report', 5);
+INSERT INTO pack_interactive_03_experiment_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-experiment-board', 'forecast', 'materialize', 6);
+INSERT INTO pack_interactive_03_experiment_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-experiment-board', 'dashboard', 'normalize', 7);
+INSERT INTO pack_interactive_03_experiment_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-experiment-board', 'model', 'sample', 8);
+INSERT INTO pack_interactive_03_experiment_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-experiment-board', 'baseline', 'compare', 9);
+INSERT INTO pack_interactive_03_experiment_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-experiment-board', 'experiment', 'segment', 10);
+INSERT INTO pack_interactive_03_experiment_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-experiment-board', 'series', 'report', 11);
+INSERT INTO pack_interactive_03_experiment_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-experiment-board', 'forecast', 'materialize', 12);
+INSERT INTO pack_interactive_03_experiment_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-experiment-board', 'dashboard', 'normalize', 13);
+INSERT INTO pack_interactive_03_experiment_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-experiment-board', 'model', 'sample', 14);
+INSERT INTO pack_interactive_03_experiment_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-experiment-board', 'baseline', 'compare', 15);
+INSERT INTO pack_interactive_03_experiment_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-experiment-board', 'experiment', 'segment', 16);
+INSERT INTO pack_interactive_03_experiment_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-experiment-board', 'series', 'report', 17);
+INSERT INTO pack_interactive_03_experiment_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-experiment-board', 'forecast', 'materialize', 1);
+INSERT INTO pack_interactive_03_experiment_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-experiment-board', 'dashboard', 'normalize', 2);
+INSERT INTO pack_interactive_03_experiment_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-experiment-board', 'model', 'sample', 3);
+INSERT INTO pack_interactive_03_experiment_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-experiment-board', 'baseline', 'compare', 4);
+INSERT INTO pack_interactive_03_experiment_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-experiment-board', 'experiment', 'segment', 5);
+INSERT INTO pack_interactive_03_experiment_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-experiment-board', 'series', 'report', 6);
+INSERT INTO pack_interactive_03_experiment_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-experiment-board', 'forecast', 'materialize', 7);
+INSERT INTO pack_interactive_03_experiment_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-experiment-board', 'dashboard', 'normalize', 8);
+INSERT INTO pack_interactive_03_experiment_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-experiment-board', 'model', 'sample', 9);
+INSERT INTO pack_interactive_03_experiment_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-experiment-board', 'baseline', 'compare', 10);
+INSERT INTO pack_interactive_03_experiment_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-experiment-board', 'experiment', 'segment', 11);
+INSERT INTO pack_interactive_03_experiment_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-experiment-board', 'series', 'report', 12);

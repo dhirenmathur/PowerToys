@@ -1,0 +1,119 @@
+{
+  "contract": "PackManifest",
+  "schemaVersion": "1.0",
+  "suite": "AnalyticsData",
+  "packId": "provider-02-metrics-catalog",
+  "displayName": "Provider 02 Metrics Catalog",
+  "description": "Provider 02 Metrics Catalog handles metrics pipelines, experiment analysis, datasets, and reporting workflows flows centered on dataset, experiment, series.",
+  "archetype": "ProviderPack",
+  "integrationMode": "isolated",
+  "sizeBudget": {
+    "targetFiles": 250,
+    "targetLines": 105000
+  },
+  "domainNouns": [
+    "Dataset",
+    "Experiment",
+    "Series",
+    "Forecast",
+    "Dashboard",
+    "Model"
+  ],
+  "behaviors": [
+    "forecast",
+    "segment",
+    "report",
+    "materialize",
+    "normalize",
+    "sample"
+  ],
+  "inheritanceTree": {
+    "csharp": [
+      "PackAgentBase<TContext, TResult>",
+      "ExecutionCoordinatorBase",
+      "PipelineStrategyBase<TState>"
+    ],
+    "native": [
+      "pack_runtime_state",
+      "pack_provider_vtable",
+      "pack_module_adapter"
+    ]
+  },
+  "settings": [
+    {
+      "name": "datasetPolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how dataset data is processed during forecast flows."
+    },
+    {
+      "name": "experimentPolicy",
+      "type": "int",
+      "default": 13,
+      "description": "Controls how experiment data is processed during segment flows."
+    },
+    {
+      "name": "seriesPolicy",
+      "type": "string",
+      "default": "series",
+      "description": "Controls how series data is processed during report flows."
+    },
+    {
+      "name": "forecastPolicy",
+      "type": "enum",
+      "default": "ForecastMode",
+      "description": "Controls how forecast data is processed during materialize flows."
+    },
+    {
+      "name": "dashboardPolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how dashboard data is processed during normalize flows."
+    },
+    {
+      "name": "modelPolicy",
+      "type": "int",
+      "default": 17,
+      "description": "Controls how model data is processed during sample flows."
+    }
+  ],
+  "resources": [
+    "DatasetResource",
+    "ExperimentResource",
+    "SeriesResource",
+    "ForecastResource",
+    "DashboardResource",
+    "ModelResource"
+  ],
+  "dependencies": [
+    "analyticsdata.shared.contracts",
+    "analyticsdata.shared.telemetry",
+    "provider-01-dataset-provider"
+  ],
+  "tests": [
+    "Validate dataset reconciliation under forecast flows",
+    "Validate experiment reconciliation under segment flows",
+    "Validate series reconciliation under report flows",
+    "Validate forecast reconciliation under materialize flows"
+  ],
+  "schemas": [
+    "DatasetSchema",
+    "ExperimentSchema",
+    "SeriesSchema",
+    "ForecastSchema"
+  ],
+  "generatedArtifacts": {
+    "expectedFiles": 250,
+    "targetLines": 105000,
+    "templateRef": "templates/ProviderPack.template.json",
+    "graphStressors": [
+      "duplicate-type-names",
+      "partial-classes",
+      "generic-repositories",
+      "xaml-code-behind",
+      "com-style-idl",
+      "schema-to-code-links",
+      "test-production-mirror"
+    ]
+  }
+}

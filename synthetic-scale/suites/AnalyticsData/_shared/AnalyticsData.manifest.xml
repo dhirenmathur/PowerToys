@@ -1,0 +1,222 @@
+<catalog name="AnalyticsDataManifest" namespace="SyntheticScale.AnalyticsData">
+  <entry id="0000" noun="metric" verb="aggregate">
+    <handler type="SyntheticScale.AnalyticsData.Services.MetricService00" />
+    <validator type="SyntheticScale.AnalyticsData.Strategies.MetricStrategy00" />
+    <telemetry event="SyntheticScale.AnalyticsData.Telemetry.MetricSignal00" />
+    <resource key="Metric.Resource.00" culture="en-US" />
+    <steps>
+      <step order="1" action="aggregate" />
+      <step order="2" action="validate-metric" />
+      <step order="3" action="commit-metric" />
+    </steps>
+  </entry>
+  <entry id="0001" noun="dataset" verb="forecast">
+    <handler type="SyntheticScale.AnalyticsData.Services.DatasetService01" />
+    <validator type="SyntheticScale.AnalyticsData.Strategies.DatasetStrategy01" />
+    <telemetry event="SyntheticScale.AnalyticsData.Telemetry.DatasetSignal01" />
+    <resource key="Dataset.Resource.01" culture="en-US" />
+    <steps>
+      <step order="1" action="forecast" />
+      <step order="2" action="validate-dataset" />
+      <step order="3" action="commit-dataset" />
+    </steps>
+  </entry>
+  <entry id="0002" noun="experiment" verb="segment">
+    <handler type="SyntheticScale.AnalyticsData.Services.ExperimentService02" />
+    <validator type="SyntheticScale.AnalyticsData.Strategies.ExperimentStrategy02" />
+    <telemetry event="SyntheticScale.AnalyticsData.Telemetry.ExperimentSignal02" />
+    <resource key="Experiment.Resource.02" culture="en-US" />
+    <steps>
+      <step order="1" action="segment" />
+      <step order="2" action="validate-experiment" />
+      <step order="3" action="commit-experiment" />
+    </steps>
+  </entry>
+  <entry id="0003" noun="series" verb="report">
+    <handler type="SyntheticScale.AnalyticsData.Services.SeriesService03" />
+    <validator type="SyntheticScale.AnalyticsData.Strategies.SeriesStrategy03" />
+    <telemetry event="SyntheticScale.AnalyticsData.Telemetry.SeriesSignal03" />
+    <resource key="Series.Resource.03" culture="en-US" />
+    <steps>
+      <step order="1" action="report" />
+      <step order="2" action="validate-series" />
+      <step order="3" action="commit-series" />
+    </steps>
+  </entry>
+  <entry id="0004" noun="forecast" verb="materialize">
+    <handler type="SyntheticScale.AnalyticsData.Services.ForecastService04" />
+    <validator type="SyntheticScale.AnalyticsData.Strategies.ForecastStrategy04" />
+    <telemetry event="SyntheticScale.AnalyticsData.Telemetry.ForecastSignal04" />
+    <resource key="Forecast.Resource.04" culture="en-US" />
+    <steps>
+      <step order="1" action="materialize" />
+      <step order="2" action="validate-forecast" />
+      <step order="3" action="commit-forecast" />
+    </steps>
+  </entry>
+  <entry id="0005" noun="dashboard" verb="normalize">
+    <handler type="SyntheticScale.AnalyticsData.Services.DashboardService05" />
+    <validator type="SyntheticScale.AnalyticsData.Strategies.DashboardStrategy05" />
+    <telemetry event="SyntheticScale.AnalyticsData.Telemetry.DashboardSignal05" />
+    <resource key="Dashboard.Resource.05" culture="en-US" />
+    <steps>
+      <step order="1" action="normalize" />
+      <step order="2" action="validate-dashboard" />
+      <step order="3" action="commit-dashboard" />
+    </steps>
+  </entry>
+  <entry id="0006" noun="metric" verb="aggregate">
+    <handler type="SyntheticScale.AnalyticsData.Services.MetricService06" />
+    <validator type="SyntheticScale.AnalyticsData.Strategies.MetricStrategy06" />
+    <telemetry event="SyntheticScale.AnalyticsData.Telemetry.MetricSignal06" />
+    <resource key="Metric.Resource.06" culture="en-US" />
+    <steps>
+      <step order="1" action="aggregate" />
+      <step order="2" action="validate-metric" />
+      <step order="3" action="commit-metric" />
+    </steps>
+  </entry>
+  <entry id="0007" noun="dataset" verb="forecast">
+    <handler type="SyntheticScale.AnalyticsData.Services.DatasetService07" />
+    <validator type="SyntheticScale.AnalyticsData.Strategies.DatasetStrategy07" />
+    <telemetry event="SyntheticScale.AnalyticsData.Telemetry.DatasetSignal07" />
+    <resource key="Dataset.Resource.07" culture="en-US" />
+    <steps>
+      <step order="1" action="forecast" />
+      <step order="2" action="validate-dataset" />
+      <step order="3" action="commit-dataset" />
+    </steps>
+  </entry>
+  <entry id="0008" noun="experiment" verb="segment">
+    <handler type="SyntheticScale.AnalyticsData.Services.ExperimentService08" />
+    <validator type="SyntheticScale.AnalyticsData.Strategies.ExperimentStrategy08" />
+    <telemetry event="SyntheticScale.AnalyticsData.Telemetry.ExperimentSignal08" />
+    <resource key="Experiment.Resource.08" culture="en-US" />
+    <steps>
+      <step order="1" action="segment" />
+      <step order="2" action="validate-experiment" />
+      <step order="3" action="commit-experiment" />
+    </steps>
+  </entry>
+  <entry id="0009" noun="series" verb="report">
+    <handler type="SyntheticScale.AnalyticsData.Services.SeriesService09" />
+    <validator type="SyntheticScale.AnalyticsData.Strategies.SeriesStrategy09" />
+    <telemetry event="SyntheticScale.AnalyticsData.Telemetry.SeriesSignal09" />
+    <resource key="Series.Resource.09" culture="en-US" />
+    <steps>
+      <step order="1" action="report" />
+      <step order="2" action="validate-series" />
+      <step order="3" action="commit-series" />
+    </steps>
+  </entry>
+  <entry id="0010" noun="forecast" verb="materialize">
+    <handler type="SyntheticScale.AnalyticsData.Services.ForecastService10" />
+    <validator type="SyntheticScale.AnalyticsData.Strategies.ForecastStrategy10" />
+    <telemetry event="SyntheticScale.AnalyticsData.Telemetry.ForecastSignal10" />
+    <resource key="Forecast.Resource.10" culture="en-US" />
+    <steps>
+      <step order="1" action="materialize" />
+      <step order="2" action="validate-forecast" />
+      <step order="3" action="commit-forecast" />
+    </steps>
+  </entry>
+  <entry id="0011" noun="dashboard" verb="normalize">
+    <handler type="SyntheticScale.AnalyticsData.Services.DashboardService11" />
+    <validator type="SyntheticScale.AnalyticsData.Strategies.DashboardStrategy11" />
+    <telemetry event="SyntheticScale.AnalyticsData.Telemetry.DashboardSignal11" />
+    <resource key="Dashboard.Resource.11" culture="en-US" />
+    <steps>
+      <step order="1" action="normalize" />
+      <step order="2" action="validate-dashboard" />
+      <step order="3" action="commit-dashboard" />
+    </steps>
+  </entry>
+  <entry id="0012" noun="metric" verb="aggregate">
+    <handler type="SyntheticScale.AnalyticsData.Services.MetricService12" />
+    <validator type="SyntheticScale.AnalyticsData.Strategies.MetricStrategy12" />
+    <telemetry event="SyntheticScale.AnalyticsData.Telemetry.MetricSignal12" />
+    <resource key="Metric.Resource.12" culture="en-US" />
+    <steps>
+      <step order="1" action="aggregate" />
+      <step order="2" action="validate-metric" />
+      <step order="3" action="commit-metric" />
+    </steps>
+  </entry>
+  <entry id="0013" noun="dataset" verb="forecast">
+    <handler type="SyntheticScale.AnalyticsData.Services.DatasetService13" />
+    <validator type="SyntheticScale.AnalyticsData.Strategies.DatasetStrategy13" />
+    <telemetry event="SyntheticScale.AnalyticsData.Telemetry.DatasetSignal13" />
+    <resource key="Dataset.Resource.13" culture="en-US" />
+    <steps>
+      <step order="1" action="forecast" />
+      <step order="2" action="validate-dataset" />
+      <step order="3" action="commit-dataset" />
+    </steps>
+  </entry>
+  <entry id="0014" noun="experiment" verb="segment">
+    <handler type="SyntheticScale.AnalyticsData.Services.ExperimentService14" />
+    <validator type="SyntheticScale.AnalyticsData.Strategies.ExperimentStrategy14" />
+    <telemetry event="SyntheticScale.AnalyticsData.Telemetry.ExperimentSignal14" />
+    <resource key="Experiment.Resource.14" culture="en-US" />
+    <steps>
+      <step order="1" action="segment" />
+      <step order="2" action="validate-experiment" />
+      <step order="3" action="commit-experiment" />
+    </steps>
+  </entry>
+  <entry id="0015" noun="series" verb="report">
+    <handler type="SyntheticScale.AnalyticsData.Services.SeriesService15" />
+    <validator type="SyntheticScale.AnalyticsData.Strategies.SeriesStrategy15" />
+    <telemetry event="SyntheticScale.AnalyticsData.Telemetry.SeriesSignal15" />
+    <resource key="Series.Resource.15" culture="en-US" />
+    <steps>
+      <step order="1" action="report" />
+      <step order="2" action="validate-series" />
+      <step order="3" action="commit-series" />
+    </steps>
+  </entry>
+  <entry id="0016" noun="forecast" verb="materialize">
+    <handler type="SyntheticScale.AnalyticsData.Services.ForecastService16" />
+    <validator type="SyntheticScale.AnalyticsData.Strategies.ForecastStrategy16" />
+    <telemetry event="SyntheticScale.AnalyticsData.Telemetry.ForecastSignal16" />
+    <resource key="Forecast.Resource.16" culture="en-US" />
+    <steps>
+      <step order="1" action="materialize" />
+      <step order="2" action="validate-forecast" />
+      <step order="3" action="commit-forecast" />
+    </steps>
+  </entry>
+  <entry id="0017" noun="dashboard" verb="normalize">
+    <handler type="SyntheticScale.AnalyticsData.Services.DashboardService17" />
+    <validator type="SyntheticScale.AnalyticsData.Strategies.DashboardStrategy17" />
+    <telemetry event="SyntheticScale.AnalyticsData.Telemetry.DashboardSignal17" />
+    <resource key="Dashboard.Resource.17" culture="en-US" />
+    <steps>
+      <step order="1" action="normalize" />
+      <step order="2" action="validate-dashboard" />
+      <step order="3" action="commit-dashboard" />
+    </steps>
+  </entry>
+  <entry id="0018" noun="metric" verb="aggregate">
+    <handler type="SyntheticScale.AnalyticsData.Services.MetricService18" />
+    <validator type="SyntheticScale.AnalyticsData.Strategies.MetricStrategy18" />
+    <telemetry event="SyntheticScale.AnalyticsData.Telemetry.MetricSignal18" />
+    <resource key="Metric.Resource.18" culture="en-US" />
+    <steps>
+      <step order="1" action="aggregate" />
+      <step order="2" action="validate-metric" />
+      <step order="3" action="commit-metric" />
+    </steps>
+  </entry>
+  <entry id="0019" noun="dataset" verb="forecast">
+    <handler type="SyntheticScale.AnalyticsData.Services.DatasetService19" />
+    <validator type="SyntheticScale.AnalyticsData.Strategies.DatasetStrategy19" />
+    <telemetry event="SyntheticScale.AnalyticsData.Telemetry.DatasetSignal19" />
+    <resource key="Dataset.Resource.19" culture="en-US" />
+    <steps>
+      <step order="1" action="forecast" />
+      <step order="2" action="validate-dataset" />
+      <step order="3" action="commit-dataset" />
+    </steps>
+  </entry>
+</catalog>

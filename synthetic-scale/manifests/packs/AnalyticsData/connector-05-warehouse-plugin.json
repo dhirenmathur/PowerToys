@@ -1,0 +1,119 @@
+{
+  "contract": "PackManifest",
+  "schemaVersion": "1.0",
+  "suite": "AnalyticsData",
+  "packId": "connector-05-warehouse-plugin",
+  "displayName": "Connector 05 Warehouse Plugin",
+  "description": "Connector 05 Warehouse Plugin handles metrics pipelines, experiment analysis, datasets, and reporting workflows flows centered on forecast, dashboard, model.",
+  "archetype": "ConnectorPack",
+  "integrationMode": "isolated",
+  "sizeBudget": {
+    "targetFiles": 260,
+    "targetLines": 120000
+  },
+  "domainNouns": [
+    "Forecast",
+    "Dashboard",
+    "Model",
+    "Baseline",
+    "Signal",
+    "Trace"
+  ],
+  "behaviors": [
+    "materialize",
+    "normalize",
+    "sample",
+    "compare",
+    "aggregate",
+    "forecast"
+  ],
+  "inheritanceTree": {
+    "csharp": [
+      "PackAgentBase<TContext, TResult>",
+      "ExecutionCoordinatorBase",
+      "PipelineStrategyBase<TState>"
+    ],
+    "native": [
+      "pack_runtime_state",
+      "pack_provider_vtable",
+      "pack_module_adapter"
+    ]
+  },
+  "settings": [
+    {
+      "name": "forecastPolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how forecast data is processed during materialize flows."
+    },
+    {
+      "name": "dashboardPolicy",
+      "type": "int",
+      "default": 13,
+      "description": "Controls how dashboard data is processed during normalize flows."
+    },
+    {
+      "name": "modelPolicy",
+      "type": "string",
+      "default": "model",
+      "description": "Controls how model data is processed during sample flows."
+    },
+    {
+      "name": "baselinePolicy",
+      "type": "enum",
+      "default": "BaselineMode",
+      "description": "Controls how baseline data is processed during compare flows."
+    },
+    {
+      "name": "signalPolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how signal data is processed during aggregate flows."
+    },
+    {
+      "name": "tracePolicy",
+      "type": "int",
+      "default": 17,
+      "description": "Controls how trace data is processed during forecast flows."
+    }
+  ],
+  "resources": [
+    "ForecastResource",
+    "DashboardResource",
+    "ModelResource",
+    "BaselineResource",
+    "SignalResource",
+    "TraceResource"
+  ],
+  "dependencies": [
+    "analyticsdata.shared.contracts",
+    "analyticsdata.shared.telemetry",
+    "connector-04-forecast-gateway"
+  ],
+  "tests": [
+    "Validate forecast reconciliation under materialize flows",
+    "Validate dashboard reconciliation under normalize flows",
+    "Validate model reconciliation under sample flows",
+    "Validate baseline reconciliation under compare flows"
+  ],
+  "schemas": [
+    "ForecastSchema",
+    "DashboardSchema",
+    "ModelSchema",
+    "BaselineSchema"
+  ],
+  "generatedArtifacts": {
+    "expectedFiles": 260,
+    "targetLines": 120000,
+    "templateRef": "templates/ConnectorPack.template.json",
+    "graphStressors": [
+      "duplicate-type-names",
+      "partial-classes",
+      "generic-repositories",
+      "xaml-code-behind",
+      "com-style-idl",
+      "schema-to-code-links",
+      "test-production-mirror"
+    ]
+  }
+}

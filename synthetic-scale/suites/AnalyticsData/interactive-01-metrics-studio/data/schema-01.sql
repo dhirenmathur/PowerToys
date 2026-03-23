@@ -1,0 +1,88 @@
+CREATE TABLE IF NOT EXISTS pack_interactive_01_metrics_studio_01 (
+    id INTEGER PRIMARY KEY,
+    pack_id TEXT NOT NULL,
+    noun TEXT NOT NULL,
+    verb TEXT NOT NULL,
+    weight INTEGER NOT NULL
+);
+
+INSERT INTO pack_interactive_01_metrics_studio_01 (pack_id, noun, verb, weight) VALUES ('interactive-01-metrics-studio', 'metric', 'aggregate', 1);
+INSERT INTO pack_interactive_01_metrics_studio_01 (pack_id, noun, verb, weight) VALUES ('interactive-01-metrics-studio', 'dataset', 'forecast', 2);
+INSERT INTO pack_interactive_01_metrics_studio_01 (pack_id, noun, verb, weight) VALUES ('interactive-01-metrics-studio', 'experiment', 'segment', 3);
+INSERT INTO pack_interactive_01_metrics_studio_01 (pack_id, noun, verb, weight) VALUES ('interactive-01-metrics-studio', 'series', 'report', 4);
+INSERT INTO pack_interactive_01_metrics_studio_01 (pack_id, noun, verb, weight) VALUES ('interactive-01-metrics-studio', 'forecast', 'materialize', 5);
+INSERT INTO pack_interactive_01_metrics_studio_01 (pack_id, noun, verb, weight) VALUES ('interactive-01-metrics-studio', 'dashboard', 'normalize', 6);
+INSERT INTO pack_interactive_01_metrics_studio_01 (pack_id, noun, verb, weight) VALUES ('interactive-01-metrics-studio', 'metric', 'aggregate', 7);
+INSERT INTO pack_interactive_01_metrics_studio_01 (pack_id, noun, verb, weight) VALUES ('interactive-01-metrics-studio', 'dataset', 'forecast', 8);
+INSERT INTO pack_interactive_01_metrics_studio_01 (pack_id, noun, verb, weight) VALUES ('interactive-01-metrics-studio', 'experiment', 'segment', 9);
+INSERT INTO pack_interactive_01_metrics_studio_01 (pack_id, noun, verb, weight) VALUES ('interactive-01-metrics-studio', 'series', 'report', 10);
+INSERT INTO pack_interactive_01_metrics_studio_01 (pack_id, noun, verb, weight) VALUES ('interactive-01-metrics-studio', 'forecast', 'materialize', 11);
+INSERT INTO pack_interactive_01_metrics_studio_01 (pack_id, noun, verb, weight) VALUES ('interactive-01-metrics-studio', 'dashboard', 'normalize', 12);
+INSERT INTO pack_interactive_01_metrics_studio_01 (pack_id, noun, verb, weight) VALUES ('interactive-01-metrics-studio', 'metric', 'aggregate', 13);
+INSERT INTO pack_interactive_01_metrics_studio_01 (pack_id, noun, verb, weight) VALUES ('interactive-01-metrics-studio', 'dataset', 'forecast', 14);
+INSERT INTO pack_interactive_01_metrics_studio_01 (pack_id, noun, verb, weight) VALUES ('interactive-01-metrics-studio', 'experiment', 'segment', 15);
+INSERT INTO pack_interactive_01_metrics_studio_01 (pack_id, noun, verb, weight) VALUES ('interactive-01-metrics-studio', 'series', 'report', 16);
+INSERT INTO pack_interactive_01_metrics_studio_01 (pack_id, noun, verb, weight) VALUES ('interactive-01-metrics-studio', 'forecast', 'materialize', 17);
+INSERT INTO pack_interactive_01_metrics_studio_01 (pack_id, noun, verb, weight) VALUES ('interactive-01-metrics-studio', 'dashboard', 'normalize', 1);
+INSERT INTO pack_interactive_01_metrics_studio_01 (pack_id, noun, verb, weight) VALUES ('interactive-01-metrics-studio', 'metric', 'aggregate', 2);
+INSERT INTO pack_interactive_01_metrics_studio_01 (pack_id, noun, verb, weight) VALUES ('interactive-01-metrics-studio', 'dataset', 'forecast', 3);
+INSERT INTO pack_interactive_01_metrics_studio_01 (pack_id, noun, verb, weight) VALUES ('interactive-01-metrics-studio', 'experiment', 'segment', 4);
+INSERT INTO pack_interactive_01_metrics_studio_01 (pack_id, noun, verb, weight) VALUES ('interactive-01-metrics-studio', 'series', 'report', 5);
+INSERT INTO pack_interactive_01_metrics_studio_01 (pack_id, noun, verb, weight) VALUES ('interactive-01-metrics-studio', 'forecast', 'materialize', 6);
+INSERT INTO pack_interactive_01_metrics_studio_01 (pack_id, noun, verb, weight) VALUES ('interactive-01-metrics-studio', 'dashboard', 'normalize', 7);
+INSERT INTO pack_interactive_01_metrics_studio_01 (pack_id, noun, verb, weight) VALUES ('interactive-01-metrics-studio', 'metric', 'aggregate', 8);
+INSERT INTO pack_interactive_01_metrics_studio_01 (pack_id, noun, verb, weight) VALUES ('interactive-01-metrics-studio', 'dataset', 'forecast', 9);
+INSERT INTO pack_interactive_01_metrics_studio_01 (pack_id, noun, verb, weight) VALUES ('interactive-01-metrics-studio', 'experiment', 'segment', 10);
+INSERT INTO pack_interactive_01_metrics_studio_01 (pack_id, noun, verb, weight) VALUES ('interactive-01-metrics-studio', 'series', 'report', 11);
+INSERT INTO pack_interactive_01_metrics_studio_01 (pack_id, noun, verb, weight) VALUES ('interactive-01-metrics-studio', 'forecast', 'materialize', 12);
+INSERT INTO pack_interactive_01_metrics_studio_01 (pack_id, noun, verb, weight) VALUES ('interactive-01-metrics-studio', 'dashboard', 'normalize', 13);
+INSERT INTO pack_interactive_01_metrics_studio_01 (pack_id, noun, verb, weight) VALUES ('interactive-01-metrics-studio', 'metric', 'aggregate', 14);
+INSERT INTO pack_interactive_01_metrics_studio_01 (pack_id, noun, verb, weight) VALUES ('interactive-01-metrics-studio', 'dataset', 'forecast', 15);
+INSERT INTO pack_interactive_01_metrics_studio_01 (pack_id, noun, verb, weight) VALUES ('interactive-01-metrics-studio', 'experiment', 'segment', 16);
+INSERT INTO pack_interactive_01_metrics_studio_01 (pack_id, noun, verb, weight) VALUES ('interactive-01-metrics-studio', 'series', 'report', 17);
+INSERT INTO pack_interactive_01_metrics_studio_01 (pack_id, noun, verb, weight) VALUES ('interactive-01-metrics-studio', 'forecast', 'materialize', 1);
+INSERT INTO pack_interactive_01_metrics_studio_01 (pack_id, noun, verb, weight) VALUES ('interactive-01-metrics-studio', 'dashboard', 'normalize', 2);
+INSERT INTO pack_interactive_01_metrics_studio_01 (pack_id, noun, verb, weight) VALUES ('interactive-01-metrics-studio', 'metric', 'aggregate', 3);
+INSERT INTO pack_interactive_01_metrics_studio_01 (pack_id, noun, verb, weight) VALUES ('interactive-01-metrics-studio', 'dataset', 'forecast', 4);
+INSERT INTO pack_interactive_01_metrics_studio_01 (pack_id, noun, verb, weight) VALUES ('interactive-01-metrics-studio', 'experiment', 'segment', 5);
+INSERT INTO pack_interactive_01_metrics_studio_01 (pack_id, noun, verb, weight) VALUES ('interactive-01-metrics-studio', 'series', 'report', 6);
+INSERT INTO pack_interactive_01_metrics_studio_01 (pack_id, noun, verb, weight) VALUES ('interactive-01-metrics-studio', 'forecast', 'materialize', 7);
+INSERT INTO pack_interactive_01_metrics_studio_01 (pack_id, noun, verb, weight) VALUES ('interactive-01-metrics-studio', 'dashboard', 'normalize', 8);
+INSERT INTO pack_interactive_01_metrics_studio_01 (pack_id, noun, verb, weight) VALUES ('interactive-01-metrics-studio', 'metric', 'aggregate', 9);
+INSERT INTO pack_interactive_01_metrics_studio_01 (pack_id, noun, verb, weight) VALUES ('interactive-01-metrics-studio', 'dataset', 'forecast', 10);
+INSERT INTO pack_interactive_01_metrics_studio_01 (pack_id, noun, verb, weight) VALUES ('interactive-01-metrics-studio', 'experiment', 'segment', 11);
+INSERT INTO pack_interactive_01_metrics_studio_01 (pack_id, noun, verb, weight) VALUES ('interactive-01-metrics-studio', 'series', 'report', 12);
+INSERT INTO pack_interactive_01_metrics_studio_01 (pack_id, noun, verb, weight) VALUES ('interactive-01-metrics-studio', 'forecast', 'materialize', 13);
+INSERT INTO pack_interactive_01_metrics_studio_01 (pack_id, noun, verb, weight) VALUES ('interactive-01-metrics-studio', 'dashboard', 'normalize', 14);
+INSERT INTO pack_interactive_01_metrics_studio_01 (pack_id, noun, verb, weight) VALUES ('interactive-01-metrics-studio', 'metric', 'aggregate', 15);
+INSERT INTO pack_interactive_01_metrics_studio_01 (pack_id, noun, verb, weight) VALUES ('interactive-01-metrics-studio', 'dataset', 'forecast', 16);
+INSERT INTO pack_interactive_01_metrics_studio_01 (pack_id, noun, verb, weight) VALUES ('interactive-01-metrics-studio', 'experiment', 'segment', 17);
+INSERT INTO pack_interactive_01_metrics_studio_01 (pack_id, noun, verb, weight) VALUES ('interactive-01-metrics-studio', 'series', 'report', 1);
+INSERT INTO pack_interactive_01_metrics_studio_01 (pack_id, noun, verb, weight) VALUES ('interactive-01-metrics-studio', 'forecast', 'materialize', 2);
+INSERT INTO pack_interactive_01_metrics_studio_01 (pack_id, noun, verb, weight) VALUES ('interactive-01-metrics-studio', 'dashboard', 'normalize', 3);
+INSERT INTO pack_interactive_01_metrics_studio_01 (pack_id, noun, verb, weight) VALUES ('interactive-01-metrics-studio', 'metric', 'aggregate', 4);
+INSERT INTO pack_interactive_01_metrics_studio_01 (pack_id, noun, verb, weight) VALUES ('interactive-01-metrics-studio', 'dataset', 'forecast', 5);
+INSERT INTO pack_interactive_01_metrics_studio_01 (pack_id, noun, verb, weight) VALUES ('interactive-01-metrics-studio', 'experiment', 'segment', 6);
+INSERT INTO pack_interactive_01_metrics_studio_01 (pack_id, noun, verb, weight) VALUES ('interactive-01-metrics-studio', 'series', 'report', 7);
+INSERT INTO pack_interactive_01_metrics_studio_01 (pack_id, noun, verb, weight) VALUES ('interactive-01-metrics-studio', 'forecast', 'materialize', 8);
+INSERT INTO pack_interactive_01_metrics_studio_01 (pack_id, noun, verb, weight) VALUES ('interactive-01-metrics-studio', 'dashboard', 'normalize', 9);
+INSERT INTO pack_interactive_01_metrics_studio_01 (pack_id, noun, verb, weight) VALUES ('interactive-01-metrics-studio', 'metric', 'aggregate', 10);
+INSERT INTO pack_interactive_01_metrics_studio_01 (pack_id, noun, verb, weight) VALUES ('interactive-01-metrics-studio', 'dataset', 'forecast', 11);
+INSERT INTO pack_interactive_01_metrics_studio_01 (pack_id, noun, verb, weight) VALUES ('interactive-01-metrics-studio', 'experiment', 'segment', 12);
+INSERT INTO pack_interactive_01_metrics_studio_01 (pack_id, noun, verb, weight) VALUES ('interactive-01-metrics-studio', 'series', 'report', 13);
+INSERT INTO pack_interactive_01_metrics_studio_01 (pack_id, noun, verb, weight) VALUES ('interactive-01-metrics-studio', 'forecast', 'materialize', 14);
+INSERT INTO pack_interactive_01_metrics_studio_01 (pack_id, noun, verb, weight) VALUES ('interactive-01-metrics-studio', 'dashboard', 'normalize', 15);
+INSERT INTO pack_interactive_01_metrics_studio_01 (pack_id, noun, verb, weight) VALUES ('interactive-01-metrics-studio', 'metric', 'aggregate', 16);
+INSERT INTO pack_interactive_01_metrics_studio_01 (pack_id, noun, verb, weight) VALUES ('interactive-01-metrics-studio', 'dataset', 'forecast', 17);
+INSERT INTO pack_interactive_01_metrics_studio_01 (pack_id, noun, verb, weight) VALUES ('interactive-01-metrics-studio', 'experiment', 'segment', 1);
+INSERT INTO pack_interactive_01_metrics_studio_01 (pack_id, noun, verb, weight) VALUES ('interactive-01-metrics-studio', 'series', 'report', 2);
+INSERT INTO pack_interactive_01_metrics_studio_01 (pack_id, noun, verb, weight) VALUES ('interactive-01-metrics-studio', 'forecast', 'materialize', 3);
+INSERT INTO pack_interactive_01_metrics_studio_01 (pack_id, noun, verb, weight) VALUES ('interactive-01-metrics-studio', 'dashboard', 'normalize', 4);
+INSERT INTO pack_interactive_01_metrics_studio_01 (pack_id, noun, verb, weight) VALUES ('interactive-01-metrics-studio', 'metric', 'aggregate', 5);
+INSERT INTO pack_interactive_01_metrics_studio_01 (pack_id, noun, verb, weight) VALUES ('interactive-01-metrics-studio', 'dataset', 'forecast', 6);
+INSERT INTO pack_interactive_01_metrics_studio_01 (pack_id, noun, verb, weight) VALUES ('interactive-01-metrics-studio', 'experiment', 'segment', 7);
+INSERT INTO pack_interactive_01_metrics_studio_01 (pack_id, noun, verb, weight) VALUES ('interactive-01-metrics-studio', 'series', 'report', 8);
+INSERT INTO pack_interactive_01_metrics_studio_01 (pack_id, noun, verb, weight) VALUES ('interactive-01-metrics-studio', 'forecast', 'materialize', 9);
+INSERT INTO pack_interactive_01_metrics_studio_01 (pack_id, noun, verb, weight) VALUES ('interactive-01-metrics-studio', 'dashboard', 'normalize', 10);
+INSERT INTO pack_interactive_01_metrics_studio_01 (pack_id, noun, verb, weight) VALUES ('interactive-01-metrics-studio', 'metric', 'aggregate', 11);
+INSERT INTO pack_interactive_01_metrics_studio_01 (pack_id, noun, verb, weight) VALUES ('interactive-01-metrics-studio', 'dataset', 'forecast', 12);

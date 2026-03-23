@@ -1,0 +1,118 @@
+{
+  "contract": "PackManifest",
+  "schemaVersion": "1.0",
+  "suite": "AnalyticsData",
+  "packId": "provider-01-dataset-provider",
+  "displayName": "Provider 01 Dataset Provider",
+  "description": "Provider 01 Dataset Provider handles metrics pipelines, experiment analysis, datasets, and reporting workflows flows centered on metric, dataset, experiment.",
+  "archetype": "ProviderPack",
+  "integrationMode": "isolated",
+  "sizeBudget": {
+    "targetFiles": 250,
+    "targetLines": 105000
+  },
+  "domainNouns": [
+    "Metric",
+    "Dataset",
+    "Experiment",
+    "Series",
+    "Forecast",
+    "Dashboard"
+  ],
+  "behaviors": [
+    "aggregate",
+    "forecast",
+    "segment",
+    "report",
+    "materialize",
+    "normalize"
+  ],
+  "inheritanceTree": {
+    "csharp": [
+      "PackAgentBase<TContext, TResult>",
+      "ExecutionCoordinatorBase",
+      "PipelineStrategyBase<TState>"
+    ],
+    "native": [
+      "pack_runtime_state",
+      "pack_provider_vtable",
+      "pack_module_adapter"
+    ]
+  },
+  "settings": [
+    {
+      "name": "metricPolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how metric data is processed during aggregate flows."
+    },
+    {
+      "name": "datasetPolicy",
+      "type": "int",
+      "default": 13,
+      "description": "Controls how dataset data is processed during forecast flows."
+    },
+    {
+      "name": "experimentPolicy",
+      "type": "string",
+      "default": "experiment",
+      "description": "Controls how experiment data is processed during segment flows."
+    },
+    {
+      "name": "seriesPolicy",
+      "type": "enum",
+      "default": "SeriesMode",
+      "description": "Controls how series data is processed during report flows."
+    },
+    {
+      "name": "forecastPolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how forecast data is processed during materialize flows."
+    },
+    {
+      "name": "dashboardPolicy",
+      "type": "int",
+      "default": 17,
+      "description": "Controls how dashboard data is processed during normalize flows."
+    }
+  ],
+  "resources": [
+    "MetricResource",
+    "DatasetResource",
+    "ExperimentResource",
+    "SeriesResource",
+    "ForecastResource",
+    "DashboardResource"
+  ],
+  "dependencies": [
+    "analyticsdata.shared.contracts",
+    "analyticsdata.shared.telemetry"
+  ],
+  "tests": [
+    "Validate metric reconciliation under aggregate flows",
+    "Validate dataset reconciliation under forecast flows",
+    "Validate experiment reconciliation under segment flows",
+    "Validate series reconciliation under report flows"
+  ],
+  "schemas": [
+    "MetricSchema",
+    "DatasetSchema",
+    "ExperimentSchema",
+    "SeriesSchema"
+  ],
+  "generatedArtifacts": {
+    "expectedFiles": 250,
+    "targetLines": 105000,
+    "templateRef": "templates/ProviderPack.template.json",
+    "graphStressors": [
+      "duplicate-type-names",
+      "partial-classes",
+      "generic-repositories",
+      "xaml-code-behind",
+      "com-style-idl",
+      "schema-to-code-links",
+      "test-production-mirror"
+    ]
+  }
+}

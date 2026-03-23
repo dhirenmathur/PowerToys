@@ -1,0 +1,119 @@
+{
+  "contract": "PackManifest",
+  "schemaVersion": "1.0",
+  "suite": "AnalyticsData",
+  "packId": "provider-06-warehouse-store",
+  "displayName": "Provider 06 Warehouse Store",
+  "description": "Provider 06 Warehouse Store handles metrics pipelines, experiment analysis, datasets, and reporting workflows flows centered on dashboard, model, baseline.",
+  "archetype": "ProviderPack",
+  "integrationMode": "isolated",
+  "sizeBudget": {
+    "targetFiles": 250,
+    "targetLines": 105000
+  },
+  "domainNouns": [
+    "Dashboard",
+    "Model",
+    "Baseline",
+    "Signal",
+    "Trace",
+    "Audit"
+  ],
+  "behaviors": [
+    "normalize",
+    "sample",
+    "compare",
+    "aggregate",
+    "forecast",
+    "segment"
+  ],
+  "inheritanceTree": {
+    "csharp": [
+      "PackAgentBase<TContext, TResult>",
+      "ExecutionCoordinatorBase",
+      "PipelineStrategyBase<TState>"
+    ],
+    "native": [
+      "pack_runtime_state",
+      "pack_provider_vtable",
+      "pack_module_adapter"
+    ]
+  },
+  "settings": [
+    {
+      "name": "dashboardPolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how dashboard data is processed during normalize flows."
+    },
+    {
+      "name": "modelPolicy",
+      "type": "int",
+      "default": 13,
+      "description": "Controls how model data is processed during sample flows."
+    },
+    {
+      "name": "baselinePolicy",
+      "type": "string",
+      "default": "baseline",
+      "description": "Controls how baseline data is processed during compare flows."
+    },
+    {
+      "name": "signalPolicy",
+      "type": "enum",
+      "default": "SignalMode",
+      "description": "Controls how signal data is processed during aggregate flows."
+    },
+    {
+      "name": "tracePolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how trace data is processed during forecast flows."
+    },
+    {
+      "name": "auditPolicy",
+      "type": "int",
+      "default": 17,
+      "description": "Controls how audit data is processed during segment flows."
+    }
+  ],
+  "resources": [
+    "DashboardResource",
+    "ModelResource",
+    "BaselineResource",
+    "SignalResource",
+    "TraceResource",
+    "AuditResource"
+  ],
+  "dependencies": [
+    "analyticsdata.shared.contracts",
+    "analyticsdata.shared.telemetry",
+    "provider-05-forecast-provider"
+  ],
+  "tests": [
+    "Validate dashboard reconciliation under normalize flows",
+    "Validate model reconciliation under sample flows",
+    "Validate baseline reconciliation under compare flows",
+    "Validate signal reconciliation under aggregate flows"
+  ],
+  "schemas": [
+    "DashboardSchema",
+    "ModelSchema",
+    "BaselineSchema",
+    "SignalSchema"
+  ],
+  "generatedArtifacts": {
+    "expectedFiles": 250,
+    "targetLines": 105000,
+    "templateRef": "templates/ProviderPack.template.json",
+    "graphStressors": [
+      "duplicate-type-names",
+      "partial-classes",
+      "generic-repositories",
+      "xaml-code-behind",
+      "com-style-idl",
+      "schema-to-code-links",
+      "test-production-mirror"
+    ]
+  }
+}

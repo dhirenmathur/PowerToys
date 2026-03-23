@@ -1,0 +1,205 @@
+{
+  "packId": "connector-06-signal-extension",
+  "rules": [
+    {
+      "id": "connector-06-signal-extension-08-000",
+      "handler": "SyntheticScale.AnalyticsData.Connector06SignalExtension.Services.DashboardService00",
+      "strategy": "SyntheticScale.AnalyticsData.Connector06SignalExtension.Strategies.DashboardStrategy00",
+      "action": "normalize",
+      "priority": 1,
+      "enabled": false
+    },
+    {
+      "id": "connector-06-signal-extension-08-001",
+      "handler": "SyntheticScale.AnalyticsData.Connector06SignalExtension.Services.ModelService01",
+      "strategy": "SyntheticScale.AnalyticsData.Connector06SignalExtension.Strategies.ModelStrategy01",
+      "action": "sample",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "connector-06-signal-extension-08-002",
+      "handler": "SyntheticScale.AnalyticsData.Connector06SignalExtension.Services.BaselineService02",
+      "strategy": "SyntheticScale.AnalyticsData.Connector06SignalExtension.Strategies.BaselineStrategy02",
+      "action": "compare",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "connector-06-signal-extension-08-003",
+      "handler": "SyntheticScale.AnalyticsData.Connector06SignalExtension.Services.SignalService03",
+      "strategy": "SyntheticScale.AnalyticsData.Connector06SignalExtension.Strategies.SignalStrategy03",
+      "action": "aggregate",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "connector-06-signal-extension-08-004",
+      "handler": "SyntheticScale.AnalyticsData.Connector06SignalExtension.Services.TraceService04",
+      "strategy": "SyntheticScale.AnalyticsData.Connector06SignalExtension.Strategies.TraceStrategy04",
+      "action": "forecast",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "connector-06-signal-extension-08-005",
+      "handler": "SyntheticScale.AnalyticsData.Connector06SignalExtension.Services.AuditService05",
+      "strategy": "SyntheticScale.AnalyticsData.Connector06SignalExtension.Strategies.AuditStrategy05",
+      "action": "segment",
+      "priority": 6,
+      "enabled": false
+    },
+    {
+      "id": "connector-06-signal-extension-08-006",
+      "handler": "SyntheticScale.AnalyticsData.Connector06SignalExtension.Services.DashboardService06",
+      "strategy": "SyntheticScale.AnalyticsData.Connector06SignalExtension.Strategies.DashboardStrategy06",
+      "action": "normalize",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "connector-06-signal-extension-08-007",
+      "handler": "SyntheticScale.AnalyticsData.Connector06SignalExtension.Services.ModelService07",
+      "strategy": "SyntheticScale.AnalyticsData.Connector06SignalExtension.Strategies.ModelStrategy07",
+      "action": "sample",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "connector-06-signal-extension-08-008",
+      "handler": "SyntheticScale.AnalyticsData.Connector06SignalExtension.Services.BaselineService08",
+      "strategy": "SyntheticScale.AnalyticsData.Connector06SignalExtension.Strategies.BaselineStrategy08",
+      "action": "compare",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "connector-06-signal-extension-08-009",
+      "handler": "SyntheticScale.AnalyticsData.Connector06SignalExtension.Services.SignalService09",
+      "strategy": "SyntheticScale.AnalyticsData.Connector06SignalExtension.Strategies.SignalStrategy09",
+      "action": "aggregate",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "connector-06-signal-extension-08-010",
+      "handler": "SyntheticScale.AnalyticsData.Connector06SignalExtension.Services.TraceService10",
+      "strategy": "SyntheticScale.AnalyticsData.Connector06SignalExtension.Strategies.TraceStrategy10",
+      "action": "forecast",
+      "priority": 4,
+      "enabled": false
+    },
+    {
+      "id": "connector-06-signal-extension-08-011",
+      "handler": "SyntheticScale.AnalyticsData.Connector06SignalExtension.Services.AuditService11",
+      "strategy": "SyntheticScale.AnalyticsData.Connector06SignalExtension.Strategies.AuditStrategy11",
+      "action": "segment",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "connector-06-signal-extension-08-012",
+      "handler": "SyntheticScale.AnalyticsData.Connector06SignalExtension.Services.DashboardService12",
+      "strategy": "SyntheticScale.AnalyticsData.Connector06SignalExtension.Strategies.DashboardStrategy12",
+      "action": "normalize",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "connector-06-signal-extension-08-013",
+      "handler": "SyntheticScale.AnalyticsData.Connector06SignalExtension.Services.ModelService13",
+      "strategy": "SyntheticScale.AnalyticsData.Connector06SignalExtension.Strategies.ModelStrategy13",
+      "action": "sample",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "connector-06-signal-extension-08-014",
+      "handler": "SyntheticScale.AnalyticsData.Connector06SignalExtension.Services.BaselineService14",
+      "strategy": "SyntheticScale.AnalyticsData.Connector06SignalExtension.Strategies.BaselineStrategy14",
+      "action": "compare",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "connector-06-signal-extension-08-015",
+      "handler": "SyntheticScale.AnalyticsData.Connector06SignalExtension.Services.SignalService15",
+      "strategy": "SyntheticScale.AnalyticsData.Connector06SignalExtension.Strategies.SignalStrategy15",
+      "action": "aggregate",
+      "priority": 2,
+      "enabled": false
+    },
+    {
+      "id": "connector-06-signal-extension-08-016",
+      "handler": "SyntheticScale.AnalyticsData.Connector06SignalExtension.Services.TraceService16",
+      "strategy": "SyntheticScale.AnalyticsData.Connector06SignalExtension.Strategies.TraceStrategy16",
+      "action": "forecast",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "connector-06-signal-extension-08-017",
+      "handler": "SyntheticScale.AnalyticsData.Connector06SignalExtension.Services.AuditService17",
+      "strategy": "SyntheticScale.AnalyticsData.Connector06SignalExtension.Strategies.AuditStrategy17",
+      "action": "segment",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "connector-06-signal-extension-08-018",
+      "handler": "SyntheticScale.AnalyticsData.Connector06SignalExtension.Services.DashboardService18",
+      "strategy": "SyntheticScale.AnalyticsData.Connector06SignalExtension.Strategies.DashboardStrategy18",
+      "action": "normalize",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "connector-06-signal-extension-08-019",
+      "handler": "SyntheticScale.AnalyticsData.Connector06SignalExtension.Services.ModelService19",
+      "strategy": "SyntheticScale.AnalyticsData.Connector06SignalExtension.Strategies.ModelStrategy19",
+      "action": "sample",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "connector-06-signal-extension-08-020",
+      "handler": "SyntheticScale.AnalyticsData.Connector06SignalExtension.Services.BaselineService20",
+      "strategy": "SyntheticScale.AnalyticsData.Connector06SignalExtension.Strategies.BaselineStrategy20",
+      "action": "compare",
+      "priority": 7,
+      "enabled": false
+    },
+    {
+      "id": "connector-06-signal-extension-08-021",
+      "handler": "SyntheticScale.AnalyticsData.Connector06SignalExtension.Services.SignalService21",
+      "strategy": "SyntheticScale.AnalyticsData.Connector06SignalExtension.Strategies.SignalStrategy21",
+      "action": "aggregate",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "connector-06-signal-extension-08-022",
+      "handler": "SyntheticScale.AnalyticsData.Connector06SignalExtension.Services.TraceService22",
+      "strategy": "SyntheticScale.AnalyticsData.Connector06SignalExtension.Strategies.TraceStrategy22",
+      "action": "forecast",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "connector-06-signal-extension-08-023",
+      "handler": "SyntheticScale.AnalyticsData.Connector06SignalExtension.Services.AuditService23",
+      "strategy": "SyntheticScale.AnalyticsData.Connector06SignalExtension.Strategies.AuditStrategy23",
+      "action": "segment",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "connector-06-signal-extension-08-024",
+      "handler": "SyntheticScale.AnalyticsData.Connector06SignalExtension.Services.DashboardService24",
+      "strategy": "SyntheticScale.AnalyticsData.Connector06SignalExtension.Strategies.DashboardStrategy24",
+      "action": "normalize",
+      "priority": 4,
+      "enabled": true
+    }
+  ]
+}
