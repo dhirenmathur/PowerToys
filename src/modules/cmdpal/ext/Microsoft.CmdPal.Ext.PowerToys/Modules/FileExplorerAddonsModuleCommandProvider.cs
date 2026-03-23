@@ -3,6 +3,7 @@
 // See the LICENSE file in the project root for more information.
 
 using System.Collections.Generic;
+using ManagedCommon.SyntheticScale;
 using Microsoft.CommandPalette.Extensions.Toolkit;
 using PowerToysExtension.Commands;
 using PowerToysExtension.Helpers;
@@ -24,5 +25,15 @@ internal sealed class FileExplorerAddonsModuleCommandProvider : ModuleCommandPro
             Subtitle = Resources.FileExplorerAddons_Settings_Subtitle,
             Icon = icon,
         };
+
+        if (SyntheticScaleManifestRepository.TryGetGoldenPack("PreviewTransforms", "provider-01-preview-provider-fabric", out var previewProviderPack))
+        {
+            yield return new ListItem(new OpenInSettingsCommand(SettingsWindow.PreviewProviderFabric, previewProviderPack.DisplayName) { Id = "com.microsoft.powertoys.synthetic.previewProviderFabric.openSettings" })
+            {
+                Title = previewProviderPack.DisplayName,
+                Subtitle = previewProviderPack.Description,
+                Icon = icon,
+            };
+        }
     }
 }

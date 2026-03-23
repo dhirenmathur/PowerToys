@@ -45,6 +45,7 @@ internal static class ModuleCommandCatalog
         new EnvironmentVariablesModuleCommandProvider(),
         new HostsModuleCommandProvider(),
         new RegistryPreviewModuleCommandProvider(),
+        new SyntheticScaleModuleCommandProvider(),
     ];
 
     public static IListItem[] GetAllItems()
