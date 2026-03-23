@@ -1,0 +1,605 @@
+{
+  "packId": "fileregistryops-catalog-11",
+  "rules": [
+    {
+      "id": "fileregistryops-catalog-11-11-000",
+      "handler": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Services.FileService00",
+      "strategy": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Strategies.FileStrategy00",
+      "action": "rename",
+      "priority": 1,
+      "enabled": false
+    },
+    {
+      "id": "fileregistryops-catalog-11-11-001",
+      "handler": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Services.RegistryService01",
+      "strategy": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Strategies.RegistryStrategy01",
+      "action": "normalize",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "fileregistryops-catalog-11-11-002",
+      "handler": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Services.RenameService02",
+      "strategy": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Strategies.RenameStrategy02",
+      "action": "mutate",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "fileregistryops-catalog-11-11-003",
+      "handler": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Services.MetadataService03",
+      "strategy": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Strategies.MetadataStrategy03",
+      "action": "snapshot",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "fileregistryops-catalog-11-11-004",
+      "handler": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Services.PolicyService04",
+      "strategy": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Strategies.PolicyStrategy04",
+      "action": "validate",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "fileregistryops-catalog-11-11-005",
+      "handler": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Services.EntryService05",
+      "strategy": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Strategies.EntryStrategy05",
+      "action": "catalog",
+      "priority": 6,
+      "enabled": false
+    },
+    {
+      "id": "fileregistryops-catalog-11-11-006",
+      "handler": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Services.ManifestService06",
+      "strategy": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Strategies.ManifestStrategy06",
+      "action": "reconcile",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "fileregistryops-catalog-11-11-007",
+      "handler": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Services.RuleService07",
+      "strategy": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Strategies.RuleStrategy07",
+      "action": "cleanup",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "fileregistryops-catalog-11-11-008",
+      "handler": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Services.SnapshotService08",
+      "strategy": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Strategies.SnapshotStrategy08",
+      "action": "rename",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "fileregistryops-catalog-11-11-009",
+      "handler": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Services.OperationService09",
+      "strategy": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Strategies.OperationStrategy09",
+      "action": "normalize",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "fileregistryops-catalog-11-11-010",
+      "handler": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Services.CatalogService10",
+      "strategy": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Strategies.CatalogStrategy10",
+      "action": "mutate",
+      "priority": 4,
+      "enabled": false
+    },
+    {
+      "id": "fileregistryops-catalog-11-11-011",
+      "handler": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Services.DirectiveService11",
+      "strategy": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Strategies.DirectiveStrategy11",
+      "action": "snapshot",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "fileregistryops-catalog-11-11-012",
+      "handler": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Services.FileService12",
+      "strategy": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Strategies.FileStrategy12",
+      "action": "validate",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "fileregistryops-catalog-11-11-013",
+      "handler": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Services.RegistryService13",
+      "strategy": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Strategies.RegistryStrategy13",
+      "action": "catalog",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "fileregistryops-catalog-11-11-014",
+      "handler": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Services.RenameService14",
+      "strategy": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Strategies.RenameStrategy14",
+      "action": "reconcile",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "fileregistryops-catalog-11-11-015",
+      "handler": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Services.MetadataService15",
+      "strategy": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Strategies.MetadataStrategy15",
+      "action": "cleanup",
+      "priority": 2,
+      "enabled": false
+    },
+    {
+      "id": "fileregistryops-catalog-11-11-016",
+      "handler": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Services.PolicyService16",
+      "strategy": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Strategies.PolicyStrategy16",
+      "action": "rename",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "fileregistryops-catalog-11-11-017",
+      "handler": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Services.EntryService17",
+      "strategy": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Strategies.EntryStrategy17",
+      "action": "normalize",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "fileregistryops-catalog-11-11-018",
+      "handler": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Services.ManifestService18",
+      "strategy": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Strategies.ManifestStrategy18",
+      "action": "mutate",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "fileregistryops-catalog-11-11-019",
+      "handler": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Services.RuleService19",
+      "strategy": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Strategies.RuleStrategy19",
+      "action": "snapshot",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "fileregistryops-catalog-11-11-020",
+      "handler": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Services.SnapshotService20",
+      "strategy": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Strategies.SnapshotStrategy20",
+      "action": "validate",
+      "priority": 7,
+      "enabled": false
+    },
+    {
+      "id": "fileregistryops-catalog-11-11-021",
+      "handler": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Services.OperationService21",
+      "strategy": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Strategies.OperationStrategy21",
+      "action": "catalog",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "fileregistryops-catalog-11-11-022",
+      "handler": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Services.CatalogService22",
+      "strategy": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Strategies.CatalogStrategy22",
+      "action": "reconcile",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "fileregistryops-catalog-11-11-023",
+      "handler": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Services.DirectiveService23",
+      "strategy": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Strategies.DirectiveStrategy23",
+      "action": "cleanup",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "fileregistryops-catalog-11-11-024",
+      "handler": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Services.FileService24",
+      "strategy": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Strategies.FileStrategy24",
+      "action": "rename",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "fileregistryops-catalog-11-11-025",
+      "handler": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Services.RegistryService25",
+      "strategy": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Strategies.RegistryStrategy25",
+      "action": "normalize",
+      "priority": 5,
+      "enabled": false
+    },
+    {
+      "id": "fileregistryops-catalog-11-11-026",
+      "handler": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Services.RenameService26",
+      "strategy": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Strategies.RenameStrategy26",
+      "action": "mutate",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "fileregistryops-catalog-11-11-027",
+      "handler": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Services.MetadataService27",
+      "strategy": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Strategies.MetadataStrategy27",
+      "action": "snapshot",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "fileregistryops-catalog-11-11-028",
+      "handler": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Services.PolicyService28",
+      "strategy": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Strategies.PolicyStrategy28",
+      "action": "validate",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "fileregistryops-catalog-11-11-029",
+      "handler": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Services.EntryService29",
+      "strategy": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Strategies.EntryStrategy29",
+      "action": "catalog",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "fileregistryops-catalog-11-11-030",
+      "handler": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Services.ManifestService30",
+      "strategy": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Strategies.ManifestStrategy30",
+      "action": "reconcile",
+      "priority": 3,
+      "enabled": false
+    },
+    {
+      "id": "fileregistryops-catalog-11-11-031",
+      "handler": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Services.RuleService31",
+      "strategy": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Strategies.RuleStrategy31",
+      "action": "cleanup",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "fileregistryops-catalog-11-11-032",
+      "handler": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Services.SnapshotService32",
+      "strategy": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Strategies.SnapshotStrategy32",
+      "action": "rename",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "fileregistryops-catalog-11-11-033",
+      "handler": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Services.OperationService33",
+      "strategy": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Strategies.OperationStrategy33",
+      "action": "normalize",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "fileregistryops-catalog-11-11-034",
+      "handler": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Services.CatalogService34",
+      "strategy": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Strategies.CatalogStrategy34",
+      "action": "mutate",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "fileregistryops-catalog-11-11-035",
+      "handler": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Services.DirectiveService35",
+      "strategy": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Strategies.DirectiveStrategy35",
+      "action": "snapshot",
+      "priority": 1,
+      "enabled": false
+    },
+    {
+      "id": "fileregistryops-catalog-11-11-036",
+      "handler": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Services.FileService36",
+      "strategy": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Strategies.FileStrategy36",
+      "action": "validate",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "fileregistryops-catalog-11-11-037",
+      "handler": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Services.RegistryService37",
+      "strategy": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Strategies.RegistryStrategy37",
+      "action": "catalog",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "fileregistryops-catalog-11-11-038",
+      "handler": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Services.RenameService38",
+      "strategy": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Strategies.RenameStrategy38",
+      "action": "reconcile",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "fileregistryops-catalog-11-11-039",
+      "handler": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Services.MetadataService39",
+      "strategy": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Strategies.MetadataStrategy39",
+      "action": "cleanup",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "fileregistryops-catalog-11-11-040",
+      "handler": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Services.PolicyService40",
+      "strategy": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Strategies.PolicyStrategy40",
+      "action": "rename",
+      "priority": 6,
+      "enabled": false
+    },
+    {
+      "id": "fileregistryops-catalog-11-11-041",
+      "handler": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Services.EntryService41",
+      "strategy": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Strategies.EntryStrategy41",
+      "action": "normalize",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "fileregistryops-catalog-11-11-042",
+      "handler": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Services.ManifestService42",
+      "strategy": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Strategies.ManifestStrategy42",
+      "action": "mutate",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "fileregistryops-catalog-11-11-043",
+      "handler": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Services.RuleService43",
+      "strategy": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Strategies.RuleStrategy43",
+      "action": "snapshot",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "fileregistryops-catalog-11-11-044",
+      "handler": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Services.SnapshotService44",
+      "strategy": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Strategies.SnapshotStrategy44",
+      "action": "validate",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "fileregistryops-catalog-11-11-045",
+      "handler": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Services.OperationService45",
+      "strategy": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Strategies.OperationStrategy45",
+      "action": "catalog",
+      "priority": 4,
+      "enabled": false
+    },
+    {
+      "id": "fileregistryops-catalog-11-11-046",
+      "handler": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Services.CatalogService46",
+      "strategy": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Strategies.CatalogStrategy46",
+      "action": "reconcile",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "fileregistryops-catalog-11-11-047",
+      "handler": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Services.DirectiveService47",
+      "strategy": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Strategies.DirectiveStrategy47",
+      "action": "cleanup",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "fileregistryops-catalog-11-11-048",
+      "handler": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Services.FileService48",
+      "strategy": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Strategies.FileStrategy48",
+      "action": "rename",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "fileregistryops-catalog-11-11-049",
+      "handler": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Services.RegistryService49",
+      "strategy": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Strategies.RegistryStrategy49",
+      "action": "normalize",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "fileregistryops-catalog-11-11-050",
+      "handler": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Services.RenameService50",
+      "strategy": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Strategies.RenameStrategy50",
+      "action": "mutate",
+      "priority": 2,
+      "enabled": false
+    },
+    {
+      "id": "fileregistryops-catalog-11-11-051",
+      "handler": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Services.MetadataService51",
+      "strategy": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Strategies.MetadataStrategy51",
+      "action": "snapshot",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "fileregistryops-catalog-11-11-052",
+      "handler": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Services.PolicyService52",
+      "strategy": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Strategies.PolicyStrategy52",
+      "action": "validate",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "fileregistryops-catalog-11-11-053",
+      "handler": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Services.EntryService53",
+      "strategy": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Strategies.EntryStrategy53",
+      "action": "catalog",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "fileregistryops-catalog-11-11-054",
+      "handler": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Services.ManifestService54",
+      "strategy": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Strategies.ManifestStrategy54",
+      "action": "reconcile",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "fileregistryops-catalog-11-11-055",
+      "handler": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Services.RuleService55",
+      "strategy": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Strategies.RuleStrategy55",
+      "action": "cleanup",
+      "priority": 7,
+      "enabled": false
+    },
+    {
+      "id": "fileregistryops-catalog-11-11-056",
+      "handler": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Services.SnapshotService56",
+      "strategy": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Strategies.SnapshotStrategy56",
+      "action": "rename",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "fileregistryops-catalog-11-11-057",
+      "handler": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Services.OperationService57",
+      "strategy": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Strategies.OperationStrategy57",
+      "action": "normalize",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "fileregistryops-catalog-11-11-058",
+      "handler": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Services.CatalogService58",
+      "strategy": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Strategies.CatalogStrategy58",
+      "action": "mutate",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "fileregistryops-catalog-11-11-059",
+      "handler": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Services.DirectiveService59",
+      "strategy": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Strategies.DirectiveStrategy59",
+      "action": "snapshot",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "fileregistryops-catalog-11-11-060",
+      "handler": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Services.FileService60",
+      "strategy": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Strategies.FileStrategy60",
+      "action": "validate",
+      "priority": 5,
+      "enabled": false
+    },
+    {
+      "id": "fileregistryops-catalog-11-11-061",
+      "handler": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Services.RegistryService61",
+      "strategy": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Strategies.RegistryStrategy61",
+      "action": "catalog",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "fileregistryops-catalog-11-11-062",
+      "handler": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Services.RenameService62",
+      "strategy": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Strategies.RenameStrategy62",
+      "action": "reconcile",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "fileregistryops-catalog-11-11-063",
+      "handler": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Services.MetadataService63",
+      "strategy": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Strategies.MetadataStrategy63",
+      "action": "cleanup",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "fileregistryops-catalog-11-11-064",
+      "handler": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Services.PolicyService64",
+      "strategy": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Strategies.PolicyStrategy64",
+      "action": "rename",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "fileregistryops-catalog-11-11-065",
+      "handler": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Services.EntryService65",
+      "strategy": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Strategies.EntryStrategy65",
+      "action": "normalize",
+      "priority": 3,
+      "enabled": false
+    },
+    {
+      "id": "fileregistryops-catalog-11-11-066",
+      "handler": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Services.ManifestService66",
+      "strategy": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Strategies.ManifestStrategy66",
+      "action": "mutate",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "fileregistryops-catalog-11-11-067",
+      "handler": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Services.RuleService67",
+      "strategy": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Strategies.RuleStrategy67",
+      "action": "snapshot",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "fileregistryops-catalog-11-11-068",
+      "handler": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Services.SnapshotService68",
+      "strategy": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Strategies.SnapshotStrategy68",
+      "action": "validate",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "fileregistryops-catalog-11-11-069",
+      "handler": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Services.OperationService69",
+      "strategy": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Strategies.OperationStrategy69",
+      "action": "catalog",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "fileregistryops-catalog-11-11-070",
+      "handler": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Services.CatalogService70",
+      "strategy": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Strategies.CatalogStrategy70",
+      "action": "reconcile",
+      "priority": 1,
+      "enabled": false
+    },
+    {
+      "id": "fileregistryops-catalog-11-11-071",
+      "handler": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Services.DirectiveService71",
+      "strategy": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Strategies.DirectiveStrategy71",
+      "action": "cleanup",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "fileregistryops-catalog-11-11-072",
+      "handler": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Services.FileService72",
+      "strategy": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Strategies.FileStrategy72",
+      "action": "rename",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "fileregistryops-catalog-11-11-073",
+      "handler": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Services.RegistryService73",
+      "strategy": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Strategies.RegistryStrategy73",
+      "action": "normalize",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "fileregistryops-catalog-11-11-074",
+      "handler": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Services.RenameService74",
+      "strategy": "SyntheticScale.FileRegistryOps.FileregistryopsCatalog11.Strategies.RenameStrategy74",
+      "action": "mutate",
+      "priority": 5,
+      "enabled": true
+    }
+  ]
+}

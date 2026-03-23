@@ -1,0 +1,88 @@
+CREATE TABLE IF NOT EXISTS pack_interactive_06_snapshot_dashboard_01 (
+    id INTEGER PRIMARY KEY,
+    pack_id TEXT NOT NULL,
+    noun TEXT NOT NULL,
+    verb TEXT NOT NULL,
+    weight INTEGER NOT NULL
+);
+
+INSERT INTO pack_interactive_06_snapshot_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-snapshot-dashboard', 'entry', 'catalog', 1);
+INSERT INTO pack_interactive_06_snapshot_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-snapshot-dashboard', 'manifest', 'reconcile', 2);
+INSERT INTO pack_interactive_06_snapshot_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-snapshot-dashboard', 'rule', 'cleanup', 3);
+INSERT INTO pack_interactive_06_snapshot_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-snapshot-dashboard', 'snapshot', 'rename', 4);
+INSERT INTO pack_interactive_06_snapshot_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-snapshot-dashboard', 'operation', 'normalize', 5);
+INSERT INTO pack_interactive_06_snapshot_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-snapshot-dashboard', 'catalog', 'mutate', 6);
+INSERT INTO pack_interactive_06_snapshot_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-snapshot-dashboard', 'entry', 'catalog', 7);
+INSERT INTO pack_interactive_06_snapshot_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-snapshot-dashboard', 'manifest', 'reconcile', 8);
+INSERT INTO pack_interactive_06_snapshot_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-snapshot-dashboard', 'rule', 'cleanup', 9);
+INSERT INTO pack_interactive_06_snapshot_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-snapshot-dashboard', 'snapshot', 'rename', 10);
+INSERT INTO pack_interactive_06_snapshot_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-snapshot-dashboard', 'operation', 'normalize', 11);
+INSERT INTO pack_interactive_06_snapshot_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-snapshot-dashboard', 'catalog', 'mutate', 12);
+INSERT INTO pack_interactive_06_snapshot_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-snapshot-dashboard', 'entry', 'catalog', 13);
+INSERT INTO pack_interactive_06_snapshot_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-snapshot-dashboard', 'manifest', 'reconcile', 14);
+INSERT INTO pack_interactive_06_snapshot_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-snapshot-dashboard', 'rule', 'cleanup', 15);
+INSERT INTO pack_interactive_06_snapshot_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-snapshot-dashboard', 'snapshot', 'rename', 16);
+INSERT INTO pack_interactive_06_snapshot_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-snapshot-dashboard', 'operation', 'normalize', 17);
+INSERT INTO pack_interactive_06_snapshot_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-snapshot-dashboard', 'catalog', 'mutate', 1);
+INSERT INTO pack_interactive_06_snapshot_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-snapshot-dashboard', 'entry', 'catalog', 2);
+INSERT INTO pack_interactive_06_snapshot_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-snapshot-dashboard', 'manifest', 'reconcile', 3);
+INSERT INTO pack_interactive_06_snapshot_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-snapshot-dashboard', 'rule', 'cleanup', 4);
+INSERT INTO pack_interactive_06_snapshot_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-snapshot-dashboard', 'snapshot', 'rename', 5);
+INSERT INTO pack_interactive_06_snapshot_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-snapshot-dashboard', 'operation', 'normalize', 6);
+INSERT INTO pack_interactive_06_snapshot_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-snapshot-dashboard', 'catalog', 'mutate', 7);
+INSERT INTO pack_interactive_06_snapshot_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-snapshot-dashboard', 'entry', 'catalog', 8);
+INSERT INTO pack_interactive_06_snapshot_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-snapshot-dashboard', 'manifest', 'reconcile', 9);
+INSERT INTO pack_interactive_06_snapshot_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-snapshot-dashboard', 'rule', 'cleanup', 10);
+INSERT INTO pack_interactive_06_snapshot_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-snapshot-dashboard', 'snapshot', 'rename', 11);
+INSERT INTO pack_interactive_06_snapshot_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-snapshot-dashboard', 'operation', 'normalize', 12);
+INSERT INTO pack_interactive_06_snapshot_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-snapshot-dashboard', 'catalog', 'mutate', 13);
+INSERT INTO pack_interactive_06_snapshot_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-snapshot-dashboard', 'entry', 'catalog', 14);
+INSERT INTO pack_interactive_06_snapshot_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-snapshot-dashboard', 'manifest', 'reconcile', 15);
+INSERT INTO pack_interactive_06_snapshot_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-snapshot-dashboard', 'rule', 'cleanup', 16);
+INSERT INTO pack_interactive_06_snapshot_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-snapshot-dashboard', 'snapshot', 'rename', 17);
+INSERT INTO pack_interactive_06_snapshot_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-snapshot-dashboard', 'operation', 'normalize', 1);
+INSERT INTO pack_interactive_06_snapshot_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-snapshot-dashboard', 'catalog', 'mutate', 2);
+INSERT INTO pack_interactive_06_snapshot_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-snapshot-dashboard', 'entry', 'catalog', 3);
+INSERT INTO pack_interactive_06_snapshot_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-snapshot-dashboard', 'manifest', 'reconcile', 4);
+INSERT INTO pack_interactive_06_snapshot_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-snapshot-dashboard', 'rule', 'cleanup', 5);
+INSERT INTO pack_interactive_06_snapshot_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-snapshot-dashboard', 'snapshot', 'rename', 6);
+INSERT INTO pack_interactive_06_snapshot_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-snapshot-dashboard', 'operation', 'normalize', 7);
+INSERT INTO pack_interactive_06_snapshot_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-snapshot-dashboard', 'catalog', 'mutate', 8);
+INSERT INTO pack_interactive_06_snapshot_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-snapshot-dashboard', 'entry', 'catalog', 9);
+INSERT INTO pack_interactive_06_snapshot_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-snapshot-dashboard', 'manifest', 'reconcile', 10);
+INSERT INTO pack_interactive_06_snapshot_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-snapshot-dashboard', 'rule', 'cleanup', 11);
+INSERT INTO pack_interactive_06_snapshot_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-snapshot-dashboard', 'snapshot', 'rename', 12);
+INSERT INTO pack_interactive_06_snapshot_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-snapshot-dashboard', 'operation', 'normalize', 13);
+INSERT INTO pack_interactive_06_snapshot_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-snapshot-dashboard', 'catalog', 'mutate', 14);
+INSERT INTO pack_interactive_06_snapshot_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-snapshot-dashboard', 'entry', 'catalog', 15);
+INSERT INTO pack_interactive_06_snapshot_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-snapshot-dashboard', 'manifest', 'reconcile', 16);
+INSERT INTO pack_interactive_06_snapshot_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-snapshot-dashboard', 'rule', 'cleanup', 17);
+INSERT INTO pack_interactive_06_snapshot_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-snapshot-dashboard', 'snapshot', 'rename', 1);
+INSERT INTO pack_interactive_06_snapshot_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-snapshot-dashboard', 'operation', 'normalize', 2);
+INSERT INTO pack_interactive_06_snapshot_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-snapshot-dashboard', 'catalog', 'mutate', 3);
+INSERT INTO pack_interactive_06_snapshot_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-snapshot-dashboard', 'entry', 'catalog', 4);
+INSERT INTO pack_interactive_06_snapshot_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-snapshot-dashboard', 'manifest', 'reconcile', 5);
+INSERT INTO pack_interactive_06_snapshot_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-snapshot-dashboard', 'rule', 'cleanup', 6);
+INSERT INTO pack_interactive_06_snapshot_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-snapshot-dashboard', 'snapshot', 'rename', 7);
+INSERT INTO pack_interactive_06_snapshot_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-snapshot-dashboard', 'operation', 'normalize', 8);
+INSERT INTO pack_interactive_06_snapshot_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-snapshot-dashboard', 'catalog', 'mutate', 9);
+INSERT INTO pack_interactive_06_snapshot_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-snapshot-dashboard', 'entry', 'catalog', 10);
+INSERT INTO pack_interactive_06_snapshot_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-snapshot-dashboard', 'manifest', 'reconcile', 11);
+INSERT INTO pack_interactive_06_snapshot_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-snapshot-dashboard', 'rule', 'cleanup', 12);
+INSERT INTO pack_interactive_06_snapshot_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-snapshot-dashboard', 'snapshot', 'rename', 13);
+INSERT INTO pack_interactive_06_snapshot_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-snapshot-dashboard', 'operation', 'normalize', 14);
+INSERT INTO pack_interactive_06_snapshot_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-snapshot-dashboard', 'catalog', 'mutate', 15);
+INSERT INTO pack_interactive_06_snapshot_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-snapshot-dashboard', 'entry', 'catalog', 16);
+INSERT INTO pack_interactive_06_snapshot_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-snapshot-dashboard', 'manifest', 'reconcile', 17);
+INSERT INTO pack_interactive_06_snapshot_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-snapshot-dashboard', 'rule', 'cleanup', 1);
+INSERT INTO pack_interactive_06_snapshot_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-snapshot-dashboard', 'snapshot', 'rename', 2);
+INSERT INTO pack_interactive_06_snapshot_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-snapshot-dashboard', 'operation', 'normalize', 3);
+INSERT INTO pack_interactive_06_snapshot_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-snapshot-dashboard', 'catalog', 'mutate', 4);
+INSERT INTO pack_interactive_06_snapshot_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-snapshot-dashboard', 'entry', 'catalog', 5);
+INSERT INTO pack_interactive_06_snapshot_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-snapshot-dashboard', 'manifest', 'reconcile', 6);
+INSERT INTO pack_interactive_06_snapshot_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-snapshot-dashboard', 'rule', 'cleanup', 7);
+INSERT INTO pack_interactive_06_snapshot_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-snapshot-dashboard', 'snapshot', 'rename', 8);
+INSERT INTO pack_interactive_06_snapshot_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-snapshot-dashboard', 'operation', 'normalize', 9);
+INSERT INTO pack_interactive_06_snapshot_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-snapshot-dashboard', 'catalog', 'mutate', 10);
+INSERT INTO pack_interactive_06_snapshot_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-snapshot-dashboard', 'entry', 'catalog', 11);
+INSERT INTO pack_interactive_06_snapshot_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-snapshot-dashboard', 'manifest', 'reconcile', 12);

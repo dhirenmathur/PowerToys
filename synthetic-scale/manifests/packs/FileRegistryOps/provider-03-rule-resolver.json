@@ -1,0 +1,119 @@
+{
+  "contract": "PackManifest",
+  "schemaVersion": "1.0",
+  "suite": "FileRegistryOps",
+  "packId": "provider-03-rule-resolver",
+  "displayName": "Provider 03 Rule Resolver",
+  "description": "Provider 03 Rule Resolver handles file metadata, registry mutation, rename policies, and content operations flows centered on rename, metadata, policy.",
+  "archetype": "ProviderPack",
+  "integrationMode": "isolated",
+  "sizeBudget": {
+    "targetFiles": 250,
+    "targetLines": 105000
+  },
+  "domainNouns": [
+    "Rename",
+    "Metadata",
+    "Policy",
+    "Entry",
+    "Manifest",
+    "Rule"
+  ],
+  "behaviors": [
+    "mutate",
+    "snapshot",
+    "validate",
+    "catalog",
+    "reconcile",
+    "cleanup"
+  ],
+  "inheritanceTree": {
+    "csharp": [
+      "PackAgentBase<TContext, TResult>",
+      "ExecutionCoordinatorBase",
+      "PipelineStrategyBase<TState>"
+    ],
+    "native": [
+      "pack_runtime_state",
+      "pack_provider_vtable",
+      "pack_module_adapter"
+    ]
+  },
+  "settings": [
+    {
+      "name": "renamePolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how rename data is processed during mutate flows."
+    },
+    {
+      "name": "metadataPolicy",
+      "type": "int",
+      "default": 13,
+      "description": "Controls how metadata data is processed during snapshot flows."
+    },
+    {
+      "name": "policyPolicy",
+      "type": "string",
+      "default": "policy",
+      "description": "Controls how policy data is processed during validate flows."
+    },
+    {
+      "name": "entryPolicy",
+      "type": "enum",
+      "default": "EntryMode",
+      "description": "Controls how entry data is processed during catalog flows."
+    },
+    {
+      "name": "manifestPolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how manifest data is processed during reconcile flows."
+    },
+    {
+      "name": "rulePolicy",
+      "type": "int",
+      "default": 17,
+      "description": "Controls how rule data is processed during cleanup flows."
+    }
+  ],
+  "resources": [
+    "RenameResource",
+    "MetadataResource",
+    "PolicyResource",
+    "EntryResource",
+    "ManifestResource",
+    "RuleResource"
+  ],
+  "dependencies": [
+    "fileregistryops.shared.contracts",
+    "fileregistryops.shared.telemetry",
+    "provider-02-file-catalog"
+  ],
+  "tests": [
+    "Validate rename reconciliation under mutate flows",
+    "Validate metadata reconciliation under snapshot flows",
+    "Validate policy reconciliation under validate flows",
+    "Validate entry reconciliation under catalog flows"
+  ],
+  "schemas": [
+    "RenameSchema",
+    "MetadataSchema",
+    "PolicySchema",
+    "EntrySchema"
+  ],
+  "generatedArtifacts": {
+    "expectedFiles": 250,
+    "targetLines": 105000,
+    "templateRef": "templates/ProviderPack.template.json",
+    "graphStressors": [
+      "duplicate-type-names",
+      "partial-classes",
+      "generic-repositories",
+      "xaml-code-behind",
+      "com-style-idl",
+      "schema-to-code-links",
+      "test-production-mirror"
+    ]
+  }
+}

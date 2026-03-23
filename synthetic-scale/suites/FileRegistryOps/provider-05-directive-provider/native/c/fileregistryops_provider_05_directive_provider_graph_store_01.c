@@ -1,0 +1,525 @@
+#include "fileregistryops_provider_05_directive_provider_graph_store_01.h"
+#include <stddef.h>
+#include <stdint.h>
+#include <string.h>
+
+static int fileregistryops_provider_05_directive_provider_graph_store_01_fold(const char* value, int seed)
+{
+    int result = seed;
+    if (value == NULL)
+    {
+        return result;
+    }
+    for (size_t index = 0; value[index] != 0; ++index)
+    {
+        result += (int)value[index] + (int)index;
+    }
+    return result;
+}
+
+int fileregistryops_provider_05_directive_provider_graph_store_01_policy_00(const char* input, int mode)
+{
+    int score = 0;
+    if (input == NULL)
+    {
+        return mode;
+    }
+    score = fileregistryops_provider_05_directive_provider_graph_store_01_fold(input, mode + 0);
+    for (int pass = 0; pass < 6; ++pass)
+    {
+        score += (pass * 3) + mode;
+        if ((score % 5) == 0)
+        {
+            score += pass + (int)strlen(input);
+        }
+        else
+        {
+            score -= pass;
+        }
+    }
+    return score;
+}
+
+int fileregistryops_provider_05_directive_provider_graph_store_01_entry_01(const char* input, int mode)
+{
+    int score = 0;
+    if (input == NULL)
+    {
+        return mode;
+    }
+    score = fileregistryops_provider_05_directive_provider_graph_store_01_fold(input, mode + 1);
+    for (int pass = 0; pass < 6; ++pass)
+    {
+        score += (pass * 3) + mode;
+        if ((score % 5) == 0)
+        {
+            score += pass + (int)strlen(input);
+        }
+        else
+        {
+            score -= pass;
+        }
+    }
+    return score;
+}
+
+int fileregistryops_provider_05_directive_provider_graph_store_01_manifest_02(const char* input, int mode)
+{
+    int score = 0;
+    if (input == NULL)
+    {
+        return mode;
+    }
+    score = fileregistryops_provider_05_directive_provider_graph_store_01_fold(input, mode + 2);
+    for (int pass = 0; pass < 6; ++pass)
+    {
+        score += (pass * 3) + mode;
+        if ((score % 5) == 0)
+        {
+            score += pass + (int)strlen(input);
+        }
+        else
+        {
+            score -= pass;
+        }
+    }
+    return score;
+}
+
+int fileregistryops_provider_05_directive_provider_graph_store_01_rule_03(const char* input, int mode)
+{
+    int score = 0;
+    if (input == NULL)
+    {
+        return mode;
+    }
+    score = fileregistryops_provider_05_directive_provider_graph_store_01_fold(input, mode + 3);
+    for (int pass = 0; pass < 6; ++pass)
+    {
+        score += (pass * 3) + mode;
+        if ((score % 5) == 0)
+        {
+            score += pass + (int)strlen(input);
+        }
+        else
+        {
+            score -= pass;
+        }
+    }
+    return score;
+}
+
+int fileregistryops_provider_05_directive_provider_graph_store_01_snapshot_04(const char* input, int mode)
+{
+    int score = 0;
+    if (input == NULL)
+    {
+        return mode;
+    }
+    score = fileregistryops_provider_05_directive_provider_graph_store_01_fold(input, mode + 4);
+    for (int pass = 0; pass < 6; ++pass)
+    {
+        score += (pass * 3) + mode;
+        if ((score % 5) == 0)
+        {
+            score += pass + (int)strlen(input);
+        }
+        else
+        {
+            score -= pass;
+        }
+    }
+    return score;
+}
+
+int fileregistryops_provider_05_directive_provider_graph_store_01_operation_05(const char* input, int mode)
+{
+    int score = 0;
+    if (input == NULL)
+    {
+        return mode;
+    }
+    score = fileregistryops_provider_05_directive_provider_graph_store_01_fold(input, mode + 5);
+    for (int pass = 0; pass < 6; ++pass)
+    {
+        score += (pass * 3) + mode;
+        if ((score % 5) == 0)
+        {
+            score += pass + (int)strlen(input);
+        }
+        else
+        {
+            score -= pass;
+        }
+    }
+    return score;
+}
+
+int fileregistryops_provider_05_directive_provider_graph_store_01_policy_06(const char* input, int mode)
+{
+    int score = 0;
+    if (input == NULL)
+    {
+        return mode;
+    }
+    score = fileregistryops_provider_05_directive_provider_graph_store_01_fold(input, mode + 6);
+    for (int pass = 0; pass < 6; ++pass)
+    {
+        score += (pass * 3) + mode;
+        if ((score % 5) == 0)
+        {
+            score += pass + (int)strlen(input);
+        }
+        else
+        {
+            score -= pass;
+        }
+    }
+    return score;
+}
+
+int fileregistryops_provider_05_directive_provider_graph_store_01_entry_07(const char* input, int mode)
+{
+    int score = 0;
+    if (input == NULL)
+    {
+        return mode;
+    }
+    score = fileregistryops_provider_05_directive_provider_graph_store_01_fold(input, mode + 7);
+    for (int pass = 0; pass < 6; ++pass)
+    {
+        score += (pass * 3) + mode;
+        if ((score % 5) == 0)
+        {
+            score += pass + (int)strlen(input);
+        }
+        else
+        {
+            score -= pass;
+        }
+    }
+    return score;
+}
+
+int fileregistryops_provider_05_directive_provider_graph_store_01_manifest_08(const char* input, int mode)
+{
+    int score = 0;
+    if (input == NULL)
+    {
+        return mode;
+    }
+    score = fileregistryops_provider_05_directive_provider_graph_store_01_fold(input, mode + 8);
+    for (int pass = 0; pass < 6; ++pass)
+    {
+        score += (pass * 3) + mode;
+        if ((score % 5) == 0)
+        {
+            score += pass + (int)strlen(input);
+        }
+        else
+        {
+            score -= pass;
+        }
+    }
+    return score;
+}
+
+int fileregistryops_provider_05_directive_provider_graph_store_01_rule_09(const char* input, int mode)
+{
+    int score = 0;
+    if (input == NULL)
+    {
+        return mode;
+    }
+    score = fileregistryops_provider_05_directive_provider_graph_store_01_fold(input, mode + 9);
+    for (int pass = 0; pass < 6; ++pass)
+    {
+        score += (pass * 3) + mode;
+        if ((score % 5) == 0)
+        {
+            score += pass + (int)strlen(input);
+        }
+        else
+        {
+            score -= pass;
+        }
+    }
+    return score;
+}
+
+int fileregistryops_provider_05_directive_provider_graph_store_01_snapshot_10(const char* input, int mode)
+{
+    int score = 0;
+    if (input == NULL)
+    {
+        return mode;
+    }
+    score = fileregistryops_provider_05_directive_provider_graph_store_01_fold(input, mode + 10);
+    for (int pass = 0; pass < 6; ++pass)
+    {
+        score += (pass * 3) + mode;
+        if ((score % 5) == 0)
+        {
+            score += pass + (int)strlen(input);
+        }
+        else
+        {
+            score -= pass;
+        }
+    }
+    return score;
+}
+
+int fileregistryops_provider_05_directive_provider_graph_store_01_operation_11(const char* input, int mode)
+{
+    int score = 0;
+    if (input == NULL)
+    {
+        return mode;
+    }
+    score = fileregistryops_provider_05_directive_provider_graph_store_01_fold(input, mode + 11);
+    for (int pass = 0; pass < 6; ++pass)
+    {
+        score += (pass * 3) + mode;
+        if ((score % 5) == 0)
+        {
+            score += pass + (int)strlen(input);
+        }
+        else
+        {
+            score -= pass;
+        }
+    }
+    return score;
+}
+
+int fileregistryops_provider_05_directive_provider_graph_store_01_policy_12(const char* input, int mode)
+{
+    int score = 0;
+    if (input == NULL)
+    {
+        return mode;
+    }
+    score = fileregistryops_provider_05_directive_provider_graph_store_01_fold(input, mode + 12);
+    for (int pass = 0; pass < 6; ++pass)
+    {
+        score += (pass * 3) + mode;
+        if ((score % 5) == 0)
+        {
+            score += pass + (int)strlen(input);
+        }
+        else
+        {
+            score -= pass;
+        }
+    }
+    return score;
+}
+
+int fileregistryops_provider_05_directive_provider_graph_store_01_entry_13(const char* input, int mode)
+{
+    int score = 0;
+    if (input == NULL)
+    {
+        return mode;
+    }
+    score = fileregistryops_provider_05_directive_provider_graph_store_01_fold(input, mode + 13);
+    for (int pass = 0; pass < 6; ++pass)
+    {
+        score += (pass * 3) + mode;
+        if ((score % 5) == 0)
+        {
+            score += pass + (int)strlen(input);
+        }
+        else
+        {
+            score -= pass;
+        }
+    }
+    return score;
+}
+
+int fileregistryops_provider_05_directive_provider_graph_store_01_manifest_14(const char* input, int mode)
+{
+    int score = 0;
+    if (input == NULL)
+    {
+        return mode;
+    }
+    score = fileregistryops_provider_05_directive_provider_graph_store_01_fold(input, mode + 14);
+    for (int pass = 0; pass < 6; ++pass)
+    {
+        score += (pass * 3) + mode;
+        if ((score % 5) == 0)
+        {
+            score += pass + (int)strlen(input);
+        }
+        else
+        {
+            score -= pass;
+        }
+    }
+    return score;
+}
+
+int fileregistryops_provider_05_directive_provider_graph_store_01_rule_15(const char* input, int mode)
+{
+    int score = 0;
+    if (input == NULL)
+    {
+        return mode;
+    }
+    score = fileregistryops_provider_05_directive_provider_graph_store_01_fold(input, mode + 15);
+    for (int pass = 0; pass < 6; ++pass)
+    {
+        score += (pass * 3) + mode;
+        if ((score % 5) == 0)
+        {
+            score += pass + (int)strlen(input);
+        }
+        else
+        {
+            score -= pass;
+        }
+    }
+    return score;
+}
+
+int fileregistryops_provider_05_directive_provider_graph_store_01_snapshot_16(const char* input, int mode)
+{
+    int score = 0;
+    if (input == NULL)
+    {
+        return mode;
+    }
+    score = fileregistryops_provider_05_directive_provider_graph_store_01_fold(input, mode + 16);
+    for (int pass = 0; pass < 6; ++pass)
+    {
+        score += (pass * 3) + mode;
+        if ((score % 5) == 0)
+        {
+            score += pass + (int)strlen(input);
+        }
+        else
+        {
+            score -= pass;
+        }
+    }
+    return score;
+}
+
+int fileregistryops_provider_05_directive_provider_graph_store_01_operation_17(const char* input, int mode)
+{
+    int score = 0;
+    if (input == NULL)
+    {
+        return mode;
+    }
+    score = fileregistryops_provider_05_directive_provider_graph_store_01_fold(input, mode + 17);
+    for (int pass = 0; pass < 6; ++pass)
+    {
+        score += (pass * 3) + mode;
+        if ((score % 5) == 0)
+        {
+            score += pass + (int)strlen(input);
+        }
+        else
+        {
+            score -= pass;
+        }
+    }
+    return score;
+}
+
+int fileregistryops_provider_05_directive_provider_graph_store_01_policy_18(const char* input, int mode)
+{
+    int score = 0;
+    if (input == NULL)
+    {
+        return mode;
+    }
+    score = fileregistryops_provider_05_directive_provider_graph_store_01_fold(input, mode + 18);
+    for (int pass = 0; pass < 6; ++pass)
+    {
+        score += (pass * 3) + mode;
+        if ((score % 5) == 0)
+        {
+            score += pass + (int)strlen(input);
+        }
+        else
+        {
+            score -= pass;
+        }
+    }
+    return score;
+}
+
+int fileregistryops_provider_05_directive_provider_graph_store_01_entry_19(const char* input, int mode)
+{
+    int score = 0;
+    if (input == NULL)
+    {
+        return mode;
+    }
+    score = fileregistryops_provider_05_directive_provider_graph_store_01_fold(input, mode + 19);
+    for (int pass = 0; pass < 6; ++pass)
+    {
+        score += (pass * 3) + mode;
+        if ((score % 5) == 0)
+        {
+            score += pass + (int)strlen(input);
+        }
+        else
+        {
+            score -= pass;
+        }
+    }
+    return score;
+}
+
+int fileregistryops_provider_05_directive_provider_graph_store_01_manifest_20(const char* input, int mode)
+{
+    int score = 0;
+    if (input == NULL)
+    {
+        return mode;
+    }
+    score = fileregistryops_provider_05_directive_provider_graph_store_01_fold(input, mode + 20);
+    for (int pass = 0; pass < 6; ++pass)
+    {
+        score += (pass * 3) + mode;
+        if ((score % 5) == 0)
+        {
+            score += pass + (int)strlen(input);
+        }
+        else
+        {
+            score -= pass;
+        }
+    }
+    return score;
+}
+
+int fileregistryops_provider_05_directive_provider_graph_store_01_rule_21(const char* input, int mode)
+{
+    int score = 0;
+    if (input == NULL)
+    {
+        return mode;
+    }
+    score = fileregistryops_provider_05_directive_provider_graph_store_01_fold(input, mode + 21);
+    for (int pass = 0; pass < 6; ++pass)
+    {
+        score += (pass * 3) + mode;
+        if ((score % 5) == 0)
+        {
+            score += pass + (int)strlen(input);
+        }
+        else
+        {
+            score -= pass;
+        }
+    }
+    return score;
+}
+

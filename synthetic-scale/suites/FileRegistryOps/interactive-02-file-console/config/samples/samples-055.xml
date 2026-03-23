@@ -1,0 +1,739 @@
+<catalog name="interactive-02-file-console-samples-055" namespace="SyntheticScale.FileRegistryOps.Interactive02FileConsole">
+  <entry id="0000" noun="registry" verb="normalize">
+    <handler type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Services.RegistryService00" />
+    <validator type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Strategies.RegistryStrategy00" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Telemetry.RegistrySignal00" />
+    <resource key="Registry.Resource.00" culture="en-US" />
+    <steps>
+      <step order="1" action="normalize" />
+      <step order="2" action="validate-registry" />
+      <step order="3" action="commit-registry" />
+    </steps>
+  </entry>
+  <entry id="0001" noun="rename" verb="mutate">
+    <handler type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Services.RenameService01" />
+    <validator type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Strategies.RenameStrategy01" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Telemetry.RenameSignal01" />
+    <resource key="Rename.Resource.01" culture="en-US" />
+    <steps>
+      <step order="1" action="mutate" />
+      <step order="2" action="validate-rename" />
+      <step order="3" action="commit-rename" />
+    </steps>
+  </entry>
+  <entry id="0002" noun="metadata" verb="snapshot">
+    <handler type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Services.MetadataService02" />
+    <validator type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Strategies.MetadataStrategy02" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Telemetry.MetadataSignal02" />
+    <resource key="Metadata.Resource.02" culture="en-US" />
+    <steps>
+      <step order="1" action="snapshot" />
+      <step order="2" action="validate-metadata" />
+      <step order="3" action="commit-metadata" />
+    </steps>
+  </entry>
+  <entry id="0003" noun="policy" verb="validate">
+    <handler type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Services.PolicyService03" />
+    <validator type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Strategies.PolicyStrategy03" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Telemetry.PolicySignal03" />
+    <resource key="Policy.Resource.03" culture="en-US" />
+    <steps>
+      <step order="1" action="validate" />
+      <step order="2" action="validate-policy" />
+      <step order="3" action="commit-policy" />
+    </steps>
+  </entry>
+  <entry id="0004" noun="entry" verb="catalog">
+    <handler type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Services.EntryService04" />
+    <validator type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Strategies.EntryStrategy04" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Telemetry.EntrySignal04" />
+    <resource key="Entry.Resource.04" culture="en-US" />
+    <steps>
+      <step order="1" action="catalog" />
+      <step order="2" action="validate-entry" />
+      <step order="3" action="commit-entry" />
+    </steps>
+  </entry>
+  <entry id="0005" noun="manifest" verb="reconcile">
+    <handler type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Services.ManifestService05" />
+    <validator type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Strategies.ManifestStrategy05" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Telemetry.ManifestSignal05" />
+    <resource key="Manifest.Resource.05" culture="en-US" />
+    <steps>
+      <step order="1" action="reconcile" />
+      <step order="2" action="validate-manifest" />
+      <step order="3" action="commit-manifest" />
+    </steps>
+  </entry>
+  <entry id="0006" noun="registry" verb="normalize">
+    <handler type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Services.RegistryService06" />
+    <validator type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Strategies.RegistryStrategy06" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Telemetry.RegistrySignal06" />
+    <resource key="Registry.Resource.06" culture="en-US" />
+    <steps>
+      <step order="1" action="normalize" />
+      <step order="2" action="validate-registry" />
+      <step order="3" action="commit-registry" />
+    </steps>
+  </entry>
+  <entry id="0007" noun="rename" verb="mutate">
+    <handler type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Services.RenameService07" />
+    <validator type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Strategies.RenameStrategy07" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Telemetry.RenameSignal07" />
+    <resource key="Rename.Resource.07" culture="en-US" />
+    <steps>
+      <step order="1" action="mutate" />
+      <step order="2" action="validate-rename" />
+      <step order="3" action="commit-rename" />
+    </steps>
+  </entry>
+  <entry id="0008" noun="metadata" verb="snapshot">
+    <handler type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Services.MetadataService08" />
+    <validator type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Strategies.MetadataStrategy08" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Telemetry.MetadataSignal08" />
+    <resource key="Metadata.Resource.08" culture="en-US" />
+    <steps>
+      <step order="1" action="snapshot" />
+      <step order="2" action="validate-metadata" />
+      <step order="3" action="commit-metadata" />
+    </steps>
+  </entry>
+  <entry id="0009" noun="policy" verb="validate">
+    <handler type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Services.PolicyService09" />
+    <validator type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Strategies.PolicyStrategy09" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Telemetry.PolicySignal09" />
+    <resource key="Policy.Resource.09" culture="en-US" />
+    <steps>
+      <step order="1" action="validate" />
+      <step order="2" action="validate-policy" />
+      <step order="3" action="commit-policy" />
+    </steps>
+  </entry>
+  <entry id="0010" noun="entry" verb="catalog">
+    <handler type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Services.EntryService10" />
+    <validator type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Strategies.EntryStrategy10" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Telemetry.EntrySignal10" />
+    <resource key="Entry.Resource.10" culture="en-US" />
+    <steps>
+      <step order="1" action="catalog" />
+      <step order="2" action="validate-entry" />
+      <step order="3" action="commit-entry" />
+    </steps>
+  </entry>
+  <entry id="0011" noun="manifest" verb="reconcile">
+    <handler type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Services.ManifestService11" />
+    <validator type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Strategies.ManifestStrategy11" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Telemetry.ManifestSignal11" />
+    <resource key="Manifest.Resource.11" culture="en-US" />
+    <steps>
+      <step order="1" action="reconcile" />
+      <step order="2" action="validate-manifest" />
+      <step order="3" action="commit-manifest" />
+    </steps>
+  </entry>
+  <entry id="0012" noun="registry" verb="normalize">
+    <handler type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Services.RegistryService12" />
+    <validator type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Strategies.RegistryStrategy12" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Telemetry.RegistrySignal12" />
+    <resource key="Registry.Resource.12" culture="en-US" />
+    <steps>
+      <step order="1" action="normalize" />
+      <step order="2" action="validate-registry" />
+      <step order="3" action="commit-registry" />
+    </steps>
+  </entry>
+  <entry id="0013" noun="rename" verb="mutate">
+    <handler type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Services.RenameService13" />
+    <validator type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Strategies.RenameStrategy13" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Telemetry.RenameSignal13" />
+    <resource key="Rename.Resource.13" culture="en-US" />
+    <steps>
+      <step order="1" action="mutate" />
+      <step order="2" action="validate-rename" />
+      <step order="3" action="commit-rename" />
+    </steps>
+  </entry>
+  <entry id="0014" noun="metadata" verb="snapshot">
+    <handler type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Services.MetadataService14" />
+    <validator type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Strategies.MetadataStrategy14" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Telemetry.MetadataSignal14" />
+    <resource key="Metadata.Resource.14" culture="en-US" />
+    <steps>
+      <step order="1" action="snapshot" />
+      <step order="2" action="validate-metadata" />
+      <step order="3" action="commit-metadata" />
+    </steps>
+  </entry>
+  <entry id="0015" noun="policy" verb="validate">
+    <handler type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Services.PolicyService15" />
+    <validator type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Strategies.PolicyStrategy15" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Telemetry.PolicySignal15" />
+    <resource key="Policy.Resource.15" culture="en-US" />
+    <steps>
+      <step order="1" action="validate" />
+      <step order="2" action="validate-policy" />
+      <step order="3" action="commit-policy" />
+    </steps>
+  </entry>
+  <entry id="0016" noun="entry" verb="catalog">
+    <handler type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Services.EntryService16" />
+    <validator type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Strategies.EntryStrategy16" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Telemetry.EntrySignal16" />
+    <resource key="Entry.Resource.16" culture="en-US" />
+    <steps>
+      <step order="1" action="catalog" />
+      <step order="2" action="validate-entry" />
+      <step order="3" action="commit-entry" />
+    </steps>
+  </entry>
+  <entry id="0017" noun="manifest" verb="reconcile">
+    <handler type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Services.ManifestService17" />
+    <validator type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Strategies.ManifestStrategy17" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Telemetry.ManifestSignal17" />
+    <resource key="Manifest.Resource.17" culture="en-US" />
+    <steps>
+      <step order="1" action="reconcile" />
+      <step order="2" action="validate-manifest" />
+      <step order="3" action="commit-manifest" />
+    </steps>
+  </entry>
+  <entry id="0018" noun="registry" verb="normalize">
+    <handler type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Services.RegistryService18" />
+    <validator type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Strategies.RegistryStrategy18" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Telemetry.RegistrySignal18" />
+    <resource key="Registry.Resource.18" culture="en-US" />
+    <steps>
+      <step order="1" action="normalize" />
+      <step order="2" action="validate-registry" />
+      <step order="3" action="commit-registry" />
+    </steps>
+  </entry>
+  <entry id="0019" noun="rename" verb="mutate">
+    <handler type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Services.RenameService19" />
+    <validator type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Strategies.RenameStrategy19" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Telemetry.RenameSignal19" />
+    <resource key="Rename.Resource.19" culture="en-US" />
+    <steps>
+      <step order="1" action="mutate" />
+      <step order="2" action="validate-rename" />
+      <step order="3" action="commit-rename" />
+    </steps>
+  </entry>
+  <entry id="0020" noun="metadata" verb="snapshot">
+    <handler type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Services.MetadataService20" />
+    <validator type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Strategies.MetadataStrategy20" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Telemetry.MetadataSignal20" />
+    <resource key="Metadata.Resource.20" culture="en-US" />
+    <steps>
+      <step order="1" action="snapshot" />
+      <step order="2" action="validate-metadata" />
+      <step order="3" action="commit-metadata" />
+    </steps>
+  </entry>
+  <entry id="0021" noun="policy" verb="validate">
+    <handler type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Services.PolicyService21" />
+    <validator type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Strategies.PolicyStrategy21" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Telemetry.PolicySignal21" />
+    <resource key="Policy.Resource.21" culture="en-US" />
+    <steps>
+      <step order="1" action="validate" />
+      <step order="2" action="validate-policy" />
+      <step order="3" action="commit-policy" />
+    </steps>
+  </entry>
+  <entry id="0022" noun="entry" verb="catalog">
+    <handler type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Services.EntryService22" />
+    <validator type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Strategies.EntryStrategy22" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Telemetry.EntrySignal22" />
+    <resource key="Entry.Resource.22" culture="en-US" />
+    <steps>
+      <step order="1" action="catalog" />
+      <step order="2" action="validate-entry" />
+      <step order="3" action="commit-entry" />
+    </steps>
+  </entry>
+  <entry id="0023" noun="manifest" verb="reconcile">
+    <handler type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Services.ManifestService23" />
+    <validator type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Strategies.ManifestStrategy23" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Telemetry.ManifestSignal23" />
+    <resource key="Manifest.Resource.23" culture="en-US" />
+    <steps>
+      <step order="1" action="reconcile" />
+      <step order="2" action="validate-manifest" />
+      <step order="3" action="commit-manifest" />
+    </steps>
+  </entry>
+  <entry id="0024" noun="registry" verb="normalize">
+    <handler type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Services.RegistryService24" />
+    <validator type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Strategies.RegistryStrategy24" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Telemetry.RegistrySignal24" />
+    <resource key="Registry.Resource.24" culture="en-US" />
+    <steps>
+      <step order="1" action="normalize" />
+      <step order="2" action="validate-registry" />
+      <step order="3" action="commit-registry" />
+    </steps>
+  </entry>
+  <entry id="0025" noun="rename" verb="mutate">
+    <handler type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Services.RenameService25" />
+    <validator type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Strategies.RenameStrategy25" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Telemetry.RenameSignal25" />
+    <resource key="Rename.Resource.25" culture="en-US" />
+    <steps>
+      <step order="1" action="mutate" />
+      <step order="2" action="validate-rename" />
+      <step order="3" action="commit-rename" />
+    </steps>
+  </entry>
+  <entry id="0026" noun="metadata" verb="snapshot">
+    <handler type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Services.MetadataService26" />
+    <validator type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Strategies.MetadataStrategy26" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Telemetry.MetadataSignal26" />
+    <resource key="Metadata.Resource.26" culture="en-US" />
+    <steps>
+      <step order="1" action="snapshot" />
+      <step order="2" action="validate-metadata" />
+      <step order="3" action="commit-metadata" />
+    </steps>
+  </entry>
+  <entry id="0027" noun="policy" verb="validate">
+    <handler type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Services.PolicyService27" />
+    <validator type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Strategies.PolicyStrategy27" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Telemetry.PolicySignal27" />
+    <resource key="Policy.Resource.27" culture="en-US" />
+    <steps>
+      <step order="1" action="validate" />
+      <step order="2" action="validate-policy" />
+      <step order="3" action="commit-policy" />
+    </steps>
+  </entry>
+  <entry id="0028" noun="entry" verb="catalog">
+    <handler type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Services.EntryService28" />
+    <validator type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Strategies.EntryStrategy28" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Telemetry.EntrySignal28" />
+    <resource key="Entry.Resource.28" culture="en-US" />
+    <steps>
+      <step order="1" action="catalog" />
+      <step order="2" action="validate-entry" />
+      <step order="3" action="commit-entry" />
+    </steps>
+  </entry>
+  <entry id="0029" noun="manifest" verb="reconcile">
+    <handler type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Services.ManifestService29" />
+    <validator type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Strategies.ManifestStrategy29" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Telemetry.ManifestSignal29" />
+    <resource key="Manifest.Resource.29" culture="en-US" />
+    <steps>
+      <step order="1" action="reconcile" />
+      <step order="2" action="validate-manifest" />
+      <step order="3" action="commit-manifest" />
+    </steps>
+  </entry>
+  <entry id="0030" noun="registry" verb="normalize">
+    <handler type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Services.RegistryService30" />
+    <validator type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Strategies.RegistryStrategy30" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Telemetry.RegistrySignal30" />
+    <resource key="Registry.Resource.30" culture="en-US" />
+    <steps>
+      <step order="1" action="normalize" />
+      <step order="2" action="validate-registry" />
+      <step order="3" action="commit-registry" />
+    </steps>
+  </entry>
+  <entry id="0031" noun="rename" verb="mutate">
+    <handler type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Services.RenameService31" />
+    <validator type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Strategies.RenameStrategy31" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Telemetry.RenameSignal31" />
+    <resource key="Rename.Resource.31" culture="en-US" />
+    <steps>
+      <step order="1" action="mutate" />
+      <step order="2" action="validate-rename" />
+      <step order="3" action="commit-rename" />
+    </steps>
+  </entry>
+  <entry id="0032" noun="metadata" verb="snapshot">
+    <handler type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Services.MetadataService32" />
+    <validator type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Strategies.MetadataStrategy32" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Telemetry.MetadataSignal32" />
+    <resource key="Metadata.Resource.32" culture="en-US" />
+    <steps>
+      <step order="1" action="snapshot" />
+      <step order="2" action="validate-metadata" />
+      <step order="3" action="commit-metadata" />
+    </steps>
+  </entry>
+  <entry id="0033" noun="policy" verb="validate">
+    <handler type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Services.PolicyService33" />
+    <validator type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Strategies.PolicyStrategy33" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Telemetry.PolicySignal33" />
+    <resource key="Policy.Resource.33" culture="en-US" />
+    <steps>
+      <step order="1" action="validate" />
+      <step order="2" action="validate-policy" />
+      <step order="3" action="commit-policy" />
+    </steps>
+  </entry>
+  <entry id="0034" noun="entry" verb="catalog">
+    <handler type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Services.EntryService34" />
+    <validator type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Strategies.EntryStrategy34" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Telemetry.EntrySignal34" />
+    <resource key="Entry.Resource.34" culture="en-US" />
+    <steps>
+      <step order="1" action="catalog" />
+      <step order="2" action="validate-entry" />
+      <step order="3" action="commit-entry" />
+    </steps>
+  </entry>
+  <entry id="0035" noun="manifest" verb="reconcile">
+    <handler type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Services.ManifestService35" />
+    <validator type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Strategies.ManifestStrategy35" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Telemetry.ManifestSignal35" />
+    <resource key="Manifest.Resource.35" culture="en-US" />
+    <steps>
+      <step order="1" action="reconcile" />
+      <step order="2" action="validate-manifest" />
+      <step order="3" action="commit-manifest" />
+    </steps>
+  </entry>
+  <entry id="0036" noun="registry" verb="normalize">
+    <handler type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Services.RegistryService36" />
+    <validator type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Strategies.RegistryStrategy36" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Telemetry.RegistrySignal36" />
+    <resource key="Registry.Resource.36" culture="en-US" />
+    <steps>
+      <step order="1" action="normalize" />
+      <step order="2" action="validate-registry" />
+      <step order="3" action="commit-registry" />
+    </steps>
+  </entry>
+  <entry id="0037" noun="rename" verb="mutate">
+    <handler type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Services.RenameService37" />
+    <validator type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Strategies.RenameStrategy37" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Telemetry.RenameSignal37" />
+    <resource key="Rename.Resource.37" culture="en-US" />
+    <steps>
+      <step order="1" action="mutate" />
+      <step order="2" action="validate-rename" />
+      <step order="3" action="commit-rename" />
+    </steps>
+  </entry>
+  <entry id="0038" noun="metadata" verb="snapshot">
+    <handler type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Services.MetadataService38" />
+    <validator type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Strategies.MetadataStrategy38" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Telemetry.MetadataSignal38" />
+    <resource key="Metadata.Resource.38" culture="en-US" />
+    <steps>
+      <step order="1" action="snapshot" />
+      <step order="2" action="validate-metadata" />
+      <step order="3" action="commit-metadata" />
+    </steps>
+  </entry>
+  <entry id="0039" noun="policy" verb="validate">
+    <handler type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Services.PolicyService39" />
+    <validator type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Strategies.PolicyStrategy39" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Telemetry.PolicySignal39" />
+    <resource key="Policy.Resource.39" culture="en-US" />
+    <steps>
+      <step order="1" action="validate" />
+      <step order="2" action="validate-policy" />
+      <step order="3" action="commit-policy" />
+    </steps>
+  </entry>
+  <entry id="0040" noun="entry" verb="catalog">
+    <handler type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Services.EntryService40" />
+    <validator type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Strategies.EntryStrategy40" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Telemetry.EntrySignal40" />
+    <resource key="Entry.Resource.40" culture="en-US" />
+    <steps>
+      <step order="1" action="catalog" />
+      <step order="2" action="validate-entry" />
+      <step order="3" action="commit-entry" />
+    </steps>
+  </entry>
+  <entry id="0041" noun="manifest" verb="reconcile">
+    <handler type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Services.ManifestService41" />
+    <validator type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Strategies.ManifestStrategy41" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Telemetry.ManifestSignal41" />
+    <resource key="Manifest.Resource.41" culture="en-US" />
+    <steps>
+      <step order="1" action="reconcile" />
+      <step order="2" action="validate-manifest" />
+      <step order="3" action="commit-manifest" />
+    </steps>
+  </entry>
+  <entry id="0042" noun="registry" verb="normalize">
+    <handler type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Services.RegistryService42" />
+    <validator type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Strategies.RegistryStrategy42" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Telemetry.RegistrySignal42" />
+    <resource key="Registry.Resource.42" culture="en-US" />
+    <steps>
+      <step order="1" action="normalize" />
+      <step order="2" action="validate-registry" />
+      <step order="3" action="commit-registry" />
+    </steps>
+  </entry>
+  <entry id="0043" noun="rename" verb="mutate">
+    <handler type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Services.RenameService43" />
+    <validator type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Strategies.RenameStrategy43" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Telemetry.RenameSignal43" />
+    <resource key="Rename.Resource.43" culture="en-US" />
+    <steps>
+      <step order="1" action="mutate" />
+      <step order="2" action="validate-rename" />
+      <step order="3" action="commit-rename" />
+    </steps>
+  </entry>
+  <entry id="0044" noun="metadata" verb="snapshot">
+    <handler type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Services.MetadataService44" />
+    <validator type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Strategies.MetadataStrategy44" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Telemetry.MetadataSignal44" />
+    <resource key="Metadata.Resource.44" culture="en-US" />
+    <steps>
+      <step order="1" action="snapshot" />
+      <step order="2" action="validate-metadata" />
+      <step order="3" action="commit-metadata" />
+    </steps>
+  </entry>
+  <entry id="0045" noun="policy" verb="validate">
+    <handler type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Services.PolicyService45" />
+    <validator type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Strategies.PolicyStrategy45" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Telemetry.PolicySignal45" />
+    <resource key="Policy.Resource.45" culture="en-US" />
+    <steps>
+      <step order="1" action="validate" />
+      <step order="2" action="validate-policy" />
+      <step order="3" action="commit-policy" />
+    </steps>
+  </entry>
+  <entry id="0046" noun="entry" verb="catalog">
+    <handler type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Services.EntryService46" />
+    <validator type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Strategies.EntryStrategy46" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Telemetry.EntrySignal46" />
+    <resource key="Entry.Resource.46" culture="en-US" />
+    <steps>
+      <step order="1" action="catalog" />
+      <step order="2" action="validate-entry" />
+      <step order="3" action="commit-entry" />
+    </steps>
+  </entry>
+  <entry id="0047" noun="manifest" verb="reconcile">
+    <handler type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Services.ManifestService47" />
+    <validator type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Strategies.ManifestStrategy47" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Telemetry.ManifestSignal47" />
+    <resource key="Manifest.Resource.47" culture="en-US" />
+    <steps>
+      <step order="1" action="reconcile" />
+      <step order="2" action="validate-manifest" />
+      <step order="3" action="commit-manifest" />
+    </steps>
+  </entry>
+  <entry id="0048" noun="registry" verb="normalize">
+    <handler type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Services.RegistryService48" />
+    <validator type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Strategies.RegistryStrategy48" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Telemetry.RegistrySignal48" />
+    <resource key="Registry.Resource.48" culture="en-US" />
+    <steps>
+      <step order="1" action="normalize" />
+      <step order="2" action="validate-registry" />
+      <step order="3" action="commit-registry" />
+    </steps>
+  </entry>
+  <entry id="0049" noun="rename" verb="mutate">
+    <handler type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Services.RenameService49" />
+    <validator type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Strategies.RenameStrategy49" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Telemetry.RenameSignal49" />
+    <resource key="Rename.Resource.49" culture="en-US" />
+    <steps>
+      <step order="1" action="mutate" />
+      <step order="2" action="validate-rename" />
+      <step order="3" action="commit-rename" />
+    </steps>
+  </entry>
+  <entry id="0050" noun="metadata" verb="snapshot">
+    <handler type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Services.MetadataService50" />
+    <validator type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Strategies.MetadataStrategy50" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Telemetry.MetadataSignal50" />
+    <resource key="Metadata.Resource.50" culture="en-US" />
+    <steps>
+      <step order="1" action="snapshot" />
+      <step order="2" action="validate-metadata" />
+      <step order="3" action="commit-metadata" />
+    </steps>
+  </entry>
+  <entry id="0051" noun="policy" verb="validate">
+    <handler type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Services.PolicyService51" />
+    <validator type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Strategies.PolicyStrategy51" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Telemetry.PolicySignal51" />
+    <resource key="Policy.Resource.51" culture="en-US" />
+    <steps>
+      <step order="1" action="validate" />
+      <step order="2" action="validate-policy" />
+      <step order="3" action="commit-policy" />
+    </steps>
+  </entry>
+  <entry id="0052" noun="entry" verb="catalog">
+    <handler type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Services.EntryService52" />
+    <validator type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Strategies.EntryStrategy52" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Telemetry.EntrySignal52" />
+    <resource key="Entry.Resource.52" culture="en-US" />
+    <steps>
+      <step order="1" action="catalog" />
+      <step order="2" action="validate-entry" />
+      <step order="3" action="commit-entry" />
+    </steps>
+  </entry>
+  <entry id="0053" noun="manifest" verb="reconcile">
+    <handler type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Services.ManifestService53" />
+    <validator type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Strategies.ManifestStrategy53" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Telemetry.ManifestSignal53" />
+    <resource key="Manifest.Resource.53" culture="en-US" />
+    <steps>
+      <step order="1" action="reconcile" />
+      <step order="2" action="validate-manifest" />
+      <step order="3" action="commit-manifest" />
+    </steps>
+  </entry>
+  <entry id="0054" noun="registry" verb="normalize">
+    <handler type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Services.RegistryService54" />
+    <validator type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Strategies.RegistryStrategy54" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Telemetry.RegistrySignal54" />
+    <resource key="Registry.Resource.54" culture="en-US" />
+    <steps>
+      <step order="1" action="normalize" />
+      <step order="2" action="validate-registry" />
+      <step order="3" action="commit-registry" />
+    </steps>
+  </entry>
+  <entry id="0055" noun="rename" verb="mutate">
+    <handler type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Services.RenameService55" />
+    <validator type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Strategies.RenameStrategy55" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Telemetry.RenameSignal55" />
+    <resource key="Rename.Resource.55" culture="en-US" />
+    <steps>
+      <step order="1" action="mutate" />
+      <step order="2" action="validate-rename" />
+      <step order="3" action="commit-rename" />
+    </steps>
+  </entry>
+  <entry id="0056" noun="metadata" verb="snapshot">
+    <handler type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Services.MetadataService56" />
+    <validator type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Strategies.MetadataStrategy56" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Telemetry.MetadataSignal56" />
+    <resource key="Metadata.Resource.56" culture="en-US" />
+    <steps>
+      <step order="1" action="snapshot" />
+      <step order="2" action="validate-metadata" />
+      <step order="3" action="commit-metadata" />
+    </steps>
+  </entry>
+  <entry id="0057" noun="policy" verb="validate">
+    <handler type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Services.PolicyService57" />
+    <validator type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Strategies.PolicyStrategy57" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Telemetry.PolicySignal57" />
+    <resource key="Policy.Resource.57" culture="en-US" />
+    <steps>
+      <step order="1" action="validate" />
+      <step order="2" action="validate-policy" />
+      <step order="3" action="commit-policy" />
+    </steps>
+  </entry>
+  <entry id="0058" noun="entry" verb="catalog">
+    <handler type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Services.EntryService58" />
+    <validator type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Strategies.EntryStrategy58" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Telemetry.EntrySignal58" />
+    <resource key="Entry.Resource.58" culture="en-US" />
+    <steps>
+      <step order="1" action="catalog" />
+      <step order="2" action="validate-entry" />
+      <step order="3" action="commit-entry" />
+    </steps>
+  </entry>
+  <entry id="0059" noun="manifest" verb="reconcile">
+    <handler type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Services.ManifestService59" />
+    <validator type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Strategies.ManifestStrategy59" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Telemetry.ManifestSignal59" />
+    <resource key="Manifest.Resource.59" culture="en-US" />
+    <steps>
+      <step order="1" action="reconcile" />
+      <step order="2" action="validate-manifest" />
+      <step order="3" action="commit-manifest" />
+    </steps>
+  </entry>
+  <entry id="0060" noun="registry" verb="normalize">
+    <handler type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Services.RegistryService60" />
+    <validator type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Strategies.RegistryStrategy60" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Telemetry.RegistrySignal60" />
+    <resource key="Registry.Resource.60" culture="en-US" />
+    <steps>
+      <step order="1" action="normalize" />
+      <step order="2" action="validate-registry" />
+      <step order="3" action="commit-registry" />
+    </steps>
+  </entry>
+  <entry id="0061" noun="rename" verb="mutate">
+    <handler type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Services.RenameService61" />
+    <validator type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Strategies.RenameStrategy61" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Telemetry.RenameSignal61" />
+    <resource key="Rename.Resource.61" culture="en-US" />
+    <steps>
+      <step order="1" action="mutate" />
+      <step order="2" action="validate-rename" />
+      <step order="3" action="commit-rename" />
+    </steps>
+  </entry>
+  <entry id="0062" noun="metadata" verb="snapshot">
+    <handler type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Services.MetadataService62" />
+    <validator type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Strategies.MetadataStrategy62" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Telemetry.MetadataSignal62" />
+    <resource key="Metadata.Resource.62" culture="en-US" />
+    <steps>
+      <step order="1" action="snapshot" />
+      <step order="2" action="validate-metadata" />
+      <step order="3" action="commit-metadata" />
+    </steps>
+  </entry>
+  <entry id="0063" noun="policy" verb="validate">
+    <handler type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Services.PolicyService63" />
+    <validator type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Strategies.PolicyStrategy63" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Telemetry.PolicySignal63" />
+    <resource key="Policy.Resource.63" culture="en-US" />
+    <steps>
+      <step order="1" action="validate" />
+      <step order="2" action="validate-policy" />
+      <step order="3" action="commit-policy" />
+    </steps>
+  </entry>
+  <entry id="0064" noun="entry" verb="catalog">
+    <handler type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Services.EntryService64" />
+    <validator type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Strategies.EntryStrategy64" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Telemetry.EntrySignal64" />
+    <resource key="Entry.Resource.64" culture="en-US" />
+    <steps>
+      <step order="1" action="catalog" />
+      <step order="2" action="validate-entry" />
+      <step order="3" action="commit-entry" />
+    </steps>
+  </entry>
+  <entry id="0065" noun="manifest" verb="reconcile">
+    <handler type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Services.ManifestService65" />
+    <validator type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Strategies.ManifestStrategy65" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Telemetry.ManifestSignal65" />
+    <resource key="Manifest.Resource.65" culture="en-US" />
+    <steps>
+      <step order="1" action="reconcile" />
+      <step order="2" action="validate-manifest" />
+      <step order="3" action="commit-manifest" />
+    </steps>
+  </entry>
+  <entry id="0066" noun="registry" verb="normalize">
+    <handler type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Services.RegistryService66" />
+    <validator type="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Strategies.RegistryStrategy66" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Interactive02FileConsole.Telemetry.RegistrySignal66" />
+    <resource key="Registry.Resource.66" culture="en-US" />
+    <steps>
+      <step order="1" action="normalize" />
+      <step order="2" action="validate-registry" />
+      <step order="3" action="commit-registry" />
+    </steps>
+  </entry>
+</catalog>

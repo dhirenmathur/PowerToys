@@ -1,0 +1,205 @@
+{
+  "packId": "connector-04-rename-gateway",
+  "rules": [
+    {
+      "id": "connector-04-rename-gateway-01-000",
+      "handler": "SyntheticScale.FileRegistryOps.Connector04RenameGateway.Services.MetadataService00",
+      "strategy": "SyntheticScale.FileRegistryOps.Connector04RenameGateway.Strategies.MetadataStrategy00",
+      "action": "snapshot",
+      "priority": 1,
+      "enabled": false
+    },
+    {
+      "id": "connector-04-rename-gateway-01-001",
+      "handler": "SyntheticScale.FileRegistryOps.Connector04RenameGateway.Services.PolicyService01",
+      "strategy": "SyntheticScale.FileRegistryOps.Connector04RenameGateway.Strategies.PolicyStrategy01",
+      "action": "validate",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-rename-gateway-01-002",
+      "handler": "SyntheticScale.FileRegistryOps.Connector04RenameGateway.Services.EntryService02",
+      "strategy": "SyntheticScale.FileRegistryOps.Connector04RenameGateway.Strategies.EntryStrategy02",
+      "action": "catalog",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-rename-gateway-01-003",
+      "handler": "SyntheticScale.FileRegistryOps.Connector04RenameGateway.Services.ManifestService03",
+      "strategy": "SyntheticScale.FileRegistryOps.Connector04RenameGateway.Strategies.ManifestStrategy03",
+      "action": "reconcile",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-rename-gateway-01-004",
+      "handler": "SyntheticScale.FileRegistryOps.Connector04RenameGateway.Services.RuleService04",
+      "strategy": "SyntheticScale.FileRegistryOps.Connector04RenameGateway.Strategies.RuleStrategy04",
+      "action": "cleanup",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-rename-gateway-01-005",
+      "handler": "SyntheticScale.FileRegistryOps.Connector04RenameGateway.Services.SnapshotService05",
+      "strategy": "SyntheticScale.FileRegistryOps.Connector04RenameGateway.Strategies.SnapshotStrategy05",
+      "action": "rename",
+      "priority": 6,
+      "enabled": false
+    },
+    {
+      "id": "connector-04-rename-gateway-01-006",
+      "handler": "SyntheticScale.FileRegistryOps.Connector04RenameGateway.Services.MetadataService06",
+      "strategy": "SyntheticScale.FileRegistryOps.Connector04RenameGateway.Strategies.MetadataStrategy06",
+      "action": "snapshot",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-rename-gateway-01-007",
+      "handler": "SyntheticScale.FileRegistryOps.Connector04RenameGateway.Services.PolicyService07",
+      "strategy": "SyntheticScale.FileRegistryOps.Connector04RenameGateway.Strategies.PolicyStrategy07",
+      "action": "validate",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-rename-gateway-01-008",
+      "handler": "SyntheticScale.FileRegistryOps.Connector04RenameGateway.Services.EntryService08",
+      "strategy": "SyntheticScale.FileRegistryOps.Connector04RenameGateway.Strategies.EntryStrategy08",
+      "action": "catalog",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-rename-gateway-01-009",
+      "handler": "SyntheticScale.FileRegistryOps.Connector04RenameGateway.Services.ManifestService09",
+      "strategy": "SyntheticScale.FileRegistryOps.Connector04RenameGateway.Strategies.ManifestStrategy09",
+      "action": "reconcile",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-rename-gateway-01-010",
+      "handler": "SyntheticScale.FileRegistryOps.Connector04RenameGateway.Services.RuleService10",
+      "strategy": "SyntheticScale.FileRegistryOps.Connector04RenameGateway.Strategies.RuleStrategy10",
+      "action": "cleanup",
+      "priority": 4,
+      "enabled": false
+    },
+    {
+      "id": "connector-04-rename-gateway-01-011",
+      "handler": "SyntheticScale.FileRegistryOps.Connector04RenameGateway.Services.SnapshotService11",
+      "strategy": "SyntheticScale.FileRegistryOps.Connector04RenameGateway.Strategies.SnapshotStrategy11",
+      "action": "rename",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-rename-gateway-01-012",
+      "handler": "SyntheticScale.FileRegistryOps.Connector04RenameGateway.Services.MetadataService12",
+      "strategy": "SyntheticScale.FileRegistryOps.Connector04RenameGateway.Strategies.MetadataStrategy12",
+      "action": "snapshot",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-rename-gateway-01-013",
+      "handler": "SyntheticScale.FileRegistryOps.Connector04RenameGateway.Services.PolicyService13",
+      "strategy": "SyntheticScale.FileRegistryOps.Connector04RenameGateway.Strategies.PolicyStrategy13",
+      "action": "validate",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-rename-gateway-01-014",
+      "handler": "SyntheticScale.FileRegistryOps.Connector04RenameGateway.Services.EntryService14",
+      "strategy": "SyntheticScale.FileRegistryOps.Connector04RenameGateway.Strategies.EntryStrategy14",
+      "action": "catalog",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-rename-gateway-01-015",
+      "handler": "SyntheticScale.FileRegistryOps.Connector04RenameGateway.Services.ManifestService15",
+      "strategy": "SyntheticScale.FileRegistryOps.Connector04RenameGateway.Strategies.ManifestStrategy15",
+      "action": "reconcile",
+      "priority": 2,
+      "enabled": false
+    },
+    {
+      "id": "connector-04-rename-gateway-01-016",
+      "handler": "SyntheticScale.FileRegistryOps.Connector04RenameGateway.Services.RuleService16",
+      "strategy": "SyntheticScale.FileRegistryOps.Connector04RenameGateway.Strategies.RuleStrategy16",
+      "action": "cleanup",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-rename-gateway-01-017",
+      "handler": "SyntheticScale.FileRegistryOps.Connector04RenameGateway.Services.SnapshotService17",
+      "strategy": "SyntheticScale.FileRegistryOps.Connector04RenameGateway.Strategies.SnapshotStrategy17",
+      "action": "rename",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-rename-gateway-01-018",
+      "handler": "SyntheticScale.FileRegistryOps.Connector04RenameGateway.Services.MetadataService18",
+      "strategy": "SyntheticScale.FileRegistryOps.Connector04RenameGateway.Strategies.MetadataStrategy18",
+      "action": "snapshot",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-rename-gateway-01-019",
+      "handler": "SyntheticScale.FileRegistryOps.Connector04RenameGateway.Services.PolicyService19",
+      "strategy": "SyntheticScale.FileRegistryOps.Connector04RenameGateway.Strategies.PolicyStrategy19",
+      "action": "validate",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-rename-gateway-01-020",
+      "handler": "SyntheticScale.FileRegistryOps.Connector04RenameGateway.Services.EntryService20",
+      "strategy": "SyntheticScale.FileRegistryOps.Connector04RenameGateway.Strategies.EntryStrategy20",
+      "action": "catalog",
+      "priority": 7,
+      "enabled": false
+    },
+    {
+      "id": "connector-04-rename-gateway-01-021",
+      "handler": "SyntheticScale.FileRegistryOps.Connector04RenameGateway.Services.ManifestService21",
+      "strategy": "SyntheticScale.FileRegistryOps.Connector04RenameGateway.Strategies.ManifestStrategy21",
+      "action": "reconcile",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-rename-gateway-01-022",
+      "handler": "SyntheticScale.FileRegistryOps.Connector04RenameGateway.Services.RuleService22",
+      "strategy": "SyntheticScale.FileRegistryOps.Connector04RenameGateway.Strategies.RuleStrategy22",
+      "action": "cleanup",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-rename-gateway-01-023",
+      "handler": "SyntheticScale.FileRegistryOps.Connector04RenameGateway.Services.SnapshotService23",
+      "strategy": "SyntheticScale.FileRegistryOps.Connector04RenameGateway.Strategies.SnapshotStrategy23",
+      "action": "rename",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-rename-gateway-01-024",
+      "handler": "SyntheticScale.FileRegistryOps.Connector04RenameGateway.Services.MetadataService24",
+      "strategy": "SyntheticScale.FileRegistryOps.Connector04RenameGateway.Strategies.MetadataStrategy24",
+      "action": "snapshot",
+      "priority": 4,
+      "enabled": true
+    }
+  ]
+}

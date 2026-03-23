@@ -1,0 +1,88 @@
+CREATE TABLE IF NOT EXISTS pack_interactive_02_file_console_01 (
+    id INTEGER PRIMARY KEY,
+    pack_id TEXT NOT NULL,
+    noun TEXT NOT NULL,
+    verb TEXT NOT NULL,
+    weight INTEGER NOT NULL
+);
+
+INSERT INTO pack_interactive_02_file_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-file-console', 'registry', 'normalize', 1);
+INSERT INTO pack_interactive_02_file_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-file-console', 'rename', 'mutate', 2);
+INSERT INTO pack_interactive_02_file_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-file-console', 'metadata', 'snapshot', 3);
+INSERT INTO pack_interactive_02_file_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-file-console', 'policy', 'validate', 4);
+INSERT INTO pack_interactive_02_file_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-file-console', 'entry', 'catalog', 5);
+INSERT INTO pack_interactive_02_file_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-file-console', 'manifest', 'reconcile', 6);
+INSERT INTO pack_interactive_02_file_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-file-console', 'registry', 'normalize', 7);
+INSERT INTO pack_interactive_02_file_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-file-console', 'rename', 'mutate', 8);
+INSERT INTO pack_interactive_02_file_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-file-console', 'metadata', 'snapshot', 9);
+INSERT INTO pack_interactive_02_file_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-file-console', 'policy', 'validate', 10);
+INSERT INTO pack_interactive_02_file_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-file-console', 'entry', 'catalog', 11);
+INSERT INTO pack_interactive_02_file_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-file-console', 'manifest', 'reconcile', 12);
+INSERT INTO pack_interactive_02_file_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-file-console', 'registry', 'normalize', 13);
+INSERT INTO pack_interactive_02_file_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-file-console', 'rename', 'mutate', 14);
+INSERT INTO pack_interactive_02_file_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-file-console', 'metadata', 'snapshot', 15);
+INSERT INTO pack_interactive_02_file_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-file-console', 'policy', 'validate', 16);
+INSERT INTO pack_interactive_02_file_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-file-console', 'entry', 'catalog', 17);
+INSERT INTO pack_interactive_02_file_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-file-console', 'manifest', 'reconcile', 1);
+INSERT INTO pack_interactive_02_file_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-file-console', 'registry', 'normalize', 2);
+INSERT INTO pack_interactive_02_file_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-file-console', 'rename', 'mutate', 3);
+INSERT INTO pack_interactive_02_file_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-file-console', 'metadata', 'snapshot', 4);
+INSERT INTO pack_interactive_02_file_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-file-console', 'policy', 'validate', 5);
+INSERT INTO pack_interactive_02_file_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-file-console', 'entry', 'catalog', 6);
+INSERT INTO pack_interactive_02_file_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-file-console', 'manifest', 'reconcile', 7);
+INSERT INTO pack_interactive_02_file_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-file-console', 'registry', 'normalize', 8);
+INSERT INTO pack_interactive_02_file_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-file-console', 'rename', 'mutate', 9);
+INSERT INTO pack_interactive_02_file_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-file-console', 'metadata', 'snapshot', 10);
+INSERT INTO pack_interactive_02_file_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-file-console', 'policy', 'validate', 11);
+INSERT INTO pack_interactive_02_file_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-file-console', 'entry', 'catalog', 12);
+INSERT INTO pack_interactive_02_file_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-file-console', 'manifest', 'reconcile', 13);
+INSERT INTO pack_interactive_02_file_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-file-console', 'registry', 'normalize', 14);
+INSERT INTO pack_interactive_02_file_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-file-console', 'rename', 'mutate', 15);
+INSERT INTO pack_interactive_02_file_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-file-console', 'metadata', 'snapshot', 16);
+INSERT INTO pack_interactive_02_file_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-file-console', 'policy', 'validate', 17);
+INSERT INTO pack_interactive_02_file_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-file-console', 'entry', 'catalog', 1);
+INSERT INTO pack_interactive_02_file_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-file-console', 'manifest', 'reconcile', 2);
+INSERT INTO pack_interactive_02_file_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-file-console', 'registry', 'normalize', 3);
+INSERT INTO pack_interactive_02_file_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-file-console', 'rename', 'mutate', 4);
+INSERT INTO pack_interactive_02_file_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-file-console', 'metadata', 'snapshot', 5);
+INSERT INTO pack_interactive_02_file_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-file-console', 'policy', 'validate', 6);
+INSERT INTO pack_interactive_02_file_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-file-console', 'entry', 'catalog', 7);
+INSERT INTO pack_interactive_02_file_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-file-console', 'manifest', 'reconcile', 8);
+INSERT INTO pack_interactive_02_file_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-file-console', 'registry', 'normalize', 9);
+INSERT INTO pack_interactive_02_file_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-file-console', 'rename', 'mutate', 10);
+INSERT INTO pack_interactive_02_file_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-file-console', 'metadata', 'snapshot', 11);
+INSERT INTO pack_interactive_02_file_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-file-console', 'policy', 'validate', 12);
+INSERT INTO pack_interactive_02_file_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-file-console', 'entry', 'catalog', 13);
+INSERT INTO pack_interactive_02_file_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-file-console', 'manifest', 'reconcile', 14);
+INSERT INTO pack_interactive_02_file_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-file-console', 'registry', 'normalize', 15);
+INSERT INTO pack_interactive_02_file_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-file-console', 'rename', 'mutate', 16);
+INSERT INTO pack_interactive_02_file_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-file-console', 'metadata', 'snapshot', 17);
+INSERT INTO pack_interactive_02_file_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-file-console', 'policy', 'validate', 1);
+INSERT INTO pack_interactive_02_file_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-file-console', 'entry', 'catalog', 2);
+INSERT INTO pack_interactive_02_file_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-file-console', 'manifest', 'reconcile', 3);
+INSERT INTO pack_interactive_02_file_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-file-console', 'registry', 'normalize', 4);
+INSERT INTO pack_interactive_02_file_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-file-console', 'rename', 'mutate', 5);
+INSERT INTO pack_interactive_02_file_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-file-console', 'metadata', 'snapshot', 6);
+INSERT INTO pack_interactive_02_file_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-file-console', 'policy', 'validate', 7);
+INSERT INTO pack_interactive_02_file_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-file-console', 'entry', 'catalog', 8);
+INSERT INTO pack_interactive_02_file_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-file-console', 'manifest', 'reconcile', 9);
+INSERT INTO pack_interactive_02_file_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-file-console', 'registry', 'normalize', 10);
+INSERT INTO pack_interactive_02_file_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-file-console', 'rename', 'mutate', 11);
+INSERT INTO pack_interactive_02_file_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-file-console', 'metadata', 'snapshot', 12);
+INSERT INTO pack_interactive_02_file_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-file-console', 'policy', 'validate', 13);
+INSERT INTO pack_interactive_02_file_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-file-console', 'entry', 'catalog', 14);
+INSERT INTO pack_interactive_02_file_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-file-console', 'manifest', 'reconcile', 15);
+INSERT INTO pack_interactive_02_file_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-file-console', 'registry', 'normalize', 16);
+INSERT INTO pack_interactive_02_file_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-file-console', 'rename', 'mutate', 17);
+INSERT INTO pack_interactive_02_file_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-file-console', 'metadata', 'snapshot', 1);
+INSERT INTO pack_interactive_02_file_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-file-console', 'policy', 'validate', 2);
+INSERT INTO pack_interactive_02_file_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-file-console', 'entry', 'catalog', 3);
+INSERT INTO pack_interactive_02_file_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-file-console', 'manifest', 'reconcile', 4);
+INSERT INTO pack_interactive_02_file_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-file-console', 'registry', 'normalize', 5);
+INSERT INTO pack_interactive_02_file_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-file-console', 'rename', 'mutate', 6);
+INSERT INTO pack_interactive_02_file_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-file-console', 'metadata', 'snapshot', 7);
+INSERT INTO pack_interactive_02_file_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-file-console', 'policy', 'validate', 8);
+INSERT INTO pack_interactive_02_file_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-file-console', 'entry', 'catalog', 9);
+INSERT INTO pack_interactive_02_file_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-file-console', 'manifest', 'reconcile', 10);
+INSERT INTO pack_interactive_02_file_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-file-console', 'registry', 'normalize', 11);
+INSERT INTO pack_interactive_02_file_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-file-console', 'rename', 'mutate', 12);

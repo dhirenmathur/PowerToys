@@ -1,0 +1,205 @@
+{
+  "packId": "connector-02-file-bridge",
+  "rules": [
+    {
+      "id": "connector-02-file-bridge-00-000",
+      "handler": "SyntheticScale.FileRegistryOps.Connector02FileBridge.Services.RegistryService00",
+      "strategy": "SyntheticScale.FileRegistryOps.Connector02FileBridge.Strategies.RegistryStrategy00",
+      "action": "normalize",
+      "priority": 1,
+      "enabled": false
+    },
+    {
+      "id": "connector-02-file-bridge-00-001",
+      "handler": "SyntheticScale.FileRegistryOps.Connector02FileBridge.Services.RenameService01",
+      "strategy": "SyntheticScale.FileRegistryOps.Connector02FileBridge.Strategies.RenameStrategy01",
+      "action": "mutate",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "connector-02-file-bridge-00-002",
+      "handler": "SyntheticScale.FileRegistryOps.Connector02FileBridge.Services.MetadataService02",
+      "strategy": "SyntheticScale.FileRegistryOps.Connector02FileBridge.Strategies.MetadataStrategy02",
+      "action": "snapshot",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "connector-02-file-bridge-00-003",
+      "handler": "SyntheticScale.FileRegistryOps.Connector02FileBridge.Services.PolicyService03",
+      "strategy": "SyntheticScale.FileRegistryOps.Connector02FileBridge.Strategies.PolicyStrategy03",
+      "action": "validate",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "connector-02-file-bridge-00-004",
+      "handler": "SyntheticScale.FileRegistryOps.Connector02FileBridge.Services.EntryService04",
+      "strategy": "SyntheticScale.FileRegistryOps.Connector02FileBridge.Strategies.EntryStrategy04",
+      "action": "catalog",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "connector-02-file-bridge-00-005",
+      "handler": "SyntheticScale.FileRegistryOps.Connector02FileBridge.Services.ManifestService05",
+      "strategy": "SyntheticScale.FileRegistryOps.Connector02FileBridge.Strategies.ManifestStrategy05",
+      "action": "reconcile",
+      "priority": 6,
+      "enabled": false
+    },
+    {
+      "id": "connector-02-file-bridge-00-006",
+      "handler": "SyntheticScale.FileRegistryOps.Connector02FileBridge.Services.RegistryService06",
+      "strategy": "SyntheticScale.FileRegistryOps.Connector02FileBridge.Strategies.RegistryStrategy06",
+      "action": "normalize",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "connector-02-file-bridge-00-007",
+      "handler": "SyntheticScale.FileRegistryOps.Connector02FileBridge.Services.RenameService07",
+      "strategy": "SyntheticScale.FileRegistryOps.Connector02FileBridge.Strategies.RenameStrategy07",
+      "action": "mutate",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "connector-02-file-bridge-00-008",
+      "handler": "SyntheticScale.FileRegistryOps.Connector02FileBridge.Services.MetadataService08",
+      "strategy": "SyntheticScale.FileRegistryOps.Connector02FileBridge.Strategies.MetadataStrategy08",
+      "action": "snapshot",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "connector-02-file-bridge-00-009",
+      "handler": "SyntheticScale.FileRegistryOps.Connector02FileBridge.Services.PolicyService09",
+      "strategy": "SyntheticScale.FileRegistryOps.Connector02FileBridge.Strategies.PolicyStrategy09",
+      "action": "validate",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "connector-02-file-bridge-00-010",
+      "handler": "SyntheticScale.FileRegistryOps.Connector02FileBridge.Services.EntryService10",
+      "strategy": "SyntheticScale.FileRegistryOps.Connector02FileBridge.Strategies.EntryStrategy10",
+      "action": "catalog",
+      "priority": 4,
+      "enabled": false
+    },
+    {
+      "id": "connector-02-file-bridge-00-011",
+      "handler": "SyntheticScale.FileRegistryOps.Connector02FileBridge.Services.ManifestService11",
+      "strategy": "SyntheticScale.FileRegistryOps.Connector02FileBridge.Strategies.ManifestStrategy11",
+      "action": "reconcile",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "connector-02-file-bridge-00-012",
+      "handler": "SyntheticScale.FileRegistryOps.Connector02FileBridge.Services.RegistryService12",
+      "strategy": "SyntheticScale.FileRegistryOps.Connector02FileBridge.Strategies.RegistryStrategy12",
+      "action": "normalize",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "connector-02-file-bridge-00-013",
+      "handler": "SyntheticScale.FileRegistryOps.Connector02FileBridge.Services.RenameService13",
+      "strategy": "SyntheticScale.FileRegistryOps.Connector02FileBridge.Strategies.RenameStrategy13",
+      "action": "mutate",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "connector-02-file-bridge-00-014",
+      "handler": "SyntheticScale.FileRegistryOps.Connector02FileBridge.Services.MetadataService14",
+      "strategy": "SyntheticScale.FileRegistryOps.Connector02FileBridge.Strategies.MetadataStrategy14",
+      "action": "snapshot",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "connector-02-file-bridge-00-015",
+      "handler": "SyntheticScale.FileRegistryOps.Connector02FileBridge.Services.PolicyService15",
+      "strategy": "SyntheticScale.FileRegistryOps.Connector02FileBridge.Strategies.PolicyStrategy15",
+      "action": "validate",
+      "priority": 2,
+      "enabled": false
+    },
+    {
+      "id": "connector-02-file-bridge-00-016",
+      "handler": "SyntheticScale.FileRegistryOps.Connector02FileBridge.Services.EntryService16",
+      "strategy": "SyntheticScale.FileRegistryOps.Connector02FileBridge.Strategies.EntryStrategy16",
+      "action": "catalog",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "connector-02-file-bridge-00-017",
+      "handler": "SyntheticScale.FileRegistryOps.Connector02FileBridge.Services.ManifestService17",
+      "strategy": "SyntheticScale.FileRegistryOps.Connector02FileBridge.Strategies.ManifestStrategy17",
+      "action": "reconcile",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "connector-02-file-bridge-00-018",
+      "handler": "SyntheticScale.FileRegistryOps.Connector02FileBridge.Services.RegistryService18",
+      "strategy": "SyntheticScale.FileRegistryOps.Connector02FileBridge.Strategies.RegistryStrategy18",
+      "action": "normalize",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "connector-02-file-bridge-00-019",
+      "handler": "SyntheticScale.FileRegistryOps.Connector02FileBridge.Services.RenameService19",
+      "strategy": "SyntheticScale.FileRegistryOps.Connector02FileBridge.Strategies.RenameStrategy19",
+      "action": "mutate",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "connector-02-file-bridge-00-020",
+      "handler": "SyntheticScale.FileRegistryOps.Connector02FileBridge.Services.MetadataService20",
+      "strategy": "SyntheticScale.FileRegistryOps.Connector02FileBridge.Strategies.MetadataStrategy20",
+      "action": "snapshot",
+      "priority": 7,
+      "enabled": false
+    },
+    {
+      "id": "connector-02-file-bridge-00-021",
+      "handler": "SyntheticScale.FileRegistryOps.Connector02FileBridge.Services.PolicyService21",
+      "strategy": "SyntheticScale.FileRegistryOps.Connector02FileBridge.Strategies.PolicyStrategy21",
+      "action": "validate",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "connector-02-file-bridge-00-022",
+      "handler": "SyntheticScale.FileRegistryOps.Connector02FileBridge.Services.EntryService22",
+      "strategy": "SyntheticScale.FileRegistryOps.Connector02FileBridge.Strategies.EntryStrategy22",
+      "action": "catalog",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "connector-02-file-bridge-00-023",
+      "handler": "SyntheticScale.FileRegistryOps.Connector02FileBridge.Services.ManifestService23",
+      "strategy": "SyntheticScale.FileRegistryOps.Connector02FileBridge.Strategies.ManifestStrategy23",
+      "action": "reconcile",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "connector-02-file-bridge-00-024",
+      "handler": "SyntheticScale.FileRegistryOps.Connector02FileBridge.Services.RegistryService24",
+      "strategy": "SyntheticScale.FileRegistryOps.Connector02FileBridge.Strategies.RegistryStrategy24",
+      "action": "normalize",
+      "priority": 4,
+      "enabled": true
+    }
+  ]
+}

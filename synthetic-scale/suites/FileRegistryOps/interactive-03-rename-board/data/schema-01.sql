@@ -1,0 +1,88 @@
+CREATE TABLE IF NOT EXISTS pack_interactive_03_rename_board_01 (
+    id INTEGER PRIMARY KEY,
+    pack_id TEXT NOT NULL,
+    noun TEXT NOT NULL,
+    verb TEXT NOT NULL,
+    weight INTEGER NOT NULL
+);
+
+INSERT INTO pack_interactive_03_rename_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-rename-board', 'rename', 'mutate', 1);
+INSERT INTO pack_interactive_03_rename_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-rename-board', 'metadata', 'snapshot', 2);
+INSERT INTO pack_interactive_03_rename_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-rename-board', 'policy', 'validate', 3);
+INSERT INTO pack_interactive_03_rename_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-rename-board', 'entry', 'catalog', 4);
+INSERT INTO pack_interactive_03_rename_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-rename-board', 'manifest', 'reconcile', 5);
+INSERT INTO pack_interactive_03_rename_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-rename-board', 'rule', 'cleanup', 6);
+INSERT INTO pack_interactive_03_rename_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-rename-board', 'rename', 'mutate', 7);
+INSERT INTO pack_interactive_03_rename_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-rename-board', 'metadata', 'snapshot', 8);
+INSERT INTO pack_interactive_03_rename_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-rename-board', 'policy', 'validate', 9);
+INSERT INTO pack_interactive_03_rename_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-rename-board', 'entry', 'catalog', 10);
+INSERT INTO pack_interactive_03_rename_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-rename-board', 'manifest', 'reconcile', 11);
+INSERT INTO pack_interactive_03_rename_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-rename-board', 'rule', 'cleanup', 12);
+INSERT INTO pack_interactive_03_rename_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-rename-board', 'rename', 'mutate', 13);
+INSERT INTO pack_interactive_03_rename_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-rename-board', 'metadata', 'snapshot', 14);
+INSERT INTO pack_interactive_03_rename_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-rename-board', 'policy', 'validate', 15);
+INSERT INTO pack_interactive_03_rename_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-rename-board', 'entry', 'catalog', 16);
+INSERT INTO pack_interactive_03_rename_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-rename-board', 'manifest', 'reconcile', 17);
+INSERT INTO pack_interactive_03_rename_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-rename-board', 'rule', 'cleanup', 1);
+INSERT INTO pack_interactive_03_rename_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-rename-board', 'rename', 'mutate', 2);
+INSERT INTO pack_interactive_03_rename_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-rename-board', 'metadata', 'snapshot', 3);
+INSERT INTO pack_interactive_03_rename_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-rename-board', 'policy', 'validate', 4);
+INSERT INTO pack_interactive_03_rename_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-rename-board', 'entry', 'catalog', 5);
+INSERT INTO pack_interactive_03_rename_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-rename-board', 'manifest', 'reconcile', 6);
+INSERT INTO pack_interactive_03_rename_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-rename-board', 'rule', 'cleanup', 7);
+INSERT INTO pack_interactive_03_rename_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-rename-board', 'rename', 'mutate', 8);
+INSERT INTO pack_interactive_03_rename_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-rename-board', 'metadata', 'snapshot', 9);
+INSERT INTO pack_interactive_03_rename_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-rename-board', 'policy', 'validate', 10);
+INSERT INTO pack_interactive_03_rename_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-rename-board', 'entry', 'catalog', 11);
+INSERT INTO pack_interactive_03_rename_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-rename-board', 'manifest', 'reconcile', 12);
+INSERT INTO pack_interactive_03_rename_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-rename-board', 'rule', 'cleanup', 13);
+INSERT INTO pack_interactive_03_rename_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-rename-board', 'rename', 'mutate', 14);
+INSERT INTO pack_interactive_03_rename_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-rename-board', 'metadata', 'snapshot', 15);
+INSERT INTO pack_interactive_03_rename_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-rename-board', 'policy', 'validate', 16);
+INSERT INTO pack_interactive_03_rename_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-rename-board', 'entry', 'catalog', 17);
+INSERT INTO pack_interactive_03_rename_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-rename-board', 'manifest', 'reconcile', 1);
+INSERT INTO pack_interactive_03_rename_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-rename-board', 'rule', 'cleanup', 2);
+INSERT INTO pack_interactive_03_rename_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-rename-board', 'rename', 'mutate', 3);
+INSERT INTO pack_interactive_03_rename_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-rename-board', 'metadata', 'snapshot', 4);
+INSERT INTO pack_interactive_03_rename_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-rename-board', 'policy', 'validate', 5);
+INSERT INTO pack_interactive_03_rename_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-rename-board', 'entry', 'catalog', 6);
+INSERT INTO pack_interactive_03_rename_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-rename-board', 'manifest', 'reconcile', 7);
+INSERT INTO pack_interactive_03_rename_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-rename-board', 'rule', 'cleanup', 8);
+INSERT INTO pack_interactive_03_rename_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-rename-board', 'rename', 'mutate', 9);
+INSERT INTO pack_interactive_03_rename_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-rename-board', 'metadata', 'snapshot', 10);
+INSERT INTO pack_interactive_03_rename_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-rename-board', 'policy', 'validate', 11);
+INSERT INTO pack_interactive_03_rename_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-rename-board', 'entry', 'catalog', 12);
+INSERT INTO pack_interactive_03_rename_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-rename-board', 'manifest', 'reconcile', 13);
+INSERT INTO pack_interactive_03_rename_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-rename-board', 'rule', 'cleanup', 14);
+INSERT INTO pack_interactive_03_rename_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-rename-board', 'rename', 'mutate', 15);
+INSERT INTO pack_interactive_03_rename_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-rename-board', 'metadata', 'snapshot', 16);
+INSERT INTO pack_interactive_03_rename_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-rename-board', 'policy', 'validate', 17);
+INSERT INTO pack_interactive_03_rename_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-rename-board', 'entry', 'catalog', 1);
+INSERT INTO pack_interactive_03_rename_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-rename-board', 'manifest', 'reconcile', 2);
+INSERT INTO pack_interactive_03_rename_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-rename-board', 'rule', 'cleanup', 3);
+INSERT INTO pack_interactive_03_rename_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-rename-board', 'rename', 'mutate', 4);
+INSERT INTO pack_interactive_03_rename_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-rename-board', 'metadata', 'snapshot', 5);
+INSERT INTO pack_interactive_03_rename_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-rename-board', 'policy', 'validate', 6);
+INSERT INTO pack_interactive_03_rename_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-rename-board', 'entry', 'catalog', 7);
+INSERT INTO pack_interactive_03_rename_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-rename-board', 'manifest', 'reconcile', 8);
+INSERT INTO pack_interactive_03_rename_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-rename-board', 'rule', 'cleanup', 9);
+INSERT INTO pack_interactive_03_rename_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-rename-board', 'rename', 'mutate', 10);
+INSERT INTO pack_interactive_03_rename_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-rename-board', 'metadata', 'snapshot', 11);
+INSERT INTO pack_interactive_03_rename_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-rename-board', 'policy', 'validate', 12);
+INSERT INTO pack_interactive_03_rename_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-rename-board', 'entry', 'catalog', 13);
+INSERT INTO pack_interactive_03_rename_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-rename-board', 'manifest', 'reconcile', 14);
+INSERT INTO pack_interactive_03_rename_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-rename-board', 'rule', 'cleanup', 15);
+INSERT INTO pack_interactive_03_rename_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-rename-board', 'rename', 'mutate', 16);
+INSERT INTO pack_interactive_03_rename_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-rename-board', 'metadata', 'snapshot', 17);
+INSERT INTO pack_interactive_03_rename_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-rename-board', 'policy', 'validate', 1);
+INSERT INTO pack_interactive_03_rename_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-rename-board', 'entry', 'catalog', 2);
+INSERT INTO pack_interactive_03_rename_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-rename-board', 'manifest', 'reconcile', 3);
+INSERT INTO pack_interactive_03_rename_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-rename-board', 'rule', 'cleanup', 4);
+INSERT INTO pack_interactive_03_rename_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-rename-board', 'rename', 'mutate', 5);
+INSERT INTO pack_interactive_03_rename_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-rename-board', 'metadata', 'snapshot', 6);
+INSERT INTO pack_interactive_03_rename_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-rename-board', 'policy', 'validate', 7);
+INSERT INTO pack_interactive_03_rename_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-rename-board', 'entry', 'catalog', 8);
+INSERT INTO pack_interactive_03_rename_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-rename-board', 'manifest', 'reconcile', 9);
+INSERT INTO pack_interactive_03_rename_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-rename-board', 'rule', 'cleanup', 10);
+INSERT INTO pack_interactive_03_rename_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-rename-board', 'rename', 'mutate', 11);
+INSERT INTO pack_interactive_03_rename_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-rename-board', 'metadata', 'snapshot', 12);

@@ -1,0 +1,117 @@
+{
+  "packId": "interactive-01-registry-studio",
+  "rules": [
+    {
+      "id": "interactive-01-registry-studio-03-000",
+      "handler": "SyntheticScale.FileRegistryOps.Interactive01RegistryStudio.Services.FileService00",
+      "strategy": "SyntheticScale.FileRegistryOps.Interactive01RegistryStudio.Strategies.FileStrategy00",
+      "action": "rename",
+      "priority": 1,
+      "enabled": false
+    },
+    {
+      "id": "interactive-01-registry-studio-03-001",
+      "handler": "SyntheticScale.FileRegistryOps.Interactive01RegistryStudio.Services.RegistryService01",
+      "strategy": "SyntheticScale.FileRegistryOps.Interactive01RegistryStudio.Strategies.RegistryStrategy01",
+      "action": "normalize",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "interactive-01-registry-studio-03-002",
+      "handler": "SyntheticScale.FileRegistryOps.Interactive01RegistryStudio.Services.RenameService02",
+      "strategy": "SyntheticScale.FileRegistryOps.Interactive01RegistryStudio.Strategies.RenameStrategy02",
+      "action": "mutate",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "interactive-01-registry-studio-03-003",
+      "handler": "SyntheticScale.FileRegistryOps.Interactive01RegistryStudio.Services.MetadataService03",
+      "strategy": "SyntheticScale.FileRegistryOps.Interactive01RegistryStudio.Strategies.MetadataStrategy03",
+      "action": "snapshot",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "interactive-01-registry-studio-03-004",
+      "handler": "SyntheticScale.FileRegistryOps.Interactive01RegistryStudio.Services.PolicyService04",
+      "strategy": "SyntheticScale.FileRegistryOps.Interactive01RegistryStudio.Strategies.PolicyStrategy04",
+      "action": "validate",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "interactive-01-registry-studio-03-005",
+      "handler": "SyntheticScale.FileRegistryOps.Interactive01RegistryStudio.Services.EntryService05",
+      "strategy": "SyntheticScale.FileRegistryOps.Interactive01RegistryStudio.Strategies.EntryStrategy05",
+      "action": "catalog",
+      "priority": 6,
+      "enabled": false
+    },
+    {
+      "id": "interactive-01-registry-studio-03-006",
+      "handler": "SyntheticScale.FileRegistryOps.Interactive01RegistryStudio.Services.FileService06",
+      "strategy": "SyntheticScale.FileRegistryOps.Interactive01RegistryStudio.Strategies.FileStrategy06",
+      "action": "rename",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "interactive-01-registry-studio-03-007",
+      "handler": "SyntheticScale.FileRegistryOps.Interactive01RegistryStudio.Services.RegistryService07",
+      "strategy": "SyntheticScale.FileRegistryOps.Interactive01RegistryStudio.Strategies.RegistryStrategy07",
+      "action": "normalize",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "interactive-01-registry-studio-03-008",
+      "handler": "SyntheticScale.FileRegistryOps.Interactive01RegistryStudio.Services.RenameService08",
+      "strategy": "SyntheticScale.FileRegistryOps.Interactive01RegistryStudio.Strategies.RenameStrategy08",
+      "action": "mutate",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "interactive-01-registry-studio-03-009",
+      "handler": "SyntheticScale.FileRegistryOps.Interactive01RegistryStudio.Services.MetadataService09",
+      "strategy": "SyntheticScale.FileRegistryOps.Interactive01RegistryStudio.Strategies.MetadataStrategy09",
+      "action": "snapshot",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "interactive-01-registry-studio-03-010",
+      "handler": "SyntheticScale.FileRegistryOps.Interactive01RegistryStudio.Services.PolicyService10",
+      "strategy": "SyntheticScale.FileRegistryOps.Interactive01RegistryStudio.Strategies.PolicyStrategy10",
+      "action": "validate",
+      "priority": 4,
+      "enabled": false
+    },
+    {
+      "id": "interactive-01-registry-studio-03-011",
+      "handler": "SyntheticScale.FileRegistryOps.Interactive01RegistryStudio.Services.EntryService11",
+      "strategy": "SyntheticScale.FileRegistryOps.Interactive01RegistryStudio.Strategies.EntryStrategy11",
+      "action": "catalog",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "interactive-01-registry-studio-03-012",
+      "handler": "SyntheticScale.FileRegistryOps.Interactive01RegistryStudio.Services.FileService12",
+      "strategy": "SyntheticScale.FileRegistryOps.Interactive01RegistryStudio.Strategies.FileStrategy12",
+      "action": "rename",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "interactive-01-registry-studio-03-013",
+      "handler": "SyntheticScale.FileRegistryOps.Interactive01RegistryStudio.Services.RegistryService13",
+      "strategy": "SyntheticScale.FileRegistryOps.Interactive01RegistryStudio.Strategies.RegistryStrategy13",
+      "action": "normalize",
+      "priority": 7,
+      "enabled": true
+    }
+  ]
+}

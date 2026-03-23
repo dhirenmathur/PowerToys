@@ -1,0 +1,189 @@
+{
+  "packId": "toolchain-01-registry-forge",
+  "rules": [
+    {
+      "id": "toolchain-01-registry-forge-10-000",
+      "handler": "SyntheticScale.FileRegistryOps.Toolchain01RegistryForge.Services.FileService00",
+      "strategy": "SyntheticScale.FileRegistryOps.Toolchain01RegistryForge.Strategies.FileStrategy00",
+      "action": "rename",
+      "priority": 1,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-01-registry-forge-10-001",
+      "handler": "SyntheticScale.FileRegistryOps.Toolchain01RegistryForge.Services.RegistryService01",
+      "strategy": "SyntheticScale.FileRegistryOps.Toolchain01RegistryForge.Strategies.RegistryStrategy01",
+      "action": "normalize",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-01-registry-forge-10-002",
+      "handler": "SyntheticScale.FileRegistryOps.Toolchain01RegistryForge.Services.RenameService02",
+      "strategy": "SyntheticScale.FileRegistryOps.Toolchain01RegistryForge.Strategies.RenameStrategy02",
+      "action": "mutate",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-01-registry-forge-10-003",
+      "handler": "SyntheticScale.FileRegistryOps.Toolchain01RegistryForge.Services.MetadataService03",
+      "strategy": "SyntheticScale.FileRegistryOps.Toolchain01RegistryForge.Strategies.MetadataStrategy03",
+      "action": "snapshot",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-01-registry-forge-10-004",
+      "handler": "SyntheticScale.FileRegistryOps.Toolchain01RegistryForge.Services.PolicyService04",
+      "strategy": "SyntheticScale.FileRegistryOps.Toolchain01RegistryForge.Strategies.PolicyStrategy04",
+      "action": "validate",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-01-registry-forge-10-005",
+      "handler": "SyntheticScale.FileRegistryOps.Toolchain01RegistryForge.Services.EntryService05",
+      "strategy": "SyntheticScale.FileRegistryOps.Toolchain01RegistryForge.Strategies.EntryStrategy05",
+      "action": "catalog",
+      "priority": 6,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-01-registry-forge-10-006",
+      "handler": "SyntheticScale.FileRegistryOps.Toolchain01RegistryForge.Services.FileService06",
+      "strategy": "SyntheticScale.FileRegistryOps.Toolchain01RegistryForge.Strategies.FileStrategy06",
+      "action": "rename",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-01-registry-forge-10-007",
+      "handler": "SyntheticScale.FileRegistryOps.Toolchain01RegistryForge.Services.RegistryService07",
+      "strategy": "SyntheticScale.FileRegistryOps.Toolchain01RegistryForge.Strategies.RegistryStrategy07",
+      "action": "normalize",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-01-registry-forge-10-008",
+      "handler": "SyntheticScale.FileRegistryOps.Toolchain01RegistryForge.Services.RenameService08",
+      "strategy": "SyntheticScale.FileRegistryOps.Toolchain01RegistryForge.Strategies.RenameStrategy08",
+      "action": "mutate",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-01-registry-forge-10-009",
+      "handler": "SyntheticScale.FileRegistryOps.Toolchain01RegistryForge.Services.MetadataService09",
+      "strategy": "SyntheticScale.FileRegistryOps.Toolchain01RegistryForge.Strategies.MetadataStrategy09",
+      "action": "snapshot",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-01-registry-forge-10-010",
+      "handler": "SyntheticScale.FileRegistryOps.Toolchain01RegistryForge.Services.PolicyService10",
+      "strategy": "SyntheticScale.FileRegistryOps.Toolchain01RegistryForge.Strategies.PolicyStrategy10",
+      "action": "validate",
+      "priority": 4,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-01-registry-forge-10-011",
+      "handler": "SyntheticScale.FileRegistryOps.Toolchain01RegistryForge.Services.EntryService11",
+      "strategy": "SyntheticScale.FileRegistryOps.Toolchain01RegistryForge.Strategies.EntryStrategy11",
+      "action": "catalog",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-01-registry-forge-10-012",
+      "handler": "SyntheticScale.FileRegistryOps.Toolchain01RegistryForge.Services.FileService12",
+      "strategy": "SyntheticScale.FileRegistryOps.Toolchain01RegistryForge.Strategies.FileStrategy12",
+      "action": "rename",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-01-registry-forge-10-013",
+      "handler": "SyntheticScale.FileRegistryOps.Toolchain01RegistryForge.Services.RegistryService13",
+      "strategy": "SyntheticScale.FileRegistryOps.Toolchain01RegistryForge.Strategies.RegistryStrategy13",
+      "action": "normalize",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-01-registry-forge-10-014",
+      "handler": "SyntheticScale.FileRegistryOps.Toolchain01RegistryForge.Services.RenameService14",
+      "strategy": "SyntheticScale.FileRegistryOps.Toolchain01RegistryForge.Strategies.RenameStrategy14",
+      "action": "mutate",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-01-registry-forge-10-015",
+      "handler": "SyntheticScale.FileRegistryOps.Toolchain01RegistryForge.Services.MetadataService15",
+      "strategy": "SyntheticScale.FileRegistryOps.Toolchain01RegistryForge.Strategies.MetadataStrategy15",
+      "action": "snapshot",
+      "priority": 2,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-01-registry-forge-10-016",
+      "handler": "SyntheticScale.FileRegistryOps.Toolchain01RegistryForge.Services.PolicyService16",
+      "strategy": "SyntheticScale.FileRegistryOps.Toolchain01RegistryForge.Strategies.PolicyStrategy16",
+      "action": "validate",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-01-registry-forge-10-017",
+      "handler": "SyntheticScale.FileRegistryOps.Toolchain01RegistryForge.Services.EntryService17",
+      "strategy": "SyntheticScale.FileRegistryOps.Toolchain01RegistryForge.Strategies.EntryStrategy17",
+      "action": "catalog",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-01-registry-forge-10-018",
+      "handler": "SyntheticScale.FileRegistryOps.Toolchain01RegistryForge.Services.FileService18",
+      "strategy": "SyntheticScale.FileRegistryOps.Toolchain01RegistryForge.Strategies.FileStrategy18",
+      "action": "rename",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-01-registry-forge-10-019",
+      "handler": "SyntheticScale.FileRegistryOps.Toolchain01RegistryForge.Services.RegistryService19",
+      "strategy": "SyntheticScale.FileRegistryOps.Toolchain01RegistryForge.Strategies.RegistryStrategy19",
+      "action": "normalize",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-01-registry-forge-10-020",
+      "handler": "SyntheticScale.FileRegistryOps.Toolchain01RegistryForge.Services.RenameService20",
+      "strategy": "SyntheticScale.FileRegistryOps.Toolchain01RegistryForge.Strategies.RenameStrategy20",
+      "action": "mutate",
+      "priority": 7,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-01-registry-forge-10-021",
+      "handler": "SyntheticScale.FileRegistryOps.Toolchain01RegistryForge.Services.MetadataService21",
+      "strategy": "SyntheticScale.FileRegistryOps.Toolchain01RegistryForge.Strategies.MetadataStrategy21",
+      "action": "snapshot",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-01-registry-forge-10-022",
+      "handler": "SyntheticScale.FileRegistryOps.Toolchain01RegistryForge.Services.PolicyService22",
+      "strategy": "SyntheticScale.FileRegistryOps.Toolchain01RegistryForge.Strategies.PolicyStrategy22",
+      "action": "validate",
+      "priority": 2,
+      "enabled": true
+    }
+  ]
+}

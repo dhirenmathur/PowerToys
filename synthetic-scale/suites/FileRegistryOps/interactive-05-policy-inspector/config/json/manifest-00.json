@@ -1,0 +1,117 @@
+{
+  "packId": "interactive-05-policy-inspector",
+  "rules": [
+    {
+      "id": "interactive-05-policy-inspector-00-000",
+      "handler": "SyntheticScale.FileRegistryOps.Interactive05PolicyInspector.Services.PolicyService00",
+      "strategy": "SyntheticScale.FileRegistryOps.Interactive05PolicyInspector.Strategies.PolicyStrategy00",
+      "action": "validate",
+      "priority": 1,
+      "enabled": false
+    },
+    {
+      "id": "interactive-05-policy-inspector-00-001",
+      "handler": "SyntheticScale.FileRegistryOps.Interactive05PolicyInspector.Services.EntryService01",
+      "strategy": "SyntheticScale.FileRegistryOps.Interactive05PolicyInspector.Strategies.EntryStrategy01",
+      "action": "catalog",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "interactive-05-policy-inspector-00-002",
+      "handler": "SyntheticScale.FileRegistryOps.Interactive05PolicyInspector.Services.ManifestService02",
+      "strategy": "SyntheticScale.FileRegistryOps.Interactive05PolicyInspector.Strategies.ManifestStrategy02",
+      "action": "reconcile",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "interactive-05-policy-inspector-00-003",
+      "handler": "SyntheticScale.FileRegistryOps.Interactive05PolicyInspector.Services.RuleService03",
+      "strategy": "SyntheticScale.FileRegistryOps.Interactive05PolicyInspector.Strategies.RuleStrategy03",
+      "action": "cleanup",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "interactive-05-policy-inspector-00-004",
+      "handler": "SyntheticScale.FileRegistryOps.Interactive05PolicyInspector.Services.SnapshotService04",
+      "strategy": "SyntheticScale.FileRegistryOps.Interactive05PolicyInspector.Strategies.SnapshotStrategy04",
+      "action": "rename",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "interactive-05-policy-inspector-00-005",
+      "handler": "SyntheticScale.FileRegistryOps.Interactive05PolicyInspector.Services.OperationService05",
+      "strategy": "SyntheticScale.FileRegistryOps.Interactive05PolicyInspector.Strategies.OperationStrategy05",
+      "action": "normalize",
+      "priority": 6,
+      "enabled": false
+    },
+    {
+      "id": "interactive-05-policy-inspector-00-006",
+      "handler": "SyntheticScale.FileRegistryOps.Interactive05PolicyInspector.Services.PolicyService06",
+      "strategy": "SyntheticScale.FileRegistryOps.Interactive05PolicyInspector.Strategies.PolicyStrategy06",
+      "action": "validate",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "interactive-05-policy-inspector-00-007",
+      "handler": "SyntheticScale.FileRegistryOps.Interactive05PolicyInspector.Services.EntryService07",
+      "strategy": "SyntheticScale.FileRegistryOps.Interactive05PolicyInspector.Strategies.EntryStrategy07",
+      "action": "catalog",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "interactive-05-policy-inspector-00-008",
+      "handler": "SyntheticScale.FileRegistryOps.Interactive05PolicyInspector.Services.ManifestService08",
+      "strategy": "SyntheticScale.FileRegistryOps.Interactive05PolicyInspector.Strategies.ManifestStrategy08",
+      "action": "reconcile",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "interactive-05-policy-inspector-00-009",
+      "handler": "SyntheticScale.FileRegistryOps.Interactive05PolicyInspector.Services.RuleService09",
+      "strategy": "SyntheticScale.FileRegistryOps.Interactive05PolicyInspector.Strategies.RuleStrategy09",
+      "action": "cleanup",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "interactive-05-policy-inspector-00-010",
+      "handler": "SyntheticScale.FileRegistryOps.Interactive05PolicyInspector.Services.SnapshotService10",
+      "strategy": "SyntheticScale.FileRegistryOps.Interactive05PolicyInspector.Strategies.SnapshotStrategy10",
+      "action": "rename",
+      "priority": 4,
+      "enabled": false
+    },
+    {
+      "id": "interactive-05-policy-inspector-00-011",
+      "handler": "SyntheticScale.FileRegistryOps.Interactive05PolicyInspector.Services.OperationService11",
+      "strategy": "SyntheticScale.FileRegistryOps.Interactive05PolicyInspector.Strategies.OperationStrategy11",
+      "action": "normalize",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "interactive-05-policy-inspector-00-012",
+      "handler": "SyntheticScale.FileRegistryOps.Interactive05PolicyInspector.Services.PolicyService12",
+      "strategy": "SyntheticScale.FileRegistryOps.Interactive05PolicyInspector.Strategies.PolicyStrategy12",
+      "action": "validate",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "interactive-05-policy-inspector-00-013",
+      "handler": "SyntheticScale.FileRegistryOps.Interactive05PolicyInspector.Services.EntryService13",
+      "strategy": "SyntheticScale.FileRegistryOps.Interactive05PolicyInspector.Strategies.EntryStrategy13",
+      "action": "catalog",
+      "priority": 7,
+      "enabled": true
+    }
+  ]
+}

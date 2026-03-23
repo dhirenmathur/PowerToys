@@ -1,0 +1,205 @@
+{
+  "packId": "connector-03-policy-connector",
+  "rules": [
+    {
+      "id": "connector-03-policy-connector-10-000",
+      "handler": "SyntheticScale.FileRegistryOps.Connector03PolicyConnector.Services.RenameService00",
+      "strategy": "SyntheticScale.FileRegistryOps.Connector03PolicyConnector.Strategies.RenameStrategy00",
+      "action": "mutate",
+      "priority": 1,
+      "enabled": false
+    },
+    {
+      "id": "connector-03-policy-connector-10-001",
+      "handler": "SyntheticScale.FileRegistryOps.Connector03PolicyConnector.Services.MetadataService01",
+      "strategy": "SyntheticScale.FileRegistryOps.Connector03PolicyConnector.Strategies.MetadataStrategy01",
+      "action": "snapshot",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "connector-03-policy-connector-10-002",
+      "handler": "SyntheticScale.FileRegistryOps.Connector03PolicyConnector.Services.PolicyService02",
+      "strategy": "SyntheticScale.FileRegistryOps.Connector03PolicyConnector.Strategies.PolicyStrategy02",
+      "action": "validate",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "connector-03-policy-connector-10-003",
+      "handler": "SyntheticScale.FileRegistryOps.Connector03PolicyConnector.Services.EntryService03",
+      "strategy": "SyntheticScale.FileRegistryOps.Connector03PolicyConnector.Strategies.EntryStrategy03",
+      "action": "catalog",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "connector-03-policy-connector-10-004",
+      "handler": "SyntheticScale.FileRegistryOps.Connector03PolicyConnector.Services.ManifestService04",
+      "strategy": "SyntheticScale.FileRegistryOps.Connector03PolicyConnector.Strategies.ManifestStrategy04",
+      "action": "reconcile",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "connector-03-policy-connector-10-005",
+      "handler": "SyntheticScale.FileRegistryOps.Connector03PolicyConnector.Services.RuleService05",
+      "strategy": "SyntheticScale.FileRegistryOps.Connector03PolicyConnector.Strategies.RuleStrategy05",
+      "action": "cleanup",
+      "priority": 6,
+      "enabled": false
+    },
+    {
+      "id": "connector-03-policy-connector-10-006",
+      "handler": "SyntheticScale.FileRegistryOps.Connector03PolicyConnector.Services.RenameService06",
+      "strategy": "SyntheticScale.FileRegistryOps.Connector03PolicyConnector.Strategies.RenameStrategy06",
+      "action": "mutate",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "connector-03-policy-connector-10-007",
+      "handler": "SyntheticScale.FileRegistryOps.Connector03PolicyConnector.Services.MetadataService07",
+      "strategy": "SyntheticScale.FileRegistryOps.Connector03PolicyConnector.Strategies.MetadataStrategy07",
+      "action": "snapshot",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "connector-03-policy-connector-10-008",
+      "handler": "SyntheticScale.FileRegistryOps.Connector03PolicyConnector.Services.PolicyService08",
+      "strategy": "SyntheticScale.FileRegistryOps.Connector03PolicyConnector.Strategies.PolicyStrategy08",
+      "action": "validate",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "connector-03-policy-connector-10-009",
+      "handler": "SyntheticScale.FileRegistryOps.Connector03PolicyConnector.Services.EntryService09",
+      "strategy": "SyntheticScale.FileRegistryOps.Connector03PolicyConnector.Strategies.EntryStrategy09",
+      "action": "catalog",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "connector-03-policy-connector-10-010",
+      "handler": "SyntheticScale.FileRegistryOps.Connector03PolicyConnector.Services.ManifestService10",
+      "strategy": "SyntheticScale.FileRegistryOps.Connector03PolicyConnector.Strategies.ManifestStrategy10",
+      "action": "reconcile",
+      "priority": 4,
+      "enabled": false
+    },
+    {
+      "id": "connector-03-policy-connector-10-011",
+      "handler": "SyntheticScale.FileRegistryOps.Connector03PolicyConnector.Services.RuleService11",
+      "strategy": "SyntheticScale.FileRegistryOps.Connector03PolicyConnector.Strategies.RuleStrategy11",
+      "action": "cleanup",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "connector-03-policy-connector-10-012",
+      "handler": "SyntheticScale.FileRegistryOps.Connector03PolicyConnector.Services.RenameService12",
+      "strategy": "SyntheticScale.FileRegistryOps.Connector03PolicyConnector.Strategies.RenameStrategy12",
+      "action": "mutate",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "connector-03-policy-connector-10-013",
+      "handler": "SyntheticScale.FileRegistryOps.Connector03PolicyConnector.Services.MetadataService13",
+      "strategy": "SyntheticScale.FileRegistryOps.Connector03PolicyConnector.Strategies.MetadataStrategy13",
+      "action": "snapshot",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "connector-03-policy-connector-10-014",
+      "handler": "SyntheticScale.FileRegistryOps.Connector03PolicyConnector.Services.PolicyService14",
+      "strategy": "SyntheticScale.FileRegistryOps.Connector03PolicyConnector.Strategies.PolicyStrategy14",
+      "action": "validate",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "connector-03-policy-connector-10-015",
+      "handler": "SyntheticScale.FileRegistryOps.Connector03PolicyConnector.Services.EntryService15",
+      "strategy": "SyntheticScale.FileRegistryOps.Connector03PolicyConnector.Strategies.EntryStrategy15",
+      "action": "catalog",
+      "priority": 2,
+      "enabled": false
+    },
+    {
+      "id": "connector-03-policy-connector-10-016",
+      "handler": "SyntheticScale.FileRegistryOps.Connector03PolicyConnector.Services.ManifestService16",
+      "strategy": "SyntheticScale.FileRegistryOps.Connector03PolicyConnector.Strategies.ManifestStrategy16",
+      "action": "reconcile",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "connector-03-policy-connector-10-017",
+      "handler": "SyntheticScale.FileRegistryOps.Connector03PolicyConnector.Services.RuleService17",
+      "strategy": "SyntheticScale.FileRegistryOps.Connector03PolicyConnector.Strategies.RuleStrategy17",
+      "action": "cleanup",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "connector-03-policy-connector-10-018",
+      "handler": "SyntheticScale.FileRegistryOps.Connector03PolicyConnector.Services.RenameService18",
+      "strategy": "SyntheticScale.FileRegistryOps.Connector03PolicyConnector.Strategies.RenameStrategy18",
+      "action": "mutate",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "connector-03-policy-connector-10-019",
+      "handler": "SyntheticScale.FileRegistryOps.Connector03PolicyConnector.Services.MetadataService19",
+      "strategy": "SyntheticScale.FileRegistryOps.Connector03PolicyConnector.Strategies.MetadataStrategy19",
+      "action": "snapshot",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "connector-03-policy-connector-10-020",
+      "handler": "SyntheticScale.FileRegistryOps.Connector03PolicyConnector.Services.PolicyService20",
+      "strategy": "SyntheticScale.FileRegistryOps.Connector03PolicyConnector.Strategies.PolicyStrategy20",
+      "action": "validate",
+      "priority": 7,
+      "enabled": false
+    },
+    {
+      "id": "connector-03-policy-connector-10-021",
+      "handler": "SyntheticScale.FileRegistryOps.Connector03PolicyConnector.Services.EntryService21",
+      "strategy": "SyntheticScale.FileRegistryOps.Connector03PolicyConnector.Strategies.EntryStrategy21",
+      "action": "catalog",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "connector-03-policy-connector-10-022",
+      "handler": "SyntheticScale.FileRegistryOps.Connector03PolicyConnector.Services.ManifestService22",
+      "strategy": "SyntheticScale.FileRegistryOps.Connector03PolicyConnector.Strategies.ManifestStrategy22",
+      "action": "reconcile",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "connector-03-policy-connector-10-023",
+      "handler": "SyntheticScale.FileRegistryOps.Connector03PolicyConnector.Services.RuleService23",
+      "strategy": "SyntheticScale.FileRegistryOps.Connector03PolicyConnector.Strategies.RuleStrategy23",
+      "action": "cleanup",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "connector-03-policy-connector-10-024",
+      "handler": "SyntheticScale.FileRegistryOps.Connector03PolicyConnector.Services.RenameService24",
+      "strategy": "SyntheticScale.FileRegistryOps.Connector03PolicyConnector.Strategies.RenameStrategy24",
+      "action": "mutate",
+      "priority": 4,
+      "enabled": true
+    }
+  ]
+}

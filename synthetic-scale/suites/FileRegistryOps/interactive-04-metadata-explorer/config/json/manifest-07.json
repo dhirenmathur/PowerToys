@@ -1,0 +1,117 @@
+{
+  "packId": "interactive-04-metadata-explorer",
+  "rules": [
+    {
+      "id": "interactive-04-metadata-explorer-07-000",
+      "handler": "SyntheticScale.FileRegistryOps.Interactive04MetadataExplorer.Services.MetadataService00",
+      "strategy": "SyntheticScale.FileRegistryOps.Interactive04MetadataExplorer.Strategies.MetadataStrategy00",
+      "action": "snapshot",
+      "priority": 1,
+      "enabled": false
+    },
+    {
+      "id": "interactive-04-metadata-explorer-07-001",
+      "handler": "SyntheticScale.FileRegistryOps.Interactive04MetadataExplorer.Services.PolicyService01",
+      "strategy": "SyntheticScale.FileRegistryOps.Interactive04MetadataExplorer.Strategies.PolicyStrategy01",
+      "action": "validate",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "interactive-04-metadata-explorer-07-002",
+      "handler": "SyntheticScale.FileRegistryOps.Interactive04MetadataExplorer.Services.EntryService02",
+      "strategy": "SyntheticScale.FileRegistryOps.Interactive04MetadataExplorer.Strategies.EntryStrategy02",
+      "action": "catalog",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "interactive-04-metadata-explorer-07-003",
+      "handler": "SyntheticScale.FileRegistryOps.Interactive04MetadataExplorer.Services.ManifestService03",
+      "strategy": "SyntheticScale.FileRegistryOps.Interactive04MetadataExplorer.Strategies.ManifestStrategy03",
+      "action": "reconcile",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "interactive-04-metadata-explorer-07-004",
+      "handler": "SyntheticScale.FileRegistryOps.Interactive04MetadataExplorer.Services.RuleService04",
+      "strategy": "SyntheticScale.FileRegistryOps.Interactive04MetadataExplorer.Strategies.RuleStrategy04",
+      "action": "cleanup",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "interactive-04-metadata-explorer-07-005",
+      "handler": "SyntheticScale.FileRegistryOps.Interactive04MetadataExplorer.Services.SnapshotService05",
+      "strategy": "SyntheticScale.FileRegistryOps.Interactive04MetadataExplorer.Strategies.SnapshotStrategy05",
+      "action": "rename",
+      "priority": 6,
+      "enabled": false
+    },
+    {
+      "id": "interactive-04-metadata-explorer-07-006",
+      "handler": "SyntheticScale.FileRegistryOps.Interactive04MetadataExplorer.Services.MetadataService06",
+      "strategy": "SyntheticScale.FileRegistryOps.Interactive04MetadataExplorer.Strategies.MetadataStrategy06",
+      "action": "snapshot",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "interactive-04-metadata-explorer-07-007",
+      "handler": "SyntheticScale.FileRegistryOps.Interactive04MetadataExplorer.Services.PolicyService07",
+      "strategy": "SyntheticScale.FileRegistryOps.Interactive04MetadataExplorer.Strategies.PolicyStrategy07",
+      "action": "validate",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "interactive-04-metadata-explorer-07-008",
+      "handler": "SyntheticScale.FileRegistryOps.Interactive04MetadataExplorer.Services.EntryService08",
+      "strategy": "SyntheticScale.FileRegistryOps.Interactive04MetadataExplorer.Strategies.EntryStrategy08",
+      "action": "catalog",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "interactive-04-metadata-explorer-07-009",
+      "handler": "SyntheticScale.FileRegistryOps.Interactive04MetadataExplorer.Services.ManifestService09",
+      "strategy": "SyntheticScale.FileRegistryOps.Interactive04MetadataExplorer.Strategies.ManifestStrategy09",
+      "action": "reconcile",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "interactive-04-metadata-explorer-07-010",
+      "handler": "SyntheticScale.FileRegistryOps.Interactive04MetadataExplorer.Services.RuleService10",
+      "strategy": "SyntheticScale.FileRegistryOps.Interactive04MetadataExplorer.Strategies.RuleStrategy10",
+      "action": "cleanup",
+      "priority": 4,
+      "enabled": false
+    },
+    {
+      "id": "interactive-04-metadata-explorer-07-011",
+      "handler": "SyntheticScale.FileRegistryOps.Interactive04MetadataExplorer.Services.SnapshotService11",
+      "strategy": "SyntheticScale.FileRegistryOps.Interactive04MetadataExplorer.Strategies.SnapshotStrategy11",
+      "action": "rename",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "interactive-04-metadata-explorer-07-012",
+      "handler": "SyntheticScale.FileRegistryOps.Interactive04MetadataExplorer.Services.MetadataService12",
+      "strategy": "SyntheticScale.FileRegistryOps.Interactive04MetadataExplorer.Strategies.MetadataStrategy12",
+      "action": "snapshot",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "interactive-04-metadata-explorer-07-013",
+      "handler": "SyntheticScale.FileRegistryOps.Interactive04MetadataExplorer.Services.PolicyService13",
+      "strategy": "SyntheticScale.FileRegistryOps.Interactive04MetadataExplorer.Strategies.PolicyStrategy13",
+      "action": "validate",
+      "priority": 7,
+      "enabled": true
+    }
+  ]
+}

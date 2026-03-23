@@ -1,0 +1,119 @@
+{
+  "contract": "PackManifest",
+  "schemaVersion": "1.0",
+  "suite": "FileRegistryOps",
+  "packId": "connector-02-file-bridge",
+  "displayName": "Connector 02 File Bridge",
+  "description": "Connector 02 File Bridge handles file metadata, registry mutation, rename policies, and content operations flows centered on registry, rename, metadata.",
+  "archetype": "ConnectorPack",
+  "integrationMode": "isolated",
+  "sizeBudget": {
+    "targetFiles": 260,
+    "targetLines": 120000
+  },
+  "domainNouns": [
+    "Registry",
+    "Rename",
+    "Metadata",
+    "Policy",
+    "Entry",
+    "Manifest"
+  ],
+  "behaviors": [
+    "normalize",
+    "mutate",
+    "snapshot",
+    "validate",
+    "catalog",
+    "reconcile"
+  ],
+  "inheritanceTree": {
+    "csharp": [
+      "PackAgentBase<TContext, TResult>",
+      "ExecutionCoordinatorBase",
+      "PipelineStrategyBase<TState>"
+    ],
+    "native": [
+      "pack_runtime_state",
+      "pack_provider_vtable",
+      "pack_module_adapter"
+    ]
+  },
+  "settings": [
+    {
+      "name": "registryPolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how registry data is processed during normalize flows."
+    },
+    {
+      "name": "renamePolicy",
+      "type": "int",
+      "default": 13,
+      "description": "Controls how rename data is processed during mutate flows."
+    },
+    {
+      "name": "metadataPolicy",
+      "type": "string",
+      "default": "metadata",
+      "description": "Controls how metadata data is processed during snapshot flows."
+    },
+    {
+      "name": "policyPolicy",
+      "type": "enum",
+      "default": "PolicyMode",
+      "description": "Controls how policy data is processed during validate flows."
+    },
+    {
+      "name": "entryPolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how entry data is processed during catalog flows."
+    },
+    {
+      "name": "manifestPolicy",
+      "type": "int",
+      "default": 17,
+      "description": "Controls how manifest data is processed during reconcile flows."
+    }
+  ],
+  "resources": [
+    "RegistryResource",
+    "RenameResource",
+    "MetadataResource",
+    "PolicyResource",
+    "EntryResource",
+    "ManifestResource"
+  ],
+  "dependencies": [
+    "fileregistryops.shared.contracts",
+    "fileregistryops.shared.telemetry",
+    "connector-01-registry-extension"
+  ],
+  "tests": [
+    "Validate registry reconciliation under normalize flows",
+    "Validate rename reconciliation under mutate flows",
+    "Validate metadata reconciliation under snapshot flows",
+    "Validate policy reconciliation under validate flows"
+  ],
+  "schemas": [
+    "RegistrySchema",
+    "RenameSchema",
+    "MetadataSchema",
+    "PolicySchema"
+  ],
+  "generatedArtifacts": {
+    "expectedFiles": 260,
+    "targetLines": 120000,
+    "templateRef": "templates/ConnectorPack.template.json",
+    "graphStressors": [
+      "duplicate-type-names",
+      "partial-classes",
+      "generic-repositories",
+      "xaml-code-behind",
+      "com-style-idl",
+      "schema-to-code-links",
+      "test-production-mirror"
+    ]
+  }
+}

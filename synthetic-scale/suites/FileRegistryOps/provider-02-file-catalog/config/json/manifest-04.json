@@ -1,0 +1,157 @@
+{
+  "packId": "provider-02-file-catalog",
+  "rules": [
+    {
+      "id": "provider-02-file-catalog-04-000",
+      "handler": "SyntheticScale.FileRegistryOps.Provider02FileCatalog.Services.RegistryService00",
+      "strategy": "SyntheticScale.FileRegistryOps.Provider02FileCatalog.Strategies.RegistryStrategy00",
+      "action": "normalize",
+      "priority": 1,
+      "enabled": false
+    },
+    {
+      "id": "provider-02-file-catalog-04-001",
+      "handler": "SyntheticScale.FileRegistryOps.Provider02FileCatalog.Services.RenameService01",
+      "strategy": "SyntheticScale.FileRegistryOps.Provider02FileCatalog.Strategies.RenameStrategy01",
+      "action": "mutate",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "provider-02-file-catalog-04-002",
+      "handler": "SyntheticScale.FileRegistryOps.Provider02FileCatalog.Services.MetadataService02",
+      "strategy": "SyntheticScale.FileRegistryOps.Provider02FileCatalog.Strategies.MetadataStrategy02",
+      "action": "snapshot",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "provider-02-file-catalog-04-003",
+      "handler": "SyntheticScale.FileRegistryOps.Provider02FileCatalog.Services.PolicyService03",
+      "strategy": "SyntheticScale.FileRegistryOps.Provider02FileCatalog.Strategies.PolicyStrategy03",
+      "action": "validate",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "provider-02-file-catalog-04-004",
+      "handler": "SyntheticScale.FileRegistryOps.Provider02FileCatalog.Services.EntryService04",
+      "strategy": "SyntheticScale.FileRegistryOps.Provider02FileCatalog.Strategies.EntryStrategy04",
+      "action": "catalog",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "provider-02-file-catalog-04-005",
+      "handler": "SyntheticScale.FileRegistryOps.Provider02FileCatalog.Services.ManifestService05",
+      "strategy": "SyntheticScale.FileRegistryOps.Provider02FileCatalog.Strategies.ManifestStrategy05",
+      "action": "reconcile",
+      "priority": 6,
+      "enabled": false
+    },
+    {
+      "id": "provider-02-file-catalog-04-006",
+      "handler": "SyntheticScale.FileRegistryOps.Provider02FileCatalog.Services.RegistryService06",
+      "strategy": "SyntheticScale.FileRegistryOps.Provider02FileCatalog.Strategies.RegistryStrategy06",
+      "action": "normalize",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "provider-02-file-catalog-04-007",
+      "handler": "SyntheticScale.FileRegistryOps.Provider02FileCatalog.Services.RenameService07",
+      "strategy": "SyntheticScale.FileRegistryOps.Provider02FileCatalog.Strategies.RenameStrategy07",
+      "action": "mutate",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "provider-02-file-catalog-04-008",
+      "handler": "SyntheticScale.FileRegistryOps.Provider02FileCatalog.Services.MetadataService08",
+      "strategy": "SyntheticScale.FileRegistryOps.Provider02FileCatalog.Strategies.MetadataStrategy08",
+      "action": "snapshot",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "provider-02-file-catalog-04-009",
+      "handler": "SyntheticScale.FileRegistryOps.Provider02FileCatalog.Services.PolicyService09",
+      "strategy": "SyntheticScale.FileRegistryOps.Provider02FileCatalog.Strategies.PolicyStrategy09",
+      "action": "validate",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "provider-02-file-catalog-04-010",
+      "handler": "SyntheticScale.FileRegistryOps.Provider02FileCatalog.Services.EntryService10",
+      "strategy": "SyntheticScale.FileRegistryOps.Provider02FileCatalog.Strategies.EntryStrategy10",
+      "action": "catalog",
+      "priority": 4,
+      "enabled": false
+    },
+    {
+      "id": "provider-02-file-catalog-04-011",
+      "handler": "SyntheticScale.FileRegistryOps.Provider02FileCatalog.Services.ManifestService11",
+      "strategy": "SyntheticScale.FileRegistryOps.Provider02FileCatalog.Strategies.ManifestStrategy11",
+      "action": "reconcile",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "provider-02-file-catalog-04-012",
+      "handler": "SyntheticScale.FileRegistryOps.Provider02FileCatalog.Services.RegistryService12",
+      "strategy": "SyntheticScale.FileRegistryOps.Provider02FileCatalog.Strategies.RegistryStrategy12",
+      "action": "normalize",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "provider-02-file-catalog-04-013",
+      "handler": "SyntheticScale.FileRegistryOps.Provider02FileCatalog.Services.RenameService13",
+      "strategy": "SyntheticScale.FileRegistryOps.Provider02FileCatalog.Strategies.RenameStrategy13",
+      "action": "mutate",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "provider-02-file-catalog-04-014",
+      "handler": "SyntheticScale.FileRegistryOps.Provider02FileCatalog.Services.MetadataService14",
+      "strategy": "SyntheticScale.FileRegistryOps.Provider02FileCatalog.Strategies.MetadataStrategy14",
+      "action": "snapshot",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "provider-02-file-catalog-04-015",
+      "handler": "SyntheticScale.FileRegistryOps.Provider02FileCatalog.Services.PolicyService15",
+      "strategy": "SyntheticScale.FileRegistryOps.Provider02FileCatalog.Strategies.PolicyStrategy15",
+      "action": "validate",
+      "priority": 2,
+      "enabled": false
+    },
+    {
+      "id": "provider-02-file-catalog-04-016",
+      "handler": "SyntheticScale.FileRegistryOps.Provider02FileCatalog.Services.EntryService16",
+      "strategy": "SyntheticScale.FileRegistryOps.Provider02FileCatalog.Strategies.EntryStrategy16",
+      "action": "catalog",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "provider-02-file-catalog-04-017",
+      "handler": "SyntheticScale.FileRegistryOps.Provider02FileCatalog.Services.ManifestService17",
+      "strategy": "SyntheticScale.FileRegistryOps.Provider02FileCatalog.Strategies.ManifestStrategy17",
+      "action": "reconcile",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "provider-02-file-catalog-04-018",
+      "handler": "SyntheticScale.FileRegistryOps.Provider02FileCatalog.Services.RegistryService18",
+      "strategy": "SyntheticScale.FileRegistryOps.Provider02FileCatalog.Strategies.RegistryStrategy18",
+      "action": "normalize",
+      "priority": 5,
+      "enabled": true
+    }
+  ]
+}

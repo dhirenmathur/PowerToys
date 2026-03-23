@@ -1,0 +1,189 @@
+{
+  "packId": "toolchain-03-rename-migrator",
+  "rules": [
+    {
+      "id": "toolchain-03-rename-migrator-07-000",
+      "handler": "SyntheticScale.FileRegistryOps.Toolchain03RenameMigrator.Services.RenameService00",
+      "strategy": "SyntheticScale.FileRegistryOps.Toolchain03RenameMigrator.Strategies.RenameStrategy00",
+      "action": "mutate",
+      "priority": 1,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-03-rename-migrator-07-001",
+      "handler": "SyntheticScale.FileRegistryOps.Toolchain03RenameMigrator.Services.MetadataService01",
+      "strategy": "SyntheticScale.FileRegistryOps.Toolchain03RenameMigrator.Strategies.MetadataStrategy01",
+      "action": "snapshot",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-03-rename-migrator-07-002",
+      "handler": "SyntheticScale.FileRegistryOps.Toolchain03RenameMigrator.Services.PolicyService02",
+      "strategy": "SyntheticScale.FileRegistryOps.Toolchain03RenameMigrator.Strategies.PolicyStrategy02",
+      "action": "validate",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-03-rename-migrator-07-003",
+      "handler": "SyntheticScale.FileRegistryOps.Toolchain03RenameMigrator.Services.EntryService03",
+      "strategy": "SyntheticScale.FileRegistryOps.Toolchain03RenameMigrator.Strategies.EntryStrategy03",
+      "action": "catalog",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-03-rename-migrator-07-004",
+      "handler": "SyntheticScale.FileRegistryOps.Toolchain03RenameMigrator.Services.ManifestService04",
+      "strategy": "SyntheticScale.FileRegistryOps.Toolchain03RenameMigrator.Strategies.ManifestStrategy04",
+      "action": "reconcile",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-03-rename-migrator-07-005",
+      "handler": "SyntheticScale.FileRegistryOps.Toolchain03RenameMigrator.Services.RuleService05",
+      "strategy": "SyntheticScale.FileRegistryOps.Toolchain03RenameMigrator.Strategies.RuleStrategy05",
+      "action": "cleanup",
+      "priority": 6,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-03-rename-migrator-07-006",
+      "handler": "SyntheticScale.FileRegistryOps.Toolchain03RenameMigrator.Services.RenameService06",
+      "strategy": "SyntheticScale.FileRegistryOps.Toolchain03RenameMigrator.Strategies.RenameStrategy06",
+      "action": "mutate",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-03-rename-migrator-07-007",
+      "handler": "SyntheticScale.FileRegistryOps.Toolchain03RenameMigrator.Services.MetadataService07",
+      "strategy": "SyntheticScale.FileRegistryOps.Toolchain03RenameMigrator.Strategies.MetadataStrategy07",
+      "action": "snapshot",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-03-rename-migrator-07-008",
+      "handler": "SyntheticScale.FileRegistryOps.Toolchain03RenameMigrator.Services.PolicyService08",
+      "strategy": "SyntheticScale.FileRegistryOps.Toolchain03RenameMigrator.Strategies.PolicyStrategy08",
+      "action": "validate",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-03-rename-migrator-07-009",
+      "handler": "SyntheticScale.FileRegistryOps.Toolchain03RenameMigrator.Services.EntryService09",
+      "strategy": "SyntheticScale.FileRegistryOps.Toolchain03RenameMigrator.Strategies.EntryStrategy09",
+      "action": "catalog",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-03-rename-migrator-07-010",
+      "handler": "SyntheticScale.FileRegistryOps.Toolchain03RenameMigrator.Services.ManifestService10",
+      "strategy": "SyntheticScale.FileRegistryOps.Toolchain03RenameMigrator.Strategies.ManifestStrategy10",
+      "action": "reconcile",
+      "priority": 4,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-03-rename-migrator-07-011",
+      "handler": "SyntheticScale.FileRegistryOps.Toolchain03RenameMigrator.Services.RuleService11",
+      "strategy": "SyntheticScale.FileRegistryOps.Toolchain03RenameMigrator.Strategies.RuleStrategy11",
+      "action": "cleanup",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-03-rename-migrator-07-012",
+      "handler": "SyntheticScale.FileRegistryOps.Toolchain03RenameMigrator.Services.RenameService12",
+      "strategy": "SyntheticScale.FileRegistryOps.Toolchain03RenameMigrator.Strategies.RenameStrategy12",
+      "action": "mutate",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-03-rename-migrator-07-013",
+      "handler": "SyntheticScale.FileRegistryOps.Toolchain03RenameMigrator.Services.MetadataService13",
+      "strategy": "SyntheticScale.FileRegistryOps.Toolchain03RenameMigrator.Strategies.MetadataStrategy13",
+      "action": "snapshot",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-03-rename-migrator-07-014",
+      "handler": "SyntheticScale.FileRegistryOps.Toolchain03RenameMigrator.Services.PolicyService14",
+      "strategy": "SyntheticScale.FileRegistryOps.Toolchain03RenameMigrator.Strategies.PolicyStrategy14",
+      "action": "validate",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-03-rename-migrator-07-015",
+      "handler": "SyntheticScale.FileRegistryOps.Toolchain03RenameMigrator.Services.EntryService15",
+      "strategy": "SyntheticScale.FileRegistryOps.Toolchain03RenameMigrator.Strategies.EntryStrategy15",
+      "action": "catalog",
+      "priority": 2,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-03-rename-migrator-07-016",
+      "handler": "SyntheticScale.FileRegistryOps.Toolchain03RenameMigrator.Services.ManifestService16",
+      "strategy": "SyntheticScale.FileRegistryOps.Toolchain03RenameMigrator.Strategies.ManifestStrategy16",
+      "action": "reconcile",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-03-rename-migrator-07-017",
+      "handler": "SyntheticScale.FileRegistryOps.Toolchain03RenameMigrator.Services.RuleService17",
+      "strategy": "SyntheticScale.FileRegistryOps.Toolchain03RenameMigrator.Strategies.RuleStrategy17",
+      "action": "cleanup",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-03-rename-migrator-07-018",
+      "handler": "SyntheticScale.FileRegistryOps.Toolchain03RenameMigrator.Services.RenameService18",
+      "strategy": "SyntheticScale.FileRegistryOps.Toolchain03RenameMigrator.Strategies.RenameStrategy18",
+      "action": "mutate",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-03-rename-migrator-07-019",
+      "handler": "SyntheticScale.FileRegistryOps.Toolchain03RenameMigrator.Services.MetadataService19",
+      "strategy": "SyntheticScale.FileRegistryOps.Toolchain03RenameMigrator.Strategies.MetadataStrategy19",
+      "action": "snapshot",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-03-rename-migrator-07-020",
+      "handler": "SyntheticScale.FileRegistryOps.Toolchain03RenameMigrator.Services.PolicyService20",
+      "strategy": "SyntheticScale.FileRegistryOps.Toolchain03RenameMigrator.Strategies.PolicyStrategy20",
+      "action": "validate",
+      "priority": 7,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-03-rename-migrator-07-021",
+      "handler": "SyntheticScale.FileRegistryOps.Toolchain03RenameMigrator.Services.EntryService21",
+      "strategy": "SyntheticScale.FileRegistryOps.Toolchain03RenameMigrator.Strategies.EntryStrategy21",
+      "action": "catalog",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-03-rename-migrator-07-022",
+      "handler": "SyntheticScale.FileRegistryOps.Toolchain03RenameMigrator.Services.ManifestService22",
+      "strategy": "SyntheticScale.FileRegistryOps.Toolchain03RenameMigrator.Strategies.ManifestStrategy22",
+      "action": "reconcile",
+      "priority": 2,
+      "enabled": true
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "contract": "PackManifest",
+  "schemaVersion": "1.0",
+  "suite": "FileRegistryOps",
+  "packId": "connector-05-directive-plugin",
+  "displayName": "Connector 05 Directive Plugin",
+  "description": "Connector 05 Directive Plugin handles file metadata, registry mutation, rename policies, and content operations flows centered on policy, entry, manifest.",
+  "archetype": "ConnectorPack",
+  "integrationMode": "isolated",
+  "sizeBudget": {
+    "targetFiles": 260,
+    "targetLines": 120000
+  },
+  "domainNouns": [
+    "Policy",
+    "Entry",
+    "Manifest",
+    "Rule",
+    "Snapshot",
+    "Operation"
+  ],
+  "behaviors": [
+    "validate",
+    "catalog",
+    "reconcile",
+    "cleanup",
+    "rename",
+    "normalize"
+  ],
+  "inheritanceTree": {
+    "csharp": [
+      "PackAgentBase<TContext, TResult>",
+      "ExecutionCoordinatorBase",
+      "PipelineStrategyBase<TState>"
+    ],
+    "native": [
+      "pack_runtime_state",
+      "pack_provider_vtable",
+      "pack_module_adapter"
+    ]
+  },
+  "settings": [
+    {
+      "name": "policyPolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how policy data is processed during validate flows."
+    },
+    {
+      "name": "entryPolicy",
+      "type": "int",
+      "default": 13,
+      "description": "Controls how entry data is processed during catalog flows."
+    },
+    {
+      "name": "manifestPolicy",
+      "type": "string",
+      "default": "manifest",
+      "description": "Controls how manifest data is processed during reconcile flows."
+    },
+    {
+      "name": "rulePolicy",
+      "type": "enum",
+      "default": "RuleMode",
+      "description": "Controls how rule data is processed during cleanup flows."
+    },
+    {
+      "name": "snapshotPolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how snapshot data is processed during rename flows."
+    },
+    {
+      "name": "operationPolicy",
+      "type": "int",
+      "default": 17,
+      "description": "Controls how operation data is processed during normalize flows."
+    }
+  ],
+  "resources": [
+    "PolicyResource",
+    "EntryResource",
+    "ManifestResource",
+    "RuleResource",
+    "SnapshotResource",
+    "OperationResource"
+  ],
+  "dependencies": [
+    "fileregistryops.shared.contracts",
+    "fileregistryops.shared.telemetry",
+    "connector-04-rename-gateway"
+  ],
+  "tests": [
+    "Validate policy reconciliation under validate flows",
+    "Validate entry reconciliation under catalog flows",
+    "Validate manifest reconciliation under reconcile flows",
+    "Validate rule reconciliation under cleanup flows"
+  ],
+  "schemas": [
+    "PolicySchema",
+    "EntrySchema",
+    "ManifestSchema",
+    "RuleSchema"
+  ],
+  "generatedArtifacts": {
+    "expectedFiles": 260,
+    "targetLines": 120000,
+    "templateRef": "templates/ConnectorPack.template.json",
+    "graphStressors": [
+      "duplicate-type-names",
+      "partial-classes",
+      "generic-repositories",
+      "xaml-code-behind",
+      "com-style-idl",
+      "schema-to-code-links",
+      "test-production-mirror"
+    ]
+  }
+}

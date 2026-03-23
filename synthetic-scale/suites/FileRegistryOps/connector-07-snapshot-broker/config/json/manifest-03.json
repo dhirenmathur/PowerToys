@@ -1,0 +1,205 @@
+{
+  "packId": "connector-07-snapshot-broker",
+  "rules": [
+    {
+      "id": "connector-07-snapshot-broker-03-000",
+      "handler": "SyntheticScale.FileRegistryOps.Connector07SnapshotBroker.Services.ManifestService00",
+      "strategy": "SyntheticScale.FileRegistryOps.Connector07SnapshotBroker.Strategies.ManifestStrategy00",
+      "action": "reconcile",
+      "priority": 1,
+      "enabled": false
+    },
+    {
+      "id": "connector-07-snapshot-broker-03-001",
+      "handler": "SyntheticScale.FileRegistryOps.Connector07SnapshotBroker.Services.RuleService01",
+      "strategy": "SyntheticScale.FileRegistryOps.Connector07SnapshotBroker.Strategies.RuleStrategy01",
+      "action": "cleanup",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "connector-07-snapshot-broker-03-002",
+      "handler": "SyntheticScale.FileRegistryOps.Connector07SnapshotBroker.Services.SnapshotService02",
+      "strategy": "SyntheticScale.FileRegistryOps.Connector07SnapshotBroker.Strategies.SnapshotStrategy02",
+      "action": "rename",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "connector-07-snapshot-broker-03-003",
+      "handler": "SyntheticScale.FileRegistryOps.Connector07SnapshotBroker.Services.OperationService03",
+      "strategy": "SyntheticScale.FileRegistryOps.Connector07SnapshotBroker.Strategies.OperationStrategy03",
+      "action": "normalize",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "connector-07-snapshot-broker-03-004",
+      "handler": "SyntheticScale.FileRegistryOps.Connector07SnapshotBroker.Services.CatalogService04",
+      "strategy": "SyntheticScale.FileRegistryOps.Connector07SnapshotBroker.Strategies.CatalogStrategy04",
+      "action": "mutate",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "connector-07-snapshot-broker-03-005",
+      "handler": "SyntheticScale.FileRegistryOps.Connector07SnapshotBroker.Services.DirectiveService05",
+      "strategy": "SyntheticScale.FileRegistryOps.Connector07SnapshotBroker.Strategies.DirectiveStrategy05",
+      "action": "snapshot",
+      "priority": 6,
+      "enabled": false
+    },
+    {
+      "id": "connector-07-snapshot-broker-03-006",
+      "handler": "SyntheticScale.FileRegistryOps.Connector07SnapshotBroker.Services.ManifestService06",
+      "strategy": "SyntheticScale.FileRegistryOps.Connector07SnapshotBroker.Strategies.ManifestStrategy06",
+      "action": "reconcile",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "connector-07-snapshot-broker-03-007",
+      "handler": "SyntheticScale.FileRegistryOps.Connector07SnapshotBroker.Services.RuleService07",
+      "strategy": "SyntheticScale.FileRegistryOps.Connector07SnapshotBroker.Strategies.RuleStrategy07",
+      "action": "cleanup",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "connector-07-snapshot-broker-03-008",
+      "handler": "SyntheticScale.FileRegistryOps.Connector07SnapshotBroker.Services.SnapshotService08",
+      "strategy": "SyntheticScale.FileRegistryOps.Connector07SnapshotBroker.Strategies.SnapshotStrategy08",
+      "action": "rename",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "connector-07-snapshot-broker-03-009",
+      "handler": "SyntheticScale.FileRegistryOps.Connector07SnapshotBroker.Services.OperationService09",
+      "strategy": "SyntheticScale.FileRegistryOps.Connector07SnapshotBroker.Strategies.OperationStrategy09",
+      "action": "normalize",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "connector-07-snapshot-broker-03-010",
+      "handler": "SyntheticScale.FileRegistryOps.Connector07SnapshotBroker.Services.CatalogService10",
+      "strategy": "SyntheticScale.FileRegistryOps.Connector07SnapshotBroker.Strategies.CatalogStrategy10",
+      "action": "mutate",
+      "priority": 4,
+      "enabled": false
+    },
+    {
+      "id": "connector-07-snapshot-broker-03-011",
+      "handler": "SyntheticScale.FileRegistryOps.Connector07SnapshotBroker.Services.DirectiveService11",
+      "strategy": "SyntheticScale.FileRegistryOps.Connector07SnapshotBroker.Strategies.DirectiveStrategy11",
+      "action": "snapshot",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "connector-07-snapshot-broker-03-012",
+      "handler": "SyntheticScale.FileRegistryOps.Connector07SnapshotBroker.Services.ManifestService12",
+      "strategy": "SyntheticScale.FileRegistryOps.Connector07SnapshotBroker.Strategies.ManifestStrategy12",
+      "action": "reconcile",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "connector-07-snapshot-broker-03-013",
+      "handler": "SyntheticScale.FileRegistryOps.Connector07SnapshotBroker.Services.RuleService13",
+      "strategy": "SyntheticScale.FileRegistryOps.Connector07SnapshotBroker.Strategies.RuleStrategy13",
+      "action": "cleanup",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "connector-07-snapshot-broker-03-014",
+      "handler": "SyntheticScale.FileRegistryOps.Connector07SnapshotBroker.Services.SnapshotService14",
+      "strategy": "SyntheticScale.FileRegistryOps.Connector07SnapshotBroker.Strategies.SnapshotStrategy14",
+      "action": "rename",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "connector-07-snapshot-broker-03-015",
+      "handler": "SyntheticScale.FileRegistryOps.Connector07SnapshotBroker.Services.OperationService15",
+      "strategy": "SyntheticScale.FileRegistryOps.Connector07SnapshotBroker.Strategies.OperationStrategy15",
+      "action": "normalize",
+      "priority": 2,
+      "enabled": false
+    },
+    {
+      "id": "connector-07-snapshot-broker-03-016",
+      "handler": "SyntheticScale.FileRegistryOps.Connector07SnapshotBroker.Services.CatalogService16",
+      "strategy": "SyntheticScale.FileRegistryOps.Connector07SnapshotBroker.Strategies.CatalogStrategy16",
+      "action": "mutate",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "connector-07-snapshot-broker-03-017",
+      "handler": "SyntheticScale.FileRegistryOps.Connector07SnapshotBroker.Services.DirectiveService17",
+      "strategy": "SyntheticScale.FileRegistryOps.Connector07SnapshotBroker.Strategies.DirectiveStrategy17",
+      "action": "snapshot",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "connector-07-snapshot-broker-03-018",
+      "handler": "SyntheticScale.FileRegistryOps.Connector07SnapshotBroker.Services.ManifestService18",
+      "strategy": "SyntheticScale.FileRegistryOps.Connector07SnapshotBroker.Strategies.ManifestStrategy18",
+      "action": "reconcile",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "connector-07-snapshot-broker-03-019",
+      "handler": "SyntheticScale.FileRegistryOps.Connector07SnapshotBroker.Services.RuleService19",
+      "strategy": "SyntheticScale.FileRegistryOps.Connector07SnapshotBroker.Strategies.RuleStrategy19",
+      "action": "cleanup",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "connector-07-snapshot-broker-03-020",
+      "handler": "SyntheticScale.FileRegistryOps.Connector07SnapshotBroker.Services.SnapshotService20",
+      "strategy": "SyntheticScale.FileRegistryOps.Connector07SnapshotBroker.Strategies.SnapshotStrategy20",
+      "action": "rename",
+      "priority": 7,
+      "enabled": false
+    },
+    {
+      "id": "connector-07-snapshot-broker-03-021",
+      "handler": "SyntheticScale.FileRegistryOps.Connector07SnapshotBroker.Services.OperationService21",
+      "strategy": "SyntheticScale.FileRegistryOps.Connector07SnapshotBroker.Strategies.OperationStrategy21",
+      "action": "normalize",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "connector-07-snapshot-broker-03-022",
+      "handler": "SyntheticScale.FileRegistryOps.Connector07SnapshotBroker.Services.CatalogService22",
+      "strategy": "SyntheticScale.FileRegistryOps.Connector07SnapshotBroker.Strategies.CatalogStrategy22",
+      "action": "mutate",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "connector-07-snapshot-broker-03-023",
+      "handler": "SyntheticScale.FileRegistryOps.Connector07SnapshotBroker.Services.DirectiveService23",
+      "strategy": "SyntheticScale.FileRegistryOps.Connector07SnapshotBroker.Strategies.DirectiveStrategy23",
+      "action": "snapshot",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "connector-07-snapshot-broker-03-024",
+      "handler": "SyntheticScale.FileRegistryOps.Connector07SnapshotBroker.Services.ManifestService24",
+      "strategy": "SyntheticScale.FileRegistryOps.Connector07SnapshotBroker.Strategies.ManifestStrategy24",
+      "action": "reconcile",
+      "priority": 4,
+      "enabled": true
+    }
+  ]
+}

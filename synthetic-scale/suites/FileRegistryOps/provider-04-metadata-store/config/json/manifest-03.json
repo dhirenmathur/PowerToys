@@ -1,0 +1,157 @@
+{
+  "packId": "provider-04-metadata-store",
+  "rules": [
+    {
+      "id": "provider-04-metadata-store-03-000",
+      "handler": "SyntheticScale.FileRegistryOps.Provider04MetadataStore.Services.MetadataService00",
+      "strategy": "SyntheticScale.FileRegistryOps.Provider04MetadataStore.Strategies.MetadataStrategy00",
+      "action": "snapshot",
+      "priority": 1,
+      "enabled": false
+    },
+    {
+      "id": "provider-04-metadata-store-03-001",
+      "handler": "SyntheticScale.FileRegistryOps.Provider04MetadataStore.Services.PolicyService01",
+      "strategy": "SyntheticScale.FileRegistryOps.Provider04MetadataStore.Strategies.PolicyStrategy01",
+      "action": "validate",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "provider-04-metadata-store-03-002",
+      "handler": "SyntheticScale.FileRegistryOps.Provider04MetadataStore.Services.EntryService02",
+      "strategy": "SyntheticScale.FileRegistryOps.Provider04MetadataStore.Strategies.EntryStrategy02",
+      "action": "catalog",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "provider-04-metadata-store-03-003",
+      "handler": "SyntheticScale.FileRegistryOps.Provider04MetadataStore.Services.ManifestService03",
+      "strategy": "SyntheticScale.FileRegistryOps.Provider04MetadataStore.Strategies.ManifestStrategy03",
+      "action": "reconcile",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "provider-04-metadata-store-03-004",
+      "handler": "SyntheticScale.FileRegistryOps.Provider04MetadataStore.Services.RuleService04",
+      "strategy": "SyntheticScale.FileRegistryOps.Provider04MetadataStore.Strategies.RuleStrategy04",
+      "action": "cleanup",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "provider-04-metadata-store-03-005",
+      "handler": "SyntheticScale.FileRegistryOps.Provider04MetadataStore.Services.SnapshotService05",
+      "strategy": "SyntheticScale.FileRegistryOps.Provider04MetadataStore.Strategies.SnapshotStrategy05",
+      "action": "rename",
+      "priority": 6,
+      "enabled": false
+    },
+    {
+      "id": "provider-04-metadata-store-03-006",
+      "handler": "SyntheticScale.FileRegistryOps.Provider04MetadataStore.Services.MetadataService06",
+      "strategy": "SyntheticScale.FileRegistryOps.Provider04MetadataStore.Strategies.MetadataStrategy06",
+      "action": "snapshot",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "provider-04-metadata-store-03-007",
+      "handler": "SyntheticScale.FileRegistryOps.Provider04MetadataStore.Services.PolicyService07",
+      "strategy": "SyntheticScale.FileRegistryOps.Provider04MetadataStore.Strategies.PolicyStrategy07",
+      "action": "validate",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "provider-04-metadata-store-03-008",
+      "handler": "SyntheticScale.FileRegistryOps.Provider04MetadataStore.Services.EntryService08",
+      "strategy": "SyntheticScale.FileRegistryOps.Provider04MetadataStore.Strategies.EntryStrategy08",
+      "action": "catalog",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "provider-04-metadata-store-03-009",
+      "handler": "SyntheticScale.FileRegistryOps.Provider04MetadataStore.Services.ManifestService09",
+      "strategy": "SyntheticScale.FileRegistryOps.Provider04MetadataStore.Strategies.ManifestStrategy09",
+      "action": "reconcile",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "provider-04-metadata-store-03-010",
+      "handler": "SyntheticScale.FileRegistryOps.Provider04MetadataStore.Services.RuleService10",
+      "strategy": "SyntheticScale.FileRegistryOps.Provider04MetadataStore.Strategies.RuleStrategy10",
+      "action": "cleanup",
+      "priority": 4,
+      "enabled": false
+    },
+    {
+      "id": "provider-04-metadata-store-03-011",
+      "handler": "SyntheticScale.FileRegistryOps.Provider04MetadataStore.Services.SnapshotService11",
+      "strategy": "SyntheticScale.FileRegistryOps.Provider04MetadataStore.Strategies.SnapshotStrategy11",
+      "action": "rename",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "provider-04-metadata-store-03-012",
+      "handler": "SyntheticScale.FileRegistryOps.Provider04MetadataStore.Services.MetadataService12",
+      "strategy": "SyntheticScale.FileRegistryOps.Provider04MetadataStore.Strategies.MetadataStrategy12",
+      "action": "snapshot",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "provider-04-metadata-store-03-013",
+      "handler": "SyntheticScale.FileRegistryOps.Provider04MetadataStore.Services.PolicyService13",
+      "strategy": "SyntheticScale.FileRegistryOps.Provider04MetadataStore.Strategies.PolicyStrategy13",
+      "action": "validate",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "provider-04-metadata-store-03-014",
+      "handler": "SyntheticScale.FileRegistryOps.Provider04MetadataStore.Services.EntryService14",
+      "strategy": "SyntheticScale.FileRegistryOps.Provider04MetadataStore.Strategies.EntryStrategy14",
+      "action": "catalog",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "provider-04-metadata-store-03-015",
+      "handler": "SyntheticScale.FileRegistryOps.Provider04MetadataStore.Services.ManifestService15",
+      "strategy": "SyntheticScale.FileRegistryOps.Provider04MetadataStore.Strategies.ManifestStrategy15",
+      "action": "reconcile",
+      "priority": 2,
+      "enabled": false
+    },
+    {
+      "id": "provider-04-metadata-store-03-016",
+      "handler": "SyntheticScale.FileRegistryOps.Provider04MetadataStore.Services.RuleService16",
+      "strategy": "SyntheticScale.FileRegistryOps.Provider04MetadataStore.Strategies.RuleStrategy16",
+      "action": "cleanup",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "provider-04-metadata-store-03-017",
+      "handler": "SyntheticScale.FileRegistryOps.Provider04MetadataStore.Services.SnapshotService17",
+      "strategy": "SyntheticScale.FileRegistryOps.Provider04MetadataStore.Strategies.SnapshotStrategy17",
+      "action": "rename",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "provider-04-metadata-store-03-018",
+      "handler": "SyntheticScale.FileRegistryOps.Provider04MetadataStore.Services.MetadataService18",
+      "strategy": "SyntheticScale.FileRegistryOps.Provider04MetadataStore.Strategies.MetadataStrategy18",
+      "action": "snapshot",
+      "priority": 5,
+      "enabled": true
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "packId": "interactive-03-rename-board",
+  "rules": [
+    {
+      "id": "interactive-03-rename-board-04-000",
+      "handler": "SyntheticScale.FileRegistryOps.Interactive03RenameBoard.Services.RenameService00",
+      "strategy": "SyntheticScale.FileRegistryOps.Interactive03RenameBoard.Strategies.RenameStrategy00",
+      "action": "mutate",
+      "priority": 1,
+      "enabled": false
+    },
+    {
+      "id": "interactive-03-rename-board-04-001",
+      "handler": "SyntheticScale.FileRegistryOps.Interactive03RenameBoard.Services.MetadataService01",
+      "strategy": "SyntheticScale.FileRegistryOps.Interactive03RenameBoard.Strategies.MetadataStrategy01",
+      "action": "snapshot",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "interactive-03-rename-board-04-002",
+      "handler": "SyntheticScale.FileRegistryOps.Interactive03RenameBoard.Services.PolicyService02",
+      "strategy": "SyntheticScale.FileRegistryOps.Interactive03RenameBoard.Strategies.PolicyStrategy02",
+      "action": "validate",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "interactive-03-rename-board-04-003",
+      "handler": "SyntheticScale.FileRegistryOps.Interactive03RenameBoard.Services.EntryService03",
+      "strategy": "SyntheticScale.FileRegistryOps.Interactive03RenameBoard.Strategies.EntryStrategy03",
+      "action": "catalog",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "interactive-03-rename-board-04-004",
+      "handler": "SyntheticScale.FileRegistryOps.Interactive03RenameBoard.Services.ManifestService04",
+      "strategy": "SyntheticScale.FileRegistryOps.Interactive03RenameBoard.Strategies.ManifestStrategy04",
+      "action": "reconcile",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "interactive-03-rename-board-04-005",
+      "handler": "SyntheticScale.FileRegistryOps.Interactive03RenameBoard.Services.RuleService05",
+      "strategy": "SyntheticScale.FileRegistryOps.Interactive03RenameBoard.Strategies.RuleStrategy05",
+      "action": "cleanup",
+      "priority": 6,
+      "enabled": false
+    },
+    {
+      "id": "interactive-03-rename-board-04-006",
+      "handler": "SyntheticScale.FileRegistryOps.Interactive03RenameBoard.Services.RenameService06",
+      "strategy": "SyntheticScale.FileRegistryOps.Interactive03RenameBoard.Strategies.RenameStrategy06",
+      "action": "mutate",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "interactive-03-rename-board-04-007",
+      "handler": "SyntheticScale.FileRegistryOps.Interactive03RenameBoard.Services.MetadataService07",
+      "strategy": "SyntheticScale.FileRegistryOps.Interactive03RenameBoard.Strategies.MetadataStrategy07",
+      "action": "snapshot",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "interactive-03-rename-board-04-008",
+      "handler": "SyntheticScale.FileRegistryOps.Interactive03RenameBoard.Services.PolicyService08",
+      "strategy": "SyntheticScale.FileRegistryOps.Interactive03RenameBoard.Strategies.PolicyStrategy08",
+      "action": "validate",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "interactive-03-rename-board-04-009",
+      "handler": "SyntheticScale.FileRegistryOps.Interactive03RenameBoard.Services.EntryService09",
+      "strategy": "SyntheticScale.FileRegistryOps.Interactive03RenameBoard.Strategies.EntryStrategy09",
+      "action": "catalog",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "interactive-03-rename-board-04-010",
+      "handler": "SyntheticScale.FileRegistryOps.Interactive03RenameBoard.Services.ManifestService10",
+      "strategy": "SyntheticScale.FileRegistryOps.Interactive03RenameBoard.Strategies.ManifestStrategy10",
+      "action": "reconcile",
+      "priority": 4,
+      "enabled": false
+    },
+    {
+      "id": "interactive-03-rename-board-04-011",
+      "handler": "SyntheticScale.FileRegistryOps.Interactive03RenameBoard.Services.RuleService11",
+      "strategy": "SyntheticScale.FileRegistryOps.Interactive03RenameBoard.Strategies.RuleStrategy11",
+      "action": "cleanup",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "interactive-03-rename-board-04-012",
+      "handler": "SyntheticScale.FileRegistryOps.Interactive03RenameBoard.Services.RenameService12",
+      "strategy": "SyntheticScale.FileRegistryOps.Interactive03RenameBoard.Strategies.RenameStrategy12",
+      "action": "mutate",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "interactive-03-rename-board-04-013",
+      "handler": "SyntheticScale.FileRegistryOps.Interactive03RenameBoard.Services.MetadataService13",
+      "strategy": "SyntheticScale.FileRegistryOps.Interactive03RenameBoard.Strategies.MetadataStrategy13",
+      "action": "snapshot",
+      "priority": 7,
+      "enabled": true
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+CREATE TABLE IF NOT EXISTS pack_interactive_04_metadata_explorer_00 (
+    id INTEGER PRIMARY KEY,
+    pack_id TEXT NOT NULL,
+    noun TEXT NOT NULL,
+    verb TEXT NOT NULL,
+    weight INTEGER NOT NULL
+);
+
+INSERT INTO pack_interactive_04_metadata_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-metadata-explorer', 'metadata', 'snapshot', 1);
+INSERT INTO pack_interactive_04_metadata_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-metadata-explorer', 'policy', 'validate', 2);
+INSERT INTO pack_interactive_04_metadata_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-metadata-explorer', 'entry', 'catalog', 3);
+INSERT INTO pack_interactive_04_metadata_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-metadata-explorer', 'manifest', 'reconcile', 4);
+INSERT INTO pack_interactive_04_metadata_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-metadata-explorer', 'rule', 'cleanup', 5);
+INSERT INTO pack_interactive_04_metadata_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-metadata-explorer', 'snapshot', 'rename', 6);
+INSERT INTO pack_interactive_04_metadata_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-metadata-explorer', 'metadata', 'snapshot', 7);
+INSERT INTO pack_interactive_04_metadata_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-metadata-explorer', 'policy', 'validate', 8);
+INSERT INTO pack_interactive_04_metadata_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-metadata-explorer', 'entry', 'catalog', 9);
+INSERT INTO pack_interactive_04_metadata_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-metadata-explorer', 'manifest', 'reconcile', 10);
+INSERT INTO pack_interactive_04_metadata_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-metadata-explorer', 'rule', 'cleanup', 11);
+INSERT INTO pack_interactive_04_metadata_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-metadata-explorer', 'snapshot', 'rename', 12);
+INSERT INTO pack_interactive_04_metadata_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-metadata-explorer', 'metadata', 'snapshot', 13);
+INSERT INTO pack_interactive_04_metadata_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-metadata-explorer', 'policy', 'validate', 14);
+INSERT INTO pack_interactive_04_metadata_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-metadata-explorer', 'entry', 'catalog', 15);
+INSERT INTO pack_interactive_04_metadata_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-metadata-explorer', 'manifest', 'reconcile', 16);
+INSERT INTO pack_interactive_04_metadata_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-metadata-explorer', 'rule', 'cleanup', 17);
+INSERT INTO pack_interactive_04_metadata_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-metadata-explorer', 'snapshot', 'rename', 1);
+INSERT INTO pack_interactive_04_metadata_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-metadata-explorer', 'metadata', 'snapshot', 2);
+INSERT INTO pack_interactive_04_metadata_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-metadata-explorer', 'policy', 'validate', 3);
+INSERT INTO pack_interactive_04_metadata_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-metadata-explorer', 'entry', 'catalog', 4);
+INSERT INTO pack_interactive_04_metadata_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-metadata-explorer', 'manifest', 'reconcile', 5);
+INSERT INTO pack_interactive_04_metadata_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-metadata-explorer', 'rule', 'cleanup', 6);
+INSERT INTO pack_interactive_04_metadata_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-metadata-explorer', 'snapshot', 'rename', 7);
+INSERT INTO pack_interactive_04_metadata_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-metadata-explorer', 'metadata', 'snapshot', 8);
+INSERT INTO pack_interactive_04_metadata_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-metadata-explorer', 'policy', 'validate', 9);
+INSERT INTO pack_interactive_04_metadata_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-metadata-explorer', 'entry', 'catalog', 10);
+INSERT INTO pack_interactive_04_metadata_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-metadata-explorer', 'manifest', 'reconcile', 11);
+INSERT INTO pack_interactive_04_metadata_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-metadata-explorer', 'rule', 'cleanup', 12);
+INSERT INTO pack_interactive_04_metadata_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-metadata-explorer', 'snapshot', 'rename', 13);
+INSERT INTO pack_interactive_04_metadata_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-metadata-explorer', 'metadata', 'snapshot', 14);
+INSERT INTO pack_interactive_04_metadata_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-metadata-explorer', 'policy', 'validate', 15);
+INSERT INTO pack_interactive_04_metadata_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-metadata-explorer', 'entry', 'catalog', 16);
+INSERT INTO pack_interactive_04_metadata_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-metadata-explorer', 'manifest', 'reconcile', 17);
+INSERT INTO pack_interactive_04_metadata_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-metadata-explorer', 'rule', 'cleanup', 1);
+INSERT INTO pack_interactive_04_metadata_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-metadata-explorer', 'snapshot', 'rename', 2);
+INSERT INTO pack_interactive_04_metadata_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-metadata-explorer', 'metadata', 'snapshot', 3);
+INSERT INTO pack_interactive_04_metadata_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-metadata-explorer', 'policy', 'validate', 4);
+INSERT INTO pack_interactive_04_metadata_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-metadata-explorer', 'entry', 'catalog', 5);
+INSERT INTO pack_interactive_04_metadata_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-metadata-explorer', 'manifest', 'reconcile', 6);
+INSERT INTO pack_interactive_04_metadata_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-metadata-explorer', 'rule', 'cleanup', 7);
+INSERT INTO pack_interactive_04_metadata_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-metadata-explorer', 'snapshot', 'rename', 8);
+INSERT INTO pack_interactive_04_metadata_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-metadata-explorer', 'metadata', 'snapshot', 9);
+INSERT INTO pack_interactive_04_metadata_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-metadata-explorer', 'policy', 'validate', 10);
+INSERT INTO pack_interactive_04_metadata_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-metadata-explorer', 'entry', 'catalog', 11);
+INSERT INTO pack_interactive_04_metadata_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-metadata-explorer', 'manifest', 'reconcile', 12);
+INSERT INTO pack_interactive_04_metadata_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-metadata-explorer', 'rule', 'cleanup', 13);
+INSERT INTO pack_interactive_04_metadata_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-metadata-explorer', 'snapshot', 'rename', 14);
+INSERT INTO pack_interactive_04_metadata_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-metadata-explorer', 'metadata', 'snapshot', 15);
+INSERT INTO pack_interactive_04_metadata_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-metadata-explorer', 'policy', 'validate', 16);
+INSERT INTO pack_interactive_04_metadata_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-metadata-explorer', 'entry', 'catalog', 17);
+INSERT INTO pack_interactive_04_metadata_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-metadata-explorer', 'manifest', 'reconcile', 1);
+INSERT INTO pack_interactive_04_metadata_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-metadata-explorer', 'rule', 'cleanup', 2);
+INSERT INTO pack_interactive_04_metadata_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-metadata-explorer', 'snapshot', 'rename', 3);
+INSERT INTO pack_interactive_04_metadata_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-metadata-explorer', 'metadata', 'snapshot', 4);
+INSERT INTO pack_interactive_04_metadata_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-metadata-explorer', 'policy', 'validate', 5);
+INSERT INTO pack_interactive_04_metadata_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-metadata-explorer', 'entry', 'catalog', 6);
+INSERT INTO pack_interactive_04_metadata_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-metadata-explorer', 'manifest', 'reconcile', 7);
+INSERT INTO pack_interactive_04_metadata_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-metadata-explorer', 'rule', 'cleanup', 8);
+INSERT INTO pack_interactive_04_metadata_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-metadata-explorer', 'snapshot', 'rename', 9);
+INSERT INTO pack_interactive_04_metadata_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-metadata-explorer', 'metadata', 'snapshot', 10);
+INSERT INTO pack_interactive_04_metadata_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-metadata-explorer', 'policy', 'validate', 11);
+INSERT INTO pack_interactive_04_metadata_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-metadata-explorer', 'entry', 'catalog', 12);
+INSERT INTO pack_interactive_04_metadata_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-metadata-explorer', 'manifest', 'reconcile', 13);
+INSERT INTO pack_interactive_04_metadata_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-metadata-explorer', 'rule', 'cleanup', 14);
+INSERT INTO pack_interactive_04_metadata_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-metadata-explorer', 'snapshot', 'rename', 15);
+INSERT INTO pack_interactive_04_metadata_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-metadata-explorer', 'metadata', 'snapshot', 16);
+INSERT INTO pack_interactive_04_metadata_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-metadata-explorer', 'policy', 'validate', 17);
+INSERT INTO pack_interactive_04_metadata_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-metadata-explorer', 'entry', 'catalog', 1);
+INSERT INTO pack_interactive_04_metadata_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-metadata-explorer', 'manifest', 'reconcile', 2);
+INSERT INTO pack_interactive_04_metadata_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-metadata-explorer', 'rule', 'cleanup', 3);
+INSERT INTO pack_interactive_04_metadata_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-metadata-explorer', 'snapshot', 'rename', 4);
+INSERT INTO pack_interactive_04_metadata_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-metadata-explorer', 'metadata', 'snapshot', 5);
+INSERT INTO pack_interactive_04_metadata_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-metadata-explorer', 'policy', 'validate', 6);
+INSERT INTO pack_interactive_04_metadata_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-metadata-explorer', 'entry', 'catalog', 7);
+INSERT INTO pack_interactive_04_metadata_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-metadata-explorer', 'manifest', 'reconcile', 8);
+INSERT INTO pack_interactive_04_metadata_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-metadata-explorer', 'rule', 'cleanup', 9);
+INSERT INTO pack_interactive_04_metadata_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-metadata-explorer', 'snapshot', 'rename', 10);
+INSERT INTO pack_interactive_04_metadata_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-metadata-explorer', 'metadata', 'snapshot', 11);
+INSERT INTO pack_interactive_04_metadata_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-metadata-explorer', 'policy', 'validate', 12);

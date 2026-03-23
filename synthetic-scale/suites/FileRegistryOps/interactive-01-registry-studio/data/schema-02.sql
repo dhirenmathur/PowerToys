@@ -1,0 +1,88 @@
+CREATE TABLE IF NOT EXISTS pack_interactive_01_registry_studio_02 (
+    id INTEGER PRIMARY KEY,
+    pack_id TEXT NOT NULL,
+    noun TEXT NOT NULL,
+    verb TEXT NOT NULL,
+    weight INTEGER NOT NULL
+);
+
+INSERT INTO pack_interactive_01_registry_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-registry-studio', 'file', 'rename', 1);
+INSERT INTO pack_interactive_01_registry_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-registry-studio', 'registry', 'normalize', 2);
+INSERT INTO pack_interactive_01_registry_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-registry-studio', 'rename', 'mutate', 3);
+INSERT INTO pack_interactive_01_registry_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-registry-studio', 'metadata', 'snapshot', 4);
+INSERT INTO pack_interactive_01_registry_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-registry-studio', 'policy', 'validate', 5);
+INSERT INTO pack_interactive_01_registry_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-registry-studio', 'entry', 'catalog', 6);
+INSERT INTO pack_interactive_01_registry_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-registry-studio', 'file', 'rename', 7);
+INSERT INTO pack_interactive_01_registry_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-registry-studio', 'registry', 'normalize', 8);
+INSERT INTO pack_interactive_01_registry_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-registry-studio', 'rename', 'mutate', 9);
+INSERT INTO pack_interactive_01_registry_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-registry-studio', 'metadata', 'snapshot', 10);
+INSERT INTO pack_interactive_01_registry_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-registry-studio', 'policy', 'validate', 11);
+INSERT INTO pack_interactive_01_registry_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-registry-studio', 'entry', 'catalog', 12);
+INSERT INTO pack_interactive_01_registry_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-registry-studio', 'file', 'rename', 13);
+INSERT INTO pack_interactive_01_registry_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-registry-studio', 'registry', 'normalize', 14);
+INSERT INTO pack_interactive_01_registry_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-registry-studio', 'rename', 'mutate', 15);
+INSERT INTO pack_interactive_01_registry_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-registry-studio', 'metadata', 'snapshot', 16);
+INSERT INTO pack_interactive_01_registry_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-registry-studio', 'policy', 'validate', 17);
+INSERT INTO pack_interactive_01_registry_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-registry-studio', 'entry', 'catalog', 1);
+INSERT INTO pack_interactive_01_registry_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-registry-studio', 'file', 'rename', 2);
+INSERT INTO pack_interactive_01_registry_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-registry-studio', 'registry', 'normalize', 3);
+INSERT INTO pack_interactive_01_registry_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-registry-studio', 'rename', 'mutate', 4);
+INSERT INTO pack_interactive_01_registry_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-registry-studio', 'metadata', 'snapshot', 5);
+INSERT INTO pack_interactive_01_registry_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-registry-studio', 'policy', 'validate', 6);
+INSERT INTO pack_interactive_01_registry_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-registry-studio', 'entry', 'catalog', 7);
+INSERT INTO pack_interactive_01_registry_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-registry-studio', 'file', 'rename', 8);
+INSERT INTO pack_interactive_01_registry_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-registry-studio', 'registry', 'normalize', 9);
+INSERT INTO pack_interactive_01_registry_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-registry-studio', 'rename', 'mutate', 10);
+INSERT INTO pack_interactive_01_registry_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-registry-studio', 'metadata', 'snapshot', 11);
+INSERT INTO pack_interactive_01_registry_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-registry-studio', 'policy', 'validate', 12);
+INSERT INTO pack_interactive_01_registry_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-registry-studio', 'entry', 'catalog', 13);
+INSERT INTO pack_interactive_01_registry_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-registry-studio', 'file', 'rename', 14);
+INSERT INTO pack_interactive_01_registry_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-registry-studio', 'registry', 'normalize', 15);
+INSERT INTO pack_interactive_01_registry_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-registry-studio', 'rename', 'mutate', 16);
+INSERT INTO pack_interactive_01_registry_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-registry-studio', 'metadata', 'snapshot', 17);
+INSERT INTO pack_interactive_01_registry_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-registry-studio', 'policy', 'validate', 1);
+INSERT INTO pack_interactive_01_registry_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-registry-studio', 'entry', 'catalog', 2);
+INSERT INTO pack_interactive_01_registry_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-registry-studio', 'file', 'rename', 3);
+INSERT INTO pack_interactive_01_registry_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-registry-studio', 'registry', 'normalize', 4);
+INSERT INTO pack_interactive_01_registry_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-registry-studio', 'rename', 'mutate', 5);
+INSERT INTO pack_interactive_01_registry_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-registry-studio', 'metadata', 'snapshot', 6);
+INSERT INTO pack_interactive_01_registry_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-registry-studio', 'policy', 'validate', 7);
+INSERT INTO pack_interactive_01_registry_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-registry-studio', 'entry', 'catalog', 8);
+INSERT INTO pack_interactive_01_registry_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-registry-studio', 'file', 'rename', 9);
+INSERT INTO pack_interactive_01_registry_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-registry-studio', 'registry', 'normalize', 10);
+INSERT INTO pack_interactive_01_registry_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-registry-studio', 'rename', 'mutate', 11);
+INSERT INTO pack_interactive_01_registry_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-registry-studio', 'metadata', 'snapshot', 12);
+INSERT INTO pack_interactive_01_registry_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-registry-studio', 'policy', 'validate', 13);
+INSERT INTO pack_interactive_01_registry_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-registry-studio', 'entry', 'catalog', 14);
+INSERT INTO pack_interactive_01_registry_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-registry-studio', 'file', 'rename', 15);
+INSERT INTO pack_interactive_01_registry_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-registry-studio', 'registry', 'normalize', 16);
+INSERT INTO pack_interactive_01_registry_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-registry-studio', 'rename', 'mutate', 17);
+INSERT INTO pack_interactive_01_registry_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-registry-studio', 'metadata', 'snapshot', 1);
+INSERT INTO pack_interactive_01_registry_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-registry-studio', 'policy', 'validate', 2);
+INSERT INTO pack_interactive_01_registry_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-registry-studio', 'entry', 'catalog', 3);
+INSERT INTO pack_interactive_01_registry_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-registry-studio', 'file', 'rename', 4);
+INSERT INTO pack_interactive_01_registry_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-registry-studio', 'registry', 'normalize', 5);
+INSERT INTO pack_interactive_01_registry_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-registry-studio', 'rename', 'mutate', 6);
+INSERT INTO pack_interactive_01_registry_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-registry-studio', 'metadata', 'snapshot', 7);
+INSERT INTO pack_interactive_01_registry_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-registry-studio', 'policy', 'validate', 8);
+INSERT INTO pack_interactive_01_registry_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-registry-studio', 'entry', 'catalog', 9);
+INSERT INTO pack_interactive_01_registry_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-registry-studio', 'file', 'rename', 10);
+INSERT INTO pack_interactive_01_registry_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-registry-studio', 'registry', 'normalize', 11);
+INSERT INTO pack_interactive_01_registry_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-registry-studio', 'rename', 'mutate', 12);
+INSERT INTO pack_interactive_01_registry_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-registry-studio', 'metadata', 'snapshot', 13);
+INSERT INTO pack_interactive_01_registry_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-registry-studio', 'policy', 'validate', 14);
+INSERT INTO pack_interactive_01_registry_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-registry-studio', 'entry', 'catalog', 15);
+INSERT INTO pack_interactive_01_registry_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-registry-studio', 'file', 'rename', 16);
+INSERT INTO pack_interactive_01_registry_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-registry-studio', 'registry', 'normalize', 17);
+INSERT INTO pack_interactive_01_registry_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-registry-studio', 'rename', 'mutate', 1);
+INSERT INTO pack_interactive_01_registry_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-registry-studio', 'metadata', 'snapshot', 2);
+INSERT INTO pack_interactive_01_registry_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-registry-studio', 'policy', 'validate', 3);
+INSERT INTO pack_interactive_01_registry_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-registry-studio', 'entry', 'catalog', 4);
+INSERT INTO pack_interactive_01_registry_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-registry-studio', 'file', 'rename', 5);
+INSERT INTO pack_interactive_01_registry_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-registry-studio', 'registry', 'normalize', 6);
+INSERT INTO pack_interactive_01_registry_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-registry-studio', 'rename', 'mutate', 7);
+INSERT INTO pack_interactive_01_registry_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-registry-studio', 'metadata', 'snapshot', 8);
+INSERT INTO pack_interactive_01_registry_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-registry-studio', 'policy', 'validate', 9);
+INSERT INTO pack_interactive_01_registry_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-registry-studio', 'entry', 'catalog', 10);
+INSERT INTO pack_interactive_01_registry_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-registry-studio', 'file', 'rename', 11);
+INSERT INTO pack_interactive_01_registry_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-registry-studio', 'registry', 'normalize', 12);

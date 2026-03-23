@@ -1,0 +1,739 @@
+<catalog name="toolchain-06-directive-compiler-manifest-087" namespace="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler">
+  <entry id="0000" noun="entry" verb="catalog">
+    <handler type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Services.EntryService00" />
+    <validator type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Strategies.EntryStrategy00" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Telemetry.EntrySignal00" />
+    <resource key="Entry.Resource.00" culture="en-US" />
+    <steps>
+      <step order="1" action="catalog" />
+      <step order="2" action="validate-entry" />
+      <step order="3" action="commit-entry" />
+    </steps>
+  </entry>
+  <entry id="0001" noun="manifest" verb="reconcile">
+    <handler type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Services.ManifestService01" />
+    <validator type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Strategies.ManifestStrategy01" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Telemetry.ManifestSignal01" />
+    <resource key="Manifest.Resource.01" culture="en-US" />
+    <steps>
+      <step order="1" action="reconcile" />
+      <step order="2" action="validate-manifest" />
+      <step order="3" action="commit-manifest" />
+    </steps>
+  </entry>
+  <entry id="0002" noun="rule" verb="cleanup">
+    <handler type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Services.RuleService02" />
+    <validator type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Strategies.RuleStrategy02" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Telemetry.RuleSignal02" />
+    <resource key="Rule.Resource.02" culture="en-US" />
+    <steps>
+      <step order="1" action="cleanup" />
+      <step order="2" action="validate-rule" />
+      <step order="3" action="commit-rule" />
+    </steps>
+  </entry>
+  <entry id="0003" noun="snapshot" verb="rename">
+    <handler type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Services.SnapshotService03" />
+    <validator type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Strategies.SnapshotStrategy03" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Telemetry.SnapshotSignal03" />
+    <resource key="Snapshot.Resource.03" culture="en-US" />
+    <steps>
+      <step order="1" action="rename" />
+      <step order="2" action="validate-snapshot" />
+      <step order="3" action="commit-snapshot" />
+    </steps>
+  </entry>
+  <entry id="0004" noun="operation" verb="normalize">
+    <handler type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Services.OperationService04" />
+    <validator type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Strategies.OperationStrategy04" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Telemetry.OperationSignal04" />
+    <resource key="Operation.Resource.04" culture="en-US" />
+    <steps>
+      <step order="1" action="normalize" />
+      <step order="2" action="validate-operation" />
+      <step order="3" action="commit-operation" />
+    </steps>
+  </entry>
+  <entry id="0005" noun="catalog" verb="mutate">
+    <handler type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Services.CatalogService05" />
+    <validator type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Strategies.CatalogStrategy05" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Telemetry.CatalogSignal05" />
+    <resource key="Catalog.Resource.05" culture="en-US" />
+    <steps>
+      <step order="1" action="mutate" />
+      <step order="2" action="validate-catalog" />
+      <step order="3" action="commit-catalog" />
+    </steps>
+  </entry>
+  <entry id="0006" noun="entry" verb="catalog">
+    <handler type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Services.EntryService06" />
+    <validator type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Strategies.EntryStrategy06" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Telemetry.EntrySignal06" />
+    <resource key="Entry.Resource.06" culture="en-US" />
+    <steps>
+      <step order="1" action="catalog" />
+      <step order="2" action="validate-entry" />
+      <step order="3" action="commit-entry" />
+    </steps>
+  </entry>
+  <entry id="0007" noun="manifest" verb="reconcile">
+    <handler type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Services.ManifestService07" />
+    <validator type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Strategies.ManifestStrategy07" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Telemetry.ManifestSignal07" />
+    <resource key="Manifest.Resource.07" culture="en-US" />
+    <steps>
+      <step order="1" action="reconcile" />
+      <step order="2" action="validate-manifest" />
+      <step order="3" action="commit-manifest" />
+    </steps>
+  </entry>
+  <entry id="0008" noun="rule" verb="cleanup">
+    <handler type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Services.RuleService08" />
+    <validator type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Strategies.RuleStrategy08" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Telemetry.RuleSignal08" />
+    <resource key="Rule.Resource.08" culture="en-US" />
+    <steps>
+      <step order="1" action="cleanup" />
+      <step order="2" action="validate-rule" />
+      <step order="3" action="commit-rule" />
+    </steps>
+  </entry>
+  <entry id="0009" noun="snapshot" verb="rename">
+    <handler type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Services.SnapshotService09" />
+    <validator type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Strategies.SnapshotStrategy09" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Telemetry.SnapshotSignal09" />
+    <resource key="Snapshot.Resource.09" culture="en-US" />
+    <steps>
+      <step order="1" action="rename" />
+      <step order="2" action="validate-snapshot" />
+      <step order="3" action="commit-snapshot" />
+    </steps>
+  </entry>
+  <entry id="0010" noun="operation" verb="normalize">
+    <handler type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Services.OperationService10" />
+    <validator type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Strategies.OperationStrategy10" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Telemetry.OperationSignal10" />
+    <resource key="Operation.Resource.10" culture="en-US" />
+    <steps>
+      <step order="1" action="normalize" />
+      <step order="2" action="validate-operation" />
+      <step order="3" action="commit-operation" />
+    </steps>
+  </entry>
+  <entry id="0011" noun="catalog" verb="mutate">
+    <handler type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Services.CatalogService11" />
+    <validator type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Strategies.CatalogStrategy11" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Telemetry.CatalogSignal11" />
+    <resource key="Catalog.Resource.11" culture="en-US" />
+    <steps>
+      <step order="1" action="mutate" />
+      <step order="2" action="validate-catalog" />
+      <step order="3" action="commit-catalog" />
+    </steps>
+  </entry>
+  <entry id="0012" noun="entry" verb="catalog">
+    <handler type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Services.EntryService12" />
+    <validator type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Strategies.EntryStrategy12" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Telemetry.EntrySignal12" />
+    <resource key="Entry.Resource.12" culture="en-US" />
+    <steps>
+      <step order="1" action="catalog" />
+      <step order="2" action="validate-entry" />
+      <step order="3" action="commit-entry" />
+    </steps>
+  </entry>
+  <entry id="0013" noun="manifest" verb="reconcile">
+    <handler type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Services.ManifestService13" />
+    <validator type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Strategies.ManifestStrategy13" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Telemetry.ManifestSignal13" />
+    <resource key="Manifest.Resource.13" culture="en-US" />
+    <steps>
+      <step order="1" action="reconcile" />
+      <step order="2" action="validate-manifest" />
+      <step order="3" action="commit-manifest" />
+    </steps>
+  </entry>
+  <entry id="0014" noun="rule" verb="cleanup">
+    <handler type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Services.RuleService14" />
+    <validator type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Strategies.RuleStrategy14" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Telemetry.RuleSignal14" />
+    <resource key="Rule.Resource.14" culture="en-US" />
+    <steps>
+      <step order="1" action="cleanup" />
+      <step order="2" action="validate-rule" />
+      <step order="3" action="commit-rule" />
+    </steps>
+  </entry>
+  <entry id="0015" noun="snapshot" verb="rename">
+    <handler type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Services.SnapshotService15" />
+    <validator type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Strategies.SnapshotStrategy15" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Telemetry.SnapshotSignal15" />
+    <resource key="Snapshot.Resource.15" culture="en-US" />
+    <steps>
+      <step order="1" action="rename" />
+      <step order="2" action="validate-snapshot" />
+      <step order="3" action="commit-snapshot" />
+    </steps>
+  </entry>
+  <entry id="0016" noun="operation" verb="normalize">
+    <handler type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Services.OperationService16" />
+    <validator type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Strategies.OperationStrategy16" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Telemetry.OperationSignal16" />
+    <resource key="Operation.Resource.16" culture="en-US" />
+    <steps>
+      <step order="1" action="normalize" />
+      <step order="2" action="validate-operation" />
+      <step order="3" action="commit-operation" />
+    </steps>
+  </entry>
+  <entry id="0017" noun="catalog" verb="mutate">
+    <handler type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Services.CatalogService17" />
+    <validator type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Strategies.CatalogStrategy17" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Telemetry.CatalogSignal17" />
+    <resource key="Catalog.Resource.17" culture="en-US" />
+    <steps>
+      <step order="1" action="mutate" />
+      <step order="2" action="validate-catalog" />
+      <step order="3" action="commit-catalog" />
+    </steps>
+  </entry>
+  <entry id="0018" noun="entry" verb="catalog">
+    <handler type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Services.EntryService18" />
+    <validator type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Strategies.EntryStrategy18" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Telemetry.EntrySignal18" />
+    <resource key="Entry.Resource.18" culture="en-US" />
+    <steps>
+      <step order="1" action="catalog" />
+      <step order="2" action="validate-entry" />
+      <step order="3" action="commit-entry" />
+    </steps>
+  </entry>
+  <entry id="0019" noun="manifest" verb="reconcile">
+    <handler type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Services.ManifestService19" />
+    <validator type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Strategies.ManifestStrategy19" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Telemetry.ManifestSignal19" />
+    <resource key="Manifest.Resource.19" culture="en-US" />
+    <steps>
+      <step order="1" action="reconcile" />
+      <step order="2" action="validate-manifest" />
+      <step order="3" action="commit-manifest" />
+    </steps>
+  </entry>
+  <entry id="0020" noun="rule" verb="cleanup">
+    <handler type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Services.RuleService20" />
+    <validator type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Strategies.RuleStrategy20" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Telemetry.RuleSignal20" />
+    <resource key="Rule.Resource.20" culture="en-US" />
+    <steps>
+      <step order="1" action="cleanup" />
+      <step order="2" action="validate-rule" />
+      <step order="3" action="commit-rule" />
+    </steps>
+  </entry>
+  <entry id="0021" noun="snapshot" verb="rename">
+    <handler type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Services.SnapshotService21" />
+    <validator type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Strategies.SnapshotStrategy21" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Telemetry.SnapshotSignal21" />
+    <resource key="Snapshot.Resource.21" culture="en-US" />
+    <steps>
+      <step order="1" action="rename" />
+      <step order="2" action="validate-snapshot" />
+      <step order="3" action="commit-snapshot" />
+    </steps>
+  </entry>
+  <entry id="0022" noun="operation" verb="normalize">
+    <handler type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Services.OperationService22" />
+    <validator type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Strategies.OperationStrategy22" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Telemetry.OperationSignal22" />
+    <resource key="Operation.Resource.22" culture="en-US" />
+    <steps>
+      <step order="1" action="normalize" />
+      <step order="2" action="validate-operation" />
+      <step order="3" action="commit-operation" />
+    </steps>
+  </entry>
+  <entry id="0023" noun="catalog" verb="mutate">
+    <handler type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Services.CatalogService23" />
+    <validator type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Strategies.CatalogStrategy23" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Telemetry.CatalogSignal23" />
+    <resource key="Catalog.Resource.23" culture="en-US" />
+    <steps>
+      <step order="1" action="mutate" />
+      <step order="2" action="validate-catalog" />
+      <step order="3" action="commit-catalog" />
+    </steps>
+  </entry>
+  <entry id="0024" noun="entry" verb="catalog">
+    <handler type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Services.EntryService24" />
+    <validator type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Strategies.EntryStrategy24" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Telemetry.EntrySignal24" />
+    <resource key="Entry.Resource.24" culture="en-US" />
+    <steps>
+      <step order="1" action="catalog" />
+      <step order="2" action="validate-entry" />
+      <step order="3" action="commit-entry" />
+    </steps>
+  </entry>
+  <entry id="0025" noun="manifest" verb="reconcile">
+    <handler type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Services.ManifestService25" />
+    <validator type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Strategies.ManifestStrategy25" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Telemetry.ManifestSignal25" />
+    <resource key="Manifest.Resource.25" culture="en-US" />
+    <steps>
+      <step order="1" action="reconcile" />
+      <step order="2" action="validate-manifest" />
+      <step order="3" action="commit-manifest" />
+    </steps>
+  </entry>
+  <entry id="0026" noun="rule" verb="cleanup">
+    <handler type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Services.RuleService26" />
+    <validator type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Strategies.RuleStrategy26" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Telemetry.RuleSignal26" />
+    <resource key="Rule.Resource.26" culture="en-US" />
+    <steps>
+      <step order="1" action="cleanup" />
+      <step order="2" action="validate-rule" />
+      <step order="3" action="commit-rule" />
+    </steps>
+  </entry>
+  <entry id="0027" noun="snapshot" verb="rename">
+    <handler type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Services.SnapshotService27" />
+    <validator type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Strategies.SnapshotStrategy27" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Telemetry.SnapshotSignal27" />
+    <resource key="Snapshot.Resource.27" culture="en-US" />
+    <steps>
+      <step order="1" action="rename" />
+      <step order="2" action="validate-snapshot" />
+      <step order="3" action="commit-snapshot" />
+    </steps>
+  </entry>
+  <entry id="0028" noun="operation" verb="normalize">
+    <handler type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Services.OperationService28" />
+    <validator type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Strategies.OperationStrategy28" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Telemetry.OperationSignal28" />
+    <resource key="Operation.Resource.28" culture="en-US" />
+    <steps>
+      <step order="1" action="normalize" />
+      <step order="2" action="validate-operation" />
+      <step order="3" action="commit-operation" />
+    </steps>
+  </entry>
+  <entry id="0029" noun="catalog" verb="mutate">
+    <handler type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Services.CatalogService29" />
+    <validator type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Strategies.CatalogStrategy29" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Telemetry.CatalogSignal29" />
+    <resource key="Catalog.Resource.29" culture="en-US" />
+    <steps>
+      <step order="1" action="mutate" />
+      <step order="2" action="validate-catalog" />
+      <step order="3" action="commit-catalog" />
+    </steps>
+  </entry>
+  <entry id="0030" noun="entry" verb="catalog">
+    <handler type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Services.EntryService30" />
+    <validator type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Strategies.EntryStrategy30" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Telemetry.EntrySignal30" />
+    <resource key="Entry.Resource.30" culture="en-US" />
+    <steps>
+      <step order="1" action="catalog" />
+      <step order="2" action="validate-entry" />
+      <step order="3" action="commit-entry" />
+    </steps>
+  </entry>
+  <entry id="0031" noun="manifest" verb="reconcile">
+    <handler type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Services.ManifestService31" />
+    <validator type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Strategies.ManifestStrategy31" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Telemetry.ManifestSignal31" />
+    <resource key="Manifest.Resource.31" culture="en-US" />
+    <steps>
+      <step order="1" action="reconcile" />
+      <step order="2" action="validate-manifest" />
+      <step order="3" action="commit-manifest" />
+    </steps>
+  </entry>
+  <entry id="0032" noun="rule" verb="cleanup">
+    <handler type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Services.RuleService32" />
+    <validator type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Strategies.RuleStrategy32" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Telemetry.RuleSignal32" />
+    <resource key="Rule.Resource.32" culture="en-US" />
+    <steps>
+      <step order="1" action="cleanup" />
+      <step order="2" action="validate-rule" />
+      <step order="3" action="commit-rule" />
+    </steps>
+  </entry>
+  <entry id="0033" noun="snapshot" verb="rename">
+    <handler type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Services.SnapshotService33" />
+    <validator type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Strategies.SnapshotStrategy33" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Telemetry.SnapshotSignal33" />
+    <resource key="Snapshot.Resource.33" culture="en-US" />
+    <steps>
+      <step order="1" action="rename" />
+      <step order="2" action="validate-snapshot" />
+      <step order="3" action="commit-snapshot" />
+    </steps>
+  </entry>
+  <entry id="0034" noun="operation" verb="normalize">
+    <handler type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Services.OperationService34" />
+    <validator type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Strategies.OperationStrategy34" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Telemetry.OperationSignal34" />
+    <resource key="Operation.Resource.34" culture="en-US" />
+    <steps>
+      <step order="1" action="normalize" />
+      <step order="2" action="validate-operation" />
+      <step order="3" action="commit-operation" />
+    </steps>
+  </entry>
+  <entry id="0035" noun="catalog" verb="mutate">
+    <handler type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Services.CatalogService35" />
+    <validator type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Strategies.CatalogStrategy35" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Telemetry.CatalogSignal35" />
+    <resource key="Catalog.Resource.35" culture="en-US" />
+    <steps>
+      <step order="1" action="mutate" />
+      <step order="2" action="validate-catalog" />
+      <step order="3" action="commit-catalog" />
+    </steps>
+  </entry>
+  <entry id="0036" noun="entry" verb="catalog">
+    <handler type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Services.EntryService36" />
+    <validator type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Strategies.EntryStrategy36" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Telemetry.EntrySignal36" />
+    <resource key="Entry.Resource.36" culture="en-US" />
+    <steps>
+      <step order="1" action="catalog" />
+      <step order="2" action="validate-entry" />
+      <step order="3" action="commit-entry" />
+    </steps>
+  </entry>
+  <entry id="0037" noun="manifest" verb="reconcile">
+    <handler type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Services.ManifestService37" />
+    <validator type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Strategies.ManifestStrategy37" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Telemetry.ManifestSignal37" />
+    <resource key="Manifest.Resource.37" culture="en-US" />
+    <steps>
+      <step order="1" action="reconcile" />
+      <step order="2" action="validate-manifest" />
+      <step order="3" action="commit-manifest" />
+    </steps>
+  </entry>
+  <entry id="0038" noun="rule" verb="cleanup">
+    <handler type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Services.RuleService38" />
+    <validator type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Strategies.RuleStrategy38" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Telemetry.RuleSignal38" />
+    <resource key="Rule.Resource.38" culture="en-US" />
+    <steps>
+      <step order="1" action="cleanup" />
+      <step order="2" action="validate-rule" />
+      <step order="3" action="commit-rule" />
+    </steps>
+  </entry>
+  <entry id="0039" noun="snapshot" verb="rename">
+    <handler type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Services.SnapshotService39" />
+    <validator type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Strategies.SnapshotStrategy39" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Telemetry.SnapshotSignal39" />
+    <resource key="Snapshot.Resource.39" culture="en-US" />
+    <steps>
+      <step order="1" action="rename" />
+      <step order="2" action="validate-snapshot" />
+      <step order="3" action="commit-snapshot" />
+    </steps>
+  </entry>
+  <entry id="0040" noun="operation" verb="normalize">
+    <handler type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Services.OperationService40" />
+    <validator type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Strategies.OperationStrategy40" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Telemetry.OperationSignal40" />
+    <resource key="Operation.Resource.40" culture="en-US" />
+    <steps>
+      <step order="1" action="normalize" />
+      <step order="2" action="validate-operation" />
+      <step order="3" action="commit-operation" />
+    </steps>
+  </entry>
+  <entry id="0041" noun="catalog" verb="mutate">
+    <handler type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Services.CatalogService41" />
+    <validator type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Strategies.CatalogStrategy41" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Telemetry.CatalogSignal41" />
+    <resource key="Catalog.Resource.41" culture="en-US" />
+    <steps>
+      <step order="1" action="mutate" />
+      <step order="2" action="validate-catalog" />
+      <step order="3" action="commit-catalog" />
+    </steps>
+  </entry>
+  <entry id="0042" noun="entry" verb="catalog">
+    <handler type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Services.EntryService42" />
+    <validator type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Strategies.EntryStrategy42" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Telemetry.EntrySignal42" />
+    <resource key="Entry.Resource.42" culture="en-US" />
+    <steps>
+      <step order="1" action="catalog" />
+      <step order="2" action="validate-entry" />
+      <step order="3" action="commit-entry" />
+    </steps>
+  </entry>
+  <entry id="0043" noun="manifest" verb="reconcile">
+    <handler type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Services.ManifestService43" />
+    <validator type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Strategies.ManifestStrategy43" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Telemetry.ManifestSignal43" />
+    <resource key="Manifest.Resource.43" culture="en-US" />
+    <steps>
+      <step order="1" action="reconcile" />
+      <step order="2" action="validate-manifest" />
+      <step order="3" action="commit-manifest" />
+    </steps>
+  </entry>
+  <entry id="0044" noun="rule" verb="cleanup">
+    <handler type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Services.RuleService44" />
+    <validator type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Strategies.RuleStrategy44" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Telemetry.RuleSignal44" />
+    <resource key="Rule.Resource.44" culture="en-US" />
+    <steps>
+      <step order="1" action="cleanup" />
+      <step order="2" action="validate-rule" />
+      <step order="3" action="commit-rule" />
+    </steps>
+  </entry>
+  <entry id="0045" noun="snapshot" verb="rename">
+    <handler type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Services.SnapshotService45" />
+    <validator type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Strategies.SnapshotStrategy45" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Telemetry.SnapshotSignal45" />
+    <resource key="Snapshot.Resource.45" culture="en-US" />
+    <steps>
+      <step order="1" action="rename" />
+      <step order="2" action="validate-snapshot" />
+      <step order="3" action="commit-snapshot" />
+    </steps>
+  </entry>
+  <entry id="0046" noun="operation" verb="normalize">
+    <handler type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Services.OperationService46" />
+    <validator type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Strategies.OperationStrategy46" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Telemetry.OperationSignal46" />
+    <resource key="Operation.Resource.46" culture="en-US" />
+    <steps>
+      <step order="1" action="normalize" />
+      <step order="2" action="validate-operation" />
+      <step order="3" action="commit-operation" />
+    </steps>
+  </entry>
+  <entry id="0047" noun="catalog" verb="mutate">
+    <handler type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Services.CatalogService47" />
+    <validator type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Strategies.CatalogStrategy47" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Telemetry.CatalogSignal47" />
+    <resource key="Catalog.Resource.47" culture="en-US" />
+    <steps>
+      <step order="1" action="mutate" />
+      <step order="2" action="validate-catalog" />
+      <step order="3" action="commit-catalog" />
+    </steps>
+  </entry>
+  <entry id="0048" noun="entry" verb="catalog">
+    <handler type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Services.EntryService48" />
+    <validator type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Strategies.EntryStrategy48" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Telemetry.EntrySignal48" />
+    <resource key="Entry.Resource.48" culture="en-US" />
+    <steps>
+      <step order="1" action="catalog" />
+      <step order="2" action="validate-entry" />
+      <step order="3" action="commit-entry" />
+    </steps>
+  </entry>
+  <entry id="0049" noun="manifest" verb="reconcile">
+    <handler type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Services.ManifestService49" />
+    <validator type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Strategies.ManifestStrategy49" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Telemetry.ManifestSignal49" />
+    <resource key="Manifest.Resource.49" culture="en-US" />
+    <steps>
+      <step order="1" action="reconcile" />
+      <step order="2" action="validate-manifest" />
+      <step order="3" action="commit-manifest" />
+    </steps>
+  </entry>
+  <entry id="0050" noun="rule" verb="cleanup">
+    <handler type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Services.RuleService50" />
+    <validator type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Strategies.RuleStrategy50" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Telemetry.RuleSignal50" />
+    <resource key="Rule.Resource.50" culture="en-US" />
+    <steps>
+      <step order="1" action="cleanup" />
+      <step order="2" action="validate-rule" />
+      <step order="3" action="commit-rule" />
+    </steps>
+  </entry>
+  <entry id="0051" noun="snapshot" verb="rename">
+    <handler type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Services.SnapshotService51" />
+    <validator type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Strategies.SnapshotStrategy51" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Telemetry.SnapshotSignal51" />
+    <resource key="Snapshot.Resource.51" culture="en-US" />
+    <steps>
+      <step order="1" action="rename" />
+      <step order="2" action="validate-snapshot" />
+      <step order="3" action="commit-snapshot" />
+    </steps>
+  </entry>
+  <entry id="0052" noun="operation" verb="normalize">
+    <handler type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Services.OperationService52" />
+    <validator type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Strategies.OperationStrategy52" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Telemetry.OperationSignal52" />
+    <resource key="Operation.Resource.52" culture="en-US" />
+    <steps>
+      <step order="1" action="normalize" />
+      <step order="2" action="validate-operation" />
+      <step order="3" action="commit-operation" />
+    </steps>
+  </entry>
+  <entry id="0053" noun="catalog" verb="mutate">
+    <handler type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Services.CatalogService53" />
+    <validator type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Strategies.CatalogStrategy53" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Telemetry.CatalogSignal53" />
+    <resource key="Catalog.Resource.53" culture="en-US" />
+    <steps>
+      <step order="1" action="mutate" />
+      <step order="2" action="validate-catalog" />
+      <step order="3" action="commit-catalog" />
+    </steps>
+  </entry>
+  <entry id="0054" noun="entry" verb="catalog">
+    <handler type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Services.EntryService54" />
+    <validator type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Strategies.EntryStrategy54" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Telemetry.EntrySignal54" />
+    <resource key="Entry.Resource.54" culture="en-US" />
+    <steps>
+      <step order="1" action="catalog" />
+      <step order="2" action="validate-entry" />
+      <step order="3" action="commit-entry" />
+    </steps>
+  </entry>
+  <entry id="0055" noun="manifest" verb="reconcile">
+    <handler type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Services.ManifestService55" />
+    <validator type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Strategies.ManifestStrategy55" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Telemetry.ManifestSignal55" />
+    <resource key="Manifest.Resource.55" culture="en-US" />
+    <steps>
+      <step order="1" action="reconcile" />
+      <step order="2" action="validate-manifest" />
+      <step order="3" action="commit-manifest" />
+    </steps>
+  </entry>
+  <entry id="0056" noun="rule" verb="cleanup">
+    <handler type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Services.RuleService56" />
+    <validator type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Strategies.RuleStrategy56" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Telemetry.RuleSignal56" />
+    <resource key="Rule.Resource.56" culture="en-US" />
+    <steps>
+      <step order="1" action="cleanup" />
+      <step order="2" action="validate-rule" />
+      <step order="3" action="commit-rule" />
+    </steps>
+  </entry>
+  <entry id="0057" noun="snapshot" verb="rename">
+    <handler type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Services.SnapshotService57" />
+    <validator type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Strategies.SnapshotStrategy57" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Telemetry.SnapshotSignal57" />
+    <resource key="Snapshot.Resource.57" culture="en-US" />
+    <steps>
+      <step order="1" action="rename" />
+      <step order="2" action="validate-snapshot" />
+      <step order="3" action="commit-snapshot" />
+    </steps>
+  </entry>
+  <entry id="0058" noun="operation" verb="normalize">
+    <handler type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Services.OperationService58" />
+    <validator type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Strategies.OperationStrategy58" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Telemetry.OperationSignal58" />
+    <resource key="Operation.Resource.58" culture="en-US" />
+    <steps>
+      <step order="1" action="normalize" />
+      <step order="2" action="validate-operation" />
+      <step order="3" action="commit-operation" />
+    </steps>
+  </entry>
+  <entry id="0059" noun="catalog" verb="mutate">
+    <handler type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Services.CatalogService59" />
+    <validator type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Strategies.CatalogStrategy59" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Telemetry.CatalogSignal59" />
+    <resource key="Catalog.Resource.59" culture="en-US" />
+    <steps>
+      <step order="1" action="mutate" />
+      <step order="2" action="validate-catalog" />
+      <step order="3" action="commit-catalog" />
+    </steps>
+  </entry>
+  <entry id="0060" noun="entry" verb="catalog">
+    <handler type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Services.EntryService60" />
+    <validator type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Strategies.EntryStrategy60" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Telemetry.EntrySignal60" />
+    <resource key="Entry.Resource.60" culture="en-US" />
+    <steps>
+      <step order="1" action="catalog" />
+      <step order="2" action="validate-entry" />
+      <step order="3" action="commit-entry" />
+    </steps>
+  </entry>
+  <entry id="0061" noun="manifest" verb="reconcile">
+    <handler type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Services.ManifestService61" />
+    <validator type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Strategies.ManifestStrategy61" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Telemetry.ManifestSignal61" />
+    <resource key="Manifest.Resource.61" culture="en-US" />
+    <steps>
+      <step order="1" action="reconcile" />
+      <step order="2" action="validate-manifest" />
+      <step order="3" action="commit-manifest" />
+    </steps>
+  </entry>
+  <entry id="0062" noun="rule" verb="cleanup">
+    <handler type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Services.RuleService62" />
+    <validator type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Strategies.RuleStrategy62" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Telemetry.RuleSignal62" />
+    <resource key="Rule.Resource.62" culture="en-US" />
+    <steps>
+      <step order="1" action="cleanup" />
+      <step order="2" action="validate-rule" />
+      <step order="3" action="commit-rule" />
+    </steps>
+  </entry>
+  <entry id="0063" noun="snapshot" verb="rename">
+    <handler type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Services.SnapshotService63" />
+    <validator type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Strategies.SnapshotStrategy63" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Telemetry.SnapshotSignal63" />
+    <resource key="Snapshot.Resource.63" culture="en-US" />
+    <steps>
+      <step order="1" action="rename" />
+      <step order="2" action="validate-snapshot" />
+      <step order="3" action="commit-snapshot" />
+    </steps>
+  </entry>
+  <entry id="0064" noun="operation" verb="normalize">
+    <handler type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Services.OperationService64" />
+    <validator type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Strategies.OperationStrategy64" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Telemetry.OperationSignal64" />
+    <resource key="Operation.Resource.64" culture="en-US" />
+    <steps>
+      <step order="1" action="normalize" />
+      <step order="2" action="validate-operation" />
+      <step order="3" action="commit-operation" />
+    </steps>
+  </entry>
+  <entry id="0065" noun="catalog" verb="mutate">
+    <handler type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Services.CatalogService65" />
+    <validator type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Strategies.CatalogStrategy65" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Telemetry.CatalogSignal65" />
+    <resource key="Catalog.Resource.65" culture="en-US" />
+    <steps>
+      <step order="1" action="mutate" />
+      <step order="2" action="validate-catalog" />
+      <step order="3" action="commit-catalog" />
+    </steps>
+  </entry>
+  <entry id="0066" noun="entry" verb="catalog">
+    <handler type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Services.EntryService66" />
+    <validator type="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Strategies.EntryStrategy66" />
+    <telemetry event="SyntheticScale.FileRegistryOps.Toolchain06DirectiveCompiler.Telemetry.EntrySignal66" />
+    <resource key="Entry.Resource.66" culture="en-US" />
+    <steps>
+      <step order="1" action="catalog" />
+      <step order="2" action="validate-entry" />
+      <step order="3" action="commit-entry" />
+    </steps>
+  </entry>
+</catalog>

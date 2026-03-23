@@ -1,0 +1,189 @@
+{
+  "packId": "toolchain-05-snapshot-audit",
+  "rules": [
+    {
+      "id": "toolchain-05-snapshot-audit-01-000",
+      "handler": "SyntheticScale.FileRegistryOps.Toolchain05SnapshotAudit.Services.PolicyService00",
+      "strategy": "SyntheticScale.FileRegistryOps.Toolchain05SnapshotAudit.Strategies.PolicyStrategy00",
+      "action": "validate",
+      "priority": 1,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-05-snapshot-audit-01-001",
+      "handler": "SyntheticScale.FileRegistryOps.Toolchain05SnapshotAudit.Services.EntryService01",
+      "strategy": "SyntheticScale.FileRegistryOps.Toolchain05SnapshotAudit.Strategies.EntryStrategy01",
+      "action": "catalog",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-snapshot-audit-01-002",
+      "handler": "SyntheticScale.FileRegistryOps.Toolchain05SnapshotAudit.Services.ManifestService02",
+      "strategy": "SyntheticScale.FileRegistryOps.Toolchain05SnapshotAudit.Strategies.ManifestStrategy02",
+      "action": "reconcile",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-snapshot-audit-01-003",
+      "handler": "SyntheticScale.FileRegistryOps.Toolchain05SnapshotAudit.Services.RuleService03",
+      "strategy": "SyntheticScale.FileRegistryOps.Toolchain05SnapshotAudit.Strategies.RuleStrategy03",
+      "action": "cleanup",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-snapshot-audit-01-004",
+      "handler": "SyntheticScale.FileRegistryOps.Toolchain05SnapshotAudit.Services.SnapshotService04",
+      "strategy": "SyntheticScale.FileRegistryOps.Toolchain05SnapshotAudit.Strategies.SnapshotStrategy04",
+      "action": "rename",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-snapshot-audit-01-005",
+      "handler": "SyntheticScale.FileRegistryOps.Toolchain05SnapshotAudit.Services.OperationService05",
+      "strategy": "SyntheticScale.FileRegistryOps.Toolchain05SnapshotAudit.Strategies.OperationStrategy05",
+      "action": "normalize",
+      "priority": 6,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-05-snapshot-audit-01-006",
+      "handler": "SyntheticScale.FileRegistryOps.Toolchain05SnapshotAudit.Services.PolicyService06",
+      "strategy": "SyntheticScale.FileRegistryOps.Toolchain05SnapshotAudit.Strategies.PolicyStrategy06",
+      "action": "validate",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-snapshot-audit-01-007",
+      "handler": "SyntheticScale.FileRegistryOps.Toolchain05SnapshotAudit.Services.EntryService07",
+      "strategy": "SyntheticScale.FileRegistryOps.Toolchain05SnapshotAudit.Strategies.EntryStrategy07",
+      "action": "catalog",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-snapshot-audit-01-008",
+      "handler": "SyntheticScale.FileRegistryOps.Toolchain05SnapshotAudit.Services.ManifestService08",
+      "strategy": "SyntheticScale.FileRegistryOps.Toolchain05SnapshotAudit.Strategies.ManifestStrategy08",
+      "action": "reconcile",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-snapshot-audit-01-009",
+      "handler": "SyntheticScale.FileRegistryOps.Toolchain05SnapshotAudit.Services.RuleService09",
+      "strategy": "SyntheticScale.FileRegistryOps.Toolchain05SnapshotAudit.Strategies.RuleStrategy09",
+      "action": "cleanup",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-snapshot-audit-01-010",
+      "handler": "SyntheticScale.FileRegistryOps.Toolchain05SnapshotAudit.Services.SnapshotService10",
+      "strategy": "SyntheticScale.FileRegistryOps.Toolchain05SnapshotAudit.Strategies.SnapshotStrategy10",
+      "action": "rename",
+      "priority": 4,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-05-snapshot-audit-01-011",
+      "handler": "SyntheticScale.FileRegistryOps.Toolchain05SnapshotAudit.Services.OperationService11",
+      "strategy": "SyntheticScale.FileRegistryOps.Toolchain05SnapshotAudit.Strategies.OperationStrategy11",
+      "action": "normalize",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-snapshot-audit-01-012",
+      "handler": "SyntheticScale.FileRegistryOps.Toolchain05SnapshotAudit.Services.PolicyService12",
+      "strategy": "SyntheticScale.FileRegistryOps.Toolchain05SnapshotAudit.Strategies.PolicyStrategy12",
+      "action": "validate",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-snapshot-audit-01-013",
+      "handler": "SyntheticScale.FileRegistryOps.Toolchain05SnapshotAudit.Services.EntryService13",
+      "strategy": "SyntheticScale.FileRegistryOps.Toolchain05SnapshotAudit.Strategies.EntryStrategy13",
+      "action": "catalog",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-snapshot-audit-01-014",
+      "handler": "SyntheticScale.FileRegistryOps.Toolchain05SnapshotAudit.Services.ManifestService14",
+      "strategy": "SyntheticScale.FileRegistryOps.Toolchain05SnapshotAudit.Strategies.ManifestStrategy14",
+      "action": "reconcile",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-snapshot-audit-01-015",
+      "handler": "SyntheticScale.FileRegistryOps.Toolchain05SnapshotAudit.Services.RuleService15",
+      "strategy": "SyntheticScale.FileRegistryOps.Toolchain05SnapshotAudit.Strategies.RuleStrategy15",
+      "action": "cleanup",
+      "priority": 2,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-05-snapshot-audit-01-016",
+      "handler": "SyntheticScale.FileRegistryOps.Toolchain05SnapshotAudit.Services.SnapshotService16",
+      "strategy": "SyntheticScale.FileRegistryOps.Toolchain05SnapshotAudit.Strategies.SnapshotStrategy16",
+      "action": "rename",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-snapshot-audit-01-017",
+      "handler": "SyntheticScale.FileRegistryOps.Toolchain05SnapshotAudit.Services.OperationService17",
+      "strategy": "SyntheticScale.FileRegistryOps.Toolchain05SnapshotAudit.Strategies.OperationStrategy17",
+      "action": "normalize",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-snapshot-audit-01-018",
+      "handler": "SyntheticScale.FileRegistryOps.Toolchain05SnapshotAudit.Services.PolicyService18",
+      "strategy": "SyntheticScale.FileRegistryOps.Toolchain05SnapshotAudit.Strategies.PolicyStrategy18",
+      "action": "validate",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-snapshot-audit-01-019",
+      "handler": "SyntheticScale.FileRegistryOps.Toolchain05SnapshotAudit.Services.EntryService19",
+      "strategy": "SyntheticScale.FileRegistryOps.Toolchain05SnapshotAudit.Strategies.EntryStrategy19",
+      "action": "catalog",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-snapshot-audit-01-020",
+      "handler": "SyntheticScale.FileRegistryOps.Toolchain05SnapshotAudit.Services.ManifestService20",
+      "strategy": "SyntheticScale.FileRegistryOps.Toolchain05SnapshotAudit.Strategies.ManifestStrategy20",
+      "action": "reconcile",
+      "priority": 7,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-05-snapshot-audit-01-021",
+      "handler": "SyntheticScale.FileRegistryOps.Toolchain05SnapshotAudit.Services.RuleService21",
+      "strategy": "SyntheticScale.FileRegistryOps.Toolchain05SnapshotAudit.Strategies.RuleStrategy21",
+      "action": "cleanup",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-snapshot-audit-01-022",
+      "handler": "SyntheticScale.FileRegistryOps.Toolchain05SnapshotAudit.Services.SnapshotService22",
+      "strategy": "SyntheticScale.FileRegistryOps.Toolchain05SnapshotAudit.Strategies.SnapshotStrategy22",
+      "action": "rename",
+      "priority": 2,
+      "enabled": true
+    }
+  ]
+}

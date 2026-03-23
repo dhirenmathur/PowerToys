@@ -1,0 +1,88 @@
+CREATE TABLE IF NOT EXISTS pack_interactive_05_policy_inspector_00 (
+    id INTEGER PRIMARY KEY,
+    pack_id TEXT NOT NULL,
+    noun TEXT NOT NULL,
+    verb TEXT NOT NULL,
+    weight INTEGER NOT NULL
+);
+
+INSERT INTO pack_interactive_05_policy_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-policy-inspector', 'policy', 'validate', 1);
+INSERT INTO pack_interactive_05_policy_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-policy-inspector', 'entry', 'catalog', 2);
+INSERT INTO pack_interactive_05_policy_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-policy-inspector', 'manifest', 'reconcile', 3);
+INSERT INTO pack_interactive_05_policy_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-policy-inspector', 'rule', 'cleanup', 4);
+INSERT INTO pack_interactive_05_policy_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-policy-inspector', 'snapshot', 'rename', 5);
+INSERT INTO pack_interactive_05_policy_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-policy-inspector', 'operation', 'normalize', 6);
+INSERT INTO pack_interactive_05_policy_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-policy-inspector', 'policy', 'validate', 7);
+INSERT INTO pack_interactive_05_policy_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-policy-inspector', 'entry', 'catalog', 8);
+INSERT INTO pack_interactive_05_policy_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-policy-inspector', 'manifest', 'reconcile', 9);
+INSERT INTO pack_interactive_05_policy_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-policy-inspector', 'rule', 'cleanup', 10);
+INSERT INTO pack_interactive_05_policy_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-policy-inspector', 'snapshot', 'rename', 11);
+INSERT INTO pack_interactive_05_policy_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-policy-inspector', 'operation', 'normalize', 12);
+INSERT INTO pack_interactive_05_policy_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-policy-inspector', 'policy', 'validate', 13);
+INSERT INTO pack_interactive_05_policy_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-policy-inspector', 'entry', 'catalog', 14);
+INSERT INTO pack_interactive_05_policy_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-policy-inspector', 'manifest', 'reconcile', 15);
+INSERT INTO pack_interactive_05_policy_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-policy-inspector', 'rule', 'cleanup', 16);
+INSERT INTO pack_interactive_05_policy_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-policy-inspector', 'snapshot', 'rename', 17);
+INSERT INTO pack_interactive_05_policy_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-policy-inspector', 'operation', 'normalize', 1);
+INSERT INTO pack_interactive_05_policy_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-policy-inspector', 'policy', 'validate', 2);
+INSERT INTO pack_interactive_05_policy_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-policy-inspector', 'entry', 'catalog', 3);
+INSERT INTO pack_interactive_05_policy_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-policy-inspector', 'manifest', 'reconcile', 4);
+INSERT INTO pack_interactive_05_policy_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-policy-inspector', 'rule', 'cleanup', 5);
+INSERT INTO pack_interactive_05_policy_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-policy-inspector', 'snapshot', 'rename', 6);
+INSERT INTO pack_interactive_05_policy_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-policy-inspector', 'operation', 'normalize', 7);
+INSERT INTO pack_interactive_05_policy_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-policy-inspector', 'policy', 'validate', 8);
+INSERT INTO pack_interactive_05_policy_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-policy-inspector', 'entry', 'catalog', 9);
+INSERT INTO pack_interactive_05_policy_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-policy-inspector', 'manifest', 'reconcile', 10);
+INSERT INTO pack_interactive_05_policy_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-policy-inspector', 'rule', 'cleanup', 11);
+INSERT INTO pack_interactive_05_policy_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-policy-inspector', 'snapshot', 'rename', 12);
+INSERT INTO pack_interactive_05_policy_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-policy-inspector', 'operation', 'normalize', 13);
+INSERT INTO pack_interactive_05_policy_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-policy-inspector', 'policy', 'validate', 14);
+INSERT INTO pack_interactive_05_policy_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-policy-inspector', 'entry', 'catalog', 15);
+INSERT INTO pack_interactive_05_policy_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-policy-inspector', 'manifest', 'reconcile', 16);
+INSERT INTO pack_interactive_05_policy_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-policy-inspector', 'rule', 'cleanup', 17);
+INSERT INTO pack_interactive_05_policy_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-policy-inspector', 'snapshot', 'rename', 1);
+INSERT INTO pack_interactive_05_policy_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-policy-inspector', 'operation', 'normalize', 2);
+INSERT INTO pack_interactive_05_policy_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-policy-inspector', 'policy', 'validate', 3);
+INSERT INTO pack_interactive_05_policy_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-policy-inspector', 'entry', 'catalog', 4);
+INSERT INTO pack_interactive_05_policy_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-policy-inspector', 'manifest', 'reconcile', 5);
+INSERT INTO pack_interactive_05_policy_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-policy-inspector', 'rule', 'cleanup', 6);
+INSERT INTO pack_interactive_05_policy_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-policy-inspector', 'snapshot', 'rename', 7);
+INSERT INTO pack_interactive_05_policy_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-policy-inspector', 'operation', 'normalize', 8);
+INSERT INTO pack_interactive_05_policy_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-policy-inspector', 'policy', 'validate', 9);
+INSERT INTO pack_interactive_05_policy_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-policy-inspector', 'entry', 'catalog', 10);
+INSERT INTO pack_interactive_05_policy_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-policy-inspector', 'manifest', 'reconcile', 11);
+INSERT INTO pack_interactive_05_policy_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-policy-inspector', 'rule', 'cleanup', 12);
+INSERT INTO pack_interactive_05_policy_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-policy-inspector', 'snapshot', 'rename', 13);
+INSERT INTO pack_interactive_05_policy_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-policy-inspector', 'operation', 'normalize', 14);
+INSERT INTO pack_interactive_05_policy_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-policy-inspector', 'policy', 'validate', 15);
+INSERT INTO pack_interactive_05_policy_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-policy-inspector', 'entry', 'catalog', 16);
+INSERT INTO pack_interactive_05_policy_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-policy-inspector', 'manifest', 'reconcile', 17);
+INSERT INTO pack_interactive_05_policy_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-policy-inspector', 'rule', 'cleanup', 1);
+INSERT INTO pack_interactive_05_policy_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-policy-inspector', 'snapshot', 'rename', 2);
+INSERT INTO pack_interactive_05_policy_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-policy-inspector', 'operation', 'normalize', 3);
+INSERT INTO pack_interactive_05_policy_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-policy-inspector', 'policy', 'validate', 4);
+INSERT INTO pack_interactive_05_policy_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-policy-inspector', 'entry', 'catalog', 5);
+INSERT INTO pack_interactive_05_policy_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-policy-inspector', 'manifest', 'reconcile', 6);
+INSERT INTO pack_interactive_05_policy_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-policy-inspector', 'rule', 'cleanup', 7);
+INSERT INTO pack_interactive_05_policy_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-policy-inspector', 'snapshot', 'rename', 8);
+INSERT INTO pack_interactive_05_policy_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-policy-inspector', 'operation', 'normalize', 9);
+INSERT INTO pack_interactive_05_policy_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-policy-inspector', 'policy', 'validate', 10);
+INSERT INTO pack_interactive_05_policy_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-policy-inspector', 'entry', 'catalog', 11);
+INSERT INTO pack_interactive_05_policy_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-policy-inspector', 'manifest', 'reconcile', 12);
+INSERT INTO pack_interactive_05_policy_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-policy-inspector', 'rule', 'cleanup', 13);
+INSERT INTO pack_interactive_05_policy_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-policy-inspector', 'snapshot', 'rename', 14);
+INSERT INTO pack_interactive_05_policy_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-policy-inspector', 'operation', 'normalize', 15);
+INSERT INTO pack_interactive_05_policy_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-policy-inspector', 'policy', 'validate', 16);
+INSERT INTO pack_interactive_05_policy_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-policy-inspector', 'entry', 'catalog', 17);
+INSERT INTO pack_interactive_05_policy_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-policy-inspector', 'manifest', 'reconcile', 1);
+INSERT INTO pack_interactive_05_policy_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-policy-inspector', 'rule', 'cleanup', 2);
+INSERT INTO pack_interactive_05_policy_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-policy-inspector', 'snapshot', 'rename', 3);
+INSERT INTO pack_interactive_05_policy_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-policy-inspector', 'operation', 'normalize', 4);
+INSERT INTO pack_interactive_05_policy_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-policy-inspector', 'policy', 'validate', 5);
+INSERT INTO pack_interactive_05_policy_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-policy-inspector', 'entry', 'catalog', 6);
+INSERT INTO pack_interactive_05_policy_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-policy-inspector', 'manifest', 'reconcile', 7);
+INSERT INTO pack_interactive_05_policy_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-policy-inspector', 'rule', 'cleanup', 8);
+INSERT INTO pack_interactive_05_policy_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-policy-inspector', 'snapshot', 'rename', 9);
+INSERT INTO pack_interactive_05_policy_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-policy-inspector', 'operation', 'normalize', 10);
+INSERT INTO pack_interactive_05_policy_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-policy-inspector', 'policy', 'validate', 11);
+INSERT INTO pack_interactive_05_policy_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-policy-inspector', 'entry', 'catalog', 12);

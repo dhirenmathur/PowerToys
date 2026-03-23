@@ -1,0 +1,189 @@
+{
+  "packId": "toolchain-02-metadata-assembler",
+  "rules": [
+    {
+      "id": "toolchain-02-metadata-assembler-05-000",
+      "handler": "SyntheticScale.FileRegistryOps.Toolchain02MetadataAssembler.Services.RegistryService00",
+      "strategy": "SyntheticScale.FileRegistryOps.Toolchain02MetadataAssembler.Strategies.RegistryStrategy00",
+      "action": "normalize",
+      "priority": 1,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-02-metadata-assembler-05-001",
+      "handler": "SyntheticScale.FileRegistryOps.Toolchain02MetadataAssembler.Services.RenameService01",
+      "strategy": "SyntheticScale.FileRegistryOps.Toolchain02MetadataAssembler.Strategies.RenameStrategy01",
+      "action": "mutate",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-02-metadata-assembler-05-002",
+      "handler": "SyntheticScale.FileRegistryOps.Toolchain02MetadataAssembler.Services.MetadataService02",
+      "strategy": "SyntheticScale.FileRegistryOps.Toolchain02MetadataAssembler.Strategies.MetadataStrategy02",
+      "action": "snapshot",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-02-metadata-assembler-05-003",
+      "handler": "SyntheticScale.FileRegistryOps.Toolchain02MetadataAssembler.Services.PolicyService03",
+      "strategy": "SyntheticScale.FileRegistryOps.Toolchain02MetadataAssembler.Strategies.PolicyStrategy03",
+      "action": "validate",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-02-metadata-assembler-05-004",
+      "handler": "SyntheticScale.FileRegistryOps.Toolchain02MetadataAssembler.Services.EntryService04",
+      "strategy": "SyntheticScale.FileRegistryOps.Toolchain02MetadataAssembler.Strategies.EntryStrategy04",
+      "action": "catalog",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-02-metadata-assembler-05-005",
+      "handler": "SyntheticScale.FileRegistryOps.Toolchain02MetadataAssembler.Services.ManifestService05",
+      "strategy": "SyntheticScale.FileRegistryOps.Toolchain02MetadataAssembler.Strategies.ManifestStrategy05",
+      "action": "reconcile",
+      "priority": 6,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-02-metadata-assembler-05-006",
+      "handler": "SyntheticScale.FileRegistryOps.Toolchain02MetadataAssembler.Services.RegistryService06",
+      "strategy": "SyntheticScale.FileRegistryOps.Toolchain02MetadataAssembler.Strategies.RegistryStrategy06",
+      "action": "normalize",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-02-metadata-assembler-05-007",
+      "handler": "SyntheticScale.FileRegistryOps.Toolchain02MetadataAssembler.Services.RenameService07",
+      "strategy": "SyntheticScale.FileRegistryOps.Toolchain02MetadataAssembler.Strategies.RenameStrategy07",
+      "action": "mutate",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-02-metadata-assembler-05-008",
+      "handler": "SyntheticScale.FileRegistryOps.Toolchain02MetadataAssembler.Services.MetadataService08",
+      "strategy": "SyntheticScale.FileRegistryOps.Toolchain02MetadataAssembler.Strategies.MetadataStrategy08",
+      "action": "snapshot",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-02-metadata-assembler-05-009",
+      "handler": "SyntheticScale.FileRegistryOps.Toolchain02MetadataAssembler.Services.PolicyService09",
+      "strategy": "SyntheticScale.FileRegistryOps.Toolchain02MetadataAssembler.Strategies.PolicyStrategy09",
+      "action": "validate",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-02-metadata-assembler-05-010",
+      "handler": "SyntheticScale.FileRegistryOps.Toolchain02MetadataAssembler.Services.EntryService10",
+      "strategy": "SyntheticScale.FileRegistryOps.Toolchain02MetadataAssembler.Strategies.EntryStrategy10",
+      "action": "catalog",
+      "priority": 4,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-02-metadata-assembler-05-011",
+      "handler": "SyntheticScale.FileRegistryOps.Toolchain02MetadataAssembler.Services.ManifestService11",
+      "strategy": "SyntheticScale.FileRegistryOps.Toolchain02MetadataAssembler.Strategies.ManifestStrategy11",
+      "action": "reconcile",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-02-metadata-assembler-05-012",
+      "handler": "SyntheticScale.FileRegistryOps.Toolchain02MetadataAssembler.Services.RegistryService12",
+      "strategy": "SyntheticScale.FileRegistryOps.Toolchain02MetadataAssembler.Strategies.RegistryStrategy12",
+      "action": "normalize",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-02-metadata-assembler-05-013",
+      "handler": "SyntheticScale.FileRegistryOps.Toolchain02MetadataAssembler.Services.RenameService13",
+      "strategy": "SyntheticScale.FileRegistryOps.Toolchain02MetadataAssembler.Strategies.RenameStrategy13",
+      "action": "mutate",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-02-metadata-assembler-05-014",
+      "handler": "SyntheticScale.FileRegistryOps.Toolchain02MetadataAssembler.Services.MetadataService14",
+      "strategy": "SyntheticScale.FileRegistryOps.Toolchain02MetadataAssembler.Strategies.MetadataStrategy14",
+      "action": "snapshot",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-02-metadata-assembler-05-015",
+      "handler": "SyntheticScale.FileRegistryOps.Toolchain02MetadataAssembler.Services.PolicyService15",
+      "strategy": "SyntheticScale.FileRegistryOps.Toolchain02MetadataAssembler.Strategies.PolicyStrategy15",
+      "action": "validate",
+      "priority": 2,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-02-metadata-assembler-05-016",
+      "handler": "SyntheticScale.FileRegistryOps.Toolchain02MetadataAssembler.Services.EntryService16",
+      "strategy": "SyntheticScale.FileRegistryOps.Toolchain02MetadataAssembler.Strategies.EntryStrategy16",
+      "action": "catalog",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-02-metadata-assembler-05-017",
+      "handler": "SyntheticScale.FileRegistryOps.Toolchain02MetadataAssembler.Services.ManifestService17",
+      "strategy": "SyntheticScale.FileRegistryOps.Toolchain02MetadataAssembler.Strategies.ManifestStrategy17",
+      "action": "reconcile",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-02-metadata-assembler-05-018",
+      "handler": "SyntheticScale.FileRegistryOps.Toolchain02MetadataAssembler.Services.RegistryService18",
+      "strategy": "SyntheticScale.FileRegistryOps.Toolchain02MetadataAssembler.Strategies.RegistryStrategy18",
+      "action": "normalize",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-02-metadata-assembler-05-019",
+      "handler": "SyntheticScale.FileRegistryOps.Toolchain02MetadataAssembler.Services.RenameService19",
+      "strategy": "SyntheticScale.FileRegistryOps.Toolchain02MetadataAssembler.Strategies.RenameStrategy19",
+      "action": "mutate",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-02-metadata-assembler-05-020",
+      "handler": "SyntheticScale.FileRegistryOps.Toolchain02MetadataAssembler.Services.MetadataService20",
+      "strategy": "SyntheticScale.FileRegistryOps.Toolchain02MetadataAssembler.Strategies.MetadataStrategy20",
+      "action": "snapshot",
+      "priority": 7,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-02-metadata-assembler-05-021",
+      "handler": "SyntheticScale.FileRegistryOps.Toolchain02MetadataAssembler.Services.PolicyService21",
+      "strategy": "SyntheticScale.FileRegistryOps.Toolchain02MetadataAssembler.Strategies.PolicyStrategy21",
+      "action": "validate",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-02-metadata-assembler-05-022",
+      "handler": "SyntheticScale.FileRegistryOps.Toolchain02MetadataAssembler.Services.EntryService22",
+      "strategy": "SyntheticScale.FileRegistryOps.Toolchain02MetadataAssembler.Strategies.EntryStrategy22",
+      "action": "catalog",
+      "priority": 2,
+      "enabled": true
+    }
+  ]
+}

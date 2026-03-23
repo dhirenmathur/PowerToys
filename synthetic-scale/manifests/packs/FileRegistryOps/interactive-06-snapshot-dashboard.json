@@ -1,0 +1,119 @@
+{
+  "contract": "PackManifest",
+  "schemaVersion": "1.0",
+  "suite": "FileRegistryOps",
+  "packId": "interactive-06-snapshot-dashboard",
+  "displayName": "Interactive 06 Snapshot Dashboard",
+  "description": "Interactive 06 Snapshot Dashboard handles file metadata, registry mutation, rename policies, and content operations flows centered on entry, manifest, rule.",
+  "archetype": "InteractiveModule",
+  "integrationMode": "isolated",
+  "sizeBudget": {
+    "targetFiles": 220,
+    "targetLines": 90000
+  },
+  "domainNouns": [
+    "Entry",
+    "Manifest",
+    "Rule",
+    "Snapshot",
+    "Operation",
+    "Catalog"
+  ],
+  "behaviors": [
+    "catalog",
+    "reconcile",
+    "cleanup",
+    "rename",
+    "normalize",
+    "mutate"
+  ],
+  "inheritanceTree": {
+    "csharp": [
+      "PackAgentBase<TContext, TResult>",
+      "ExecutionCoordinatorBase",
+      "PipelineStrategyBase<TState>"
+    ],
+    "native": [
+      "pack_runtime_state",
+      "pack_provider_vtable",
+      "pack_module_adapter"
+    ]
+  },
+  "settings": [
+    {
+      "name": "entryPolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how entry data is processed during catalog flows."
+    },
+    {
+      "name": "manifestPolicy",
+      "type": "int",
+      "default": 13,
+      "description": "Controls how manifest data is processed during reconcile flows."
+    },
+    {
+      "name": "rulePolicy",
+      "type": "string",
+      "default": "rule",
+      "description": "Controls how rule data is processed during cleanup flows."
+    },
+    {
+      "name": "snapshotPolicy",
+      "type": "enum",
+      "default": "SnapshotMode",
+      "description": "Controls how snapshot data is processed during rename flows."
+    },
+    {
+      "name": "operationPolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how operation data is processed during normalize flows."
+    },
+    {
+      "name": "catalogPolicy",
+      "type": "int",
+      "default": 17,
+      "description": "Controls how catalog data is processed during mutate flows."
+    }
+  ],
+  "resources": [
+    "EntryResource",
+    "ManifestResource",
+    "RuleResource",
+    "SnapshotResource",
+    "OperationResource",
+    "CatalogResource"
+  ],
+  "dependencies": [
+    "fileregistryops.shared.contracts",
+    "fileregistryops.shared.telemetry",
+    "interactive-05-policy-inspector"
+  ],
+  "tests": [
+    "Validate entry reconciliation under catalog flows",
+    "Validate manifest reconciliation under reconcile flows",
+    "Validate rule reconciliation under cleanup flows",
+    "Validate snapshot reconciliation under rename flows"
+  ],
+  "schemas": [
+    "EntrySchema",
+    "ManifestSchema",
+    "RuleSchema",
+    "SnapshotSchema"
+  ],
+  "generatedArtifacts": {
+    "expectedFiles": 220,
+    "targetLines": 90000,
+    "templateRef": "templates/InteractiveModule.template.json",
+    "graphStressors": [
+      "duplicate-type-names",
+      "partial-classes",
+      "generic-repositories",
+      "xaml-code-behind",
+      "com-style-idl",
+      "schema-to-code-links",
+      "test-production-mirror"
+    ]
+  }
+}
