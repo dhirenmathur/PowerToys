@@ -1,0 +1,174 @@
+{
+  "contract": "CorpusManifest",
+  "schemaVersion": "1.0",
+  "title": "PowerToys Synthetic Scale Mirror",
+  "target": {
+    "totalFiles": 84866,
+    "totalCodeLines": 35869599,
+    "fileBand": {
+      "min": 76400,
+      "max": 93300
+    },
+    "lineBand": {
+      "min": 32300000,
+      "max": 39500000
+    }
+  },
+  "defaults": {
+    "buildBar": "sampled-builds",
+    "coupling": "isolated-with-golden-hooks",
+    "fidelity": "close-bands"
+  },
+  "archetypes": [
+    {
+      "name": "InteractiveModule",
+      "targetFiles": 220,
+      "targetLines": 90000
+    },
+    {
+      "name": "ProviderPack",
+      "targetFiles": 250,
+      "targetLines": 105000
+    },
+    {
+      "name": "ConnectorPack",
+      "targetFiles": 260,
+      "targetLines": 120000
+    },
+    {
+      "name": "ToolchainPack",
+      "targetFiles": 320,
+      "targetLines": 150000
+    }
+  ],
+  "suiteMatrix": [
+    {
+      "name": "SearchIndexing",
+      "displayName": "Search Indexing",
+      "counts": {
+        "InteractiveModule": 6,
+        "ProviderPack": 6,
+        "ConnectorPack": 7,
+        "ToolchainPack": 6
+      }
+    },
+    {
+      "name": "PreviewTransforms",
+      "displayName": "Preview Transforms",
+      "counts": {
+        "InteractiveModule": 6,
+        "ProviderPack": 6,
+        "ConnectorPack": 7,
+        "ToolchainPack": 6
+      }
+    },
+    {
+      "name": "WorkspaceAutomation",
+      "displayName": "Workspace Automation",
+      "counts": {
+        "InteractiveModule": 6,
+        "ProviderPack": 6,
+        "ConnectorPack": 7,
+        "ToolchainPack": 6
+      }
+    },
+    {
+      "name": "WindowDisplayPolicy",
+      "displayName": "Window Display Policy",
+      "counts": {
+        "InteractiveModule": 6,
+        "ProviderPack": 6,
+        "ConnectorPack": 7,
+        "ToolchainPack": 6
+      }
+    },
+    {
+      "name": "FileRegistryOps",
+      "displayName": "File Registry Operations",
+      "counts": {
+        "InteractiveModule": 6,
+        "ProviderPack": 6,
+        "ConnectorPack": 7,
+        "ToolchainPack": 6
+      }
+    },
+    {
+      "name": "RemoteCollab",
+      "displayName": "Remote Collaboration",
+      "counts": {
+        "InteractiveModule": 6,
+        "ProviderPack": 6,
+        "ConnectorPack": 7,
+        "ToolchainPack": 6
+      }
+    },
+    {
+      "name": "DeviceInputLab",
+      "displayName": "Device Input Lab",
+      "counts": {
+        "InteractiveModule": 6,
+        "ProviderPack": 6,
+        "ConnectorPack": 7,
+        "ToolchainPack": 6
+      }
+    },
+    {
+      "name": "ComplianceDSC",
+      "displayName": "Compliance DSC",
+      "counts": {
+        "InteractiveModule": 6,
+        "ProviderPack": 6,
+        "ConnectorPack": 7,
+        "ToolchainPack": 6
+      }
+    },
+    {
+      "name": "AnalyticsData",
+      "displayName": "Analytics Data",
+      "counts": {
+        "InteractiveModule": 6,
+        "ProviderPack": 6,
+        "ConnectorPack": 7,
+        "ToolchainPack": 6
+      }
+    },
+    {
+      "name": "DeploymentInstaller",
+      "displayName": "Deployment Installer",
+      "counts": {
+        "InteractiveModule": 6,
+        "ProviderPack": 6,
+        "ConnectorPack": 7,
+        "ToolchainPack": 6
+      }
+    },
+    {
+      "name": "SDKExtensions",
+      "displayName": "SDK Extensions",
+      "counts": {
+        "InteractiveModule": 6,
+        "ProviderPack": 6,
+        "ConnectorPack": 7,
+        "ToolchainPack": 6
+      }
+    },
+    {
+      "name": "LegacyToolchain",
+      "displayName": "Legacy Toolchain",
+      "counts": {
+        "InteractiveModule": 6,
+        "ProviderPack": 6,
+        "ConnectorPack": 7,
+        "ToolchainPack": 6
+      }
+    }
+  ],
+  "goldenPacks": [
+    "WindowDisplayPolicy/interactive-01-window-policy-studio",
+    "WorkspaceAutomation/interactive-01-orchestration-studio",
+    "PreviewTransforms/provider-01-preview-provider-fabric",
+    "SearchIndexing/connector-01-palette-extension",
+    "SDKExtensions/connector-01-launcher-extension-broker",
+    "ComplianceDSC/toolchain-01-policy-baseline-forge"
+  ]
+}
