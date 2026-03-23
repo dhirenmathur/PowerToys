@@ -1,0 +1,88 @@
+CREATE TABLE IF NOT EXISTS pack_interactive_06_viewport_inspector_00 (
+    id INTEGER PRIMARY KEY,
+    pack_id TEXT NOT NULL,
+    noun TEXT NOT NULL,
+    verb TEXT NOT NULL,
+    weight INTEGER NOT NULL
+);
+
+INSERT INTO pack_interactive_06_viewport_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-viewport-inspector', 'transform', 'materialize', 1);
+INSERT INTO pack_interactive_06_viewport_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-viewport-inspector', 'render', 'compose', 2);
+INSERT INTO pack_interactive_06_viewport_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-viewport-inspector', 'asset', 'measure', 3);
+INSERT INTO pack_interactive_06_viewport_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-viewport-inspector', 'palette', 'render', 4);
+INSERT INTO pack_interactive_06_viewport_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-viewport-inspector', 'decoder', 'decode', 5);
+INSERT INTO pack_interactive_06_viewport_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-viewport-inspector', 'overlay', 'thumbnail', 6);
+INSERT INTO pack_interactive_06_viewport_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-viewport-inspector', 'transform', 'materialize', 7);
+INSERT INTO pack_interactive_06_viewport_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-viewport-inspector', 'render', 'compose', 8);
+INSERT INTO pack_interactive_06_viewport_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-viewport-inspector', 'asset', 'measure', 9);
+INSERT INTO pack_interactive_06_viewport_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-viewport-inspector', 'palette', 'render', 10);
+INSERT INTO pack_interactive_06_viewport_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-viewport-inspector', 'decoder', 'decode', 11);
+INSERT INTO pack_interactive_06_viewport_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-viewport-inspector', 'overlay', 'thumbnail', 12);
+INSERT INTO pack_interactive_06_viewport_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-viewport-inspector', 'transform', 'materialize', 13);
+INSERT INTO pack_interactive_06_viewport_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-viewport-inspector', 'render', 'compose', 14);
+INSERT INTO pack_interactive_06_viewport_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-viewport-inspector', 'asset', 'measure', 15);
+INSERT INTO pack_interactive_06_viewport_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-viewport-inspector', 'palette', 'render', 16);
+INSERT INTO pack_interactive_06_viewport_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-viewport-inspector', 'decoder', 'decode', 17);
+INSERT INTO pack_interactive_06_viewport_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-viewport-inspector', 'overlay', 'thumbnail', 1);
+INSERT INTO pack_interactive_06_viewport_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-viewport-inspector', 'transform', 'materialize', 2);
+INSERT INTO pack_interactive_06_viewport_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-viewport-inspector', 'render', 'compose', 3);
+INSERT INTO pack_interactive_06_viewport_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-viewport-inspector', 'asset', 'measure', 4);
+INSERT INTO pack_interactive_06_viewport_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-viewport-inspector', 'palette', 'render', 5);
+INSERT INTO pack_interactive_06_viewport_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-viewport-inspector', 'decoder', 'decode', 6);
+INSERT INTO pack_interactive_06_viewport_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-viewport-inspector', 'overlay', 'thumbnail', 7);
+INSERT INTO pack_interactive_06_viewport_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-viewport-inspector', 'transform', 'materialize', 8);
+INSERT INTO pack_interactive_06_viewport_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-viewport-inspector', 'render', 'compose', 9);
+INSERT INTO pack_interactive_06_viewport_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-viewport-inspector', 'asset', 'measure', 10);
+INSERT INTO pack_interactive_06_viewport_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-viewport-inspector', 'palette', 'render', 11);
+INSERT INTO pack_interactive_06_viewport_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-viewport-inspector', 'decoder', 'decode', 12);
+INSERT INTO pack_interactive_06_viewport_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-viewport-inspector', 'overlay', 'thumbnail', 13);
+INSERT INTO pack_interactive_06_viewport_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-viewport-inspector', 'transform', 'materialize', 14);
+INSERT INTO pack_interactive_06_viewport_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-viewport-inspector', 'render', 'compose', 15);
+INSERT INTO pack_interactive_06_viewport_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-viewport-inspector', 'asset', 'measure', 16);
+INSERT INTO pack_interactive_06_viewport_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-viewport-inspector', 'palette', 'render', 17);
+INSERT INTO pack_interactive_06_viewport_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-viewport-inspector', 'decoder', 'decode', 1);
+INSERT INTO pack_interactive_06_viewport_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-viewport-inspector', 'overlay', 'thumbnail', 2);
+INSERT INTO pack_interactive_06_viewport_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-viewport-inspector', 'transform', 'materialize', 3);
+INSERT INTO pack_interactive_06_viewport_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-viewport-inspector', 'render', 'compose', 4);
+INSERT INTO pack_interactive_06_viewport_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-viewport-inspector', 'asset', 'measure', 5);
+INSERT INTO pack_interactive_06_viewport_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-viewport-inspector', 'palette', 'render', 6);
+INSERT INTO pack_interactive_06_viewport_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-viewport-inspector', 'decoder', 'decode', 7);
+INSERT INTO pack_interactive_06_viewport_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-viewport-inspector', 'overlay', 'thumbnail', 8);
+INSERT INTO pack_interactive_06_viewport_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-viewport-inspector', 'transform', 'materialize', 9);
+INSERT INTO pack_interactive_06_viewport_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-viewport-inspector', 'render', 'compose', 10);
+INSERT INTO pack_interactive_06_viewport_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-viewport-inspector', 'asset', 'measure', 11);
+INSERT INTO pack_interactive_06_viewport_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-viewport-inspector', 'palette', 'render', 12);
+INSERT INTO pack_interactive_06_viewport_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-viewport-inspector', 'decoder', 'decode', 13);
+INSERT INTO pack_interactive_06_viewport_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-viewport-inspector', 'overlay', 'thumbnail', 14);
+INSERT INTO pack_interactive_06_viewport_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-viewport-inspector', 'transform', 'materialize', 15);
+INSERT INTO pack_interactive_06_viewport_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-viewport-inspector', 'render', 'compose', 16);
+INSERT INTO pack_interactive_06_viewport_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-viewport-inspector', 'asset', 'measure', 17);
+INSERT INTO pack_interactive_06_viewport_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-viewport-inspector', 'palette', 'render', 1);
+INSERT INTO pack_interactive_06_viewport_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-viewport-inspector', 'decoder', 'decode', 2);
+INSERT INTO pack_interactive_06_viewport_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-viewport-inspector', 'overlay', 'thumbnail', 3);
+INSERT INTO pack_interactive_06_viewport_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-viewport-inspector', 'transform', 'materialize', 4);
+INSERT INTO pack_interactive_06_viewport_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-viewport-inspector', 'render', 'compose', 5);
+INSERT INTO pack_interactive_06_viewport_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-viewport-inspector', 'asset', 'measure', 6);
+INSERT INTO pack_interactive_06_viewport_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-viewport-inspector', 'palette', 'render', 7);
+INSERT INTO pack_interactive_06_viewport_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-viewport-inspector', 'decoder', 'decode', 8);
+INSERT INTO pack_interactive_06_viewport_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-viewport-inspector', 'overlay', 'thumbnail', 9);
+INSERT INTO pack_interactive_06_viewport_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-viewport-inspector', 'transform', 'materialize', 10);
+INSERT INTO pack_interactive_06_viewport_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-viewport-inspector', 'render', 'compose', 11);
+INSERT INTO pack_interactive_06_viewport_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-viewport-inspector', 'asset', 'measure', 12);
+INSERT INTO pack_interactive_06_viewport_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-viewport-inspector', 'palette', 'render', 13);
+INSERT INTO pack_interactive_06_viewport_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-viewport-inspector', 'decoder', 'decode', 14);
+INSERT INTO pack_interactive_06_viewport_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-viewport-inspector', 'overlay', 'thumbnail', 15);
+INSERT INTO pack_interactive_06_viewport_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-viewport-inspector', 'transform', 'materialize', 16);
+INSERT INTO pack_interactive_06_viewport_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-viewport-inspector', 'render', 'compose', 17);
+INSERT INTO pack_interactive_06_viewport_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-viewport-inspector', 'asset', 'measure', 1);
+INSERT INTO pack_interactive_06_viewport_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-viewport-inspector', 'palette', 'render', 2);
+INSERT INTO pack_interactive_06_viewport_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-viewport-inspector', 'decoder', 'decode', 3);
+INSERT INTO pack_interactive_06_viewport_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-viewport-inspector', 'overlay', 'thumbnail', 4);
+INSERT INTO pack_interactive_06_viewport_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-viewport-inspector', 'transform', 'materialize', 5);
+INSERT INTO pack_interactive_06_viewport_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-viewport-inspector', 'render', 'compose', 6);
+INSERT INTO pack_interactive_06_viewport_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-viewport-inspector', 'asset', 'measure', 7);
+INSERT INTO pack_interactive_06_viewport_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-viewport-inspector', 'palette', 'render', 8);
+INSERT INTO pack_interactive_06_viewport_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-viewport-inspector', 'decoder', 'decode', 9);
+INSERT INTO pack_interactive_06_viewport_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-viewport-inspector', 'overlay', 'thumbnail', 10);
+INSERT INTO pack_interactive_06_viewport_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-viewport-inspector', 'transform', 'materialize', 11);
+INSERT INTO pack_interactive_06_viewport_inspector_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-viewport-inspector', 'render', 'compose', 12);

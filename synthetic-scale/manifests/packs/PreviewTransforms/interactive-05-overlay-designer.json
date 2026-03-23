@@ -1,0 +1,119 @@
+{
+  "contract": "PackManifest",
+  "schemaVersion": "1.0",
+  "suite": "PreviewTransforms",
+  "packId": "interactive-05-overlay-designer",
+  "displayName": "Interactive 05 Overlay Designer",
+  "description": "Interactive 05 Overlay Designer handles preview rendering, transforms, thumbnails, and document pipelines flows centered on page, transform, render.",
+  "archetype": "InteractiveModule",
+  "integrationMode": "isolated",
+  "sizeBudget": {
+    "targetFiles": 220,
+    "targetLines": 90000
+  },
+  "domainNouns": [
+    "Page",
+    "Transform",
+    "Render",
+    "Asset",
+    "Palette",
+    "Decoder"
+  ],
+  "behaviors": [
+    "highlight",
+    "materialize",
+    "compose",
+    "measure",
+    "render",
+    "decode"
+  ],
+  "inheritanceTree": {
+    "csharp": [
+      "PackAgentBase<TContext, TResult>",
+      "ExecutionCoordinatorBase",
+      "PipelineStrategyBase<TState>"
+    ],
+    "native": [
+      "pack_runtime_state",
+      "pack_provider_vtable",
+      "pack_module_adapter"
+    ]
+  },
+  "settings": [
+    {
+      "name": "pagePolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how page data is processed during highlight flows."
+    },
+    {
+      "name": "transformPolicy",
+      "type": "int",
+      "default": 13,
+      "description": "Controls how transform data is processed during materialize flows."
+    },
+    {
+      "name": "renderPolicy",
+      "type": "string",
+      "default": "render",
+      "description": "Controls how render data is processed during compose flows."
+    },
+    {
+      "name": "assetPolicy",
+      "type": "enum",
+      "default": "AssetMode",
+      "description": "Controls how asset data is processed during measure flows."
+    },
+    {
+      "name": "palettePolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how palette data is processed during render flows."
+    },
+    {
+      "name": "decoderPolicy",
+      "type": "int",
+      "default": 17,
+      "description": "Controls how decoder data is processed during decode flows."
+    }
+  ],
+  "resources": [
+    "PageResource",
+    "TransformResource",
+    "RenderResource",
+    "AssetResource",
+    "PaletteResource",
+    "DecoderResource"
+  ],
+  "dependencies": [
+    "previewtransforms.shared.contracts",
+    "previewtransforms.shared.telemetry",
+    "interactive-04-canvas-explorer"
+  ],
+  "tests": [
+    "Validate page reconciliation under highlight flows",
+    "Validate transform reconciliation under materialize flows",
+    "Validate render reconciliation under compose flows",
+    "Validate asset reconciliation under measure flows"
+  ],
+  "schemas": [
+    "PageSchema",
+    "TransformSchema",
+    "RenderSchema",
+    "AssetSchema"
+  ],
+  "generatedArtifacts": {
+    "expectedFiles": 220,
+    "targetLines": 90000,
+    "templateRef": "templates/InteractiveModule.template.json",
+    "graphStressors": [
+      "duplicate-type-names",
+      "partial-classes",
+      "generic-repositories",
+      "xaml-code-behind",
+      "com-style-idl",
+      "schema-to-code-links",
+      "test-production-mirror"
+    ]
+  }
+}

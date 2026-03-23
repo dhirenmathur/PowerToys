@@ -1,0 +1,118 @@
+{
+  "contract": "PackManifest",
+  "schemaVersion": "1.0",
+  "suite": "PreviewTransforms",
+  "packId": "toolchain-01-render-forge",
+  "displayName": "Toolchain 01 Render Forge",
+  "description": "Toolchain 01 Render Forge handles preview rendering, transforms, thumbnails, and document pipelines flows centered on preview, thumbnail, document.",
+  "archetype": "ToolchainPack",
+  "integrationMode": "isolated",
+  "sizeBudget": {
+    "targetFiles": 320,
+    "targetLines": 150000
+  },
+  "domainNouns": [
+    "Preview",
+    "Thumbnail",
+    "Document",
+    "Canvas",
+    "Page",
+    "Transform"
+  ],
+  "behaviors": [
+    "render",
+    "decode",
+    "thumbnail",
+    "overlay",
+    "highlight",
+    "materialize"
+  ],
+  "inheritanceTree": {
+    "csharp": [
+      "PackAgentBase<TContext, TResult>",
+      "ExecutionCoordinatorBase",
+      "PipelineStrategyBase<TState>"
+    ],
+    "native": [
+      "pack_runtime_state",
+      "pack_provider_vtable",
+      "pack_module_adapter"
+    ]
+  },
+  "settings": [
+    {
+      "name": "previewPolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how preview data is processed during render flows."
+    },
+    {
+      "name": "thumbnailPolicy",
+      "type": "int",
+      "default": 13,
+      "description": "Controls how thumbnail data is processed during decode flows."
+    },
+    {
+      "name": "documentPolicy",
+      "type": "string",
+      "default": "document",
+      "description": "Controls how document data is processed during thumbnail flows."
+    },
+    {
+      "name": "canvasPolicy",
+      "type": "enum",
+      "default": "CanvasMode",
+      "description": "Controls how canvas data is processed during overlay flows."
+    },
+    {
+      "name": "pagePolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how page data is processed during highlight flows."
+    },
+    {
+      "name": "transformPolicy",
+      "type": "int",
+      "default": 17,
+      "description": "Controls how transform data is processed during materialize flows."
+    }
+  ],
+  "resources": [
+    "PreviewResource",
+    "ThumbnailResource",
+    "DocumentResource",
+    "CanvasResource",
+    "PageResource",
+    "TransformResource"
+  ],
+  "dependencies": [
+    "previewtransforms.shared.contracts",
+    "previewtransforms.shared.telemetry"
+  ],
+  "tests": [
+    "Validate preview reconciliation under render flows",
+    "Validate thumbnail reconciliation under decode flows",
+    "Validate document reconciliation under thumbnail flows",
+    "Validate canvas reconciliation under overlay flows"
+  ],
+  "schemas": [
+    "PreviewSchema",
+    "ThumbnailSchema",
+    "DocumentSchema",
+    "CanvasSchema"
+  ],
+  "generatedArtifacts": {
+    "expectedFiles": 320,
+    "targetLines": 150000,
+    "templateRef": "templates/ToolchainPack.template.json",
+    "graphStressors": [
+      "duplicate-type-names",
+      "partial-classes",
+      "generic-repositories",
+      "xaml-code-behind",
+      "com-style-idl",
+      "schema-to-code-links",
+      "test-production-mirror"
+    ]
+  }
+}

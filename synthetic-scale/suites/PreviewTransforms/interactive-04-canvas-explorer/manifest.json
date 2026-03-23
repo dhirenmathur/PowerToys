@@ -1,0 +1,119 @@
+{
+  "contract": "PackManifest",
+  "schemaVersion": "1.0",
+  "suite": "PreviewTransforms",
+  "packId": "interactive-04-canvas-explorer",
+  "displayName": "Interactive 04 Canvas Explorer",
+  "description": "Interactive 04 Canvas Explorer handles preview rendering, transforms, thumbnails, and document pipelines flows centered on canvas, page, transform.",
+  "archetype": "InteractiveModule",
+  "integrationMode": "isolated",
+  "sizeBudget": {
+    "targetFiles": 220,
+    "targetLines": 90000
+  },
+  "domainNouns": [
+    "Canvas",
+    "Page",
+    "Transform",
+    "Render",
+    "Asset",
+    "Palette"
+  ],
+  "behaviors": [
+    "overlay",
+    "highlight",
+    "materialize",
+    "compose",
+    "measure",
+    "render"
+  ],
+  "inheritanceTree": {
+    "csharp": [
+      "PackAgentBase<TContext, TResult>",
+      "ExecutionCoordinatorBase",
+      "PipelineStrategyBase<TState>"
+    ],
+    "native": [
+      "pack_runtime_state",
+      "pack_provider_vtable",
+      "pack_module_adapter"
+    ]
+  },
+  "settings": [
+    {
+      "name": "canvasPolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how canvas data is processed during overlay flows."
+    },
+    {
+      "name": "pagePolicy",
+      "type": "int",
+      "default": 13,
+      "description": "Controls how page data is processed during highlight flows."
+    },
+    {
+      "name": "transformPolicy",
+      "type": "string",
+      "default": "transform",
+      "description": "Controls how transform data is processed during materialize flows."
+    },
+    {
+      "name": "renderPolicy",
+      "type": "enum",
+      "default": "RenderMode",
+      "description": "Controls how render data is processed during compose flows."
+    },
+    {
+      "name": "assetPolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how asset data is processed during measure flows."
+    },
+    {
+      "name": "palettePolicy",
+      "type": "int",
+      "default": 17,
+      "description": "Controls how palette data is processed during render flows."
+    }
+  ],
+  "resources": [
+    "CanvasResource",
+    "PageResource",
+    "TransformResource",
+    "RenderResource",
+    "AssetResource",
+    "PaletteResource"
+  ],
+  "dependencies": [
+    "previewtransforms.shared.contracts",
+    "previewtransforms.shared.telemetry",
+    "interactive-03-render-console"
+  ],
+  "tests": [
+    "Validate canvas reconciliation under overlay flows",
+    "Validate page reconciliation under highlight flows",
+    "Validate transform reconciliation under materialize flows",
+    "Validate render reconciliation under compose flows"
+  ],
+  "schemas": [
+    "CanvasSchema",
+    "PageSchema",
+    "TransformSchema",
+    "RenderSchema"
+  ],
+  "generatedArtifacts": {
+    "expectedFiles": 220,
+    "targetLines": 90000,
+    "templateRef": "templates/InteractiveModule.template.json",
+    "graphStressors": [
+      "duplicate-type-names",
+      "partial-classes",
+      "generic-repositories",
+      "xaml-code-behind",
+      "com-style-idl",
+      "schema-to-code-links",
+      "test-production-mirror"
+    ]
+  }
+}

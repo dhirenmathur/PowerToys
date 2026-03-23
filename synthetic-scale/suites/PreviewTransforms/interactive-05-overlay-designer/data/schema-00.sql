@@ -1,0 +1,88 @@
+CREATE TABLE IF NOT EXISTS pack_interactive_05_overlay_designer_00 (
+    id INTEGER PRIMARY KEY,
+    pack_id TEXT NOT NULL,
+    noun TEXT NOT NULL,
+    verb TEXT NOT NULL,
+    weight INTEGER NOT NULL
+);
+
+INSERT INTO pack_interactive_05_overlay_designer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-overlay-designer', 'page', 'highlight', 1);
+INSERT INTO pack_interactive_05_overlay_designer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-overlay-designer', 'transform', 'materialize', 2);
+INSERT INTO pack_interactive_05_overlay_designer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-overlay-designer', 'render', 'compose', 3);
+INSERT INTO pack_interactive_05_overlay_designer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-overlay-designer', 'asset', 'measure', 4);
+INSERT INTO pack_interactive_05_overlay_designer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-overlay-designer', 'palette', 'render', 5);
+INSERT INTO pack_interactive_05_overlay_designer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-overlay-designer', 'decoder', 'decode', 6);
+INSERT INTO pack_interactive_05_overlay_designer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-overlay-designer', 'page', 'highlight', 7);
+INSERT INTO pack_interactive_05_overlay_designer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-overlay-designer', 'transform', 'materialize', 8);
+INSERT INTO pack_interactive_05_overlay_designer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-overlay-designer', 'render', 'compose', 9);
+INSERT INTO pack_interactive_05_overlay_designer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-overlay-designer', 'asset', 'measure', 10);
+INSERT INTO pack_interactive_05_overlay_designer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-overlay-designer', 'palette', 'render', 11);
+INSERT INTO pack_interactive_05_overlay_designer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-overlay-designer', 'decoder', 'decode', 12);
+INSERT INTO pack_interactive_05_overlay_designer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-overlay-designer', 'page', 'highlight', 13);
+INSERT INTO pack_interactive_05_overlay_designer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-overlay-designer', 'transform', 'materialize', 14);
+INSERT INTO pack_interactive_05_overlay_designer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-overlay-designer', 'render', 'compose', 15);
+INSERT INTO pack_interactive_05_overlay_designer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-overlay-designer', 'asset', 'measure', 16);
+INSERT INTO pack_interactive_05_overlay_designer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-overlay-designer', 'palette', 'render', 17);
+INSERT INTO pack_interactive_05_overlay_designer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-overlay-designer', 'decoder', 'decode', 1);
+INSERT INTO pack_interactive_05_overlay_designer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-overlay-designer', 'page', 'highlight', 2);
+INSERT INTO pack_interactive_05_overlay_designer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-overlay-designer', 'transform', 'materialize', 3);
+INSERT INTO pack_interactive_05_overlay_designer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-overlay-designer', 'render', 'compose', 4);
+INSERT INTO pack_interactive_05_overlay_designer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-overlay-designer', 'asset', 'measure', 5);
+INSERT INTO pack_interactive_05_overlay_designer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-overlay-designer', 'palette', 'render', 6);
+INSERT INTO pack_interactive_05_overlay_designer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-overlay-designer', 'decoder', 'decode', 7);
+INSERT INTO pack_interactive_05_overlay_designer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-overlay-designer', 'page', 'highlight', 8);
+INSERT INTO pack_interactive_05_overlay_designer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-overlay-designer', 'transform', 'materialize', 9);
+INSERT INTO pack_interactive_05_overlay_designer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-overlay-designer', 'render', 'compose', 10);
+INSERT INTO pack_interactive_05_overlay_designer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-overlay-designer', 'asset', 'measure', 11);
+INSERT INTO pack_interactive_05_overlay_designer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-overlay-designer', 'palette', 'render', 12);
+INSERT INTO pack_interactive_05_overlay_designer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-overlay-designer', 'decoder', 'decode', 13);
+INSERT INTO pack_interactive_05_overlay_designer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-overlay-designer', 'page', 'highlight', 14);
+INSERT INTO pack_interactive_05_overlay_designer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-overlay-designer', 'transform', 'materialize', 15);
+INSERT INTO pack_interactive_05_overlay_designer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-overlay-designer', 'render', 'compose', 16);
+INSERT INTO pack_interactive_05_overlay_designer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-overlay-designer', 'asset', 'measure', 17);
+INSERT INTO pack_interactive_05_overlay_designer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-overlay-designer', 'palette', 'render', 1);
+INSERT INTO pack_interactive_05_overlay_designer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-overlay-designer', 'decoder', 'decode', 2);
+INSERT INTO pack_interactive_05_overlay_designer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-overlay-designer', 'page', 'highlight', 3);
+INSERT INTO pack_interactive_05_overlay_designer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-overlay-designer', 'transform', 'materialize', 4);
+INSERT INTO pack_interactive_05_overlay_designer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-overlay-designer', 'render', 'compose', 5);
+INSERT INTO pack_interactive_05_overlay_designer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-overlay-designer', 'asset', 'measure', 6);
+INSERT INTO pack_interactive_05_overlay_designer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-overlay-designer', 'palette', 'render', 7);
+INSERT INTO pack_interactive_05_overlay_designer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-overlay-designer', 'decoder', 'decode', 8);
+INSERT INTO pack_interactive_05_overlay_designer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-overlay-designer', 'page', 'highlight', 9);
+INSERT INTO pack_interactive_05_overlay_designer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-overlay-designer', 'transform', 'materialize', 10);
+INSERT INTO pack_interactive_05_overlay_designer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-overlay-designer', 'render', 'compose', 11);
+INSERT INTO pack_interactive_05_overlay_designer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-overlay-designer', 'asset', 'measure', 12);
+INSERT INTO pack_interactive_05_overlay_designer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-overlay-designer', 'palette', 'render', 13);
+INSERT INTO pack_interactive_05_overlay_designer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-overlay-designer', 'decoder', 'decode', 14);
+INSERT INTO pack_interactive_05_overlay_designer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-overlay-designer', 'page', 'highlight', 15);
+INSERT INTO pack_interactive_05_overlay_designer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-overlay-designer', 'transform', 'materialize', 16);
+INSERT INTO pack_interactive_05_overlay_designer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-overlay-designer', 'render', 'compose', 17);
+INSERT INTO pack_interactive_05_overlay_designer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-overlay-designer', 'asset', 'measure', 1);
+INSERT INTO pack_interactive_05_overlay_designer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-overlay-designer', 'palette', 'render', 2);
+INSERT INTO pack_interactive_05_overlay_designer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-overlay-designer', 'decoder', 'decode', 3);
+INSERT INTO pack_interactive_05_overlay_designer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-overlay-designer', 'page', 'highlight', 4);
+INSERT INTO pack_interactive_05_overlay_designer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-overlay-designer', 'transform', 'materialize', 5);
+INSERT INTO pack_interactive_05_overlay_designer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-overlay-designer', 'render', 'compose', 6);
+INSERT INTO pack_interactive_05_overlay_designer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-overlay-designer', 'asset', 'measure', 7);
+INSERT INTO pack_interactive_05_overlay_designer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-overlay-designer', 'palette', 'render', 8);
+INSERT INTO pack_interactive_05_overlay_designer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-overlay-designer', 'decoder', 'decode', 9);
+INSERT INTO pack_interactive_05_overlay_designer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-overlay-designer', 'page', 'highlight', 10);
+INSERT INTO pack_interactive_05_overlay_designer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-overlay-designer', 'transform', 'materialize', 11);
+INSERT INTO pack_interactive_05_overlay_designer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-overlay-designer', 'render', 'compose', 12);
+INSERT INTO pack_interactive_05_overlay_designer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-overlay-designer', 'asset', 'measure', 13);
+INSERT INTO pack_interactive_05_overlay_designer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-overlay-designer', 'palette', 'render', 14);
+INSERT INTO pack_interactive_05_overlay_designer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-overlay-designer', 'decoder', 'decode', 15);
+INSERT INTO pack_interactive_05_overlay_designer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-overlay-designer', 'page', 'highlight', 16);
+INSERT INTO pack_interactive_05_overlay_designer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-overlay-designer', 'transform', 'materialize', 17);
+INSERT INTO pack_interactive_05_overlay_designer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-overlay-designer', 'render', 'compose', 1);
+INSERT INTO pack_interactive_05_overlay_designer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-overlay-designer', 'asset', 'measure', 2);
+INSERT INTO pack_interactive_05_overlay_designer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-overlay-designer', 'palette', 'render', 3);
+INSERT INTO pack_interactive_05_overlay_designer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-overlay-designer', 'decoder', 'decode', 4);
+INSERT INTO pack_interactive_05_overlay_designer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-overlay-designer', 'page', 'highlight', 5);
+INSERT INTO pack_interactive_05_overlay_designer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-overlay-designer', 'transform', 'materialize', 6);
+INSERT INTO pack_interactive_05_overlay_designer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-overlay-designer', 'render', 'compose', 7);
+INSERT INTO pack_interactive_05_overlay_designer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-overlay-designer', 'asset', 'measure', 8);
+INSERT INTO pack_interactive_05_overlay_designer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-overlay-designer', 'palette', 'render', 9);
+INSERT INTO pack_interactive_05_overlay_designer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-overlay-designer', 'decoder', 'decode', 10);
+INSERT INTO pack_interactive_05_overlay_designer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-overlay-designer', 'page', 'highlight', 11);
+INSERT INTO pack_interactive_05_overlay_designer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-overlay-designer', 'transform', 'materialize', 12);

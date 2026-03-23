@@ -1,0 +1,189 @@
+{
+  "packId": "toolchain-01-render-forge",
+  "rules": [
+    {
+      "id": "toolchain-01-render-forge-10-000",
+      "handler": "SyntheticScale.PreviewTransforms.Toolchain01RenderForge.Services.PreviewService00",
+      "strategy": "SyntheticScale.PreviewTransforms.Toolchain01RenderForge.Strategies.PreviewStrategy00",
+      "action": "render",
+      "priority": 1,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-01-render-forge-10-001",
+      "handler": "SyntheticScale.PreviewTransforms.Toolchain01RenderForge.Services.ThumbnailService01",
+      "strategy": "SyntheticScale.PreviewTransforms.Toolchain01RenderForge.Strategies.ThumbnailStrategy01",
+      "action": "decode",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-01-render-forge-10-002",
+      "handler": "SyntheticScale.PreviewTransforms.Toolchain01RenderForge.Services.DocumentService02",
+      "strategy": "SyntheticScale.PreviewTransforms.Toolchain01RenderForge.Strategies.DocumentStrategy02",
+      "action": "thumbnail",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-01-render-forge-10-003",
+      "handler": "SyntheticScale.PreviewTransforms.Toolchain01RenderForge.Services.CanvasService03",
+      "strategy": "SyntheticScale.PreviewTransforms.Toolchain01RenderForge.Strategies.CanvasStrategy03",
+      "action": "overlay",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-01-render-forge-10-004",
+      "handler": "SyntheticScale.PreviewTransforms.Toolchain01RenderForge.Services.PageService04",
+      "strategy": "SyntheticScale.PreviewTransforms.Toolchain01RenderForge.Strategies.PageStrategy04",
+      "action": "highlight",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-01-render-forge-10-005",
+      "handler": "SyntheticScale.PreviewTransforms.Toolchain01RenderForge.Services.TransformService05",
+      "strategy": "SyntheticScale.PreviewTransforms.Toolchain01RenderForge.Strategies.TransformStrategy05",
+      "action": "materialize",
+      "priority": 6,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-01-render-forge-10-006",
+      "handler": "SyntheticScale.PreviewTransforms.Toolchain01RenderForge.Services.PreviewService06",
+      "strategy": "SyntheticScale.PreviewTransforms.Toolchain01RenderForge.Strategies.PreviewStrategy06",
+      "action": "render",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-01-render-forge-10-007",
+      "handler": "SyntheticScale.PreviewTransforms.Toolchain01RenderForge.Services.ThumbnailService07",
+      "strategy": "SyntheticScale.PreviewTransforms.Toolchain01RenderForge.Strategies.ThumbnailStrategy07",
+      "action": "decode",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-01-render-forge-10-008",
+      "handler": "SyntheticScale.PreviewTransforms.Toolchain01RenderForge.Services.DocumentService08",
+      "strategy": "SyntheticScale.PreviewTransforms.Toolchain01RenderForge.Strategies.DocumentStrategy08",
+      "action": "thumbnail",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-01-render-forge-10-009",
+      "handler": "SyntheticScale.PreviewTransforms.Toolchain01RenderForge.Services.CanvasService09",
+      "strategy": "SyntheticScale.PreviewTransforms.Toolchain01RenderForge.Strategies.CanvasStrategy09",
+      "action": "overlay",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-01-render-forge-10-010",
+      "handler": "SyntheticScale.PreviewTransforms.Toolchain01RenderForge.Services.PageService10",
+      "strategy": "SyntheticScale.PreviewTransforms.Toolchain01RenderForge.Strategies.PageStrategy10",
+      "action": "highlight",
+      "priority": 4,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-01-render-forge-10-011",
+      "handler": "SyntheticScale.PreviewTransforms.Toolchain01RenderForge.Services.TransformService11",
+      "strategy": "SyntheticScale.PreviewTransforms.Toolchain01RenderForge.Strategies.TransformStrategy11",
+      "action": "materialize",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-01-render-forge-10-012",
+      "handler": "SyntheticScale.PreviewTransforms.Toolchain01RenderForge.Services.PreviewService12",
+      "strategy": "SyntheticScale.PreviewTransforms.Toolchain01RenderForge.Strategies.PreviewStrategy12",
+      "action": "render",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-01-render-forge-10-013",
+      "handler": "SyntheticScale.PreviewTransforms.Toolchain01RenderForge.Services.ThumbnailService13",
+      "strategy": "SyntheticScale.PreviewTransforms.Toolchain01RenderForge.Strategies.ThumbnailStrategy13",
+      "action": "decode",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-01-render-forge-10-014",
+      "handler": "SyntheticScale.PreviewTransforms.Toolchain01RenderForge.Services.DocumentService14",
+      "strategy": "SyntheticScale.PreviewTransforms.Toolchain01RenderForge.Strategies.DocumentStrategy14",
+      "action": "thumbnail",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-01-render-forge-10-015",
+      "handler": "SyntheticScale.PreviewTransforms.Toolchain01RenderForge.Services.CanvasService15",
+      "strategy": "SyntheticScale.PreviewTransforms.Toolchain01RenderForge.Strategies.CanvasStrategy15",
+      "action": "overlay",
+      "priority": 2,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-01-render-forge-10-016",
+      "handler": "SyntheticScale.PreviewTransforms.Toolchain01RenderForge.Services.PageService16",
+      "strategy": "SyntheticScale.PreviewTransforms.Toolchain01RenderForge.Strategies.PageStrategy16",
+      "action": "highlight",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-01-render-forge-10-017",
+      "handler": "SyntheticScale.PreviewTransforms.Toolchain01RenderForge.Services.TransformService17",
+      "strategy": "SyntheticScale.PreviewTransforms.Toolchain01RenderForge.Strategies.TransformStrategy17",
+      "action": "materialize",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-01-render-forge-10-018",
+      "handler": "SyntheticScale.PreviewTransforms.Toolchain01RenderForge.Services.PreviewService18",
+      "strategy": "SyntheticScale.PreviewTransforms.Toolchain01RenderForge.Strategies.PreviewStrategy18",
+      "action": "render",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-01-render-forge-10-019",
+      "handler": "SyntheticScale.PreviewTransforms.Toolchain01RenderForge.Services.ThumbnailService19",
+      "strategy": "SyntheticScale.PreviewTransforms.Toolchain01RenderForge.Strategies.ThumbnailStrategy19",
+      "action": "decode",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-01-render-forge-10-020",
+      "handler": "SyntheticScale.PreviewTransforms.Toolchain01RenderForge.Services.DocumentService20",
+      "strategy": "SyntheticScale.PreviewTransforms.Toolchain01RenderForge.Strategies.DocumentStrategy20",
+      "action": "thumbnail",
+      "priority": 7,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-01-render-forge-10-021",
+      "handler": "SyntheticScale.PreviewTransforms.Toolchain01RenderForge.Services.CanvasService21",
+      "strategy": "SyntheticScale.PreviewTransforms.Toolchain01RenderForge.Strategies.CanvasStrategy21",
+      "action": "overlay",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-01-render-forge-10-022",
+      "handler": "SyntheticScale.PreviewTransforms.Toolchain01RenderForge.Services.PageService22",
+      "strategy": "SyntheticScale.PreviewTransforms.Toolchain01RenderForge.Strategies.PageStrategy22",
+      "action": "highlight",
+      "priority": 2,
+      "enabled": true
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+CREATE TABLE IF NOT EXISTS pack_interactive_04_canvas_explorer_02 (
+    id INTEGER PRIMARY KEY,
+    pack_id TEXT NOT NULL,
+    noun TEXT NOT NULL,
+    verb TEXT NOT NULL,
+    weight INTEGER NOT NULL
+);
+
+INSERT INTO pack_interactive_04_canvas_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-canvas-explorer', 'canvas', 'overlay', 1);
+INSERT INTO pack_interactive_04_canvas_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-canvas-explorer', 'page', 'highlight', 2);
+INSERT INTO pack_interactive_04_canvas_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-canvas-explorer', 'transform', 'materialize', 3);
+INSERT INTO pack_interactive_04_canvas_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-canvas-explorer', 'render', 'compose', 4);
+INSERT INTO pack_interactive_04_canvas_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-canvas-explorer', 'asset', 'measure', 5);
+INSERT INTO pack_interactive_04_canvas_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-canvas-explorer', 'palette', 'render', 6);
+INSERT INTO pack_interactive_04_canvas_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-canvas-explorer', 'canvas', 'overlay', 7);
+INSERT INTO pack_interactive_04_canvas_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-canvas-explorer', 'page', 'highlight', 8);
+INSERT INTO pack_interactive_04_canvas_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-canvas-explorer', 'transform', 'materialize', 9);
+INSERT INTO pack_interactive_04_canvas_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-canvas-explorer', 'render', 'compose', 10);
+INSERT INTO pack_interactive_04_canvas_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-canvas-explorer', 'asset', 'measure', 11);
+INSERT INTO pack_interactive_04_canvas_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-canvas-explorer', 'palette', 'render', 12);
+INSERT INTO pack_interactive_04_canvas_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-canvas-explorer', 'canvas', 'overlay', 13);
+INSERT INTO pack_interactive_04_canvas_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-canvas-explorer', 'page', 'highlight', 14);
+INSERT INTO pack_interactive_04_canvas_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-canvas-explorer', 'transform', 'materialize', 15);
+INSERT INTO pack_interactive_04_canvas_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-canvas-explorer', 'render', 'compose', 16);
+INSERT INTO pack_interactive_04_canvas_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-canvas-explorer', 'asset', 'measure', 17);
+INSERT INTO pack_interactive_04_canvas_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-canvas-explorer', 'palette', 'render', 1);
+INSERT INTO pack_interactive_04_canvas_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-canvas-explorer', 'canvas', 'overlay', 2);
+INSERT INTO pack_interactive_04_canvas_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-canvas-explorer', 'page', 'highlight', 3);
+INSERT INTO pack_interactive_04_canvas_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-canvas-explorer', 'transform', 'materialize', 4);
+INSERT INTO pack_interactive_04_canvas_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-canvas-explorer', 'render', 'compose', 5);
+INSERT INTO pack_interactive_04_canvas_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-canvas-explorer', 'asset', 'measure', 6);
+INSERT INTO pack_interactive_04_canvas_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-canvas-explorer', 'palette', 'render', 7);
+INSERT INTO pack_interactive_04_canvas_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-canvas-explorer', 'canvas', 'overlay', 8);
+INSERT INTO pack_interactive_04_canvas_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-canvas-explorer', 'page', 'highlight', 9);
+INSERT INTO pack_interactive_04_canvas_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-canvas-explorer', 'transform', 'materialize', 10);
+INSERT INTO pack_interactive_04_canvas_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-canvas-explorer', 'render', 'compose', 11);
+INSERT INTO pack_interactive_04_canvas_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-canvas-explorer', 'asset', 'measure', 12);
+INSERT INTO pack_interactive_04_canvas_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-canvas-explorer', 'palette', 'render', 13);
+INSERT INTO pack_interactive_04_canvas_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-canvas-explorer', 'canvas', 'overlay', 14);
+INSERT INTO pack_interactive_04_canvas_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-canvas-explorer', 'page', 'highlight', 15);
+INSERT INTO pack_interactive_04_canvas_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-canvas-explorer', 'transform', 'materialize', 16);
+INSERT INTO pack_interactive_04_canvas_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-canvas-explorer', 'render', 'compose', 17);
+INSERT INTO pack_interactive_04_canvas_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-canvas-explorer', 'asset', 'measure', 1);
+INSERT INTO pack_interactive_04_canvas_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-canvas-explorer', 'palette', 'render', 2);
+INSERT INTO pack_interactive_04_canvas_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-canvas-explorer', 'canvas', 'overlay', 3);
+INSERT INTO pack_interactive_04_canvas_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-canvas-explorer', 'page', 'highlight', 4);
+INSERT INTO pack_interactive_04_canvas_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-canvas-explorer', 'transform', 'materialize', 5);
+INSERT INTO pack_interactive_04_canvas_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-canvas-explorer', 'render', 'compose', 6);
+INSERT INTO pack_interactive_04_canvas_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-canvas-explorer', 'asset', 'measure', 7);
+INSERT INTO pack_interactive_04_canvas_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-canvas-explorer', 'palette', 'render', 8);
+INSERT INTO pack_interactive_04_canvas_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-canvas-explorer', 'canvas', 'overlay', 9);
+INSERT INTO pack_interactive_04_canvas_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-canvas-explorer', 'page', 'highlight', 10);
+INSERT INTO pack_interactive_04_canvas_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-canvas-explorer', 'transform', 'materialize', 11);
+INSERT INTO pack_interactive_04_canvas_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-canvas-explorer', 'render', 'compose', 12);
+INSERT INTO pack_interactive_04_canvas_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-canvas-explorer', 'asset', 'measure', 13);
+INSERT INTO pack_interactive_04_canvas_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-canvas-explorer', 'palette', 'render', 14);
+INSERT INTO pack_interactive_04_canvas_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-canvas-explorer', 'canvas', 'overlay', 15);
+INSERT INTO pack_interactive_04_canvas_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-canvas-explorer', 'page', 'highlight', 16);
+INSERT INTO pack_interactive_04_canvas_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-canvas-explorer', 'transform', 'materialize', 17);
+INSERT INTO pack_interactive_04_canvas_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-canvas-explorer', 'render', 'compose', 1);
+INSERT INTO pack_interactive_04_canvas_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-canvas-explorer', 'asset', 'measure', 2);
+INSERT INTO pack_interactive_04_canvas_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-canvas-explorer', 'palette', 'render', 3);
+INSERT INTO pack_interactive_04_canvas_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-canvas-explorer', 'canvas', 'overlay', 4);
+INSERT INTO pack_interactive_04_canvas_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-canvas-explorer', 'page', 'highlight', 5);
+INSERT INTO pack_interactive_04_canvas_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-canvas-explorer', 'transform', 'materialize', 6);
+INSERT INTO pack_interactive_04_canvas_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-canvas-explorer', 'render', 'compose', 7);
+INSERT INTO pack_interactive_04_canvas_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-canvas-explorer', 'asset', 'measure', 8);
+INSERT INTO pack_interactive_04_canvas_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-canvas-explorer', 'palette', 'render', 9);
+INSERT INTO pack_interactive_04_canvas_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-canvas-explorer', 'canvas', 'overlay', 10);
+INSERT INTO pack_interactive_04_canvas_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-canvas-explorer', 'page', 'highlight', 11);
+INSERT INTO pack_interactive_04_canvas_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-canvas-explorer', 'transform', 'materialize', 12);
+INSERT INTO pack_interactive_04_canvas_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-canvas-explorer', 'render', 'compose', 13);
+INSERT INTO pack_interactive_04_canvas_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-canvas-explorer', 'asset', 'measure', 14);
+INSERT INTO pack_interactive_04_canvas_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-canvas-explorer', 'palette', 'render', 15);
+INSERT INTO pack_interactive_04_canvas_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-canvas-explorer', 'canvas', 'overlay', 16);
+INSERT INTO pack_interactive_04_canvas_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-canvas-explorer', 'page', 'highlight', 17);
+INSERT INTO pack_interactive_04_canvas_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-canvas-explorer', 'transform', 'materialize', 1);
+INSERT INTO pack_interactive_04_canvas_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-canvas-explorer', 'render', 'compose', 2);
+INSERT INTO pack_interactive_04_canvas_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-canvas-explorer', 'asset', 'measure', 3);
+INSERT INTO pack_interactive_04_canvas_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-canvas-explorer', 'palette', 'render', 4);
+INSERT INTO pack_interactive_04_canvas_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-canvas-explorer', 'canvas', 'overlay', 5);
+INSERT INTO pack_interactive_04_canvas_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-canvas-explorer', 'page', 'highlight', 6);
+INSERT INTO pack_interactive_04_canvas_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-canvas-explorer', 'transform', 'materialize', 7);
+INSERT INTO pack_interactive_04_canvas_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-canvas-explorer', 'render', 'compose', 8);
+INSERT INTO pack_interactive_04_canvas_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-canvas-explorer', 'asset', 'measure', 9);
+INSERT INTO pack_interactive_04_canvas_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-canvas-explorer', 'palette', 'render', 10);
+INSERT INTO pack_interactive_04_canvas_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-canvas-explorer', 'canvas', 'overlay', 11);
+INSERT INTO pack_interactive_04_canvas_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-canvas-explorer', 'page', 'highlight', 12);

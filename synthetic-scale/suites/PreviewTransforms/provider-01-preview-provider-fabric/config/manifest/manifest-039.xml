@@ -1,0 +1,761 @@
+<catalog name="provider-01-preview-provider-fabric-manifest-039" namespace="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric">
+  <entry id="0000" noun="preview" verb="render">
+    <handler type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Services.PreviewService00" />
+    <validator type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Strategies.PreviewStrategy00" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Telemetry.PreviewSignal00" />
+    <resource key="Preview.Resource.00" culture="en-US" />
+    <steps>
+      <step order="1" action="render" />
+      <step order="2" action="validate-preview" />
+      <step order="3" action="commit-preview" />
+    </steps>
+  </entry>
+  <entry id="0001" noun="thumbnail" verb="decode">
+    <handler type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Services.ThumbnailService01" />
+    <validator type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Strategies.ThumbnailStrategy01" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Telemetry.ThumbnailSignal01" />
+    <resource key="Thumbnail.Resource.01" culture="en-US" />
+    <steps>
+      <step order="1" action="decode" />
+      <step order="2" action="validate-thumbnail" />
+      <step order="3" action="commit-thumbnail" />
+    </steps>
+  </entry>
+  <entry id="0002" noun="document" verb="thumbnail">
+    <handler type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Services.DocumentService02" />
+    <validator type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Strategies.DocumentStrategy02" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Telemetry.DocumentSignal02" />
+    <resource key="Document.Resource.02" culture="en-US" />
+    <steps>
+      <step order="1" action="thumbnail" />
+      <step order="2" action="validate-document" />
+      <step order="3" action="commit-document" />
+    </steps>
+  </entry>
+  <entry id="0003" noun="canvas" verb="overlay">
+    <handler type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Services.CanvasService03" />
+    <validator type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Strategies.CanvasStrategy03" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Telemetry.CanvasSignal03" />
+    <resource key="Canvas.Resource.03" culture="en-US" />
+    <steps>
+      <step order="1" action="overlay" />
+      <step order="2" action="validate-canvas" />
+      <step order="3" action="commit-canvas" />
+    </steps>
+  </entry>
+  <entry id="0004" noun="page" verb="highlight">
+    <handler type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Services.PageService04" />
+    <validator type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Strategies.PageStrategy04" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Telemetry.PageSignal04" />
+    <resource key="Page.Resource.04" culture="en-US" />
+    <steps>
+      <step order="1" action="highlight" />
+      <step order="2" action="validate-page" />
+      <step order="3" action="commit-page" />
+    </steps>
+  </entry>
+  <entry id="0005" noun="transform" verb="materialize">
+    <handler type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Services.TransformService05" />
+    <validator type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Strategies.TransformStrategy05" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Telemetry.TransformSignal05" />
+    <resource key="Transform.Resource.05" culture="en-US" />
+    <steps>
+      <step order="1" action="materialize" />
+      <step order="2" action="validate-transform" />
+      <step order="3" action="commit-transform" />
+    </steps>
+  </entry>
+  <entry id="0006" noun="preview" verb="render">
+    <handler type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Services.PreviewService06" />
+    <validator type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Strategies.PreviewStrategy06" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Telemetry.PreviewSignal06" />
+    <resource key="Preview.Resource.06" culture="en-US" />
+    <steps>
+      <step order="1" action="render" />
+      <step order="2" action="validate-preview" />
+      <step order="3" action="commit-preview" />
+    </steps>
+  </entry>
+  <entry id="0007" noun="thumbnail" verb="decode">
+    <handler type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Services.ThumbnailService07" />
+    <validator type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Strategies.ThumbnailStrategy07" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Telemetry.ThumbnailSignal07" />
+    <resource key="Thumbnail.Resource.07" culture="en-US" />
+    <steps>
+      <step order="1" action="decode" />
+      <step order="2" action="validate-thumbnail" />
+      <step order="3" action="commit-thumbnail" />
+    </steps>
+  </entry>
+  <entry id="0008" noun="document" verb="thumbnail">
+    <handler type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Services.DocumentService08" />
+    <validator type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Strategies.DocumentStrategy08" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Telemetry.DocumentSignal08" />
+    <resource key="Document.Resource.08" culture="en-US" />
+    <steps>
+      <step order="1" action="thumbnail" />
+      <step order="2" action="validate-document" />
+      <step order="3" action="commit-document" />
+    </steps>
+  </entry>
+  <entry id="0009" noun="canvas" verb="overlay">
+    <handler type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Services.CanvasService09" />
+    <validator type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Strategies.CanvasStrategy09" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Telemetry.CanvasSignal09" />
+    <resource key="Canvas.Resource.09" culture="en-US" />
+    <steps>
+      <step order="1" action="overlay" />
+      <step order="2" action="validate-canvas" />
+      <step order="3" action="commit-canvas" />
+    </steps>
+  </entry>
+  <entry id="0010" noun="page" verb="highlight">
+    <handler type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Services.PageService10" />
+    <validator type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Strategies.PageStrategy10" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Telemetry.PageSignal10" />
+    <resource key="Page.Resource.10" culture="en-US" />
+    <steps>
+      <step order="1" action="highlight" />
+      <step order="2" action="validate-page" />
+      <step order="3" action="commit-page" />
+    </steps>
+  </entry>
+  <entry id="0011" noun="transform" verb="materialize">
+    <handler type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Services.TransformService11" />
+    <validator type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Strategies.TransformStrategy11" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Telemetry.TransformSignal11" />
+    <resource key="Transform.Resource.11" culture="en-US" />
+    <steps>
+      <step order="1" action="materialize" />
+      <step order="2" action="validate-transform" />
+      <step order="3" action="commit-transform" />
+    </steps>
+  </entry>
+  <entry id="0012" noun="preview" verb="render">
+    <handler type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Services.PreviewService12" />
+    <validator type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Strategies.PreviewStrategy12" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Telemetry.PreviewSignal12" />
+    <resource key="Preview.Resource.12" culture="en-US" />
+    <steps>
+      <step order="1" action="render" />
+      <step order="2" action="validate-preview" />
+      <step order="3" action="commit-preview" />
+    </steps>
+  </entry>
+  <entry id="0013" noun="thumbnail" verb="decode">
+    <handler type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Services.ThumbnailService13" />
+    <validator type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Strategies.ThumbnailStrategy13" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Telemetry.ThumbnailSignal13" />
+    <resource key="Thumbnail.Resource.13" culture="en-US" />
+    <steps>
+      <step order="1" action="decode" />
+      <step order="2" action="validate-thumbnail" />
+      <step order="3" action="commit-thumbnail" />
+    </steps>
+  </entry>
+  <entry id="0014" noun="document" verb="thumbnail">
+    <handler type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Services.DocumentService14" />
+    <validator type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Strategies.DocumentStrategy14" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Telemetry.DocumentSignal14" />
+    <resource key="Document.Resource.14" culture="en-US" />
+    <steps>
+      <step order="1" action="thumbnail" />
+      <step order="2" action="validate-document" />
+      <step order="3" action="commit-document" />
+    </steps>
+  </entry>
+  <entry id="0015" noun="canvas" verb="overlay">
+    <handler type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Services.CanvasService15" />
+    <validator type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Strategies.CanvasStrategy15" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Telemetry.CanvasSignal15" />
+    <resource key="Canvas.Resource.15" culture="en-US" />
+    <steps>
+      <step order="1" action="overlay" />
+      <step order="2" action="validate-canvas" />
+      <step order="3" action="commit-canvas" />
+    </steps>
+  </entry>
+  <entry id="0016" noun="page" verb="highlight">
+    <handler type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Services.PageService16" />
+    <validator type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Strategies.PageStrategy16" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Telemetry.PageSignal16" />
+    <resource key="Page.Resource.16" culture="en-US" />
+    <steps>
+      <step order="1" action="highlight" />
+      <step order="2" action="validate-page" />
+      <step order="3" action="commit-page" />
+    </steps>
+  </entry>
+  <entry id="0017" noun="transform" verb="materialize">
+    <handler type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Services.TransformService17" />
+    <validator type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Strategies.TransformStrategy17" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Telemetry.TransformSignal17" />
+    <resource key="Transform.Resource.17" culture="en-US" />
+    <steps>
+      <step order="1" action="materialize" />
+      <step order="2" action="validate-transform" />
+      <step order="3" action="commit-transform" />
+    </steps>
+  </entry>
+  <entry id="0018" noun="preview" verb="render">
+    <handler type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Services.PreviewService18" />
+    <validator type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Strategies.PreviewStrategy18" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Telemetry.PreviewSignal18" />
+    <resource key="Preview.Resource.18" culture="en-US" />
+    <steps>
+      <step order="1" action="render" />
+      <step order="2" action="validate-preview" />
+      <step order="3" action="commit-preview" />
+    </steps>
+  </entry>
+  <entry id="0019" noun="thumbnail" verb="decode">
+    <handler type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Services.ThumbnailService19" />
+    <validator type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Strategies.ThumbnailStrategy19" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Telemetry.ThumbnailSignal19" />
+    <resource key="Thumbnail.Resource.19" culture="en-US" />
+    <steps>
+      <step order="1" action="decode" />
+      <step order="2" action="validate-thumbnail" />
+      <step order="3" action="commit-thumbnail" />
+    </steps>
+  </entry>
+  <entry id="0020" noun="document" verb="thumbnail">
+    <handler type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Services.DocumentService20" />
+    <validator type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Strategies.DocumentStrategy20" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Telemetry.DocumentSignal20" />
+    <resource key="Document.Resource.20" culture="en-US" />
+    <steps>
+      <step order="1" action="thumbnail" />
+      <step order="2" action="validate-document" />
+      <step order="3" action="commit-document" />
+    </steps>
+  </entry>
+  <entry id="0021" noun="canvas" verb="overlay">
+    <handler type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Services.CanvasService21" />
+    <validator type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Strategies.CanvasStrategy21" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Telemetry.CanvasSignal21" />
+    <resource key="Canvas.Resource.21" culture="en-US" />
+    <steps>
+      <step order="1" action="overlay" />
+      <step order="2" action="validate-canvas" />
+      <step order="3" action="commit-canvas" />
+    </steps>
+  </entry>
+  <entry id="0022" noun="page" verb="highlight">
+    <handler type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Services.PageService22" />
+    <validator type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Strategies.PageStrategy22" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Telemetry.PageSignal22" />
+    <resource key="Page.Resource.22" culture="en-US" />
+    <steps>
+      <step order="1" action="highlight" />
+      <step order="2" action="validate-page" />
+      <step order="3" action="commit-page" />
+    </steps>
+  </entry>
+  <entry id="0023" noun="transform" verb="materialize">
+    <handler type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Services.TransformService23" />
+    <validator type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Strategies.TransformStrategy23" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Telemetry.TransformSignal23" />
+    <resource key="Transform.Resource.23" culture="en-US" />
+    <steps>
+      <step order="1" action="materialize" />
+      <step order="2" action="validate-transform" />
+      <step order="3" action="commit-transform" />
+    </steps>
+  </entry>
+  <entry id="0024" noun="preview" verb="render">
+    <handler type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Services.PreviewService24" />
+    <validator type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Strategies.PreviewStrategy24" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Telemetry.PreviewSignal24" />
+    <resource key="Preview.Resource.24" culture="en-US" />
+    <steps>
+      <step order="1" action="render" />
+      <step order="2" action="validate-preview" />
+      <step order="3" action="commit-preview" />
+    </steps>
+  </entry>
+  <entry id="0025" noun="thumbnail" verb="decode">
+    <handler type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Services.ThumbnailService25" />
+    <validator type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Strategies.ThumbnailStrategy25" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Telemetry.ThumbnailSignal25" />
+    <resource key="Thumbnail.Resource.25" culture="en-US" />
+    <steps>
+      <step order="1" action="decode" />
+      <step order="2" action="validate-thumbnail" />
+      <step order="3" action="commit-thumbnail" />
+    </steps>
+  </entry>
+  <entry id="0026" noun="document" verb="thumbnail">
+    <handler type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Services.DocumentService26" />
+    <validator type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Strategies.DocumentStrategy26" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Telemetry.DocumentSignal26" />
+    <resource key="Document.Resource.26" culture="en-US" />
+    <steps>
+      <step order="1" action="thumbnail" />
+      <step order="2" action="validate-document" />
+      <step order="3" action="commit-document" />
+    </steps>
+  </entry>
+  <entry id="0027" noun="canvas" verb="overlay">
+    <handler type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Services.CanvasService27" />
+    <validator type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Strategies.CanvasStrategy27" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Telemetry.CanvasSignal27" />
+    <resource key="Canvas.Resource.27" culture="en-US" />
+    <steps>
+      <step order="1" action="overlay" />
+      <step order="2" action="validate-canvas" />
+      <step order="3" action="commit-canvas" />
+    </steps>
+  </entry>
+  <entry id="0028" noun="page" verb="highlight">
+    <handler type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Services.PageService28" />
+    <validator type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Strategies.PageStrategy28" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Telemetry.PageSignal28" />
+    <resource key="Page.Resource.28" culture="en-US" />
+    <steps>
+      <step order="1" action="highlight" />
+      <step order="2" action="validate-page" />
+      <step order="3" action="commit-page" />
+    </steps>
+  </entry>
+  <entry id="0029" noun="transform" verb="materialize">
+    <handler type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Services.TransformService29" />
+    <validator type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Strategies.TransformStrategy29" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Telemetry.TransformSignal29" />
+    <resource key="Transform.Resource.29" culture="en-US" />
+    <steps>
+      <step order="1" action="materialize" />
+      <step order="2" action="validate-transform" />
+      <step order="3" action="commit-transform" />
+    </steps>
+  </entry>
+  <entry id="0030" noun="preview" verb="render">
+    <handler type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Services.PreviewService30" />
+    <validator type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Strategies.PreviewStrategy30" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Telemetry.PreviewSignal30" />
+    <resource key="Preview.Resource.30" culture="en-US" />
+    <steps>
+      <step order="1" action="render" />
+      <step order="2" action="validate-preview" />
+      <step order="3" action="commit-preview" />
+    </steps>
+  </entry>
+  <entry id="0031" noun="thumbnail" verb="decode">
+    <handler type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Services.ThumbnailService31" />
+    <validator type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Strategies.ThumbnailStrategy31" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Telemetry.ThumbnailSignal31" />
+    <resource key="Thumbnail.Resource.31" culture="en-US" />
+    <steps>
+      <step order="1" action="decode" />
+      <step order="2" action="validate-thumbnail" />
+      <step order="3" action="commit-thumbnail" />
+    </steps>
+  </entry>
+  <entry id="0032" noun="document" verb="thumbnail">
+    <handler type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Services.DocumentService32" />
+    <validator type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Strategies.DocumentStrategy32" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Telemetry.DocumentSignal32" />
+    <resource key="Document.Resource.32" culture="en-US" />
+    <steps>
+      <step order="1" action="thumbnail" />
+      <step order="2" action="validate-document" />
+      <step order="3" action="commit-document" />
+    </steps>
+  </entry>
+  <entry id="0033" noun="canvas" verb="overlay">
+    <handler type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Services.CanvasService33" />
+    <validator type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Strategies.CanvasStrategy33" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Telemetry.CanvasSignal33" />
+    <resource key="Canvas.Resource.33" culture="en-US" />
+    <steps>
+      <step order="1" action="overlay" />
+      <step order="2" action="validate-canvas" />
+      <step order="3" action="commit-canvas" />
+    </steps>
+  </entry>
+  <entry id="0034" noun="page" verb="highlight">
+    <handler type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Services.PageService34" />
+    <validator type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Strategies.PageStrategy34" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Telemetry.PageSignal34" />
+    <resource key="Page.Resource.34" culture="en-US" />
+    <steps>
+      <step order="1" action="highlight" />
+      <step order="2" action="validate-page" />
+      <step order="3" action="commit-page" />
+    </steps>
+  </entry>
+  <entry id="0035" noun="transform" verb="materialize">
+    <handler type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Services.TransformService35" />
+    <validator type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Strategies.TransformStrategy35" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Telemetry.TransformSignal35" />
+    <resource key="Transform.Resource.35" culture="en-US" />
+    <steps>
+      <step order="1" action="materialize" />
+      <step order="2" action="validate-transform" />
+      <step order="3" action="commit-transform" />
+    </steps>
+  </entry>
+  <entry id="0036" noun="preview" verb="render">
+    <handler type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Services.PreviewService36" />
+    <validator type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Strategies.PreviewStrategy36" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Telemetry.PreviewSignal36" />
+    <resource key="Preview.Resource.36" culture="en-US" />
+    <steps>
+      <step order="1" action="render" />
+      <step order="2" action="validate-preview" />
+      <step order="3" action="commit-preview" />
+    </steps>
+  </entry>
+  <entry id="0037" noun="thumbnail" verb="decode">
+    <handler type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Services.ThumbnailService37" />
+    <validator type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Strategies.ThumbnailStrategy37" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Telemetry.ThumbnailSignal37" />
+    <resource key="Thumbnail.Resource.37" culture="en-US" />
+    <steps>
+      <step order="1" action="decode" />
+      <step order="2" action="validate-thumbnail" />
+      <step order="3" action="commit-thumbnail" />
+    </steps>
+  </entry>
+  <entry id="0038" noun="document" verb="thumbnail">
+    <handler type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Services.DocumentService38" />
+    <validator type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Strategies.DocumentStrategy38" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Telemetry.DocumentSignal38" />
+    <resource key="Document.Resource.38" culture="en-US" />
+    <steps>
+      <step order="1" action="thumbnail" />
+      <step order="2" action="validate-document" />
+      <step order="3" action="commit-document" />
+    </steps>
+  </entry>
+  <entry id="0039" noun="canvas" verb="overlay">
+    <handler type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Services.CanvasService39" />
+    <validator type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Strategies.CanvasStrategy39" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Telemetry.CanvasSignal39" />
+    <resource key="Canvas.Resource.39" culture="en-US" />
+    <steps>
+      <step order="1" action="overlay" />
+      <step order="2" action="validate-canvas" />
+      <step order="3" action="commit-canvas" />
+    </steps>
+  </entry>
+  <entry id="0040" noun="page" verb="highlight">
+    <handler type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Services.PageService40" />
+    <validator type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Strategies.PageStrategy40" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Telemetry.PageSignal40" />
+    <resource key="Page.Resource.40" culture="en-US" />
+    <steps>
+      <step order="1" action="highlight" />
+      <step order="2" action="validate-page" />
+      <step order="3" action="commit-page" />
+    </steps>
+  </entry>
+  <entry id="0041" noun="transform" verb="materialize">
+    <handler type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Services.TransformService41" />
+    <validator type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Strategies.TransformStrategy41" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Telemetry.TransformSignal41" />
+    <resource key="Transform.Resource.41" culture="en-US" />
+    <steps>
+      <step order="1" action="materialize" />
+      <step order="2" action="validate-transform" />
+      <step order="3" action="commit-transform" />
+    </steps>
+  </entry>
+  <entry id="0042" noun="preview" verb="render">
+    <handler type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Services.PreviewService42" />
+    <validator type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Strategies.PreviewStrategy42" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Telemetry.PreviewSignal42" />
+    <resource key="Preview.Resource.42" culture="en-US" />
+    <steps>
+      <step order="1" action="render" />
+      <step order="2" action="validate-preview" />
+      <step order="3" action="commit-preview" />
+    </steps>
+  </entry>
+  <entry id="0043" noun="thumbnail" verb="decode">
+    <handler type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Services.ThumbnailService43" />
+    <validator type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Strategies.ThumbnailStrategy43" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Telemetry.ThumbnailSignal43" />
+    <resource key="Thumbnail.Resource.43" culture="en-US" />
+    <steps>
+      <step order="1" action="decode" />
+      <step order="2" action="validate-thumbnail" />
+      <step order="3" action="commit-thumbnail" />
+    </steps>
+  </entry>
+  <entry id="0044" noun="document" verb="thumbnail">
+    <handler type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Services.DocumentService44" />
+    <validator type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Strategies.DocumentStrategy44" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Telemetry.DocumentSignal44" />
+    <resource key="Document.Resource.44" culture="en-US" />
+    <steps>
+      <step order="1" action="thumbnail" />
+      <step order="2" action="validate-document" />
+      <step order="3" action="commit-document" />
+    </steps>
+  </entry>
+  <entry id="0045" noun="canvas" verb="overlay">
+    <handler type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Services.CanvasService45" />
+    <validator type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Strategies.CanvasStrategy45" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Telemetry.CanvasSignal45" />
+    <resource key="Canvas.Resource.45" culture="en-US" />
+    <steps>
+      <step order="1" action="overlay" />
+      <step order="2" action="validate-canvas" />
+      <step order="3" action="commit-canvas" />
+    </steps>
+  </entry>
+  <entry id="0046" noun="page" verb="highlight">
+    <handler type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Services.PageService46" />
+    <validator type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Strategies.PageStrategy46" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Telemetry.PageSignal46" />
+    <resource key="Page.Resource.46" culture="en-US" />
+    <steps>
+      <step order="1" action="highlight" />
+      <step order="2" action="validate-page" />
+      <step order="3" action="commit-page" />
+    </steps>
+  </entry>
+  <entry id="0047" noun="transform" verb="materialize">
+    <handler type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Services.TransformService47" />
+    <validator type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Strategies.TransformStrategy47" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Telemetry.TransformSignal47" />
+    <resource key="Transform.Resource.47" culture="en-US" />
+    <steps>
+      <step order="1" action="materialize" />
+      <step order="2" action="validate-transform" />
+      <step order="3" action="commit-transform" />
+    </steps>
+  </entry>
+  <entry id="0048" noun="preview" verb="render">
+    <handler type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Services.PreviewService48" />
+    <validator type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Strategies.PreviewStrategy48" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Telemetry.PreviewSignal48" />
+    <resource key="Preview.Resource.48" culture="en-US" />
+    <steps>
+      <step order="1" action="render" />
+      <step order="2" action="validate-preview" />
+      <step order="3" action="commit-preview" />
+    </steps>
+  </entry>
+  <entry id="0049" noun="thumbnail" verb="decode">
+    <handler type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Services.ThumbnailService49" />
+    <validator type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Strategies.ThumbnailStrategy49" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Telemetry.ThumbnailSignal49" />
+    <resource key="Thumbnail.Resource.49" culture="en-US" />
+    <steps>
+      <step order="1" action="decode" />
+      <step order="2" action="validate-thumbnail" />
+      <step order="3" action="commit-thumbnail" />
+    </steps>
+  </entry>
+  <entry id="0050" noun="document" verb="thumbnail">
+    <handler type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Services.DocumentService50" />
+    <validator type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Strategies.DocumentStrategy50" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Telemetry.DocumentSignal50" />
+    <resource key="Document.Resource.50" culture="en-US" />
+    <steps>
+      <step order="1" action="thumbnail" />
+      <step order="2" action="validate-document" />
+      <step order="3" action="commit-document" />
+    </steps>
+  </entry>
+  <entry id="0051" noun="canvas" verb="overlay">
+    <handler type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Services.CanvasService51" />
+    <validator type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Strategies.CanvasStrategy51" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Telemetry.CanvasSignal51" />
+    <resource key="Canvas.Resource.51" culture="en-US" />
+    <steps>
+      <step order="1" action="overlay" />
+      <step order="2" action="validate-canvas" />
+      <step order="3" action="commit-canvas" />
+    </steps>
+  </entry>
+  <entry id="0052" noun="page" verb="highlight">
+    <handler type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Services.PageService52" />
+    <validator type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Strategies.PageStrategy52" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Telemetry.PageSignal52" />
+    <resource key="Page.Resource.52" culture="en-US" />
+    <steps>
+      <step order="1" action="highlight" />
+      <step order="2" action="validate-page" />
+      <step order="3" action="commit-page" />
+    </steps>
+  </entry>
+  <entry id="0053" noun="transform" verb="materialize">
+    <handler type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Services.TransformService53" />
+    <validator type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Strategies.TransformStrategy53" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Telemetry.TransformSignal53" />
+    <resource key="Transform.Resource.53" culture="en-US" />
+    <steps>
+      <step order="1" action="materialize" />
+      <step order="2" action="validate-transform" />
+      <step order="3" action="commit-transform" />
+    </steps>
+  </entry>
+  <entry id="0054" noun="preview" verb="render">
+    <handler type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Services.PreviewService54" />
+    <validator type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Strategies.PreviewStrategy54" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Telemetry.PreviewSignal54" />
+    <resource key="Preview.Resource.54" culture="en-US" />
+    <steps>
+      <step order="1" action="render" />
+      <step order="2" action="validate-preview" />
+      <step order="3" action="commit-preview" />
+    </steps>
+  </entry>
+  <entry id="0055" noun="thumbnail" verb="decode">
+    <handler type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Services.ThumbnailService55" />
+    <validator type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Strategies.ThumbnailStrategy55" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Telemetry.ThumbnailSignal55" />
+    <resource key="Thumbnail.Resource.55" culture="en-US" />
+    <steps>
+      <step order="1" action="decode" />
+      <step order="2" action="validate-thumbnail" />
+      <step order="3" action="commit-thumbnail" />
+    </steps>
+  </entry>
+  <entry id="0056" noun="document" verb="thumbnail">
+    <handler type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Services.DocumentService56" />
+    <validator type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Strategies.DocumentStrategy56" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Telemetry.DocumentSignal56" />
+    <resource key="Document.Resource.56" culture="en-US" />
+    <steps>
+      <step order="1" action="thumbnail" />
+      <step order="2" action="validate-document" />
+      <step order="3" action="commit-document" />
+    </steps>
+  </entry>
+  <entry id="0057" noun="canvas" verb="overlay">
+    <handler type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Services.CanvasService57" />
+    <validator type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Strategies.CanvasStrategy57" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Telemetry.CanvasSignal57" />
+    <resource key="Canvas.Resource.57" culture="en-US" />
+    <steps>
+      <step order="1" action="overlay" />
+      <step order="2" action="validate-canvas" />
+      <step order="3" action="commit-canvas" />
+    </steps>
+  </entry>
+  <entry id="0058" noun="page" verb="highlight">
+    <handler type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Services.PageService58" />
+    <validator type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Strategies.PageStrategy58" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Telemetry.PageSignal58" />
+    <resource key="Page.Resource.58" culture="en-US" />
+    <steps>
+      <step order="1" action="highlight" />
+      <step order="2" action="validate-page" />
+      <step order="3" action="commit-page" />
+    </steps>
+  </entry>
+  <entry id="0059" noun="transform" verb="materialize">
+    <handler type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Services.TransformService59" />
+    <validator type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Strategies.TransformStrategy59" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Telemetry.TransformSignal59" />
+    <resource key="Transform.Resource.59" culture="en-US" />
+    <steps>
+      <step order="1" action="materialize" />
+      <step order="2" action="validate-transform" />
+      <step order="3" action="commit-transform" />
+    </steps>
+  </entry>
+  <entry id="0060" noun="preview" verb="render">
+    <handler type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Services.PreviewService60" />
+    <validator type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Strategies.PreviewStrategy60" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Telemetry.PreviewSignal60" />
+    <resource key="Preview.Resource.60" culture="en-US" />
+    <steps>
+      <step order="1" action="render" />
+      <step order="2" action="validate-preview" />
+      <step order="3" action="commit-preview" />
+    </steps>
+  </entry>
+  <entry id="0061" noun="thumbnail" verb="decode">
+    <handler type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Services.ThumbnailService61" />
+    <validator type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Strategies.ThumbnailStrategy61" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Telemetry.ThumbnailSignal61" />
+    <resource key="Thumbnail.Resource.61" culture="en-US" />
+    <steps>
+      <step order="1" action="decode" />
+      <step order="2" action="validate-thumbnail" />
+      <step order="3" action="commit-thumbnail" />
+    </steps>
+  </entry>
+  <entry id="0062" noun="document" verb="thumbnail">
+    <handler type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Services.DocumentService62" />
+    <validator type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Strategies.DocumentStrategy62" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Telemetry.DocumentSignal62" />
+    <resource key="Document.Resource.62" culture="en-US" />
+    <steps>
+      <step order="1" action="thumbnail" />
+      <step order="2" action="validate-document" />
+      <step order="3" action="commit-document" />
+    </steps>
+  </entry>
+  <entry id="0063" noun="canvas" verb="overlay">
+    <handler type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Services.CanvasService63" />
+    <validator type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Strategies.CanvasStrategy63" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Telemetry.CanvasSignal63" />
+    <resource key="Canvas.Resource.63" culture="en-US" />
+    <steps>
+      <step order="1" action="overlay" />
+      <step order="2" action="validate-canvas" />
+      <step order="3" action="commit-canvas" />
+    </steps>
+  </entry>
+  <entry id="0064" noun="page" verb="highlight">
+    <handler type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Services.PageService64" />
+    <validator type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Strategies.PageStrategy64" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Telemetry.PageSignal64" />
+    <resource key="Page.Resource.64" culture="en-US" />
+    <steps>
+      <step order="1" action="highlight" />
+      <step order="2" action="validate-page" />
+      <step order="3" action="commit-page" />
+    </steps>
+  </entry>
+  <entry id="0065" noun="transform" verb="materialize">
+    <handler type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Services.TransformService65" />
+    <validator type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Strategies.TransformStrategy65" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Telemetry.TransformSignal65" />
+    <resource key="Transform.Resource.65" culture="en-US" />
+    <steps>
+      <step order="1" action="materialize" />
+      <step order="2" action="validate-transform" />
+      <step order="3" action="commit-transform" />
+    </steps>
+  </entry>
+  <entry id="0066" noun="preview" verb="render">
+    <handler type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Services.PreviewService66" />
+    <validator type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Strategies.PreviewStrategy66" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Telemetry.PreviewSignal66" />
+    <resource key="Preview.Resource.66" culture="en-US" />
+    <steps>
+      <step order="1" action="render" />
+      <step order="2" action="validate-preview" />
+      <step order="3" action="commit-preview" />
+    </steps>
+  </entry>
+  <entry id="0067" noun="thumbnail" verb="decode">
+    <handler type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Services.ThumbnailService67" />
+    <validator type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Strategies.ThumbnailStrategy67" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Telemetry.ThumbnailSignal67" />
+    <resource key="Thumbnail.Resource.67" culture="en-US" />
+    <steps>
+      <step order="1" action="decode" />
+      <step order="2" action="validate-thumbnail" />
+      <step order="3" action="commit-thumbnail" />
+    </steps>
+  </entry>
+  <entry id="0068" noun="document" verb="thumbnail">
+    <handler type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Services.DocumentService68" />
+    <validator type="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Strategies.DocumentStrategy68" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Provider01PreviewProviderFabric.Telemetry.DocumentSignal68" />
+    <resource key="Document.Resource.68" culture="en-US" />
+    <steps>
+      <step order="1" action="thumbnail" />
+      <step order="2" action="validate-document" />
+      <step order="3" action="commit-document" />
+    </steps>
+  </entry>
+</catalog>

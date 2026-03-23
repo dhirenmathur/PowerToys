@@ -1,0 +1,119 @@
+{
+  "contract": "PackManifest",
+  "schemaVersion": "1.0",
+  "suite": "PreviewTransforms",
+  "packId": "connector-07-preview-relay",
+  "displayName": "Connector 07 Preview Relay",
+  "description": "Connector 07 Preview Relay handles preview rendering, transforms, thumbnails, and document pipelines flows centered on render, asset, palette.",
+  "archetype": "ConnectorPack",
+  "integrationMode": "isolated",
+  "sizeBudget": {
+    "targetFiles": 260,
+    "targetLines": 120000
+  },
+  "domainNouns": [
+    "Render",
+    "Asset",
+    "Palette",
+    "Decoder",
+    "Overlay",
+    "Viewport"
+  ],
+  "behaviors": [
+    "compose",
+    "measure",
+    "render",
+    "decode",
+    "thumbnail",
+    "overlay"
+  ],
+  "inheritanceTree": {
+    "csharp": [
+      "PackAgentBase<TContext, TResult>",
+      "ExecutionCoordinatorBase",
+      "PipelineStrategyBase<TState>"
+    ],
+    "native": [
+      "pack_runtime_state",
+      "pack_provider_vtable",
+      "pack_module_adapter"
+    ]
+  },
+  "settings": [
+    {
+      "name": "renderPolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how render data is processed during compose flows."
+    },
+    {
+      "name": "assetPolicy",
+      "type": "int",
+      "default": 13,
+      "description": "Controls how asset data is processed during measure flows."
+    },
+    {
+      "name": "palettePolicy",
+      "type": "string",
+      "default": "palette",
+      "description": "Controls how palette data is processed during render flows."
+    },
+    {
+      "name": "decoderPolicy",
+      "type": "enum",
+      "default": "DecoderMode",
+      "description": "Controls how decoder data is processed during decode flows."
+    },
+    {
+      "name": "overlayPolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how overlay data is processed during thumbnail flows."
+    },
+    {
+      "name": "viewportPolicy",
+      "type": "int",
+      "default": 17,
+      "description": "Controls how viewport data is processed during overlay flows."
+    }
+  ],
+  "resources": [
+    "RenderResource",
+    "AssetResource",
+    "PaletteResource",
+    "DecoderResource",
+    "OverlayResource",
+    "ViewportResource"
+  ],
+  "dependencies": [
+    "previewtransforms.shared.contracts",
+    "previewtransforms.shared.telemetry",
+    "connector-06-overlay-extension"
+  ],
+  "tests": [
+    "Validate render reconciliation under compose flows",
+    "Validate asset reconciliation under measure flows",
+    "Validate palette reconciliation under render flows",
+    "Validate decoder reconciliation under decode flows"
+  ],
+  "schemas": [
+    "RenderSchema",
+    "AssetSchema",
+    "PaletteSchema",
+    "DecoderSchema"
+  ],
+  "generatedArtifacts": {
+    "expectedFiles": 260,
+    "targetLines": 120000,
+    "templateRef": "templates/ConnectorPack.template.json",
+    "graphStressors": [
+      "duplicate-type-names",
+      "partial-classes",
+      "generic-repositories",
+      "xaml-code-behind",
+      "com-style-idl",
+      "schema-to-code-links",
+      "test-production-mirror"
+    ]
+  }
+}

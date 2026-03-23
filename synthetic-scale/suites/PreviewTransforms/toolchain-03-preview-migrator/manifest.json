@@ -1,0 +1,119 @@
+{
+  "contract": "PackManifest",
+  "schemaVersion": "1.0",
+  "suite": "PreviewTransforms",
+  "packId": "toolchain-03-preview-migrator",
+  "displayName": "Toolchain 03 Preview Migrator",
+  "description": "Toolchain 03 Preview Migrator handles preview rendering, transforms, thumbnails, and document pipelines flows centered on document, canvas, page.",
+  "archetype": "ToolchainPack",
+  "integrationMode": "isolated",
+  "sizeBudget": {
+    "targetFiles": 320,
+    "targetLines": 150000
+  },
+  "domainNouns": [
+    "Document",
+    "Canvas",
+    "Page",
+    "Transform",
+    "Render",
+    "Asset"
+  ],
+  "behaviors": [
+    "thumbnail",
+    "overlay",
+    "highlight",
+    "materialize",
+    "compose",
+    "measure"
+  ],
+  "inheritanceTree": {
+    "csharp": [
+      "PackAgentBase<TContext, TResult>",
+      "ExecutionCoordinatorBase",
+      "PipelineStrategyBase<TState>"
+    ],
+    "native": [
+      "pack_runtime_state",
+      "pack_provider_vtable",
+      "pack_module_adapter"
+    ]
+  },
+  "settings": [
+    {
+      "name": "documentPolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how document data is processed during thumbnail flows."
+    },
+    {
+      "name": "canvasPolicy",
+      "type": "int",
+      "default": 13,
+      "description": "Controls how canvas data is processed during overlay flows."
+    },
+    {
+      "name": "pagePolicy",
+      "type": "string",
+      "default": "page",
+      "description": "Controls how page data is processed during highlight flows."
+    },
+    {
+      "name": "transformPolicy",
+      "type": "enum",
+      "default": "TransformMode",
+      "description": "Controls how transform data is processed during materialize flows."
+    },
+    {
+      "name": "renderPolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how render data is processed during compose flows."
+    },
+    {
+      "name": "assetPolicy",
+      "type": "int",
+      "default": 17,
+      "description": "Controls how asset data is processed during measure flows."
+    }
+  ],
+  "resources": [
+    "DocumentResource",
+    "CanvasResource",
+    "PageResource",
+    "TransformResource",
+    "RenderResource",
+    "AssetResource"
+  ],
+  "dependencies": [
+    "previewtransforms.shared.contracts",
+    "previewtransforms.shared.telemetry",
+    "toolchain-02-asset-assembler"
+  ],
+  "tests": [
+    "Validate document reconciliation under thumbnail flows",
+    "Validate canvas reconciliation under overlay flows",
+    "Validate page reconciliation under highlight flows",
+    "Validate transform reconciliation under materialize flows"
+  ],
+  "schemas": [
+    "DocumentSchema",
+    "CanvasSchema",
+    "PageSchema",
+    "TransformSchema"
+  ],
+  "generatedArtifacts": {
+    "expectedFiles": 320,
+    "targetLines": 150000,
+    "templateRef": "templates/ToolchainPack.template.json",
+    "graphStressors": [
+      "duplicate-type-names",
+      "partial-classes",
+      "generic-repositories",
+      "xaml-code-behind",
+      "com-style-idl",
+      "schema-to-code-links",
+      "test-production-mirror"
+    ]
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "contract": "PackManifest",
+  "schemaVersion": "1.0",
+  "suite": "PreviewTransforms",
+  "packId": "provider-04-canvas-resolver",
+  "displayName": "Provider 04 Canvas Resolver",
+  "description": "Provider 04 Canvas Resolver handles preview rendering, transforms, thumbnails, and document pipelines flows centered on canvas, page, transform.",
+  "archetype": "ProviderPack",
+  "integrationMode": "isolated",
+  "sizeBudget": {
+    "targetFiles": 250,
+    "targetLines": 105000
+  },
+  "domainNouns": [
+    "Canvas",
+    "Page",
+    "Transform",
+    "Render",
+    "Asset",
+    "Palette"
+  ],
+  "behaviors": [
+    "overlay",
+    "highlight",
+    "materialize",
+    "compose",
+    "measure",
+    "render"
+  ],
+  "inheritanceTree": {
+    "csharp": [
+      "PackAgentBase<TContext, TResult>",
+      "ExecutionCoordinatorBase",
+      "PipelineStrategyBase<TState>"
+    ],
+    "native": [
+      "pack_runtime_state",
+      "pack_provider_vtable",
+      "pack_module_adapter"
+    ]
+  },
+  "settings": [
+    {
+      "name": "canvasPolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how canvas data is processed during overlay flows."
+    },
+    {
+      "name": "pagePolicy",
+      "type": "int",
+      "default": 13,
+      "description": "Controls how page data is processed during highlight flows."
+    },
+    {
+      "name": "transformPolicy",
+      "type": "string",
+      "default": "transform",
+      "description": "Controls how transform data is processed during materialize flows."
+    },
+    {
+      "name": "renderPolicy",
+      "type": "enum",
+      "default": "RenderMode",
+      "description": "Controls how render data is processed during compose flows."
+    },
+    {
+      "name": "assetPolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how asset data is processed during measure flows."
+    },
+    {
+      "name": "palettePolicy",
+      "type": "int",
+      "default": 17,
+      "description": "Controls how palette data is processed during render flows."
+    }
+  ],
+  "resources": [
+    "CanvasResource",
+    "PageResource",
+    "TransformResource",
+    "RenderResource",
+    "AssetResource",
+    "PaletteResource"
+  ],
+  "dependencies": [
+    "previewtransforms.shared.contracts",
+    "previewtransforms.shared.telemetry",
+    "provider-03-thumbnail-catalog"
+  ],
+  "tests": [
+    "Validate canvas reconciliation under overlay flows",
+    "Validate page reconciliation under highlight flows",
+    "Validate transform reconciliation under materialize flows",
+    "Validate render reconciliation under compose flows"
+  ],
+  "schemas": [
+    "CanvasSchema",
+    "PageSchema",
+    "TransformSchema",
+    "RenderSchema"
+  ],
+  "generatedArtifacts": {
+    "expectedFiles": 250,
+    "targetLines": 105000,
+    "templateRef": "templates/ProviderPack.template.json",
+    "graphStressors": [
+      "duplicate-type-names",
+      "partial-classes",
+      "generic-repositories",
+      "xaml-code-behind",
+      "com-style-idl",
+      "schema-to-code-links",
+      "test-production-mirror"
+    ]
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "contract": "PackManifest",
+  "schemaVersion": "1.0",
+  "suite": "PreviewTransforms",
+  "packId": "provider-06-viewport-provider",
+  "displayName": "Provider 06 Viewport Provider",
+  "description": "Provider 06 Viewport Provider handles preview rendering, transforms, thumbnails, and document pipelines flows centered on transform, render, asset.",
+  "archetype": "ProviderPack",
+  "integrationMode": "isolated",
+  "sizeBudget": {
+    "targetFiles": 250,
+    "targetLines": 105000
+  },
+  "domainNouns": [
+    "Transform",
+    "Render",
+    "Asset",
+    "Palette",
+    "Decoder",
+    "Overlay"
+  ],
+  "behaviors": [
+    "materialize",
+    "compose",
+    "measure",
+    "render",
+    "decode",
+    "thumbnail"
+  ],
+  "inheritanceTree": {
+    "csharp": [
+      "PackAgentBase<TContext, TResult>",
+      "ExecutionCoordinatorBase",
+      "PipelineStrategyBase<TState>"
+    ],
+    "native": [
+      "pack_runtime_state",
+      "pack_provider_vtable",
+      "pack_module_adapter"
+    ]
+  },
+  "settings": [
+    {
+      "name": "transformPolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how transform data is processed during materialize flows."
+    },
+    {
+      "name": "renderPolicy",
+      "type": "int",
+      "default": 13,
+      "description": "Controls how render data is processed during compose flows."
+    },
+    {
+      "name": "assetPolicy",
+      "type": "string",
+      "default": "asset",
+      "description": "Controls how asset data is processed during measure flows."
+    },
+    {
+      "name": "palettePolicy",
+      "type": "enum",
+      "default": "PaletteMode",
+      "description": "Controls how palette data is processed during render flows."
+    },
+    {
+      "name": "decoderPolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how decoder data is processed during decode flows."
+    },
+    {
+      "name": "overlayPolicy",
+      "type": "int",
+      "default": 17,
+      "description": "Controls how overlay data is processed during thumbnail flows."
+    }
+  ],
+  "resources": [
+    "TransformResource",
+    "RenderResource",
+    "AssetResource",
+    "PaletteResource",
+    "DecoderResource",
+    "OverlayResource"
+  ],
+  "dependencies": [
+    "previewtransforms.shared.contracts",
+    "previewtransforms.shared.telemetry",
+    "provider-05-overlay-provider"
+  ],
+  "tests": [
+    "Validate transform reconciliation under materialize flows",
+    "Validate render reconciliation under compose flows",
+    "Validate asset reconciliation under measure flows",
+    "Validate palette reconciliation under render flows"
+  ],
+  "schemas": [
+    "TransformSchema",
+    "RenderSchema",
+    "AssetSchema",
+    "PaletteSchema"
+  ],
+  "generatedArtifacts": {
+    "expectedFiles": 250,
+    "targetLines": 105000,
+    "templateRef": "templates/ProviderPack.template.json",
+    "graphStressors": [
+      "duplicate-type-names",
+      "partial-classes",
+      "generic-repositories",
+      "xaml-code-behind",
+      "com-style-idl",
+      "schema-to-code-links",
+      "test-production-mirror"
+    ]
+  }
+}

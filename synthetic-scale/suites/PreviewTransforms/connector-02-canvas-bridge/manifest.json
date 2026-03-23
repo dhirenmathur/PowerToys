@@ -1,0 +1,119 @@
+{
+  "contract": "PackManifest",
+  "schemaVersion": "1.0",
+  "suite": "PreviewTransforms",
+  "packId": "connector-02-canvas-bridge",
+  "displayName": "Connector 02 Canvas Bridge",
+  "description": "Connector 02 Canvas Bridge handles preview rendering, transforms, thumbnails, and document pipelines flows centered on thumbnail, document, canvas.",
+  "archetype": "ConnectorPack",
+  "integrationMode": "isolated",
+  "sizeBudget": {
+    "targetFiles": 260,
+    "targetLines": 120000
+  },
+  "domainNouns": [
+    "Thumbnail",
+    "Document",
+    "Canvas",
+    "Page",
+    "Transform",
+    "Render"
+  ],
+  "behaviors": [
+    "decode",
+    "thumbnail",
+    "overlay",
+    "highlight",
+    "materialize",
+    "compose"
+  ],
+  "inheritanceTree": {
+    "csharp": [
+      "PackAgentBase<TContext, TResult>",
+      "ExecutionCoordinatorBase",
+      "PipelineStrategyBase<TState>"
+    ],
+    "native": [
+      "pack_runtime_state",
+      "pack_provider_vtable",
+      "pack_module_adapter"
+    ]
+  },
+  "settings": [
+    {
+      "name": "thumbnailPolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how thumbnail data is processed during decode flows."
+    },
+    {
+      "name": "documentPolicy",
+      "type": "int",
+      "default": 13,
+      "description": "Controls how document data is processed during thumbnail flows."
+    },
+    {
+      "name": "canvasPolicy",
+      "type": "string",
+      "default": "canvas",
+      "description": "Controls how canvas data is processed during overlay flows."
+    },
+    {
+      "name": "pagePolicy",
+      "type": "enum",
+      "default": "PageMode",
+      "description": "Controls how page data is processed during highlight flows."
+    },
+    {
+      "name": "transformPolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how transform data is processed during materialize flows."
+    },
+    {
+      "name": "renderPolicy",
+      "type": "int",
+      "default": 17,
+      "description": "Controls how render data is processed during compose flows."
+    }
+  ],
+  "resources": [
+    "ThumbnailResource",
+    "DocumentResource",
+    "CanvasResource",
+    "PageResource",
+    "TransformResource",
+    "RenderResource"
+  ],
+  "dependencies": [
+    "previewtransforms.shared.contracts",
+    "previewtransforms.shared.telemetry",
+    "connector-01-preview-extension"
+  ],
+  "tests": [
+    "Validate thumbnail reconciliation under decode flows",
+    "Validate document reconciliation under thumbnail flows",
+    "Validate canvas reconciliation under overlay flows",
+    "Validate page reconciliation under highlight flows"
+  ],
+  "schemas": [
+    "ThumbnailSchema",
+    "DocumentSchema",
+    "CanvasSchema",
+    "PageSchema"
+  ],
+  "generatedArtifacts": {
+    "expectedFiles": 260,
+    "targetLines": 120000,
+    "templateRef": "templates/ConnectorPack.template.json",
+    "graphStressors": [
+      "duplicate-type-names",
+      "partial-classes",
+      "generic-repositories",
+      "xaml-code-behind",
+      "com-style-idl",
+      "schema-to-code-links",
+      "test-production-mirror"
+    ]
+  }
+}

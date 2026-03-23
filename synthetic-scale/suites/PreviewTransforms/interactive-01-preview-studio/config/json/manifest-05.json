@@ -1,0 +1,117 @@
+{
+  "packId": "interactive-01-preview-studio",
+  "rules": [
+    {
+      "id": "interactive-01-preview-studio-05-000",
+      "handler": "SyntheticScale.PreviewTransforms.Interactive01PreviewStudio.Services.PreviewService00",
+      "strategy": "SyntheticScale.PreviewTransforms.Interactive01PreviewStudio.Strategies.PreviewStrategy00",
+      "action": "render",
+      "priority": 1,
+      "enabled": false
+    },
+    {
+      "id": "interactive-01-preview-studio-05-001",
+      "handler": "SyntheticScale.PreviewTransforms.Interactive01PreviewStudio.Services.ThumbnailService01",
+      "strategy": "SyntheticScale.PreviewTransforms.Interactive01PreviewStudio.Strategies.ThumbnailStrategy01",
+      "action": "decode",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "interactive-01-preview-studio-05-002",
+      "handler": "SyntheticScale.PreviewTransforms.Interactive01PreviewStudio.Services.DocumentService02",
+      "strategy": "SyntheticScale.PreviewTransforms.Interactive01PreviewStudio.Strategies.DocumentStrategy02",
+      "action": "thumbnail",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "interactive-01-preview-studio-05-003",
+      "handler": "SyntheticScale.PreviewTransforms.Interactive01PreviewStudio.Services.CanvasService03",
+      "strategy": "SyntheticScale.PreviewTransforms.Interactive01PreviewStudio.Strategies.CanvasStrategy03",
+      "action": "overlay",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "interactive-01-preview-studio-05-004",
+      "handler": "SyntheticScale.PreviewTransforms.Interactive01PreviewStudio.Services.PageService04",
+      "strategy": "SyntheticScale.PreviewTransforms.Interactive01PreviewStudio.Strategies.PageStrategy04",
+      "action": "highlight",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "interactive-01-preview-studio-05-005",
+      "handler": "SyntheticScale.PreviewTransforms.Interactive01PreviewStudio.Services.TransformService05",
+      "strategy": "SyntheticScale.PreviewTransforms.Interactive01PreviewStudio.Strategies.TransformStrategy05",
+      "action": "materialize",
+      "priority": 6,
+      "enabled": false
+    },
+    {
+      "id": "interactive-01-preview-studio-05-006",
+      "handler": "SyntheticScale.PreviewTransforms.Interactive01PreviewStudio.Services.PreviewService06",
+      "strategy": "SyntheticScale.PreviewTransforms.Interactive01PreviewStudio.Strategies.PreviewStrategy06",
+      "action": "render",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "interactive-01-preview-studio-05-007",
+      "handler": "SyntheticScale.PreviewTransforms.Interactive01PreviewStudio.Services.ThumbnailService07",
+      "strategy": "SyntheticScale.PreviewTransforms.Interactive01PreviewStudio.Strategies.ThumbnailStrategy07",
+      "action": "decode",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "interactive-01-preview-studio-05-008",
+      "handler": "SyntheticScale.PreviewTransforms.Interactive01PreviewStudio.Services.DocumentService08",
+      "strategy": "SyntheticScale.PreviewTransforms.Interactive01PreviewStudio.Strategies.DocumentStrategy08",
+      "action": "thumbnail",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "interactive-01-preview-studio-05-009",
+      "handler": "SyntheticScale.PreviewTransforms.Interactive01PreviewStudio.Services.CanvasService09",
+      "strategy": "SyntheticScale.PreviewTransforms.Interactive01PreviewStudio.Strategies.CanvasStrategy09",
+      "action": "overlay",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "interactive-01-preview-studio-05-010",
+      "handler": "SyntheticScale.PreviewTransforms.Interactive01PreviewStudio.Services.PageService10",
+      "strategy": "SyntheticScale.PreviewTransforms.Interactive01PreviewStudio.Strategies.PageStrategy10",
+      "action": "highlight",
+      "priority": 4,
+      "enabled": false
+    },
+    {
+      "id": "interactive-01-preview-studio-05-011",
+      "handler": "SyntheticScale.PreviewTransforms.Interactive01PreviewStudio.Services.TransformService11",
+      "strategy": "SyntheticScale.PreviewTransforms.Interactive01PreviewStudio.Strategies.TransformStrategy11",
+      "action": "materialize",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "interactive-01-preview-studio-05-012",
+      "handler": "SyntheticScale.PreviewTransforms.Interactive01PreviewStudio.Services.PreviewService12",
+      "strategy": "SyntheticScale.PreviewTransforms.Interactive01PreviewStudio.Strategies.PreviewStrategy12",
+      "action": "render",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "interactive-01-preview-studio-05-013",
+      "handler": "SyntheticScale.PreviewTransforms.Interactive01PreviewStudio.Services.ThumbnailService13",
+      "strategy": "SyntheticScale.PreviewTransforms.Interactive01PreviewStudio.Strategies.ThumbnailStrategy13",
+      "action": "decode",
+      "priority": 7,
+      "enabled": true
+    }
+  ]
+}

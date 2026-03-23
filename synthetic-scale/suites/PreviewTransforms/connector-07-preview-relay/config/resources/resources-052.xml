@@ -1,0 +1,783 @@
+<catalog name="connector-07-preview-relay-resources-052" namespace="SyntheticScale.PreviewTransforms.Connector07PreviewRelay">
+  <entry id="0000" noun="render" verb="compose">
+    <handler type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Services.RenderService00" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Strategies.RenderStrategy00" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Telemetry.RenderSignal00" />
+    <resource key="Render.Resource.00" culture="en-US" />
+    <steps>
+      <step order="1" action="compose" />
+      <step order="2" action="validate-render" />
+      <step order="3" action="commit-render" />
+    </steps>
+  </entry>
+  <entry id="0001" noun="asset" verb="measure">
+    <handler type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Services.AssetService01" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Strategies.AssetStrategy01" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Telemetry.AssetSignal01" />
+    <resource key="Asset.Resource.01" culture="en-US" />
+    <steps>
+      <step order="1" action="measure" />
+      <step order="2" action="validate-asset" />
+      <step order="3" action="commit-asset" />
+    </steps>
+  </entry>
+  <entry id="0002" noun="palette" verb="render">
+    <handler type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Services.PaletteService02" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Strategies.PaletteStrategy02" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Telemetry.PaletteSignal02" />
+    <resource key="Palette.Resource.02" culture="en-US" />
+    <steps>
+      <step order="1" action="render" />
+      <step order="2" action="validate-palette" />
+      <step order="3" action="commit-palette" />
+    </steps>
+  </entry>
+  <entry id="0003" noun="decoder" verb="decode">
+    <handler type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Services.DecoderService03" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Strategies.DecoderStrategy03" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Telemetry.DecoderSignal03" />
+    <resource key="Decoder.Resource.03" culture="en-US" />
+    <steps>
+      <step order="1" action="decode" />
+      <step order="2" action="validate-decoder" />
+      <step order="3" action="commit-decoder" />
+    </steps>
+  </entry>
+  <entry id="0004" noun="overlay" verb="thumbnail">
+    <handler type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Services.OverlayService04" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Strategies.OverlayStrategy04" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Telemetry.OverlaySignal04" />
+    <resource key="Overlay.Resource.04" culture="en-US" />
+    <steps>
+      <step order="1" action="thumbnail" />
+      <step order="2" action="validate-overlay" />
+      <step order="3" action="commit-overlay" />
+    </steps>
+  </entry>
+  <entry id="0005" noun="viewport" verb="overlay">
+    <handler type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Services.ViewportService05" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Strategies.ViewportStrategy05" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Telemetry.ViewportSignal05" />
+    <resource key="Viewport.Resource.05" culture="en-US" />
+    <steps>
+      <step order="1" action="overlay" />
+      <step order="2" action="validate-viewport" />
+      <step order="3" action="commit-viewport" />
+    </steps>
+  </entry>
+  <entry id="0006" noun="render" verb="compose">
+    <handler type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Services.RenderService06" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Strategies.RenderStrategy06" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Telemetry.RenderSignal06" />
+    <resource key="Render.Resource.06" culture="en-US" />
+    <steps>
+      <step order="1" action="compose" />
+      <step order="2" action="validate-render" />
+      <step order="3" action="commit-render" />
+    </steps>
+  </entry>
+  <entry id="0007" noun="asset" verb="measure">
+    <handler type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Services.AssetService07" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Strategies.AssetStrategy07" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Telemetry.AssetSignal07" />
+    <resource key="Asset.Resource.07" culture="en-US" />
+    <steps>
+      <step order="1" action="measure" />
+      <step order="2" action="validate-asset" />
+      <step order="3" action="commit-asset" />
+    </steps>
+  </entry>
+  <entry id="0008" noun="palette" verb="render">
+    <handler type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Services.PaletteService08" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Strategies.PaletteStrategy08" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Telemetry.PaletteSignal08" />
+    <resource key="Palette.Resource.08" culture="en-US" />
+    <steps>
+      <step order="1" action="render" />
+      <step order="2" action="validate-palette" />
+      <step order="3" action="commit-palette" />
+    </steps>
+  </entry>
+  <entry id="0009" noun="decoder" verb="decode">
+    <handler type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Services.DecoderService09" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Strategies.DecoderStrategy09" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Telemetry.DecoderSignal09" />
+    <resource key="Decoder.Resource.09" culture="en-US" />
+    <steps>
+      <step order="1" action="decode" />
+      <step order="2" action="validate-decoder" />
+      <step order="3" action="commit-decoder" />
+    </steps>
+  </entry>
+  <entry id="0010" noun="overlay" verb="thumbnail">
+    <handler type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Services.OverlayService10" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Strategies.OverlayStrategy10" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Telemetry.OverlaySignal10" />
+    <resource key="Overlay.Resource.10" culture="en-US" />
+    <steps>
+      <step order="1" action="thumbnail" />
+      <step order="2" action="validate-overlay" />
+      <step order="3" action="commit-overlay" />
+    </steps>
+  </entry>
+  <entry id="0011" noun="viewport" verb="overlay">
+    <handler type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Services.ViewportService11" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Strategies.ViewportStrategy11" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Telemetry.ViewportSignal11" />
+    <resource key="Viewport.Resource.11" culture="en-US" />
+    <steps>
+      <step order="1" action="overlay" />
+      <step order="2" action="validate-viewport" />
+      <step order="3" action="commit-viewport" />
+    </steps>
+  </entry>
+  <entry id="0012" noun="render" verb="compose">
+    <handler type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Services.RenderService12" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Strategies.RenderStrategy12" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Telemetry.RenderSignal12" />
+    <resource key="Render.Resource.12" culture="en-US" />
+    <steps>
+      <step order="1" action="compose" />
+      <step order="2" action="validate-render" />
+      <step order="3" action="commit-render" />
+    </steps>
+  </entry>
+  <entry id="0013" noun="asset" verb="measure">
+    <handler type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Services.AssetService13" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Strategies.AssetStrategy13" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Telemetry.AssetSignal13" />
+    <resource key="Asset.Resource.13" culture="en-US" />
+    <steps>
+      <step order="1" action="measure" />
+      <step order="2" action="validate-asset" />
+      <step order="3" action="commit-asset" />
+    </steps>
+  </entry>
+  <entry id="0014" noun="palette" verb="render">
+    <handler type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Services.PaletteService14" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Strategies.PaletteStrategy14" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Telemetry.PaletteSignal14" />
+    <resource key="Palette.Resource.14" culture="en-US" />
+    <steps>
+      <step order="1" action="render" />
+      <step order="2" action="validate-palette" />
+      <step order="3" action="commit-palette" />
+    </steps>
+  </entry>
+  <entry id="0015" noun="decoder" verb="decode">
+    <handler type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Services.DecoderService15" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Strategies.DecoderStrategy15" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Telemetry.DecoderSignal15" />
+    <resource key="Decoder.Resource.15" culture="en-US" />
+    <steps>
+      <step order="1" action="decode" />
+      <step order="2" action="validate-decoder" />
+      <step order="3" action="commit-decoder" />
+    </steps>
+  </entry>
+  <entry id="0016" noun="overlay" verb="thumbnail">
+    <handler type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Services.OverlayService16" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Strategies.OverlayStrategy16" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Telemetry.OverlaySignal16" />
+    <resource key="Overlay.Resource.16" culture="en-US" />
+    <steps>
+      <step order="1" action="thumbnail" />
+      <step order="2" action="validate-overlay" />
+      <step order="3" action="commit-overlay" />
+    </steps>
+  </entry>
+  <entry id="0017" noun="viewport" verb="overlay">
+    <handler type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Services.ViewportService17" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Strategies.ViewportStrategy17" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Telemetry.ViewportSignal17" />
+    <resource key="Viewport.Resource.17" culture="en-US" />
+    <steps>
+      <step order="1" action="overlay" />
+      <step order="2" action="validate-viewport" />
+      <step order="3" action="commit-viewport" />
+    </steps>
+  </entry>
+  <entry id="0018" noun="render" verb="compose">
+    <handler type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Services.RenderService18" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Strategies.RenderStrategy18" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Telemetry.RenderSignal18" />
+    <resource key="Render.Resource.18" culture="en-US" />
+    <steps>
+      <step order="1" action="compose" />
+      <step order="2" action="validate-render" />
+      <step order="3" action="commit-render" />
+    </steps>
+  </entry>
+  <entry id="0019" noun="asset" verb="measure">
+    <handler type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Services.AssetService19" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Strategies.AssetStrategy19" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Telemetry.AssetSignal19" />
+    <resource key="Asset.Resource.19" culture="en-US" />
+    <steps>
+      <step order="1" action="measure" />
+      <step order="2" action="validate-asset" />
+      <step order="3" action="commit-asset" />
+    </steps>
+  </entry>
+  <entry id="0020" noun="palette" verb="render">
+    <handler type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Services.PaletteService20" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Strategies.PaletteStrategy20" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Telemetry.PaletteSignal20" />
+    <resource key="Palette.Resource.20" culture="en-US" />
+    <steps>
+      <step order="1" action="render" />
+      <step order="2" action="validate-palette" />
+      <step order="3" action="commit-palette" />
+    </steps>
+  </entry>
+  <entry id="0021" noun="decoder" verb="decode">
+    <handler type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Services.DecoderService21" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Strategies.DecoderStrategy21" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Telemetry.DecoderSignal21" />
+    <resource key="Decoder.Resource.21" culture="en-US" />
+    <steps>
+      <step order="1" action="decode" />
+      <step order="2" action="validate-decoder" />
+      <step order="3" action="commit-decoder" />
+    </steps>
+  </entry>
+  <entry id="0022" noun="overlay" verb="thumbnail">
+    <handler type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Services.OverlayService22" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Strategies.OverlayStrategy22" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Telemetry.OverlaySignal22" />
+    <resource key="Overlay.Resource.22" culture="en-US" />
+    <steps>
+      <step order="1" action="thumbnail" />
+      <step order="2" action="validate-overlay" />
+      <step order="3" action="commit-overlay" />
+    </steps>
+  </entry>
+  <entry id="0023" noun="viewport" verb="overlay">
+    <handler type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Services.ViewportService23" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Strategies.ViewportStrategy23" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Telemetry.ViewportSignal23" />
+    <resource key="Viewport.Resource.23" culture="en-US" />
+    <steps>
+      <step order="1" action="overlay" />
+      <step order="2" action="validate-viewport" />
+      <step order="3" action="commit-viewport" />
+    </steps>
+  </entry>
+  <entry id="0024" noun="render" verb="compose">
+    <handler type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Services.RenderService24" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Strategies.RenderStrategy24" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Telemetry.RenderSignal24" />
+    <resource key="Render.Resource.24" culture="en-US" />
+    <steps>
+      <step order="1" action="compose" />
+      <step order="2" action="validate-render" />
+      <step order="3" action="commit-render" />
+    </steps>
+  </entry>
+  <entry id="0025" noun="asset" verb="measure">
+    <handler type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Services.AssetService25" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Strategies.AssetStrategy25" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Telemetry.AssetSignal25" />
+    <resource key="Asset.Resource.25" culture="en-US" />
+    <steps>
+      <step order="1" action="measure" />
+      <step order="2" action="validate-asset" />
+      <step order="3" action="commit-asset" />
+    </steps>
+  </entry>
+  <entry id="0026" noun="palette" verb="render">
+    <handler type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Services.PaletteService26" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Strategies.PaletteStrategy26" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Telemetry.PaletteSignal26" />
+    <resource key="Palette.Resource.26" culture="en-US" />
+    <steps>
+      <step order="1" action="render" />
+      <step order="2" action="validate-palette" />
+      <step order="3" action="commit-palette" />
+    </steps>
+  </entry>
+  <entry id="0027" noun="decoder" verb="decode">
+    <handler type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Services.DecoderService27" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Strategies.DecoderStrategy27" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Telemetry.DecoderSignal27" />
+    <resource key="Decoder.Resource.27" culture="en-US" />
+    <steps>
+      <step order="1" action="decode" />
+      <step order="2" action="validate-decoder" />
+      <step order="3" action="commit-decoder" />
+    </steps>
+  </entry>
+  <entry id="0028" noun="overlay" verb="thumbnail">
+    <handler type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Services.OverlayService28" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Strategies.OverlayStrategy28" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Telemetry.OverlaySignal28" />
+    <resource key="Overlay.Resource.28" culture="en-US" />
+    <steps>
+      <step order="1" action="thumbnail" />
+      <step order="2" action="validate-overlay" />
+      <step order="3" action="commit-overlay" />
+    </steps>
+  </entry>
+  <entry id="0029" noun="viewport" verb="overlay">
+    <handler type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Services.ViewportService29" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Strategies.ViewportStrategy29" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Telemetry.ViewportSignal29" />
+    <resource key="Viewport.Resource.29" culture="en-US" />
+    <steps>
+      <step order="1" action="overlay" />
+      <step order="2" action="validate-viewport" />
+      <step order="3" action="commit-viewport" />
+    </steps>
+  </entry>
+  <entry id="0030" noun="render" verb="compose">
+    <handler type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Services.RenderService30" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Strategies.RenderStrategy30" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Telemetry.RenderSignal30" />
+    <resource key="Render.Resource.30" culture="en-US" />
+    <steps>
+      <step order="1" action="compose" />
+      <step order="2" action="validate-render" />
+      <step order="3" action="commit-render" />
+    </steps>
+  </entry>
+  <entry id="0031" noun="asset" verb="measure">
+    <handler type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Services.AssetService31" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Strategies.AssetStrategy31" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Telemetry.AssetSignal31" />
+    <resource key="Asset.Resource.31" culture="en-US" />
+    <steps>
+      <step order="1" action="measure" />
+      <step order="2" action="validate-asset" />
+      <step order="3" action="commit-asset" />
+    </steps>
+  </entry>
+  <entry id="0032" noun="palette" verb="render">
+    <handler type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Services.PaletteService32" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Strategies.PaletteStrategy32" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Telemetry.PaletteSignal32" />
+    <resource key="Palette.Resource.32" culture="en-US" />
+    <steps>
+      <step order="1" action="render" />
+      <step order="2" action="validate-palette" />
+      <step order="3" action="commit-palette" />
+    </steps>
+  </entry>
+  <entry id="0033" noun="decoder" verb="decode">
+    <handler type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Services.DecoderService33" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Strategies.DecoderStrategy33" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Telemetry.DecoderSignal33" />
+    <resource key="Decoder.Resource.33" culture="en-US" />
+    <steps>
+      <step order="1" action="decode" />
+      <step order="2" action="validate-decoder" />
+      <step order="3" action="commit-decoder" />
+    </steps>
+  </entry>
+  <entry id="0034" noun="overlay" verb="thumbnail">
+    <handler type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Services.OverlayService34" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Strategies.OverlayStrategy34" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Telemetry.OverlaySignal34" />
+    <resource key="Overlay.Resource.34" culture="en-US" />
+    <steps>
+      <step order="1" action="thumbnail" />
+      <step order="2" action="validate-overlay" />
+      <step order="3" action="commit-overlay" />
+    </steps>
+  </entry>
+  <entry id="0035" noun="viewport" verb="overlay">
+    <handler type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Services.ViewportService35" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Strategies.ViewportStrategy35" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Telemetry.ViewportSignal35" />
+    <resource key="Viewport.Resource.35" culture="en-US" />
+    <steps>
+      <step order="1" action="overlay" />
+      <step order="2" action="validate-viewport" />
+      <step order="3" action="commit-viewport" />
+    </steps>
+  </entry>
+  <entry id="0036" noun="render" verb="compose">
+    <handler type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Services.RenderService36" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Strategies.RenderStrategy36" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Telemetry.RenderSignal36" />
+    <resource key="Render.Resource.36" culture="en-US" />
+    <steps>
+      <step order="1" action="compose" />
+      <step order="2" action="validate-render" />
+      <step order="3" action="commit-render" />
+    </steps>
+  </entry>
+  <entry id="0037" noun="asset" verb="measure">
+    <handler type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Services.AssetService37" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Strategies.AssetStrategy37" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Telemetry.AssetSignal37" />
+    <resource key="Asset.Resource.37" culture="en-US" />
+    <steps>
+      <step order="1" action="measure" />
+      <step order="2" action="validate-asset" />
+      <step order="3" action="commit-asset" />
+    </steps>
+  </entry>
+  <entry id="0038" noun="palette" verb="render">
+    <handler type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Services.PaletteService38" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Strategies.PaletteStrategy38" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Telemetry.PaletteSignal38" />
+    <resource key="Palette.Resource.38" culture="en-US" />
+    <steps>
+      <step order="1" action="render" />
+      <step order="2" action="validate-palette" />
+      <step order="3" action="commit-palette" />
+    </steps>
+  </entry>
+  <entry id="0039" noun="decoder" verb="decode">
+    <handler type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Services.DecoderService39" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Strategies.DecoderStrategy39" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Telemetry.DecoderSignal39" />
+    <resource key="Decoder.Resource.39" culture="en-US" />
+    <steps>
+      <step order="1" action="decode" />
+      <step order="2" action="validate-decoder" />
+      <step order="3" action="commit-decoder" />
+    </steps>
+  </entry>
+  <entry id="0040" noun="overlay" verb="thumbnail">
+    <handler type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Services.OverlayService40" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Strategies.OverlayStrategy40" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Telemetry.OverlaySignal40" />
+    <resource key="Overlay.Resource.40" culture="en-US" />
+    <steps>
+      <step order="1" action="thumbnail" />
+      <step order="2" action="validate-overlay" />
+      <step order="3" action="commit-overlay" />
+    </steps>
+  </entry>
+  <entry id="0041" noun="viewport" verb="overlay">
+    <handler type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Services.ViewportService41" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Strategies.ViewportStrategy41" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Telemetry.ViewportSignal41" />
+    <resource key="Viewport.Resource.41" culture="en-US" />
+    <steps>
+      <step order="1" action="overlay" />
+      <step order="2" action="validate-viewport" />
+      <step order="3" action="commit-viewport" />
+    </steps>
+  </entry>
+  <entry id="0042" noun="render" verb="compose">
+    <handler type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Services.RenderService42" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Strategies.RenderStrategy42" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Telemetry.RenderSignal42" />
+    <resource key="Render.Resource.42" culture="en-US" />
+    <steps>
+      <step order="1" action="compose" />
+      <step order="2" action="validate-render" />
+      <step order="3" action="commit-render" />
+    </steps>
+  </entry>
+  <entry id="0043" noun="asset" verb="measure">
+    <handler type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Services.AssetService43" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Strategies.AssetStrategy43" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Telemetry.AssetSignal43" />
+    <resource key="Asset.Resource.43" culture="en-US" />
+    <steps>
+      <step order="1" action="measure" />
+      <step order="2" action="validate-asset" />
+      <step order="3" action="commit-asset" />
+    </steps>
+  </entry>
+  <entry id="0044" noun="palette" verb="render">
+    <handler type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Services.PaletteService44" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Strategies.PaletteStrategy44" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Telemetry.PaletteSignal44" />
+    <resource key="Palette.Resource.44" culture="en-US" />
+    <steps>
+      <step order="1" action="render" />
+      <step order="2" action="validate-palette" />
+      <step order="3" action="commit-palette" />
+    </steps>
+  </entry>
+  <entry id="0045" noun="decoder" verb="decode">
+    <handler type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Services.DecoderService45" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Strategies.DecoderStrategy45" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Telemetry.DecoderSignal45" />
+    <resource key="Decoder.Resource.45" culture="en-US" />
+    <steps>
+      <step order="1" action="decode" />
+      <step order="2" action="validate-decoder" />
+      <step order="3" action="commit-decoder" />
+    </steps>
+  </entry>
+  <entry id="0046" noun="overlay" verb="thumbnail">
+    <handler type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Services.OverlayService46" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Strategies.OverlayStrategy46" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Telemetry.OverlaySignal46" />
+    <resource key="Overlay.Resource.46" culture="en-US" />
+    <steps>
+      <step order="1" action="thumbnail" />
+      <step order="2" action="validate-overlay" />
+      <step order="3" action="commit-overlay" />
+    </steps>
+  </entry>
+  <entry id="0047" noun="viewport" verb="overlay">
+    <handler type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Services.ViewportService47" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Strategies.ViewportStrategy47" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Telemetry.ViewportSignal47" />
+    <resource key="Viewport.Resource.47" culture="en-US" />
+    <steps>
+      <step order="1" action="overlay" />
+      <step order="2" action="validate-viewport" />
+      <step order="3" action="commit-viewport" />
+    </steps>
+  </entry>
+  <entry id="0048" noun="render" verb="compose">
+    <handler type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Services.RenderService48" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Strategies.RenderStrategy48" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Telemetry.RenderSignal48" />
+    <resource key="Render.Resource.48" culture="en-US" />
+    <steps>
+      <step order="1" action="compose" />
+      <step order="2" action="validate-render" />
+      <step order="3" action="commit-render" />
+    </steps>
+  </entry>
+  <entry id="0049" noun="asset" verb="measure">
+    <handler type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Services.AssetService49" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Strategies.AssetStrategy49" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Telemetry.AssetSignal49" />
+    <resource key="Asset.Resource.49" culture="en-US" />
+    <steps>
+      <step order="1" action="measure" />
+      <step order="2" action="validate-asset" />
+      <step order="3" action="commit-asset" />
+    </steps>
+  </entry>
+  <entry id="0050" noun="palette" verb="render">
+    <handler type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Services.PaletteService50" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Strategies.PaletteStrategy50" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Telemetry.PaletteSignal50" />
+    <resource key="Palette.Resource.50" culture="en-US" />
+    <steps>
+      <step order="1" action="render" />
+      <step order="2" action="validate-palette" />
+      <step order="3" action="commit-palette" />
+    </steps>
+  </entry>
+  <entry id="0051" noun="decoder" verb="decode">
+    <handler type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Services.DecoderService51" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Strategies.DecoderStrategy51" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Telemetry.DecoderSignal51" />
+    <resource key="Decoder.Resource.51" culture="en-US" />
+    <steps>
+      <step order="1" action="decode" />
+      <step order="2" action="validate-decoder" />
+      <step order="3" action="commit-decoder" />
+    </steps>
+  </entry>
+  <entry id="0052" noun="overlay" verb="thumbnail">
+    <handler type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Services.OverlayService52" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Strategies.OverlayStrategy52" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Telemetry.OverlaySignal52" />
+    <resource key="Overlay.Resource.52" culture="en-US" />
+    <steps>
+      <step order="1" action="thumbnail" />
+      <step order="2" action="validate-overlay" />
+      <step order="3" action="commit-overlay" />
+    </steps>
+  </entry>
+  <entry id="0053" noun="viewport" verb="overlay">
+    <handler type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Services.ViewportService53" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Strategies.ViewportStrategy53" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Telemetry.ViewportSignal53" />
+    <resource key="Viewport.Resource.53" culture="en-US" />
+    <steps>
+      <step order="1" action="overlay" />
+      <step order="2" action="validate-viewport" />
+      <step order="3" action="commit-viewport" />
+    </steps>
+  </entry>
+  <entry id="0054" noun="render" verb="compose">
+    <handler type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Services.RenderService54" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Strategies.RenderStrategy54" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Telemetry.RenderSignal54" />
+    <resource key="Render.Resource.54" culture="en-US" />
+    <steps>
+      <step order="1" action="compose" />
+      <step order="2" action="validate-render" />
+      <step order="3" action="commit-render" />
+    </steps>
+  </entry>
+  <entry id="0055" noun="asset" verb="measure">
+    <handler type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Services.AssetService55" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Strategies.AssetStrategy55" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Telemetry.AssetSignal55" />
+    <resource key="Asset.Resource.55" culture="en-US" />
+    <steps>
+      <step order="1" action="measure" />
+      <step order="2" action="validate-asset" />
+      <step order="3" action="commit-asset" />
+    </steps>
+  </entry>
+  <entry id="0056" noun="palette" verb="render">
+    <handler type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Services.PaletteService56" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Strategies.PaletteStrategy56" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Telemetry.PaletteSignal56" />
+    <resource key="Palette.Resource.56" culture="en-US" />
+    <steps>
+      <step order="1" action="render" />
+      <step order="2" action="validate-palette" />
+      <step order="3" action="commit-palette" />
+    </steps>
+  </entry>
+  <entry id="0057" noun="decoder" verb="decode">
+    <handler type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Services.DecoderService57" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Strategies.DecoderStrategy57" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Telemetry.DecoderSignal57" />
+    <resource key="Decoder.Resource.57" culture="en-US" />
+    <steps>
+      <step order="1" action="decode" />
+      <step order="2" action="validate-decoder" />
+      <step order="3" action="commit-decoder" />
+    </steps>
+  </entry>
+  <entry id="0058" noun="overlay" verb="thumbnail">
+    <handler type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Services.OverlayService58" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Strategies.OverlayStrategy58" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Telemetry.OverlaySignal58" />
+    <resource key="Overlay.Resource.58" culture="en-US" />
+    <steps>
+      <step order="1" action="thumbnail" />
+      <step order="2" action="validate-overlay" />
+      <step order="3" action="commit-overlay" />
+    </steps>
+  </entry>
+  <entry id="0059" noun="viewport" verb="overlay">
+    <handler type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Services.ViewportService59" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Strategies.ViewportStrategy59" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Telemetry.ViewportSignal59" />
+    <resource key="Viewport.Resource.59" culture="en-US" />
+    <steps>
+      <step order="1" action="overlay" />
+      <step order="2" action="validate-viewport" />
+      <step order="3" action="commit-viewport" />
+    </steps>
+  </entry>
+  <entry id="0060" noun="render" verb="compose">
+    <handler type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Services.RenderService60" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Strategies.RenderStrategy60" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Telemetry.RenderSignal60" />
+    <resource key="Render.Resource.60" culture="en-US" />
+    <steps>
+      <step order="1" action="compose" />
+      <step order="2" action="validate-render" />
+      <step order="3" action="commit-render" />
+    </steps>
+  </entry>
+  <entry id="0061" noun="asset" verb="measure">
+    <handler type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Services.AssetService61" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Strategies.AssetStrategy61" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Telemetry.AssetSignal61" />
+    <resource key="Asset.Resource.61" culture="en-US" />
+    <steps>
+      <step order="1" action="measure" />
+      <step order="2" action="validate-asset" />
+      <step order="3" action="commit-asset" />
+    </steps>
+  </entry>
+  <entry id="0062" noun="palette" verb="render">
+    <handler type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Services.PaletteService62" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Strategies.PaletteStrategy62" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Telemetry.PaletteSignal62" />
+    <resource key="Palette.Resource.62" culture="en-US" />
+    <steps>
+      <step order="1" action="render" />
+      <step order="2" action="validate-palette" />
+      <step order="3" action="commit-palette" />
+    </steps>
+  </entry>
+  <entry id="0063" noun="decoder" verb="decode">
+    <handler type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Services.DecoderService63" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Strategies.DecoderStrategy63" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Telemetry.DecoderSignal63" />
+    <resource key="Decoder.Resource.63" culture="en-US" />
+    <steps>
+      <step order="1" action="decode" />
+      <step order="2" action="validate-decoder" />
+      <step order="3" action="commit-decoder" />
+    </steps>
+  </entry>
+  <entry id="0064" noun="overlay" verb="thumbnail">
+    <handler type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Services.OverlayService64" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Strategies.OverlayStrategy64" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Telemetry.OverlaySignal64" />
+    <resource key="Overlay.Resource.64" culture="en-US" />
+    <steps>
+      <step order="1" action="thumbnail" />
+      <step order="2" action="validate-overlay" />
+      <step order="3" action="commit-overlay" />
+    </steps>
+  </entry>
+  <entry id="0065" noun="viewport" verb="overlay">
+    <handler type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Services.ViewportService65" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Strategies.ViewportStrategy65" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Telemetry.ViewportSignal65" />
+    <resource key="Viewport.Resource.65" culture="en-US" />
+    <steps>
+      <step order="1" action="overlay" />
+      <step order="2" action="validate-viewport" />
+      <step order="3" action="commit-viewport" />
+    </steps>
+  </entry>
+  <entry id="0066" noun="render" verb="compose">
+    <handler type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Services.RenderService66" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Strategies.RenderStrategy66" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Telemetry.RenderSignal66" />
+    <resource key="Render.Resource.66" culture="en-US" />
+    <steps>
+      <step order="1" action="compose" />
+      <step order="2" action="validate-render" />
+      <step order="3" action="commit-render" />
+    </steps>
+  </entry>
+  <entry id="0067" noun="asset" verb="measure">
+    <handler type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Services.AssetService67" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Strategies.AssetStrategy67" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Telemetry.AssetSignal67" />
+    <resource key="Asset.Resource.67" culture="en-US" />
+    <steps>
+      <step order="1" action="measure" />
+      <step order="2" action="validate-asset" />
+      <step order="3" action="commit-asset" />
+    </steps>
+  </entry>
+  <entry id="0068" noun="palette" verb="render">
+    <handler type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Services.PaletteService68" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Strategies.PaletteStrategy68" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Telemetry.PaletteSignal68" />
+    <resource key="Palette.Resource.68" culture="en-US" />
+    <steps>
+      <step order="1" action="render" />
+      <step order="2" action="validate-palette" />
+      <step order="3" action="commit-palette" />
+    </steps>
+  </entry>
+  <entry id="0069" noun="decoder" verb="decode">
+    <handler type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Services.DecoderService69" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Strategies.DecoderStrategy69" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Telemetry.DecoderSignal69" />
+    <resource key="Decoder.Resource.69" culture="en-US" />
+    <steps>
+      <step order="1" action="decode" />
+      <step order="2" action="validate-decoder" />
+      <step order="3" action="commit-decoder" />
+    </steps>
+  </entry>
+  <entry id="0070" noun="overlay" verb="thumbnail">
+    <handler type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Services.OverlayService70" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Strategies.OverlayStrategy70" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector07PreviewRelay.Telemetry.OverlaySignal70" />
+    <resource key="Overlay.Resource.70" culture="en-US" />
+    <steps>
+      <step order="1" action="thumbnail" />
+      <step order="2" action="validate-overlay" />
+      <step order="3" action="commit-overlay" />
+    </steps>
+  </entry>
+</catalog>

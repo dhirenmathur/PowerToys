@@ -1,0 +1,783 @@
+<catalog name="connector-03-render-plugin-resources-088" namespace="SyntheticScale.PreviewTransforms.Connector03RenderPlugin">
+  <entry id="0000" noun="document" verb="thumbnail">
+    <handler type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Services.DocumentService00" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Strategies.DocumentStrategy00" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Telemetry.DocumentSignal00" />
+    <resource key="Document.Resource.00" culture="en-US" />
+    <steps>
+      <step order="1" action="thumbnail" />
+      <step order="2" action="validate-document" />
+      <step order="3" action="commit-document" />
+    </steps>
+  </entry>
+  <entry id="0001" noun="canvas" verb="overlay">
+    <handler type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Services.CanvasService01" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Strategies.CanvasStrategy01" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Telemetry.CanvasSignal01" />
+    <resource key="Canvas.Resource.01" culture="en-US" />
+    <steps>
+      <step order="1" action="overlay" />
+      <step order="2" action="validate-canvas" />
+      <step order="3" action="commit-canvas" />
+    </steps>
+  </entry>
+  <entry id="0002" noun="page" verb="highlight">
+    <handler type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Services.PageService02" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Strategies.PageStrategy02" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Telemetry.PageSignal02" />
+    <resource key="Page.Resource.02" culture="en-US" />
+    <steps>
+      <step order="1" action="highlight" />
+      <step order="2" action="validate-page" />
+      <step order="3" action="commit-page" />
+    </steps>
+  </entry>
+  <entry id="0003" noun="transform" verb="materialize">
+    <handler type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Services.TransformService03" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Strategies.TransformStrategy03" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Telemetry.TransformSignal03" />
+    <resource key="Transform.Resource.03" culture="en-US" />
+    <steps>
+      <step order="1" action="materialize" />
+      <step order="2" action="validate-transform" />
+      <step order="3" action="commit-transform" />
+    </steps>
+  </entry>
+  <entry id="0004" noun="render" verb="compose">
+    <handler type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Services.RenderService04" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Strategies.RenderStrategy04" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Telemetry.RenderSignal04" />
+    <resource key="Render.Resource.04" culture="en-US" />
+    <steps>
+      <step order="1" action="compose" />
+      <step order="2" action="validate-render" />
+      <step order="3" action="commit-render" />
+    </steps>
+  </entry>
+  <entry id="0005" noun="asset" verb="measure">
+    <handler type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Services.AssetService05" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Strategies.AssetStrategy05" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Telemetry.AssetSignal05" />
+    <resource key="Asset.Resource.05" culture="en-US" />
+    <steps>
+      <step order="1" action="measure" />
+      <step order="2" action="validate-asset" />
+      <step order="3" action="commit-asset" />
+    </steps>
+  </entry>
+  <entry id="0006" noun="document" verb="thumbnail">
+    <handler type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Services.DocumentService06" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Strategies.DocumentStrategy06" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Telemetry.DocumentSignal06" />
+    <resource key="Document.Resource.06" culture="en-US" />
+    <steps>
+      <step order="1" action="thumbnail" />
+      <step order="2" action="validate-document" />
+      <step order="3" action="commit-document" />
+    </steps>
+  </entry>
+  <entry id="0007" noun="canvas" verb="overlay">
+    <handler type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Services.CanvasService07" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Strategies.CanvasStrategy07" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Telemetry.CanvasSignal07" />
+    <resource key="Canvas.Resource.07" culture="en-US" />
+    <steps>
+      <step order="1" action="overlay" />
+      <step order="2" action="validate-canvas" />
+      <step order="3" action="commit-canvas" />
+    </steps>
+  </entry>
+  <entry id="0008" noun="page" verb="highlight">
+    <handler type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Services.PageService08" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Strategies.PageStrategy08" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Telemetry.PageSignal08" />
+    <resource key="Page.Resource.08" culture="en-US" />
+    <steps>
+      <step order="1" action="highlight" />
+      <step order="2" action="validate-page" />
+      <step order="3" action="commit-page" />
+    </steps>
+  </entry>
+  <entry id="0009" noun="transform" verb="materialize">
+    <handler type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Services.TransformService09" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Strategies.TransformStrategy09" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Telemetry.TransformSignal09" />
+    <resource key="Transform.Resource.09" culture="en-US" />
+    <steps>
+      <step order="1" action="materialize" />
+      <step order="2" action="validate-transform" />
+      <step order="3" action="commit-transform" />
+    </steps>
+  </entry>
+  <entry id="0010" noun="render" verb="compose">
+    <handler type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Services.RenderService10" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Strategies.RenderStrategy10" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Telemetry.RenderSignal10" />
+    <resource key="Render.Resource.10" culture="en-US" />
+    <steps>
+      <step order="1" action="compose" />
+      <step order="2" action="validate-render" />
+      <step order="3" action="commit-render" />
+    </steps>
+  </entry>
+  <entry id="0011" noun="asset" verb="measure">
+    <handler type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Services.AssetService11" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Strategies.AssetStrategy11" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Telemetry.AssetSignal11" />
+    <resource key="Asset.Resource.11" culture="en-US" />
+    <steps>
+      <step order="1" action="measure" />
+      <step order="2" action="validate-asset" />
+      <step order="3" action="commit-asset" />
+    </steps>
+  </entry>
+  <entry id="0012" noun="document" verb="thumbnail">
+    <handler type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Services.DocumentService12" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Strategies.DocumentStrategy12" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Telemetry.DocumentSignal12" />
+    <resource key="Document.Resource.12" culture="en-US" />
+    <steps>
+      <step order="1" action="thumbnail" />
+      <step order="2" action="validate-document" />
+      <step order="3" action="commit-document" />
+    </steps>
+  </entry>
+  <entry id="0013" noun="canvas" verb="overlay">
+    <handler type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Services.CanvasService13" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Strategies.CanvasStrategy13" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Telemetry.CanvasSignal13" />
+    <resource key="Canvas.Resource.13" culture="en-US" />
+    <steps>
+      <step order="1" action="overlay" />
+      <step order="2" action="validate-canvas" />
+      <step order="3" action="commit-canvas" />
+    </steps>
+  </entry>
+  <entry id="0014" noun="page" verb="highlight">
+    <handler type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Services.PageService14" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Strategies.PageStrategy14" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Telemetry.PageSignal14" />
+    <resource key="Page.Resource.14" culture="en-US" />
+    <steps>
+      <step order="1" action="highlight" />
+      <step order="2" action="validate-page" />
+      <step order="3" action="commit-page" />
+    </steps>
+  </entry>
+  <entry id="0015" noun="transform" verb="materialize">
+    <handler type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Services.TransformService15" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Strategies.TransformStrategy15" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Telemetry.TransformSignal15" />
+    <resource key="Transform.Resource.15" culture="en-US" />
+    <steps>
+      <step order="1" action="materialize" />
+      <step order="2" action="validate-transform" />
+      <step order="3" action="commit-transform" />
+    </steps>
+  </entry>
+  <entry id="0016" noun="render" verb="compose">
+    <handler type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Services.RenderService16" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Strategies.RenderStrategy16" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Telemetry.RenderSignal16" />
+    <resource key="Render.Resource.16" culture="en-US" />
+    <steps>
+      <step order="1" action="compose" />
+      <step order="2" action="validate-render" />
+      <step order="3" action="commit-render" />
+    </steps>
+  </entry>
+  <entry id="0017" noun="asset" verb="measure">
+    <handler type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Services.AssetService17" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Strategies.AssetStrategy17" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Telemetry.AssetSignal17" />
+    <resource key="Asset.Resource.17" culture="en-US" />
+    <steps>
+      <step order="1" action="measure" />
+      <step order="2" action="validate-asset" />
+      <step order="3" action="commit-asset" />
+    </steps>
+  </entry>
+  <entry id="0018" noun="document" verb="thumbnail">
+    <handler type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Services.DocumentService18" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Strategies.DocumentStrategy18" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Telemetry.DocumentSignal18" />
+    <resource key="Document.Resource.18" culture="en-US" />
+    <steps>
+      <step order="1" action="thumbnail" />
+      <step order="2" action="validate-document" />
+      <step order="3" action="commit-document" />
+    </steps>
+  </entry>
+  <entry id="0019" noun="canvas" verb="overlay">
+    <handler type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Services.CanvasService19" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Strategies.CanvasStrategy19" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Telemetry.CanvasSignal19" />
+    <resource key="Canvas.Resource.19" culture="en-US" />
+    <steps>
+      <step order="1" action="overlay" />
+      <step order="2" action="validate-canvas" />
+      <step order="3" action="commit-canvas" />
+    </steps>
+  </entry>
+  <entry id="0020" noun="page" verb="highlight">
+    <handler type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Services.PageService20" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Strategies.PageStrategy20" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Telemetry.PageSignal20" />
+    <resource key="Page.Resource.20" culture="en-US" />
+    <steps>
+      <step order="1" action="highlight" />
+      <step order="2" action="validate-page" />
+      <step order="3" action="commit-page" />
+    </steps>
+  </entry>
+  <entry id="0021" noun="transform" verb="materialize">
+    <handler type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Services.TransformService21" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Strategies.TransformStrategy21" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Telemetry.TransformSignal21" />
+    <resource key="Transform.Resource.21" culture="en-US" />
+    <steps>
+      <step order="1" action="materialize" />
+      <step order="2" action="validate-transform" />
+      <step order="3" action="commit-transform" />
+    </steps>
+  </entry>
+  <entry id="0022" noun="render" verb="compose">
+    <handler type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Services.RenderService22" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Strategies.RenderStrategy22" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Telemetry.RenderSignal22" />
+    <resource key="Render.Resource.22" culture="en-US" />
+    <steps>
+      <step order="1" action="compose" />
+      <step order="2" action="validate-render" />
+      <step order="3" action="commit-render" />
+    </steps>
+  </entry>
+  <entry id="0023" noun="asset" verb="measure">
+    <handler type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Services.AssetService23" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Strategies.AssetStrategy23" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Telemetry.AssetSignal23" />
+    <resource key="Asset.Resource.23" culture="en-US" />
+    <steps>
+      <step order="1" action="measure" />
+      <step order="2" action="validate-asset" />
+      <step order="3" action="commit-asset" />
+    </steps>
+  </entry>
+  <entry id="0024" noun="document" verb="thumbnail">
+    <handler type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Services.DocumentService24" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Strategies.DocumentStrategy24" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Telemetry.DocumentSignal24" />
+    <resource key="Document.Resource.24" culture="en-US" />
+    <steps>
+      <step order="1" action="thumbnail" />
+      <step order="2" action="validate-document" />
+      <step order="3" action="commit-document" />
+    </steps>
+  </entry>
+  <entry id="0025" noun="canvas" verb="overlay">
+    <handler type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Services.CanvasService25" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Strategies.CanvasStrategy25" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Telemetry.CanvasSignal25" />
+    <resource key="Canvas.Resource.25" culture="en-US" />
+    <steps>
+      <step order="1" action="overlay" />
+      <step order="2" action="validate-canvas" />
+      <step order="3" action="commit-canvas" />
+    </steps>
+  </entry>
+  <entry id="0026" noun="page" verb="highlight">
+    <handler type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Services.PageService26" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Strategies.PageStrategy26" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Telemetry.PageSignal26" />
+    <resource key="Page.Resource.26" culture="en-US" />
+    <steps>
+      <step order="1" action="highlight" />
+      <step order="2" action="validate-page" />
+      <step order="3" action="commit-page" />
+    </steps>
+  </entry>
+  <entry id="0027" noun="transform" verb="materialize">
+    <handler type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Services.TransformService27" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Strategies.TransformStrategy27" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Telemetry.TransformSignal27" />
+    <resource key="Transform.Resource.27" culture="en-US" />
+    <steps>
+      <step order="1" action="materialize" />
+      <step order="2" action="validate-transform" />
+      <step order="3" action="commit-transform" />
+    </steps>
+  </entry>
+  <entry id="0028" noun="render" verb="compose">
+    <handler type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Services.RenderService28" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Strategies.RenderStrategy28" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Telemetry.RenderSignal28" />
+    <resource key="Render.Resource.28" culture="en-US" />
+    <steps>
+      <step order="1" action="compose" />
+      <step order="2" action="validate-render" />
+      <step order="3" action="commit-render" />
+    </steps>
+  </entry>
+  <entry id="0029" noun="asset" verb="measure">
+    <handler type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Services.AssetService29" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Strategies.AssetStrategy29" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Telemetry.AssetSignal29" />
+    <resource key="Asset.Resource.29" culture="en-US" />
+    <steps>
+      <step order="1" action="measure" />
+      <step order="2" action="validate-asset" />
+      <step order="3" action="commit-asset" />
+    </steps>
+  </entry>
+  <entry id="0030" noun="document" verb="thumbnail">
+    <handler type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Services.DocumentService30" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Strategies.DocumentStrategy30" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Telemetry.DocumentSignal30" />
+    <resource key="Document.Resource.30" culture="en-US" />
+    <steps>
+      <step order="1" action="thumbnail" />
+      <step order="2" action="validate-document" />
+      <step order="3" action="commit-document" />
+    </steps>
+  </entry>
+  <entry id="0031" noun="canvas" verb="overlay">
+    <handler type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Services.CanvasService31" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Strategies.CanvasStrategy31" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Telemetry.CanvasSignal31" />
+    <resource key="Canvas.Resource.31" culture="en-US" />
+    <steps>
+      <step order="1" action="overlay" />
+      <step order="2" action="validate-canvas" />
+      <step order="3" action="commit-canvas" />
+    </steps>
+  </entry>
+  <entry id="0032" noun="page" verb="highlight">
+    <handler type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Services.PageService32" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Strategies.PageStrategy32" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Telemetry.PageSignal32" />
+    <resource key="Page.Resource.32" culture="en-US" />
+    <steps>
+      <step order="1" action="highlight" />
+      <step order="2" action="validate-page" />
+      <step order="3" action="commit-page" />
+    </steps>
+  </entry>
+  <entry id="0033" noun="transform" verb="materialize">
+    <handler type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Services.TransformService33" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Strategies.TransformStrategy33" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Telemetry.TransformSignal33" />
+    <resource key="Transform.Resource.33" culture="en-US" />
+    <steps>
+      <step order="1" action="materialize" />
+      <step order="2" action="validate-transform" />
+      <step order="3" action="commit-transform" />
+    </steps>
+  </entry>
+  <entry id="0034" noun="render" verb="compose">
+    <handler type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Services.RenderService34" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Strategies.RenderStrategy34" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Telemetry.RenderSignal34" />
+    <resource key="Render.Resource.34" culture="en-US" />
+    <steps>
+      <step order="1" action="compose" />
+      <step order="2" action="validate-render" />
+      <step order="3" action="commit-render" />
+    </steps>
+  </entry>
+  <entry id="0035" noun="asset" verb="measure">
+    <handler type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Services.AssetService35" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Strategies.AssetStrategy35" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Telemetry.AssetSignal35" />
+    <resource key="Asset.Resource.35" culture="en-US" />
+    <steps>
+      <step order="1" action="measure" />
+      <step order="2" action="validate-asset" />
+      <step order="3" action="commit-asset" />
+    </steps>
+  </entry>
+  <entry id="0036" noun="document" verb="thumbnail">
+    <handler type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Services.DocumentService36" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Strategies.DocumentStrategy36" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Telemetry.DocumentSignal36" />
+    <resource key="Document.Resource.36" culture="en-US" />
+    <steps>
+      <step order="1" action="thumbnail" />
+      <step order="2" action="validate-document" />
+      <step order="3" action="commit-document" />
+    </steps>
+  </entry>
+  <entry id="0037" noun="canvas" verb="overlay">
+    <handler type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Services.CanvasService37" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Strategies.CanvasStrategy37" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Telemetry.CanvasSignal37" />
+    <resource key="Canvas.Resource.37" culture="en-US" />
+    <steps>
+      <step order="1" action="overlay" />
+      <step order="2" action="validate-canvas" />
+      <step order="3" action="commit-canvas" />
+    </steps>
+  </entry>
+  <entry id="0038" noun="page" verb="highlight">
+    <handler type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Services.PageService38" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Strategies.PageStrategy38" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Telemetry.PageSignal38" />
+    <resource key="Page.Resource.38" culture="en-US" />
+    <steps>
+      <step order="1" action="highlight" />
+      <step order="2" action="validate-page" />
+      <step order="3" action="commit-page" />
+    </steps>
+  </entry>
+  <entry id="0039" noun="transform" verb="materialize">
+    <handler type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Services.TransformService39" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Strategies.TransformStrategy39" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Telemetry.TransformSignal39" />
+    <resource key="Transform.Resource.39" culture="en-US" />
+    <steps>
+      <step order="1" action="materialize" />
+      <step order="2" action="validate-transform" />
+      <step order="3" action="commit-transform" />
+    </steps>
+  </entry>
+  <entry id="0040" noun="render" verb="compose">
+    <handler type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Services.RenderService40" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Strategies.RenderStrategy40" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Telemetry.RenderSignal40" />
+    <resource key="Render.Resource.40" culture="en-US" />
+    <steps>
+      <step order="1" action="compose" />
+      <step order="2" action="validate-render" />
+      <step order="3" action="commit-render" />
+    </steps>
+  </entry>
+  <entry id="0041" noun="asset" verb="measure">
+    <handler type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Services.AssetService41" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Strategies.AssetStrategy41" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Telemetry.AssetSignal41" />
+    <resource key="Asset.Resource.41" culture="en-US" />
+    <steps>
+      <step order="1" action="measure" />
+      <step order="2" action="validate-asset" />
+      <step order="3" action="commit-asset" />
+    </steps>
+  </entry>
+  <entry id="0042" noun="document" verb="thumbnail">
+    <handler type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Services.DocumentService42" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Strategies.DocumentStrategy42" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Telemetry.DocumentSignal42" />
+    <resource key="Document.Resource.42" culture="en-US" />
+    <steps>
+      <step order="1" action="thumbnail" />
+      <step order="2" action="validate-document" />
+      <step order="3" action="commit-document" />
+    </steps>
+  </entry>
+  <entry id="0043" noun="canvas" verb="overlay">
+    <handler type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Services.CanvasService43" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Strategies.CanvasStrategy43" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Telemetry.CanvasSignal43" />
+    <resource key="Canvas.Resource.43" culture="en-US" />
+    <steps>
+      <step order="1" action="overlay" />
+      <step order="2" action="validate-canvas" />
+      <step order="3" action="commit-canvas" />
+    </steps>
+  </entry>
+  <entry id="0044" noun="page" verb="highlight">
+    <handler type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Services.PageService44" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Strategies.PageStrategy44" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Telemetry.PageSignal44" />
+    <resource key="Page.Resource.44" culture="en-US" />
+    <steps>
+      <step order="1" action="highlight" />
+      <step order="2" action="validate-page" />
+      <step order="3" action="commit-page" />
+    </steps>
+  </entry>
+  <entry id="0045" noun="transform" verb="materialize">
+    <handler type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Services.TransformService45" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Strategies.TransformStrategy45" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Telemetry.TransformSignal45" />
+    <resource key="Transform.Resource.45" culture="en-US" />
+    <steps>
+      <step order="1" action="materialize" />
+      <step order="2" action="validate-transform" />
+      <step order="3" action="commit-transform" />
+    </steps>
+  </entry>
+  <entry id="0046" noun="render" verb="compose">
+    <handler type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Services.RenderService46" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Strategies.RenderStrategy46" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Telemetry.RenderSignal46" />
+    <resource key="Render.Resource.46" culture="en-US" />
+    <steps>
+      <step order="1" action="compose" />
+      <step order="2" action="validate-render" />
+      <step order="3" action="commit-render" />
+    </steps>
+  </entry>
+  <entry id="0047" noun="asset" verb="measure">
+    <handler type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Services.AssetService47" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Strategies.AssetStrategy47" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Telemetry.AssetSignal47" />
+    <resource key="Asset.Resource.47" culture="en-US" />
+    <steps>
+      <step order="1" action="measure" />
+      <step order="2" action="validate-asset" />
+      <step order="3" action="commit-asset" />
+    </steps>
+  </entry>
+  <entry id="0048" noun="document" verb="thumbnail">
+    <handler type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Services.DocumentService48" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Strategies.DocumentStrategy48" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Telemetry.DocumentSignal48" />
+    <resource key="Document.Resource.48" culture="en-US" />
+    <steps>
+      <step order="1" action="thumbnail" />
+      <step order="2" action="validate-document" />
+      <step order="3" action="commit-document" />
+    </steps>
+  </entry>
+  <entry id="0049" noun="canvas" verb="overlay">
+    <handler type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Services.CanvasService49" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Strategies.CanvasStrategy49" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Telemetry.CanvasSignal49" />
+    <resource key="Canvas.Resource.49" culture="en-US" />
+    <steps>
+      <step order="1" action="overlay" />
+      <step order="2" action="validate-canvas" />
+      <step order="3" action="commit-canvas" />
+    </steps>
+  </entry>
+  <entry id="0050" noun="page" verb="highlight">
+    <handler type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Services.PageService50" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Strategies.PageStrategy50" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Telemetry.PageSignal50" />
+    <resource key="Page.Resource.50" culture="en-US" />
+    <steps>
+      <step order="1" action="highlight" />
+      <step order="2" action="validate-page" />
+      <step order="3" action="commit-page" />
+    </steps>
+  </entry>
+  <entry id="0051" noun="transform" verb="materialize">
+    <handler type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Services.TransformService51" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Strategies.TransformStrategy51" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Telemetry.TransformSignal51" />
+    <resource key="Transform.Resource.51" culture="en-US" />
+    <steps>
+      <step order="1" action="materialize" />
+      <step order="2" action="validate-transform" />
+      <step order="3" action="commit-transform" />
+    </steps>
+  </entry>
+  <entry id="0052" noun="render" verb="compose">
+    <handler type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Services.RenderService52" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Strategies.RenderStrategy52" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Telemetry.RenderSignal52" />
+    <resource key="Render.Resource.52" culture="en-US" />
+    <steps>
+      <step order="1" action="compose" />
+      <step order="2" action="validate-render" />
+      <step order="3" action="commit-render" />
+    </steps>
+  </entry>
+  <entry id="0053" noun="asset" verb="measure">
+    <handler type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Services.AssetService53" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Strategies.AssetStrategy53" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Telemetry.AssetSignal53" />
+    <resource key="Asset.Resource.53" culture="en-US" />
+    <steps>
+      <step order="1" action="measure" />
+      <step order="2" action="validate-asset" />
+      <step order="3" action="commit-asset" />
+    </steps>
+  </entry>
+  <entry id="0054" noun="document" verb="thumbnail">
+    <handler type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Services.DocumentService54" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Strategies.DocumentStrategy54" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Telemetry.DocumentSignal54" />
+    <resource key="Document.Resource.54" culture="en-US" />
+    <steps>
+      <step order="1" action="thumbnail" />
+      <step order="2" action="validate-document" />
+      <step order="3" action="commit-document" />
+    </steps>
+  </entry>
+  <entry id="0055" noun="canvas" verb="overlay">
+    <handler type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Services.CanvasService55" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Strategies.CanvasStrategy55" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Telemetry.CanvasSignal55" />
+    <resource key="Canvas.Resource.55" culture="en-US" />
+    <steps>
+      <step order="1" action="overlay" />
+      <step order="2" action="validate-canvas" />
+      <step order="3" action="commit-canvas" />
+    </steps>
+  </entry>
+  <entry id="0056" noun="page" verb="highlight">
+    <handler type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Services.PageService56" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Strategies.PageStrategy56" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Telemetry.PageSignal56" />
+    <resource key="Page.Resource.56" culture="en-US" />
+    <steps>
+      <step order="1" action="highlight" />
+      <step order="2" action="validate-page" />
+      <step order="3" action="commit-page" />
+    </steps>
+  </entry>
+  <entry id="0057" noun="transform" verb="materialize">
+    <handler type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Services.TransformService57" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Strategies.TransformStrategy57" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Telemetry.TransformSignal57" />
+    <resource key="Transform.Resource.57" culture="en-US" />
+    <steps>
+      <step order="1" action="materialize" />
+      <step order="2" action="validate-transform" />
+      <step order="3" action="commit-transform" />
+    </steps>
+  </entry>
+  <entry id="0058" noun="render" verb="compose">
+    <handler type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Services.RenderService58" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Strategies.RenderStrategy58" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Telemetry.RenderSignal58" />
+    <resource key="Render.Resource.58" culture="en-US" />
+    <steps>
+      <step order="1" action="compose" />
+      <step order="2" action="validate-render" />
+      <step order="3" action="commit-render" />
+    </steps>
+  </entry>
+  <entry id="0059" noun="asset" verb="measure">
+    <handler type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Services.AssetService59" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Strategies.AssetStrategy59" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Telemetry.AssetSignal59" />
+    <resource key="Asset.Resource.59" culture="en-US" />
+    <steps>
+      <step order="1" action="measure" />
+      <step order="2" action="validate-asset" />
+      <step order="3" action="commit-asset" />
+    </steps>
+  </entry>
+  <entry id="0060" noun="document" verb="thumbnail">
+    <handler type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Services.DocumentService60" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Strategies.DocumentStrategy60" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Telemetry.DocumentSignal60" />
+    <resource key="Document.Resource.60" culture="en-US" />
+    <steps>
+      <step order="1" action="thumbnail" />
+      <step order="2" action="validate-document" />
+      <step order="3" action="commit-document" />
+    </steps>
+  </entry>
+  <entry id="0061" noun="canvas" verb="overlay">
+    <handler type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Services.CanvasService61" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Strategies.CanvasStrategy61" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Telemetry.CanvasSignal61" />
+    <resource key="Canvas.Resource.61" culture="en-US" />
+    <steps>
+      <step order="1" action="overlay" />
+      <step order="2" action="validate-canvas" />
+      <step order="3" action="commit-canvas" />
+    </steps>
+  </entry>
+  <entry id="0062" noun="page" verb="highlight">
+    <handler type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Services.PageService62" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Strategies.PageStrategy62" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Telemetry.PageSignal62" />
+    <resource key="Page.Resource.62" culture="en-US" />
+    <steps>
+      <step order="1" action="highlight" />
+      <step order="2" action="validate-page" />
+      <step order="3" action="commit-page" />
+    </steps>
+  </entry>
+  <entry id="0063" noun="transform" verb="materialize">
+    <handler type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Services.TransformService63" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Strategies.TransformStrategy63" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Telemetry.TransformSignal63" />
+    <resource key="Transform.Resource.63" culture="en-US" />
+    <steps>
+      <step order="1" action="materialize" />
+      <step order="2" action="validate-transform" />
+      <step order="3" action="commit-transform" />
+    </steps>
+  </entry>
+  <entry id="0064" noun="render" verb="compose">
+    <handler type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Services.RenderService64" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Strategies.RenderStrategy64" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Telemetry.RenderSignal64" />
+    <resource key="Render.Resource.64" culture="en-US" />
+    <steps>
+      <step order="1" action="compose" />
+      <step order="2" action="validate-render" />
+      <step order="3" action="commit-render" />
+    </steps>
+  </entry>
+  <entry id="0065" noun="asset" verb="measure">
+    <handler type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Services.AssetService65" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Strategies.AssetStrategy65" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Telemetry.AssetSignal65" />
+    <resource key="Asset.Resource.65" culture="en-US" />
+    <steps>
+      <step order="1" action="measure" />
+      <step order="2" action="validate-asset" />
+      <step order="3" action="commit-asset" />
+    </steps>
+  </entry>
+  <entry id="0066" noun="document" verb="thumbnail">
+    <handler type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Services.DocumentService66" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Strategies.DocumentStrategy66" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Telemetry.DocumentSignal66" />
+    <resource key="Document.Resource.66" culture="en-US" />
+    <steps>
+      <step order="1" action="thumbnail" />
+      <step order="2" action="validate-document" />
+      <step order="3" action="commit-document" />
+    </steps>
+  </entry>
+  <entry id="0067" noun="canvas" verb="overlay">
+    <handler type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Services.CanvasService67" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Strategies.CanvasStrategy67" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Telemetry.CanvasSignal67" />
+    <resource key="Canvas.Resource.67" culture="en-US" />
+    <steps>
+      <step order="1" action="overlay" />
+      <step order="2" action="validate-canvas" />
+      <step order="3" action="commit-canvas" />
+    </steps>
+  </entry>
+  <entry id="0068" noun="page" verb="highlight">
+    <handler type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Services.PageService68" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Strategies.PageStrategy68" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Telemetry.PageSignal68" />
+    <resource key="Page.Resource.68" culture="en-US" />
+    <steps>
+      <step order="1" action="highlight" />
+      <step order="2" action="validate-page" />
+      <step order="3" action="commit-page" />
+    </steps>
+  </entry>
+  <entry id="0069" noun="transform" verb="materialize">
+    <handler type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Services.TransformService69" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Strategies.TransformStrategy69" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Telemetry.TransformSignal69" />
+    <resource key="Transform.Resource.69" culture="en-US" />
+    <steps>
+      <step order="1" action="materialize" />
+      <step order="2" action="validate-transform" />
+      <step order="3" action="commit-transform" />
+    </steps>
+  </entry>
+  <entry id="0070" noun="render" verb="compose">
+    <handler type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Services.RenderService70" />
+    <validator type="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Strategies.RenderStrategy70" />
+    <telemetry event="SyntheticScale.PreviewTransforms.Connector03RenderPlugin.Telemetry.RenderSignal70" />
+    <resource key="Render.Resource.70" culture="en-US" />
+    <steps>
+      <step order="1" action="compose" />
+      <step order="2" action="validate-render" />
+      <step order="3" action="commit-render" />
+    </steps>
+  </entry>
+</catalog>

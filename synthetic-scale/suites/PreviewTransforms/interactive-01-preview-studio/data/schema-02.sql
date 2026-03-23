@@ -1,0 +1,88 @@
+CREATE TABLE IF NOT EXISTS pack_interactive_01_preview_studio_02 (
+    id INTEGER PRIMARY KEY,
+    pack_id TEXT NOT NULL,
+    noun TEXT NOT NULL,
+    verb TEXT NOT NULL,
+    weight INTEGER NOT NULL
+);
+
+INSERT INTO pack_interactive_01_preview_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-preview-studio', 'preview', 'render', 1);
+INSERT INTO pack_interactive_01_preview_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-preview-studio', 'thumbnail', 'decode', 2);
+INSERT INTO pack_interactive_01_preview_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-preview-studio', 'document', 'thumbnail', 3);
+INSERT INTO pack_interactive_01_preview_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-preview-studio', 'canvas', 'overlay', 4);
+INSERT INTO pack_interactive_01_preview_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-preview-studio', 'page', 'highlight', 5);
+INSERT INTO pack_interactive_01_preview_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-preview-studio', 'transform', 'materialize', 6);
+INSERT INTO pack_interactive_01_preview_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-preview-studio', 'preview', 'render', 7);
+INSERT INTO pack_interactive_01_preview_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-preview-studio', 'thumbnail', 'decode', 8);
+INSERT INTO pack_interactive_01_preview_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-preview-studio', 'document', 'thumbnail', 9);
+INSERT INTO pack_interactive_01_preview_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-preview-studio', 'canvas', 'overlay', 10);
+INSERT INTO pack_interactive_01_preview_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-preview-studio', 'page', 'highlight', 11);
+INSERT INTO pack_interactive_01_preview_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-preview-studio', 'transform', 'materialize', 12);
+INSERT INTO pack_interactive_01_preview_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-preview-studio', 'preview', 'render', 13);
+INSERT INTO pack_interactive_01_preview_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-preview-studio', 'thumbnail', 'decode', 14);
+INSERT INTO pack_interactive_01_preview_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-preview-studio', 'document', 'thumbnail', 15);
+INSERT INTO pack_interactive_01_preview_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-preview-studio', 'canvas', 'overlay', 16);
+INSERT INTO pack_interactive_01_preview_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-preview-studio', 'page', 'highlight', 17);
+INSERT INTO pack_interactive_01_preview_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-preview-studio', 'transform', 'materialize', 1);
+INSERT INTO pack_interactive_01_preview_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-preview-studio', 'preview', 'render', 2);
+INSERT INTO pack_interactive_01_preview_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-preview-studio', 'thumbnail', 'decode', 3);
+INSERT INTO pack_interactive_01_preview_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-preview-studio', 'document', 'thumbnail', 4);
+INSERT INTO pack_interactive_01_preview_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-preview-studio', 'canvas', 'overlay', 5);
+INSERT INTO pack_interactive_01_preview_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-preview-studio', 'page', 'highlight', 6);
+INSERT INTO pack_interactive_01_preview_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-preview-studio', 'transform', 'materialize', 7);
+INSERT INTO pack_interactive_01_preview_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-preview-studio', 'preview', 'render', 8);
+INSERT INTO pack_interactive_01_preview_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-preview-studio', 'thumbnail', 'decode', 9);
+INSERT INTO pack_interactive_01_preview_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-preview-studio', 'document', 'thumbnail', 10);
+INSERT INTO pack_interactive_01_preview_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-preview-studio', 'canvas', 'overlay', 11);
+INSERT INTO pack_interactive_01_preview_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-preview-studio', 'page', 'highlight', 12);
+INSERT INTO pack_interactive_01_preview_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-preview-studio', 'transform', 'materialize', 13);
+INSERT INTO pack_interactive_01_preview_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-preview-studio', 'preview', 'render', 14);
+INSERT INTO pack_interactive_01_preview_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-preview-studio', 'thumbnail', 'decode', 15);
+INSERT INTO pack_interactive_01_preview_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-preview-studio', 'document', 'thumbnail', 16);
+INSERT INTO pack_interactive_01_preview_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-preview-studio', 'canvas', 'overlay', 17);
+INSERT INTO pack_interactive_01_preview_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-preview-studio', 'page', 'highlight', 1);
+INSERT INTO pack_interactive_01_preview_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-preview-studio', 'transform', 'materialize', 2);
+INSERT INTO pack_interactive_01_preview_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-preview-studio', 'preview', 'render', 3);
+INSERT INTO pack_interactive_01_preview_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-preview-studio', 'thumbnail', 'decode', 4);
+INSERT INTO pack_interactive_01_preview_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-preview-studio', 'document', 'thumbnail', 5);
+INSERT INTO pack_interactive_01_preview_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-preview-studio', 'canvas', 'overlay', 6);
+INSERT INTO pack_interactive_01_preview_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-preview-studio', 'page', 'highlight', 7);
+INSERT INTO pack_interactive_01_preview_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-preview-studio', 'transform', 'materialize', 8);
+INSERT INTO pack_interactive_01_preview_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-preview-studio', 'preview', 'render', 9);
+INSERT INTO pack_interactive_01_preview_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-preview-studio', 'thumbnail', 'decode', 10);
+INSERT INTO pack_interactive_01_preview_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-preview-studio', 'document', 'thumbnail', 11);
+INSERT INTO pack_interactive_01_preview_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-preview-studio', 'canvas', 'overlay', 12);
+INSERT INTO pack_interactive_01_preview_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-preview-studio', 'page', 'highlight', 13);
+INSERT INTO pack_interactive_01_preview_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-preview-studio', 'transform', 'materialize', 14);
+INSERT INTO pack_interactive_01_preview_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-preview-studio', 'preview', 'render', 15);
+INSERT INTO pack_interactive_01_preview_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-preview-studio', 'thumbnail', 'decode', 16);
+INSERT INTO pack_interactive_01_preview_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-preview-studio', 'document', 'thumbnail', 17);
+INSERT INTO pack_interactive_01_preview_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-preview-studio', 'canvas', 'overlay', 1);
+INSERT INTO pack_interactive_01_preview_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-preview-studio', 'page', 'highlight', 2);
+INSERT INTO pack_interactive_01_preview_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-preview-studio', 'transform', 'materialize', 3);
+INSERT INTO pack_interactive_01_preview_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-preview-studio', 'preview', 'render', 4);
+INSERT INTO pack_interactive_01_preview_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-preview-studio', 'thumbnail', 'decode', 5);
+INSERT INTO pack_interactive_01_preview_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-preview-studio', 'document', 'thumbnail', 6);
+INSERT INTO pack_interactive_01_preview_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-preview-studio', 'canvas', 'overlay', 7);
+INSERT INTO pack_interactive_01_preview_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-preview-studio', 'page', 'highlight', 8);
+INSERT INTO pack_interactive_01_preview_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-preview-studio', 'transform', 'materialize', 9);
+INSERT INTO pack_interactive_01_preview_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-preview-studio', 'preview', 'render', 10);
+INSERT INTO pack_interactive_01_preview_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-preview-studio', 'thumbnail', 'decode', 11);
+INSERT INTO pack_interactive_01_preview_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-preview-studio', 'document', 'thumbnail', 12);
+INSERT INTO pack_interactive_01_preview_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-preview-studio', 'canvas', 'overlay', 13);
+INSERT INTO pack_interactive_01_preview_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-preview-studio', 'page', 'highlight', 14);
+INSERT INTO pack_interactive_01_preview_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-preview-studio', 'transform', 'materialize', 15);
+INSERT INTO pack_interactive_01_preview_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-preview-studio', 'preview', 'render', 16);
+INSERT INTO pack_interactive_01_preview_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-preview-studio', 'thumbnail', 'decode', 17);
+INSERT INTO pack_interactive_01_preview_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-preview-studio', 'document', 'thumbnail', 1);
+INSERT INTO pack_interactive_01_preview_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-preview-studio', 'canvas', 'overlay', 2);
+INSERT INTO pack_interactive_01_preview_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-preview-studio', 'page', 'highlight', 3);
+INSERT INTO pack_interactive_01_preview_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-preview-studio', 'transform', 'materialize', 4);
+INSERT INTO pack_interactive_01_preview_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-preview-studio', 'preview', 'render', 5);
+INSERT INTO pack_interactive_01_preview_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-preview-studio', 'thumbnail', 'decode', 6);
+INSERT INTO pack_interactive_01_preview_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-preview-studio', 'document', 'thumbnail', 7);
+INSERT INTO pack_interactive_01_preview_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-preview-studio', 'canvas', 'overlay', 8);
+INSERT INTO pack_interactive_01_preview_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-preview-studio', 'page', 'highlight', 9);
+INSERT INTO pack_interactive_01_preview_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-preview-studio', 'transform', 'materialize', 10);
+INSERT INTO pack_interactive_01_preview_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-preview-studio', 'preview', 'render', 11);
+INSERT INTO pack_interactive_01_preview_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-preview-studio', 'thumbnail', 'decode', 12);

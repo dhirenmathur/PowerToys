@@ -1,0 +1,88 @@
+CREATE TABLE IF NOT EXISTS pack_interactive_02_transform_board_02 (
+    id INTEGER PRIMARY KEY,
+    pack_id TEXT NOT NULL,
+    noun TEXT NOT NULL,
+    verb TEXT NOT NULL,
+    weight INTEGER NOT NULL
+);
+
+INSERT INTO pack_interactive_02_transform_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-transform-board', 'thumbnail', 'decode', 1);
+INSERT INTO pack_interactive_02_transform_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-transform-board', 'document', 'thumbnail', 2);
+INSERT INTO pack_interactive_02_transform_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-transform-board', 'canvas', 'overlay', 3);
+INSERT INTO pack_interactive_02_transform_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-transform-board', 'page', 'highlight', 4);
+INSERT INTO pack_interactive_02_transform_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-transform-board', 'transform', 'materialize', 5);
+INSERT INTO pack_interactive_02_transform_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-transform-board', 'render', 'compose', 6);
+INSERT INTO pack_interactive_02_transform_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-transform-board', 'thumbnail', 'decode', 7);
+INSERT INTO pack_interactive_02_transform_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-transform-board', 'document', 'thumbnail', 8);
+INSERT INTO pack_interactive_02_transform_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-transform-board', 'canvas', 'overlay', 9);
+INSERT INTO pack_interactive_02_transform_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-transform-board', 'page', 'highlight', 10);
+INSERT INTO pack_interactive_02_transform_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-transform-board', 'transform', 'materialize', 11);
+INSERT INTO pack_interactive_02_transform_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-transform-board', 'render', 'compose', 12);
+INSERT INTO pack_interactive_02_transform_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-transform-board', 'thumbnail', 'decode', 13);
+INSERT INTO pack_interactive_02_transform_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-transform-board', 'document', 'thumbnail', 14);
+INSERT INTO pack_interactive_02_transform_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-transform-board', 'canvas', 'overlay', 15);
+INSERT INTO pack_interactive_02_transform_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-transform-board', 'page', 'highlight', 16);
+INSERT INTO pack_interactive_02_transform_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-transform-board', 'transform', 'materialize', 17);
+INSERT INTO pack_interactive_02_transform_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-transform-board', 'render', 'compose', 1);
+INSERT INTO pack_interactive_02_transform_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-transform-board', 'thumbnail', 'decode', 2);
+INSERT INTO pack_interactive_02_transform_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-transform-board', 'document', 'thumbnail', 3);
+INSERT INTO pack_interactive_02_transform_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-transform-board', 'canvas', 'overlay', 4);
+INSERT INTO pack_interactive_02_transform_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-transform-board', 'page', 'highlight', 5);
+INSERT INTO pack_interactive_02_transform_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-transform-board', 'transform', 'materialize', 6);
+INSERT INTO pack_interactive_02_transform_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-transform-board', 'render', 'compose', 7);
+INSERT INTO pack_interactive_02_transform_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-transform-board', 'thumbnail', 'decode', 8);
+INSERT INTO pack_interactive_02_transform_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-transform-board', 'document', 'thumbnail', 9);
+INSERT INTO pack_interactive_02_transform_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-transform-board', 'canvas', 'overlay', 10);
+INSERT INTO pack_interactive_02_transform_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-transform-board', 'page', 'highlight', 11);
+INSERT INTO pack_interactive_02_transform_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-transform-board', 'transform', 'materialize', 12);
+INSERT INTO pack_interactive_02_transform_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-transform-board', 'render', 'compose', 13);
+INSERT INTO pack_interactive_02_transform_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-transform-board', 'thumbnail', 'decode', 14);
+INSERT INTO pack_interactive_02_transform_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-transform-board', 'document', 'thumbnail', 15);
+INSERT INTO pack_interactive_02_transform_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-transform-board', 'canvas', 'overlay', 16);
+INSERT INTO pack_interactive_02_transform_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-transform-board', 'page', 'highlight', 17);
+INSERT INTO pack_interactive_02_transform_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-transform-board', 'transform', 'materialize', 1);
+INSERT INTO pack_interactive_02_transform_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-transform-board', 'render', 'compose', 2);
+INSERT INTO pack_interactive_02_transform_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-transform-board', 'thumbnail', 'decode', 3);
+INSERT INTO pack_interactive_02_transform_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-transform-board', 'document', 'thumbnail', 4);
+INSERT INTO pack_interactive_02_transform_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-transform-board', 'canvas', 'overlay', 5);
+INSERT INTO pack_interactive_02_transform_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-transform-board', 'page', 'highlight', 6);
+INSERT INTO pack_interactive_02_transform_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-transform-board', 'transform', 'materialize', 7);
+INSERT INTO pack_interactive_02_transform_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-transform-board', 'render', 'compose', 8);
+INSERT INTO pack_interactive_02_transform_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-transform-board', 'thumbnail', 'decode', 9);
+INSERT INTO pack_interactive_02_transform_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-transform-board', 'document', 'thumbnail', 10);
+INSERT INTO pack_interactive_02_transform_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-transform-board', 'canvas', 'overlay', 11);
+INSERT INTO pack_interactive_02_transform_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-transform-board', 'page', 'highlight', 12);
+INSERT INTO pack_interactive_02_transform_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-transform-board', 'transform', 'materialize', 13);
+INSERT INTO pack_interactive_02_transform_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-transform-board', 'render', 'compose', 14);
+INSERT INTO pack_interactive_02_transform_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-transform-board', 'thumbnail', 'decode', 15);
+INSERT INTO pack_interactive_02_transform_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-transform-board', 'document', 'thumbnail', 16);
+INSERT INTO pack_interactive_02_transform_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-transform-board', 'canvas', 'overlay', 17);
+INSERT INTO pack_interactive_02_transform_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-transform-board', 'page', 'highlight', 1);
+INSERT INTO pack_interactive_02_transform_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-transform-board', 'transform', 'materialize', 2);
+INSERT INTO pack_interactive_02_transform_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-transform-board', 'render', 'compose', 3);
+INSERT INTO pack_interactive_02_transform_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-transform-board', 'thumbnail', 'decode', 4);
+INSERT INTO pack_interactive_02_transform_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-transform-board', 'document', 'thumbnail', 5);
+INSERT INTO pack_interactive_02_transform_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-transform-board', 'canvas', 'overlay', 6);
+INSERT INTO pack_interactive_02_transform_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-transform-board', 'page', 'highlight', 7);
+INSERT INTO pack_interactive_02_transform_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-transform-board', 'transform', 'materialize', 8);
+INSERT INTO pack_interactive_02_transform_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-transform-board', 'render', 'compose', 9);
+INSERT INTO pack_interactive_02_transform_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-transform-board', 'thumbnail', 'decode', 10);
+INSERT INTO pack_interactive_02_transform_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-transform-board', 'document', 'thumbnail', 11);
+INSERT INTO pack_interactive_02_transform_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-transform-board', 'canvas', 'overlay', 12);
+INSERT INTO pack_interactive_02_transform_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-transform-board', 'page', 'highlight', 13);
+INSERT INTO pack_interactive_02_transform_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-transform-board', 'transform', 'materialize', 14);
+INSERT INTO pack_interactive_02_transform_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-transform-board', 'render', 'compose', 15);
+INSERT INTO pack_interactive_02_transform_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-transform-board', 'thumbnail', 'decode', 16);
+INSERT INTO pack_interactive_02_transform_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-transform-board', 'document', 'thumbnail', 17);
+INSERT INTO pack_interactive_02_transform_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-transform-board', 'canvas', 'overlay', 1);
+INSERT INTO pack_interactive_02_transform_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-transform-board', 'page', 'highlight', 2);
+INSERT INTO pack_interactive_02_transform_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-transform-board', 'transform', 'materialize', 3);
+INSERT INTO pack_interactive_02_transform_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-transform-board', 'render', 'compose', 4);
+INSERT INTO pack_interactive_02_transform_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-transform-board', 'thumbnail', 'decode', 5);
+INSERT INTO pack_interactive_02_transform_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-transform-board', 'document', 'thumbnail', 6);
+INSERT INTO pack_interactive_02_transform_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-transform-board', 'canvas', 'overlay', 7);
+INSERT INTO pack_interactive_02_transform_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-transform-board', 'page', 'highlight', 8);
+INSERT INTO pack_interactive_02_transform_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-transform-board', 'transform', 'materialize', 9);
+INSERT INTO pack_interactive_02_transform_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-transform-board', 'render', 'compose', 10);
+INSERT INTO pack_interactive_02_transform_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-transform-board', 'thumbnail', 'decode', 11);
+INSERT INTO pack_interactive_02_transform_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-transform-board', 'document', 'thumbnail', 12);

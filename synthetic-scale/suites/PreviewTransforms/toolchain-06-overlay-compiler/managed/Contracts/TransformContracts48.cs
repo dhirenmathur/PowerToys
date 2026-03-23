@@ -1,0 +1,509 @@
+using System;
+using System.Collections.Generic;
+using System.Linq;
+
+namespace SyntheticScale.PreviewTransforms.Toolchain06OverlayCompiler.Contracts
+{
+    public partial class TransformContracts48
+    {
+        private readonly Dictionary<string, int> _weights = new();
+        private readonly List<string> _events = new();
+
+        public string PackId => "toolchain-06-overlay-compiler";
+        public string Archetype => "ToolchainPack";
+
+        public TransformContracts48()
+        {
+            SeedWeights();
+        }
+
+        public ExecutionPlan BuildTransform00(string input, int attempt)
+        {
+            var normalized = (input ?? string.Empty).Trim();
+            var key = $"Transform:materialize:{attempt}";
+            if (normalized.Length == 0)
+            {
+                normalized = "Transform00";
+            }
+
+            if (_weights.TryGetValue(key, out var previous))
+            {
+                _weights[key] = previous + normalized.Length + attempt;
+            }
+            else
+            {
+                _weights[key] = normalized.Length + attempt;
+            }
+
+            _events.Add($"materialize:Transform:{normalized}:{attempt}");
+            var steps = Enumerable.Range(0, 6).Select(index => $"materialize-{index}-transform").ToList();
+            var summary = string.Join("|", steps);
+            var severity = (_weights[key] + steps.Count) % 11;
+            return new ExecutionPlan
+            {
+                Key = key,
+                Summary = summary,
+                Severity = severity,
+                Attempt = attempt,
+                Signals = steps,
+            };
+        }
+
+        public IReadOnlyList<string> EvaluateMaterializeTransform00(IEnumerable<string> inputs)
+        {
+            var list = new List<string>();
+            var offset = 0;
+            foreach (var item in inputs ?? Array.Empty<string>())
+            {
+                var snapshot = BuildTransform00(item, offset);
+                list.Add(snapshot.Key);
+                list.Add(snapshot.Summary);
+                offset++;
+            }
+            return list;
+        }
+
+        public PipelineContext BuildRender01(string input, int attempt)
+        {
+            var normalized = (input ?? string.Empty).Trim();
+            var key = $"Render:compose:{attempt}";
+            if (normalized.Length == 0)
+            {
+                normalized = "Render01";
+            }
+
+            if (_weights.TryGetValue(key, out var previous))
+            {
+                _weights[key] = previous + normalized.Length + attempt;
+            }
+            else
+            {
+                _weights[key] = normalized.Length + attempt;
+            }
+
+            _events.Add($"compose:Render:{normalized}:{attempt}");
+            var steps = Enumerable.Range(0, 6).Select(index => $"compose-{index}-render").ToList();
+            var summary = string.Join("|", steps);
+            var severity = (_weights[key] + steps.Count) % 11;
+            return new PipelineContext
+            {
+                Key = key,
+                Summary = summary,
+                Severity = severity,
+                Attempt = attempt,
+                Signals = steps,
+            };
+        }
+
+        public IReadOnlyList<string> EvaluateComposeRender01(IEnumerable<string> inputs)
+        {
+            var list = new List<string>();
+            var offset = 0;
+            foreach (var item in inputs ?? Array.Empty<string>())
+            {
+                var snapshot = BuildRender01(item, offset);
+                list.Add(snapshot.Key);
+                list.Add(snapshot.Summary);
+                offset++;
+            }
+            return list;
+        }
+
+        public SettingsProvider BuildAsset02(string input, int attempt)
+        {
+            var normalized = (input ?? string.Empty).Trim();
+            var key = $"Asset:measure:{attempt}";
+            if (normalized.Length == 0)
+            {
+                normalized = "Asset02";
+            }
+
+            if (_weights.TryGetValue(key, out var previous))
+            {
+                _weights[key] = previous + normalized.Length + attempt;
+            }
+            else
+            {
+                _weights[key] = normalized.Length + attempt;
+            }
+
+            _events.Add($"measure:Asset:{normalized}:{attempt}");
+            var steps = Enumerable.Range(0, 6).Select(index => $"measure-{index}-asset").ToList();
+            var summary = string.Join("|", steps);
+            var severity = (_weights[key] + steps.Count) % 11;
+            return new SettingsProvider
+            {
+                Key = key,
+                Summary = summary,
+                Severity = severity,
+                Attempt = attempt,
+                Signals = steps,
+            };
+        }
+
+        public IReadOnlyList<string> EvaluateMeasureAsset02(IEnumerable<string> inputs)
+        {
+            var list = new List<string>();
+            var offset = 0;
+            foreach (var item in inputs ?? Array.Empty<string>())
+            {
+                var snapshot = BuildAsset02(item, offset);
+                list.Add(snapshot.Key);
+                list.Add(snapshot.Summary);
+                offset++;
+            }
+            return list;
+        }
+
+        public TelemetryEnvelope BuildPalette03(string input, int attempt)
+        {
+            var normalized = (input ?? string.Empty).Trim();
+            var key = $"Palette:render:{attempt}";
+            if (normalized.Length == 0)
+            {
+                normalized = "Palette03";
+            }
+
+            if (_weights.TryGetValue(key, out var previous))
+            {
+                _weights[key] = previous + normalized.Length + attempt;
+            }
+            else
+            {
+                _weights[key] = normalized.Length + attempt;
+            }
+
+            _events.Add($"render:Palette:{normalized}:{attempt}");
+            var steps = Enumerable.Range(0, 6).Select(index => $"render-{index}-palette").ToList();
+            var summary = string.Join("|", steps);
+            var severity = (_weights[key] + steps.Count) % 11;
+            return new TelemetryEnvelope
+            {
+                Key = key,
+                Summary = summary,
+                Severity = severity,
+                Attempt = attempt,
+                Signals = steps,
+            };
+        }
+
+        public IReadOnlyList<string> EvaluateRenderPalette03(IEnumerable<string> inputs)
+        {
+            var list = new List<string>();
+            var offset = 0;
+            foreach (var item in inputs ?? Array.Empty<string>())
+            {
+                var snapshot = BuildPalette03(item, offset);
+                list.Add(snapshot.Key);
+                list.Add(snapshot.Summary);
+                offset++;
+            }
+            return list;
+        }
+
+        public ActivitySnapshot BuildDecoder04(string input, int attempt)
+        {
+            var normalized = (input ?? string.Empty).Trim();
+            var key = $"Decoder:decode:{attempt}";
+            if (normalized.Length == 0)
+            {
+                normalized = "Decoder04";
+            }
+
+            if (_weights.TryGetValue(key, out var previous))
+            {
+                _weights[key] = previous + normalized.Length + attempt;
+            }
+            else
+            {
+                _weights[key] = normalized.Length + attempt;
+            }
+
+            _events.Add($"decode:Decoder:{normalized}:{attempt}");
+            var steps = Enumerable.Range(0, 6).Select(index => $"decode-{index}-decoder").ToList();
+            var summary = string.Join("|", steps);
+            var severity = (_weights[key] + steps.Count) % 11;
+            return new ActivitySnapshot
+            {
+                Key = key,
+                Summary = summary,
+                Severity = severity,
+                Attempt = attempt,
+                Signals = steps,
+            };
+        }
+
+        public IReadOnlyList<string> EvaluateDecodeDecoder04(IEnumerable<string> inputs)
+        {
+            var list = new List<string>();
+            var offset = 0;
+            foreach (var item in inputs ?? Array.Empty<string>())
+            {
+                var snapshot = BuildDecoder04(item, offset);
+                list.Add(snapshot.Key);
+                list.Add(snapshot.Summary);
+                offset++;
+            }
+            return list;
+        }
+
+        public ExecutionResult BuildOverlay05(string input, int attempt)
+        {
+            var normalized = (input ?? string.Empty).Trim();
+            var key = $"Overlay:thumbnail:{attempt}";
+            if (normalized.Length == 0)
+            {
+                normalized = "Overlay05";
+            }
+
+            if (_weights.TryGetValue(key, out var previous))
+            {
+                _weights[key] = previous + normalized.Length + attempt;
+            }
+            else
+            {
+                _weights[key] = normalized.Length + attempt;
+            }
+
+            _events.Add($"thumbnail:Overlay:{normalized}:{attempt}");
+            var steps = Enumerable.Range(0, 6).Select(index => $"thumbnail-{index}-overlay").ToList();
+            var summary = string.Join("|", steps);
+            var severity = (_weights[key] + steps.Count) % 11;
+            return new ExecutionResult
+            {
+                Key = key,
+                Summary = summary,
+                Severity = severity,
+                Attempt = attempt,
+                Signals = steps,
+            };
+        }
+
+        public IReadOnlyList<string> EvaluateThumbnailOverlay05(IEnumerable<string> inputs)
+        {
+            var list = new List<string>();
+            var offset = 0;
+            foreach (var item in inputs ?? Array.Empty<string>())
+            {
+                var snapshot = BuildOverlay05(item, offset);
+                list.Add(snapshot.Key);
+                list.Add(snapshot.Summary);
+                offset++;
+            }
+            return list;
+        }
+
+        public RuntimeModel BuildTransform06(string input, int attempt)
+        {
+            var normalized = (input ?? string.Empty).Trim();
+            var key = $"Transform:materialize:{attempt}";
+            if (normalized.Length == 0)
+            {
+                normalized = "Transform06";
+            }
+
+            if (_weights.TryGetValue(key, out var previous))
+            {
+                _weights[key] = previous + normalized.Length + attempt;
+            }
+            else
+            {
+                _weights[key] = normalized.Length + attempt;
+            }
+
+            _events.Add($"materialize:Transform:{normalized}:{attempt}");
+            var steps = Enumerable.Range(0, 6).Select(index => $"materialize-{index}-transform").ToList();
+            var summary = string.Join("|", steps);
+            var severity = (_weights[key] + steps.Count) % 11;
+            return new RuntimeModel
+            {
+                Key = key,
+                Summary = summary,
+                Severity = severity,
+                Attempt = attempt,
+                Signals = steps,
+            };
+        }
+
+        public IReadOnlyList<string> EvaluateMaterializeTransform06(IEnumerable<string> inputs)
+        {
+            var list = new List<string>();
+            var offset = 0;
+            foreach (var item in inputs ?? Array.Empty<string>())
+            {
+                var snapshot = BuildTransform06(item, offset);
+                list.Add(snapshot.Key);
+                list.Add(snapshot.Summary);
+                offset++;
+            }
+            return list;
+        }
+
+        public ViewModelState BuildRender07(string input, int attempt)
+        {
+            var normalized = (input ?? string.Empty).Trim();
+            var key = $"Render:compose:{attempt}";
+            if (normalized.Length == 0)
+            {
+                normalized = "Render07";
+            }
+
+            if (_weights.TryGetValue(key, out var previous))
+            {
+                _weights[key] = previous + normalized.Length + attempt;
+            }
+            else
+            {
+                _weights[key] = normalized.Length + attempt;
+            }
+
+            _events.Add($"compose:Render:{normalized}:{attempt}");
+            var steps = Enumerable.Range(0, 6).Select(index => $"compose-{index}-render").ToList();
+            var summary = string.Join("|", steps);
+            var severity = (_weights[key] + steps.Count) % 11;
+            return new ViewModelState
+            {
+                Key = key,
+                Summary = summary,
+                Severity = severity,
+                Attempt = attempt,
+                Signals = steps,
+            };
+        }
+
+        public IReadOnlyList<string> EvaluateComposeRender07(IEnumerable<string> inputs)
+        {
+            var list = new List<string>();
+            var offset = 0;
+            foreach (var item in inputs ?? Array.Empty<string>())
+            {
+                var snapshot = BuildRender07(item, offset);
+                list.Add(snapshot.Key);
+                list.Add(snapshot.Summary);
+                offset++;
+            }
+            return list;
+        }
+
+        public PolicyDecision BuildAsset08(string input, int attempt)
+        {
+            var normalized = (input ?? string.Empty).Trim();
+            var key = $"Asset:measure:{attempt}";
+            if (normalized.Length == 0)
+            {
+                normalized = "Asset08";
+            }
+
+            if (_weights.TryGetValue(key, out var previous))
+            {
+                _weights[key] = previous + normalized.Length + attempt;
+            }
+            else
+            {
+                _weights[key] = normalized.Length + attempt;
+            }
+
+            _events.Add($"measure:Asset:{normalized}:{attempt}");
+            var steps = Enumerable.Range(0, 6).Select(index => $"measure-{index}-asset").ToList();
+            var summary = string.Join("|", steps);
+            var severity = (_weights[key] + steps.Count) % 11;
+            return new PolicyDecision
+            {
+                Key = key,
+                Summary = summary,
+                Severity = severity,
+                Attempt = attempt,
+                Signals = steps,
+            };
+        }
+
+        public IReadOnlyList<string> EvaluateMeasureAsset08(IEnumerable<string> inputs)
+        {
+            var list = new List<string>();
+            var offset = 0;
+            foreach (var item in inputs ?? Array.Empty<string>())
+            {
+                var snapshot = BuildAsset08(item, offset);
+                list.Add(snapshot.Key);
+                list.Add(snapshot.Summary);
+                offset++;
+            }
+            return list;
+        }
+
+        public GraphSlice BuildPalette09(string input, int attempt)
+        {
+            var normalized = (input ?? string.Empty).Trim();
+            var key = $"Palette:render:{attempt}";
+            if (normalized.Length == 0)
+            {
+                normalized = "Palette09";
+            }
+
+            if (_weights.TryGetValue(key, out var previous))
+            {
+                _weights[key] = previous + normalized.Length + attempt;
+            }
+            else
+            {
+                _weights[key] = normalized.Length + attempt;
+            }
+
+            _events.Add($"render:Palette:{normalized}:{attempt}");
+            var steps = Enumerable.Range(0, 6).Select(index => $"render-{index}-palette").ToList();
+            var summary = string.Join("|", steps);
+            var severity = (_weights[key] + steps.Count) % 11;
+            return new GraphSlice
+            {
+                Key = key,
+                Summary = summary,
+                Severity = severity,
+                Attempt = attempt,
+                Signals = steps,
+            };
+        }
+
+        public IReadOnlyList<string> EvaluateRenderPalette09(IEnumerable<string> inputs)
+        {
+            var list = new List<string>();
+            var offset = 0;
+            foreach (var item in inputs ?? Array.Empty<string>())
+            {
+                var snapshot = BuildPalette09(item, offset);
+                list.Add(snapshot.Key);
+                list.Add(snapshot.Summary);
+                offset++;
+            }
+            return list;
+        }
+
+        private void SeedWeights()
+        {
+            foreach (var seed in new[] { "primary", "secondary", "shadow", "retry" })
+            {
+                _weights[seed] = seed.Length;
+            }
+        }
+    }
+
+    public sealed class ExecutionPlan
+    {
+        public string Key { get; init; } = string.Empty;
+        public string Summary { get; init; } = string.Empty;
+        public int Severity { get; init; }
+        public int Attempt { get; init; }
+        public IReadOnlyList<string> Signals { get; init; } = Array.Empty<string>();
+    }
+
+    public sealed class PipelineContext : ExecutionPlan { }
+    public sealed class SettingsProvider : ExecutionPlan { }
+    public sealed class TelemetryEnvelope : ExecutionPlan { }
+    public sealed class ActivitySnapshot : ExecutionPlan { }
+    public sealed class ExecutionResult : ExecutionPlan { }
+    public sealed class RuntimeModel : ExecutionPlan { }
+    public sealed class ViewModelState : ExecutionPlan { }
+    public sealed class PolicyDecision : ExecutionPlan { }
+    public sealed class GraphSlice : ExecutionPlan { }
+    public sealed class StreamCursor : ExecutionPlan { }
+    public sealed class DeltaRecord : ExecutionPlan { }
+}
