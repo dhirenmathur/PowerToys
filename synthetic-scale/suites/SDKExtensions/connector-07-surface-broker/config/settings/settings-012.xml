@@ -1,0 +1,783 @@
+<catalog name="connector-07-surface-broker-settings-012" namespace="SyntheticScale.SDKExtensions.Connector07SurfaceBroker">
+  <entry id="0000" noun="palette" verb="discover">
+    <handler type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Services.PaletteService00" />
+    <validator type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Strategies.PaletteStrategy00" />
+    <telemetry event="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Telemetry.PaletteSignal00" />
+    <resource key="Palette.Resource.00" culture="en-US" />
+    <steps>
+      <step order="1" action="discover" />
+      <step order="2" action="validate-palette" />
+      <step order="3" action="commit-palette" />
+    </steps>
+  </entry>
+  <entry id="0001" noun="launcher" verb="compose">
+    <handler type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Services.LauncherService01" />
+    <validator type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Strategies.LauncherStrategy01" />
+    <telemetry event="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Telemetry.LauncherSignal01" />
+    <resource key="Launcher.Resource.01" culture="en-US" />
+    <steps>
+      <step order="1" action="compose" />
+      <step order="2" action="validate-launcher" />
+      <step order="3" action="commit-launcher" />
+    </steps>
+  </entry>
+  <entry id="0002" noun="registry" verb="host">
+    <handler type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Services.RegistryService02" />
+    <validator type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Strategies.RegistryStrategy02" />
+    <telemetry event="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Telemetry.RegistrySignal02" />
+    <resource key="Registry.Resource.02" culture="en-US" />
+    <steps>
+      <step order="1" action="host" />
+      <step order="2" action="validate-registry" />
+      <step order="3" action="commit-registry" />
+    </steps>
+  </entry>
+  <entry id="0003" noun="schema" verb="bind">
+    <handler type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Services.SchemaService03" />
+    <validator type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Strategies.SchemaStrategy03" />
+    <telemetry event="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Telemetry.SchemaSignal03" />
+    <resource key="Schema.Resource.03" culture="en-US" />
+    <steps>
+      <step order="1" action="bind" />
+      <step order="2" action="validate-schema" />
+      <step order="3" action="commit-schema" />
+    </steps>
+  </entry>
+  <entry id="0004" noun="surface" verb="surface">
+    <handler type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Services.SurfaceService04" />
+    <validator type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Strategies.SurfaceStrategy04" />
+    <telemetry event="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Telemetry.SurfaceSignal04" />
+    <resource key="Surface.Resource.04" culture="en-US" />
+    <steps>
+      <step order="1" action="surface" />
+      <step order="2" action="validate-surface" />
+      <step order="3" action="commit-surface" />
+    </steps>
+  </entry>
+  <entry id="0005" noun="binding" verb="package">
+    <handler type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Services.BindingService05" />
+    <validator type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Strategies.BindingStrategy05" />
+    <telemetry event="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Telemetry.BindingSignal05" />
+    <resource key="Binding.Resource.05" culture="en-US" />
+    <steps>
+      <step order="1" action="package" />
+      <step order="2" action="validate-binding" />
+      <step order="3" action="commit-binding" />
+    </steps>
+  </entry>
+  <entry id="0006" noun="palette" verb="discover">
+    <handler type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Services.PaletteService06" />
+    <validator type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Strategies.PaletteStrategy06" />
+    <telemetry event="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Telemetry.PaletteSignal06" />
+    <resource key="Palette.Resource.06" culture="en-US" />
+    <steps>
+      <step order="1" action="discover" />
+      <step order="2" action="validate-palette" />
+      <step order="3" action="commit-palette" />
+    </steps>
+  </entry>
+  <entry id="0007" noun="launcher" verb="compose">
+    <handler type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Services.LauncherService07" />
+    <validator type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Strategies.LauncherStrategy07" />
+    <telemetry event="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Telemetry.LauncherSignal07" />
+    <resource key="Launcher.Resource.07" culture="en-US" />
+    <steps>
+      <step order="1" action="compose" />
+      <step order="2" action="validate-launcher" />
+      <step order="3" action="commit-launcher" />
+    </steps>
+  </entry>
+  <entry id="0008" noun="registry" verb="host">
+    <handler type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Services.RegistryService08" />
+    <validator type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Strategies.RegistryStrategy08" />
+    <telemetry event="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Telemetry.RegistrySignal08" />
+    <resource key="Registry.Resource.08" culture="en-US" />
+    <steps>
+      <step order="1" action="host" />
+      <step order="2" action="validate-registry" />
+      <step order="3" action="commit-registry" />
+    </steps>
+  </entry>
+  <entry id="0009" noun="schema" verb="bind">
+    <handler type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Services.SchemaService09" />
+    <validator type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Strategies.SchemaStrategy09" />
+    <telemetry event="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Telemetry.SchemaSignal09" />
+    <resource key="Schema.Resource.09" culture="en-US" />
+    <steps>
+      <step order="1" action="bind" />
+      <step order="2" action="validate-schema" />
+      <step order="3" action="commit-schema" />
+    </steps>
+  </entry>
+  <entry id="0010" noun="surface" verb="surface">
+    <handler type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Services.SurfaceService10" />
+    <validator type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Strategies.SurfaceStrategy10" />
+    <telemetry event="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Telemetry.SurfaceSignal10" />
+    <resource key="Surface.Resource.10" culture="en-US" />
+    <steps>
+      <step order="1" action="surface" />
+      <step order="2" action="validate-surface" />
+      <step order="3" action="commit-surface" />
+    </steps>
+  </entry>
+  <entry id="0011" noun="binding" verb="package">
+    <handler type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Services.BindingService11" />
+    <validator type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Strategies.BindingStrategy11" />
+    <telemetry event="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Telemetry.BindingSignal11" />
+    <resource key="Binding.Resource.11" culture="en-US" />
+    <steps>
+      <step order="1" action="package" />
+      <step order="2" action="validate-binding" />
+      <step order="3" action="commit-binding" />
+    </steps>
+  </entry>
+  <entry id="0012" noun="palette" verb="discover">
+    <handler type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Services.PaletteService12" />
+    <validator type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Strategies.PaletteStrategy12" />
+    <telemetry event="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Telemetry.PaletteSignal12" />
+    <resource key="Palette.Resource.12" culture="en-US" />
+    <steps>
+      <step order="1" action="discover" />
+      <step order="2" action="validate-palette" />
+      <step order="3" action="commit-palette" />
+    </steps>
+  </entry>
+  <entry id="0013" noun="launcher" verb="compose">
+    <handler type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Services.LauncherService13" />
+    <validator type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Strategies.LauncherStrategy13" />
+    <telemetry event="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Telemetry.LauncherSignal13" />
+    <resource key="Launcher.Resource.13" culture="en-US" />
+    <steps>
+      <step order="1" action="compose" />
+      <step order="2" action="validate-launcher" />
+      <step order="3" action="commit-launcher" />
+    </steps>
+  </entry>
+  <entry id="0014" noun="registry" verb="host">
+    <handler type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Services.RegistryService14" />
+    <validator type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Strategies.RegistryStrategy14" />
+    <telemetry event="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Telemetry.RegistrySignal14" />
+    <resource key="Registry.Resource.14" culture="en-US" />
+    <steps>
+      <step order="1" action="host" />
+      <step order="2" action="validate-registry" />
+      <step order="3" action="commit-registry" />
+    </steps>
+  </entry>
+  <entry id="0015" noun="schema" verb="bind">
+    <handler type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Services.SchemaService15" />
+    <validator type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Strategies.SchemaStrategy15" />
+    <telemetry event="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Telemetry.SchemaSignal15" />
+    <resource key="Schema.Resource.15" culture="en-US" />
+    <steps>
+      <step order="1" action="bind" />
+      <step order="2" action="validate-schema" />
+      <step order="3" action="commit-schema" />
+    </steps>
+  </entry>
+  <entry id="0016" noun="surface" verb="surface">
+    <handler type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Services.SurfaceService16" />
+    <validator type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Strategies.SurfaceStrategy16" />
+    <telemetry event="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Telemetry.SurfaceSignal16" />
+    <resource key="Surface.Resource.16" culture="en-US" />
+    <steps>
+      <step order="1" action="surface" />
+      <step order="2" action="validate-surface" />
+      <step order="3" action="commit-surface" />
+    </steps>
+  </entry>
+  <entry id="0017" noun="binding" verb="package">
+    <handler type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Services.BindingService17" />
+    <validator type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Strategies.BindingStrategy17" />
+    <telemetry event="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Telemetry.BindingSignal17" />
+    <resource key="Binding.Resource.17" culture="en-US" />
+    <steps>
+      <step order="1" action="package" />
+      <step order="2" action="validate-binding" />
+      <step order="3" action="commit-binding" />
+    </steps>
+  </entry>
+  <entry id="0018" noun="palette" verb="discover">
+    <handler type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Services.PaletteService18" />
+    <validator type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Strategies.PaletteStrategy18" />
+    <telemetry event="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Telemetry.PaletteSignal18" />
+    <resource key="Palette.Resource.18" culture="en-US" />
+    <steps>
+      <step order="1" action="discover" />
+      <step order="2" action="validate-palette" />
+      <step order="3" action="commit-palette" />
+    </steps>
+  </entry>
+  <entry id="0019" noun="launcher" verb="compose">
+    <handler type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Services.LauncherService19" />
+    <validator type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Strategies.LauncherStrategy19" />
+    <telemetry event="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Telemetry.LauncherSignal19" />
+    <resource key="Launcher.Resource.19" culture="en-US" />
+    <steps>
+      <step order="1" action="compose" />
+      <step order="2" action="validate-launcher" />
+      <step order="3" action="commit-launcher" />
+    </steps>
+  </entry>
+  <entry id="0020" noun="registry" verb="host">
+    <handler type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Services.RegistryService20" />
+    <validator type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Strategies.RegistryStrategy20" />
+    <telemetry event="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Telemetry.RegistrySignal20" />
+    <resource key="Registry.Resource.20" culture="en-US" />
+    <steps>
+      <step order="1" action="host" />
+      <step order="2" action="validate-registry" />
+      <step order="3" action="commit-registry" />
+    </steps>
+  </entry>
+  <entry id="0021" noun="schema" verb="bind">
+    <handler type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Services.SchemaService21" />
+    <validator type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Strategies.SchemaStrategy21" />
+    <telemetry event="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Telemetry.SchemaSignal21" />
+    <resource key="Schema.Resource.21" culture="en-US" />
+    <steps>
+      <step order="1" action="bind" />
+      <step order="2" action="validate-schema" />
+      <step order="3" action="commit-schema" />
+    </steps>
+  </entry>
+  <entry id="0022" noun="surface" verb="surface">
+    <handler type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Services.SurfaceService22" />
+    <validator type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Strategies.SurfaceStrategy22" />
+    <telemetry event="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Telemetry.SurfaceSignal22" />
+    <resource key="Surface.Resource.22" culture="en-US" />
+    <steps>
+      <step order="1" action="surface" />
+      <step order="2" action="validate-surface" />
+      <step order="3" action="commit-surface" />
+    </steps>
+  </entry>
+  <entry id="0023" noun="binding" verb="package">
+    <handler type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Services.BindingService23" />
+    <validator type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Strategies.BindingStrategy23" />
+    <telemetry event="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Telemetry.BindingSignal23" />
+    <resource key="Binding.Resource.23" culture="en-US" />
+    <steps>
+      <step order="1" action="package" />
+      <step order="2" action="validate-binding" />
+      <step order="3" action="commit-binding" />
+    </steps>
+  </entry>
+  <entry id="0024" noun="palette" verb="discover">
+    <handler type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Services.PaletteService24" />
+    <validator type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Strategies.PaletteStrategy24" />
+    <telemetry event="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Telemetry.PaletteSignal24" />
+    <resource key="Palette.Resource.24" culture="en-US" />
+    <steps>
+      <step order="1" action="discover" />
+      <step order="2" action="validate-palette" />
+      <step order="3" action="commit-palette" />
+    </steps>
+  </entry>
+  <entry id="0025" noun="launcher" verb="compose">
+    <handler type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Services.LauncherService25" />
+    <validator type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Strategies.LauncherStrategy25" />
+    <telemetry event="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Telemetry.LauncherSignal25" />
+    <resource key="Launcher.Resource.25" culture="en-US" />
+    <steps>
+      <step order="1" action="compose" />
+      <step order="2" action="validate-launcher" />
+      <step order="3" action="commit-launcher" />
+    </steps>
+  </entry>
+  <entry id="0026" noun="registry" verb="host">
+    <handler type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Services.RegistryService26" />
+    <validator type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Strategies.RegistryStrategy26" />
+    <telemetry event="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Telemetry.RegistrySignal26" />
+    <resource key="Registry.Resource.26" culture="en-US" />
+    <steps>
+      <step order="1" action="host" />
+      <step order="2" action="validate-registry" />
+      <step order="3" action="commit-registry" />
+    </steps>
+  </entry>
+  <entry id="0027" noun="schema" verb="bind">
+    <handler type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Services.SchemaService27" />
+    <validator type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Strategies.SchemaStrategy27" />
+    <telemetry event="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Telemetry.SchemaSignal27" />
+    <resource key="Schema.Resource.27" culture="en-US" />
+    <steps>
+      <step order="1" action="bind" />
+      <step order="2" action="validate-schema" />
+      <step order="3" action="commit-schema" />
+    </steps>
+  </entry>
+  <entry id="0028" noun="surface" verb="surface">
+    <handler type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Services.SurfaceService28" />
+    <validator type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Strategies.SurfaceStrategy28" />
+    <telemetry event="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Telemetry.SurfaceSignal28" />
+    <resource key="Surface.Resource.28" culture="en-US" />
+    <steps>
+      <step order="1" action="surface" />
+      <step order="2" action="validate-surface" />
+      <step order="3" action="commit-surface" />
+    </steps>
+  </entry>
+  <entry id="0029" noun="binding" verb="package">
+    <handler type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Services.BindingService29" />
+    <validator type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Strategies.BindingStrategy29" />
+    <telemetry event="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Telemetry.BindingSignal29" />
+    <resource key="Binding.Resource.29" culture="en-US" />
+    <steps>
+      <step order="1" action="package" />
+      <step order="2" action="validate-binding" />
+      <step order="3" action="commit-binding" />
+    </steps>
+  </entry>
+  <entry id="0030" noun="palette" verb="discover">
+    <handler type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Services.PaletteService30" />
+    <validator type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Strategies.PaletteStrategy30" />
+    <telemetry event="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Telemetry.PaletteSignal30" />
+    <resource key="Palette.Resource.30" culture="en-US" />
+    <steps>
+      <step order="1" action="discover" />
+      <step order="2" action="validate-palette" />
+      <step order="3" action="commit-palette" />
+    </steps>
+  </entry>
+  <entry id="0031" noun="launcher" verb="compose">
+    <handler type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Services.LauncherService31" />
+    <validator type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Strategies.LauncherStrategy31" />
+    <telemetry event="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Telemetry.LauncherSignal31" />
+    <resource key="Launcher.Resource.31" culture="en-US" />
+    <steps>
+      <step order="1" action="compose" />
+      <step order="2" action="validate-launcher" />
+      <step order="3" action="commit-launcher" />
+    </steps>
+  </entry>
+  <entry id="0032" noun="registry" verb="host">
+    <handler type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Services.RegistryService32" />
+    <validator type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Strategies.RegistryStrategy32" />
+    <telemetry event="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Telemetry.RegistrySignal32" />
+    <resource key="Registry.Resource.32" culture="en-US" />
+    <steps>
+      <step order="1" action="host" />
+      <step order="2" action="validate-registry" />
+      <step order="3" action="commit-registry" />
+    </steps>
+  </entry>
+  <entry id="0033" noun="schema" verb="bind">
+    <handler type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Services.SchemaService33" />
+    <validator type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Strategies.SchemaStrategy33" />
+    <telemetry event="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Telemetry.SchemaSignal33" />
+    <resource key="Schema.Resource.33" culture="en-US" />
+    <steps>
+      <step order="1" action="bind" />
+      <step order="2" action="validate-schema" />
+      <step order="3" action="commit-schema" />
+    </steps>
+  </entry>
+  <entry id="0034" noun="surface" verb="surface">
+    <handler type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Services.SurfaceService34" />
+    <validator type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Strategies.SurfaceStrategy34" />
+    <telemetry event="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Telemetry.SurfaceSignal34" />
+    <resource key="Surface.Resource.34" culture="en-US" />
+    <steps>
+      <step order="1" action="surface" />
+      <step order="2" action="validate-surface" />
+      <step order="3" action="commit-surface" />
+    </steps>
+  </entry>
+  <entry id="0035" noun="binding" verb="package">
+    <handler type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Services.BindingService35" />
+    <validator type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Strategies.BindingStrategy35" />
+    <telemetry event="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Telemetry.BindingSignal35" />
+    <resource key="Binding.Resource.35" culture="en-US" />
+    <steps>
+      <step order="1" action="package" />
+      <step order="2" action="validate-binding" />
+      <step order="3" action="commit-binding" />
+    </steps>
+  </entry>
+  <entry id="0036" noun="palette" verb="discover">
+    <handler type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Services.PaletteService36" />
+    <validator type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Strategies.PaletteStrategy36" />
+    <telemetry event="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Telemetry.PaletteSignal36" />
+    <resource key="Palette.Resource.36" culture="en-US" />
+    <steps>
+      <step order="1" action="discover" />
+      <step order="2" action="validate-palette" />
+      <step order="3" action="commit-palette" />
+    </steps>
+  </entry>
+  <entry id="0037" noun="launcher" verb="compose">
+    <handler type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Services.LauncherService37" />
+    <validator type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Strategies.LauncherStrategy37" />
+    <telemetry event="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Telemetry.LauncherSignal37" />
+    <resource key="Launcher.Resource.37" culture="en-US" />
+    <steps>
+      <step order="1" action="compose" />
+      <step order="2" action="validate-launcher" />
+      <step order="3" action="commit-launcher" />
+    </steps>
+  </entry>
+  <entry id="0038" noun="registry" verb="host">
+    <handler type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Services.RegistryService38" />
+    <validator type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Strategies.RegistryStrategy38" />
+    <telemetry event="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Telemetry.RegistrySignal38" />
+    <resource key="Registry.Resource.38" culture="en-US" />
+    <steps>
+      <step order="1" action="host" />
+      <step order="2" action="validate-registry" />
+      <step order="3" action="commit-registry" />
+    </steps>
+  </entry>
+  <entry id="0039" noun="schema" verb="bind">
+    <handler type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Services.SchemaService39" />
+    <validator type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Strategies.SchemaStrategy39" />
+    <telemetry event="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Telemetry.SchemaSignal39" />
+    <resource key="Schema.Resource.39" culture="en-US" />
+    <steps>
+      <step order="1" action="bind" />
+      <step order="2" action="validate-schema" />
+      <step order="3" action="commit-schema" />
+    </steps>
+  </entry>
+  <entry id="0040" noun="surface" verb="surface">
+    <handler type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Services.SurfaceService40" />
+    <validator type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Strategies.SurfaceStrategy40" />
+    <telemetry event="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Telemetry.SurfaceSignal40" />
+    <resource key="Surface.Resource.40" culture="en-US" />
+    <steps>
+      <step order="1" action="surface" />
+      <step order="2" action="validate-surface" />
+      <step order="3" action="commit-surface" />
+    </steps>
+  </entry>
+  <entry id="0041" noun="binding" verb="package">
+    <handler type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Services.BindingService41" />
+    <validator type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Strategies.BindingStrategy41" />
+    <telemetry event="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Telemetry.BindingSignal41" />
+    <resource key="Binding.Resource.41" culture="en-US" />
+    <steps>
+      <step order="1" action="package" />
+      <step order="2" action="validate-binding" />
+      <step order="3" action="commit-binding" />
+    </steps>
+  </entry>
+  <entry id="0042" noun="palette" verb="discover">
+    <handler type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Services.PaletteService42" />
+    <validator type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Strategies.PaletteStrategy42" />
+    <telemetry event="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Telemetry.PaletteSignal42" />
+    <resource key="Palette.Resource.42" culture="en-US" />
+    <steps>
+      <step order="1" action="discover" />
+      <step order="2" action="validate-palette" />
+      <step order="3" action="commit-palette" />
+    </steps>
+  </entry>
+  <entry id="0043" noun="launcher" verb="compose">
+    <handler type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Services.LauncherService43" />
+    <validator type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Strategies.LauncherStrategy43" />
+    <telemetry event="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Telemetry.LauncherSignal43" />
+    <resource key="Launcher.Resource.43" culture="en-US" />
+    <steps>
+      <step order="1" action="compose" />
+      <step order="2" action="validate-launcher" />
+      <step order="3" action="commit-launcher" />
+    </steps>
+  </entry>
+  <entry id="0044" noun="registry" verb="host">
+    <handler type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Services.RegistryService44" />
+    <validator type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Strategies.RegistryStrategy44" />
+    <telemetry event="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Telemetry.RegistrySignal44" />
+    <resource key="Registry.Resource.44" culture="en-US" />
+    <steps>
+      <step order="1" action="host" />
+      <step order="2" action="validate-registry" />
+      <step order="3" action="commit-registry" />
+    </steps>
+  </entry>
+  <entry id="0045" noun="schema" verb="bind">
+    <handler type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Services.SchemaService45" />
+    <validator type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Strategies.SchemaStrategy45" />
+    <telemetry event="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Telemetry.SchemaSignal45" />
+    <resource key="Schema.Resource.45" culture="en-US" />
+    <steps>
+      <step order="1" action="bind" />
+      <step order="2" action="validate-schema" />
+      <step order="3" action="commit-schema" />
+    </steps>
+  </entry>
+  <entry id="0046" noun="surface" verb="surface">
+    <handler type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Services.SurfaceService46" />
+    <validator type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Strategies.SurfaceStrategy46" />
+    <telemetry event="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Telemetry.SurfaceSignal46" />
+    <resource key="Surface.Resource.46" culture="en-US" />
+    <steps>
+      <step order="1" action="surface" />
+      <step order="2" action="validate-surface" />
+      <step order="3" action="commit-surface" />
+    </steps>
+  </entry>
+  <entry id="0047" noun="binding" verb="package">
+    <handler type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Services.BindingService47" />
+    <validator type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Strategies.BindingStrategy47" />
+    <telemetry event="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Telemetry.BindingSignal47" />
+    <resource key="Binding.Resource.47" culture="en-US" />
+    <steps>
+      <step order="1" action="package" />
+      <step order="2" action="validate-binding" />
+      <step order="3" action="commit-binding" />
+    </steps>
+  </entry>
+  <entry id="0048" noun="palette" verb="discover">
+    <handler type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Services.PaletteService48" />
+    <validator type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Strategies.PaletteStrategy48" />
+    <telemetry event="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Telemetry.PaletteSignal48" />
+    <resource key="Palette.Resource.48" culture="en-US" />
+    <steps>
+      <step order="1" action="discover" />
+      <step order="2" action="validate-palette" />
+      <step order="3" action="commit-palette" />
+    </steps>
+  </entry>
+  <entry id="0049" noun="launcher" verb="compose">
+    <handler type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Services.LauncherService49" />
+    <validator type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Strategies.LauncherStrategy49" />
+    <telemetry event="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Telemetry.LauncherSignal49" />
+    <resource key="Launcher.Resource.49" culture="en-US" />
+    <steps>
+      <step order="1" action="compose" />
+      <step order="2" action="validate-launcher" />
+      <step order="3" action="commit-launcher" />
+    </steps>
+  </entry>
+  <entry id="0050" noun="registry" verb="host">
+    <handler type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Services.RegistryService50" />
+    <validator type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Strategies.RegistryStrategy50" />
+    <telemetry event="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Telemetry.RegistrySignal50" />
+    <resource key="Registry.Resource.50" culture="en-US" />
+    <steps>
+      <step order="1" action="host" />
+      <step order="2" action="validate-registry" />
+      <step order="3" action="commit-registry" />
+    </steps>
+  </entry>
+  <entry id="0051" noun="schema" verb="bind">
+    <handler type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Services.SchemaService51" />
+    <validator type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Strategies.SchemaStrategy51" />
+    <telemetry event="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Telemetry.SchemaSignal51" />
+    <resource key="Schema.Resource.51" culture="en-US" />
+    <steps>
+      <step order="1" action="bind" />
+      <step order="2" action="validate-schema" />
+      <step order="3" action="commit-schema" />
+    </steps>
+  </entry>
+  <entry id="0052" noun="surface" verb="surface">
+    <handler type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Services.SurfaceService52" />
+    <validator type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Strategies.SurfaceStrategy52" />
+    <telemetry event="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Telemetry.SurfaceSignal52" />
+    <resource key="Surface.Resource.52" culture="en-US" />
+    <steps>
+      <step order="1" action="surface" />
+      <step order="2" action="validate-surface" />
+      <step order="3" action="commit-surface" />
+    </steps>
+  </entry>
+  <entry id="0053" noun="binding" verb="package">
+    <handler type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Services.BindingService53" />
+    <validator type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Strategies.BindingStrategy53" />
+    <telemetry event="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Telemetry.BindingSignal53" />
+    <resource key="Binding.Resource.53" culture="en-US" />
+    <steps>
+      <step order="1" action="package" />
+      <step order="2" action="validate-binding" />
+      <step order="3" action="commit-binding" />
+    </steps>
+  </entry>
+  <entry id="0054" noun="palette" verb="discover">
+    <handler type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Services.PaletteService54" />
+    <validator type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Strategies.PaletteStrategy54" />
+    <telemetry event="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Telemetry.PaletteSignal54" />
+    <resource key="Palette.Resource.54" culture="en-US" />
+    <steps>
+      <step order="1" action="discover" />
+      <step order="2" action="validate-palette" />
+      <step order="3" action="commit-palette" />
+    </steps>
+  </entry>
+  <entry id="0055" noun="launcher" verb="compose">
+    <handler type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Services.LauncherService55" />
+    <validator type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Strategies.LauncherStrategy55" />
+    <telemetry event="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Telemetry.LauncherSignal55" />
+    <resource key="Launcher.Resource.55" culture="en-US" />
+    <steps>
+      <step order="1" action="compose" />
+      <step order="2" action="validate-launcher" />
+      <step order="3" action="commit-launcher" />
+    </steps>
+  </entry>
+  <entry id="0056" noun="registry" verb="host">
+    <handler type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Services.RegistryService56" />
+    <validator type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Strategies.RegistryStrategy56" />
+    <telemetry event="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Telemetry.RegistrySignal56" />
+    <resource key="Registry.Resource.56" culture="en-US" />
+    <steps>
+      <step order="1" action="host" />
+      <step order="2" action="validate-registry" />
+      <step order="3" action="commit-registry" />
+    </steps>
+  </entry>
+  <entry id="0057" noun="schema" verb="bind">
+    <handler type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Services.SchemaService57" />
+    <validator type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Strategies.SchemaStrategy57" />
+    <telemetry event="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Telemetry.SchemaSignal57" />
+    <resource key="Schema.Resource.57" culture="en-US" />
+    <steps>
+      <step order="1" action="bind" />
+      <step order="2" action="validate-schema" />
+      <step order="3" action="commit-schema" />
+    </steps>
+  </entry>
+  <entry id="0058" noun="surface" verb="surface">
+    <handler type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Services.SurfaceService58" />
+    <validator type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Strategies.SurfaceStrategy58" />
+    <telemetry event="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Telemetry.SurfaceSignal58" />
+    <resource key="Surface.Resource.58" culture="en-US" />
+    <steps>
+      <step order="1" action="surface" />
+      <step order="2" action="validate-surface" />
+      <step order="3" action="commit-surface" />
+    </steps>
+  </entry>
+  <entry id="0059" noun="binding" verb="package">
+    <handler type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Services.BindingService59" />
+    <validator type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Strategies.BindingStrategy59" />
+    <telemetry event="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Telemetry.BindingSignal59" />
+    <resource key="Binding.Resource.59" culture="en-US" />
+    <steps>
+      <step order="1" action="package" />
+      <step order="2" action="validate-binding" />
+      <step order="3" action="commit-binding" />
+    </steps>
+  </entry>
+  <entry id="0060" noun="palette" verb="discover">
+    <handler type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Services.PaletteService60" />
+    <validator type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Strategies.PaletteStrategy60" />
+    <telemetry event="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Telemetry.PaletteSignal60" />
+    <resource key="Palette.Resource.60" culture="en-US" />
+    <steps>
+      <step order="1" action="discover" />
+      <step order="2" action="validate-palette" />
+      <step order="3" action="commit-palette" />
+    </steps>
+  </entry>
+  <entry id="0061" noun="launcher" verb="compose">
+    <handler type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Services.LauncherService61" />
+    <validator type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Strategies.LauncherStrategy61" />
+    <telemetry event="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Telemetry.LauncherSignal61" />
+    <resource key="Launcher.Resource.61" culture="en-US" />
+    <steps>
+      <step order="1" action="compose" />
+      <step order="2" action="validate-launcher" />
+      <step order="3" action="commit-launcher" />
+    </steps>
+  </entry>
+  <entry id="0062" noun="registry" verb="host">
+    <handler type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Services.RegistryService62" />
+    <validator type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Strategies.RegistryStrategy62" />
+    <telemetry event="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Telemetry.RegistrySignal62" />
+    <resource key="Registry.Resource.62" culture="en-US" />
+    <steps>
+      <step order="1" action="host" />
+      <step order="2" action="validate-registry" />
+      <step order="3" action="commit-registry" />
+    </steps>
+  </entry>
+  <entry id="0063" noun="schema" verb="bind">
+    <handler type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Services.SchemaService63" />
+    <validator type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Strategies.SchemaStrategy63" />
+    <telemetry event="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Telemetry.SchemaSignal63" />
+    <resource key="Schema.Resource.63" culture="en-US" />
+    <steps>
+      <step order="1" action="bind" />
+      <step order="2" action="validate-schema" />
+      <step order="3" action="commit-schema" />
+    </steps>
+  </entry>
+  <entry id="0064" noun="surface" verb="surface">
+    <handler type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Services.SurfaceService64" />
+    <validator type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Strategies.SurfaceStrategy64" />
+    <telemetry event="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Telemetry.SurfaceSignal64" />
+    <resource key="Surface.Resource.64" culture="en-US" />
+    <steps>
+      <step order="1" action="surface" />
+      <step order="2" action="validate-surface" />
+      <step order="3" action="commit-surface" />
+    </steps>
+  </entry>
+  <entry id="0065" noun="binding" verb="package">
+    <handler type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Services.BindingService65" />
+    <validator type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Strategies.BindingStrategy65" />
+    <telemetry event="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Telemetry.BindingSignal65" />
+    <resource key="Binding.Resource.65" culture="en-US" />
+    <steps>
+      <step order="1" action="package" />
+      <step order="2" action="validate-binding" />
+      <step order="3" action="commit-binding" />
+    </steps>
+  </entry>
+  <entry id="0066" noun="palette" verb="discover">
+    <handler type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Services.PaletteService66" />
+    <validator type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Strategies.PaletteStrategy66" />
+    <telemetry event="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Telemetry.PaletteSignal66" />
+    <resource key="Palette.Resource.66" culture="en-US" />
+    <steps>
+      <step order="1" action="discover" />
+      <step order="2" action="validate-palette" />
+      <step order="3" action="commit-palette" />
+    </steps>
+  </entry>
+  <entry id="0067" noun="launcher" verb="compose">
+    <handler type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Services.LauncherService67" />
+    <validator type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Strategies.LauncherStrategy67" />
+    <telemetry event="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Telemetry.LauncherSignal67" />
+    <resource key="Launcher.Resource.67" culture="en-US" />
+    <steps>
+      <step order="1" action="compose" />
+      <step order="2" action="validate-launcher" />
+      <step order="3" action="commit-launcher" />
+    </steps>
+  </entry>
+  <entry id="0068" noun="registry" verb="host">
+    <handler type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Services.RegistryService68" />
+    <validator type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Strategies.RegistryStrategy68" />
+    <telemetry event="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Telemetry.RegistrySignal68" />
+    <resource key="Registry.Resource.68" culture="en-US" />
+    <steps>
+      <step order="1" action="host" />
+      <step order="2" action="validate-registry" />
+      <step order="3" action="commit-registry" />
+    </steps>
+  </entry>
+  <entry id="0069" noun="schema" verb="bind">
+    <handler type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Services.SchemaService69" />
+    <validator type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Strategies.SchemaStrategy69" />
+    <telemetry event="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Telemetry.SchemaSignal69" />
+    <resource key="Schema.Resource.69" culture="en-US" />
+    <steps>
+      <step order="1" action="bind" />
+      <step order="2" action="validate-schema" />
+      <step order="3" action="commit-schema" />
+    </steps>
+  </entry>
+  <entry id="0070" noun="surface" verb="surface">
+    <handler type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Services.SurfaceService70" />
+    <validator type="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Strategies.SurfaceStrategy70" />
+    <telemetry event="SyntheticScale.SDKExtensions.Connector07SurfaceBroker.Telemetry.SurfaceSignal70" />
+    <resource key="Surface.Resource.70" culture="en-US" />
+    <steps>
+      <step order="1" action="surface" />
+      <step order="2" action="validate-surface" />
+      <step order="3" action="commit-surface" />
+    </steps>
+  </entry>
+</catalog>

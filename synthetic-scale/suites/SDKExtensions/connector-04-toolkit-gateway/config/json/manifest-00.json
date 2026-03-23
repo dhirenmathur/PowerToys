@@ -1,0 +1,205 @@
+{
+  "packId": "connector-04-toolkit-gateway",
+  "rules": [
+    {
+      "id": "connector-04-toolkit-gateway-00-000",
+      "handler": "SyntheticScale.SDKExtensions.Connector04ToolkitGateway.Services.ToolkitService00",
+      "strategy": "SyntheticScale.SDKExtensions.Connector04ToolkitGateway.Strategies.ToolkitStrategy00",
+      "action": "package",
+      "priority": 1,
+      "enabled": false
+    },
+    {
+      "id": "connector-04-toolkit-gateway-00-001",
+      "handler": "SyntheticScale.SDKExtensions.Connector04ToolkitGateway.Services.HostService01",
+      "strategy": "SyntheticScale.SDKExtensions.Connector04ToolkitGateway.Strategies.HostStrategy01",
+      "action": "resolve",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-toolkit-gateway-00-002",
+      "handler": "SyntheticScale.SDKExtensions.Connector04ToolkitGateway.Services.CommandService02",
+      "strategy": "SyntheticScale.SDKExtensions.Connector04ToolkitGateway.Strategies.CommandStrategy02",
+      "action": "emit",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-toolkit-gateway-00-003",
+      "handler": "SyntheticScale.SDKExtensions.Connector04ToolkitGateway.Services.PaletteService03",
+      "strategy": "SyntheticScale.SDKExtensions.Connector04ToolkitGateway.Strategies.PaletteStrategy03",
+      "action": "discover",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-toolkit-gateway-00-004",
+      "handler": "SyntheticScale.SDKExtensions.Connector04ToolkitGateway.Services.LauncherService04",
+      "strategy": "SyntheticScale.SDKExtensions.Connector04ToolkitGateway.Strategies.LauncherStrategy04",
+      "action": "compose",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-toolkit-gateway-00-005",
+      "handler": "SyntheticScale.SDKExtensions.Connector04ToolkitGateway.Services.RegistryService05",
+      "strategy": "SyntheticScale.SDKExtensions.Connector04ToolkitGateway.Strategies.RegistryStrategy05",
+      "action": "host",
+      "priority": 6,
+      "enabled": false
+    },
+    {
+      "id": "connector-04-toolkit-gateway-00-006",
+      "handler": "SyntheticScale.SDKExtensions.Connector04ToolkitGateway.Services.ToolkitService06",
+      "strategy": "SyntheticScale.SDKExtensions.Connector04ToolkitGateway.Strategies.ToolkitStrategy06",
+      "action": "package",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-toolkit-gateway-00-007",
+      "handler": "SyntheticScale.SDKExtensions.Connector04ToolkitGateway.Services.HostService07",
+      "strategy": "SyntheticScale.SDKExtensions.Connector04ToolkitGateway.Strategies.HostStrategy07",
+      "action": "resolve",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-toolkit-gateway-00-008",
+      "handler": "SyntheticScale.SDKExtensions.Connector04ToolkitGateway.Services.CommandService08",
+      "strategy": "SyntheticScale.SDKExtensions.Connector04ToolkitGateway.Strategies.CommandStrategy08",
+      "action": "emit",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-toolkit-gateway-00-009",
+      "handler": "SyntheticScale.SDKExtensions.Connector04ToolkitGateway.Services.PaletteService09",
+      "strategy": "SyntheticScale.SDKExtensions.Connector04ToolkitGateway.Strategies.PaletteStrategy09",
+      "action": "discover",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-toolkit-gateway-00-010",
+      "handler": "SyntheticScale.SDKExtensions.Connector04ToolkitGateway.Services.LauncherService10",
+      "strategy": "SyntheticScale.SDKExtensions.Connector04ToolkitGateway.Strategies.LauncherStrategy10",
+      "action": "compose",
+      "priority": 4,
+      "enabled": false
+    },
+    {
+      "id": "connector-04-toolkit-gateway-00-011",
+      "handler": "SyntheticScale.SDKExtensions.Connector04ToolkitGateway.Services.RegistryService11",
+      "strategy": "SyntheticScale.SDKExtensions.Connector04ToolkitGateway.Strategies.RegistryStrategy11",
+      "action": "host",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-toolkit-gateway-00-012",
+      "handler": "SyntheticScale.SDKExtensions.Connector04ToolkitGateway.Services.ToolkitService12",
+      "strategy": "SyntheticScale.SDKExtensions.Connector04ToolkitGateway.Strategies.ToolkitStrategy12",
+      "action": "package",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-toolkit-gateway-00-013",
+      "handler": "SyntheticScale.SDKExtensions.Connector04ToolkitGateway.Services.HostService13",
+      "strategy": "SyntheticScale.SDKExtensions.Connector04ToolkitGateway.Strategies.HostStrategy13",
+      "action": "resolve",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-toolkit-gateway-00-014",
+      "handler": "SyntheticScale.SDKExtensions.Connector04ToolkitGateway.Services.CommandService14",
+      "strategy": "SyntheticScale.SDKExtensions.Connector04ToolkitGateway.Strategies.CommandStrategy14",
+      "action": "emit",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-toolkit-gateway-00-015",
+      "handler": "SyntheticScale.SDKExtensions.Connector04ToolkitGateway.Services.PaletteService15",
+      "strategy": "SyntheticScale.SDKExtensions.Connector04ToolkitGateway.Strategies.PaletteStrategy15",
+      "action": "discover",
+      "priority": 2,
+      "enabled": false
+    },
+    {
+      "id": "connector-04-toolkit-gateway-00-016",
+      "handler": "SyntheticScale.SDKExtensions.Connector04ToolkitGateway.Services.LauncherService16",
+      "strategy": "SyntheticScale.SDKExtensions.Connector04ToolkitGateway.Strategies.LauncherStrategy16",
+      "action": "compose",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-toolkit-gateway-00-017",
+      "handler": "SyntheticScale.SDKExtensions.Connector04ToolkitGateway.Services.RegistryService17",
+      "strategy": "SyntheticScale.SDKExtensions.Connector04ToolkitGateway.Strategies.RegistryStrategy17",
+      "action": "host",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-toolkit-gateway-00-018",
+      "handler": "SyntheticScale.SDKExtensions.Connector04ToolkitGateway.Services.ToolkitService18",
+      "strategy": "SyntheticScale.SDKExtensions.Connector04ToolkitGateway.Strategies.ToolkitStrategy18",
+      "action": "package",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-toolkit-gateway-00-019",
+      "handler": "SyntheticScale.SDKExtensions.Connector04ToolkitGateway.Services.HostService19",
+      "strategy": "SyntheticScale.SDKExtensions.Connector04ToolkitGateway.Strategies.HostStrategy19",
+      "action": "resolve",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-toolkit-gateway-00-020",
+      "handler": "SyntheticScale.SDKExtensions.Connector04ToolkitGateway.Services.CommandService20",
+      "strategy": "SyntheticScale.SDKExtensions.Connector04ToolkitGateway.Strategies.CommandStrategy20",
+      "action": "emit",
+      "priority": 7,
+      "enabled": false
+    },
+    {
+      "id": "connector-04-toolkit-gateway-00-021",
+      "handler": "SyntheticScale.SDKExtensions.Connector04ToolkitGateway.Services.PaletteService21",
+      "strategy": "SyntheticScale.SDKExtensions.Connector04ToolkitGateway.Strategies.PaletteStrategy21",
+      "action": "discover",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-toolkit-gateway-00-022",
+      "handler": "SyntheticScale.SDKExtensions.Connector04ToolkitGateway.Services.LauncherService22",
+      "strategy": "SyntheticScale.SDKExtensions.Connector04ToolkitGateway.Strategies.LauncherStrategy22",
+      "action": "compose",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-toolkit-gateway-00-023",
+      "handler": "SyntheticScale.SDKExtensions.Connector04ToolkitGateway.Services.RegistryService23",
+      "strategy": "SyntheticScale.SDKExtensions.Connector04ToolkitGateway.Strategies.RegistryStrategy23",
+      "action": "host",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-toolkit-gateway-00-024",
+      "handler": "SyntheticScale.SDKExtensions.Connector04ToolkitGateway.Services.ToolkitService24",
+      "strategy": "SyntheticScale.SDKExtensions.Connector04ToolkitGateway.Strategies.ToolkitStrategy24",
+      "action": "package",
+      "priority": 4,
+      "enabled": true
+    }
+  ]
+}

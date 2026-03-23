@@ -1,0 +1,118 @@
+{
+  "contract": "PackManifest",
+  "schemaVersion": "1.0",
+  "suite": "SDKExtensions",
+  "packId": "toolchain-01-sdk-forge",
+  "displayName": "Toolchain 01 Sdk Forge",
+  "description": "Toolchain 01 Sdk Forge handles SDK abstractions, extension hosting, plugin contracts, and toolkit packaging flows centered on sdk, extension, contract.",
+  "archetype": "ToolchainPack",
+  "integrationMode": "isolated",
+  "sizeBudget": {
+    "targetFiles": 320,
+    "targetLines": 150000
+  },
+  "domainNouns": [
+    "SDK",
+    "Extension",
+    "Contract",
+    "Toolkit",
+    "Host",
+    "Command"
+  ],
+  "behaviors": [
+    "host",
+    "bind",
+    "surface",
+    "package",
+    "resolve",
+    "emit"
+  ],
+  "inheritanceTree": {
+    "csharp": [
+      "PackAgentBase<TContext, TResult>",
+      "ExecutionCoordinatorBase",
+      "PipelineStrategyBase<TState>"
+    ],
+    "native": [
+      "pack_runtime_state",
+      "pack_provider_vtable",
+      "pack_module_adapter"
+    ]
+  },
+  "settings": [
+    {
+      "name": "sdkPolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how sdk data is processed during host flows."
+    },
+    {
+      "name": "extensionPolicy",
+      "type": "int",
+      "default": 13,
+      "description": "Controls how extension data is processed during bind flows."
+    },
+    {
+      "name": "contractPolicy",
+      "type": "string",
+      "default": "contract",
+      "description": "Controls how contract data is processed during surface flows."
+    },
+    {
+      "name": "toolkitPolicy",
+      "type": "enum",
+      "default": "ToolkitMode",
+      "description": "Controls how toolkit data is processed during package flows."
+    },
+    {
+      "name": "hostPolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how host data is processed during resolve flows."
+    },
+    {
+      "name": "commandPolicy",
+      "type": "int",
+      "default": 17,
+      "description": "Controls how command data is processed during emit flows."
+    }
+  ],
+  "resources": [
+    "SDKResource",
+    "ExtensionResource",
+    "ContractResource",
+    "ToolkitResource",
+    "HostResource",
+    "CommandResource"
+  ],
+  "dependencies": [
+    "sdkextensions.shared.contracts",
+    "sdkextensions.shared.telemetry"
+  ],
+  "tests": [
+    "Validate sdk reconciliation under host flows",
+    "Validate extension reconciliation under bind flows",
+    "Validate contract reconciliation under surface flows",
+    "Validate toolkit reconciliation under package flows"
+  ],
+  "schemas": [
+    "SDKSchema",
+    "ExtensionSchema",
+    "ContractSchema",
+    "ToolkitSchema"
+  ],
+  "generatedArtifacts": {
+    "expectedFiles": 320,
+    "targetLines": 150000,
+    "templateRef": "templates/ToolchainPack.template.json",
+    "graphStressors": [
+      "duplicate-type-names",
+      "partial-classes",
+      "generic-repositories",
+      "xaml-code-behind",
+      "com-style-idl",
+      "schema-to-code-links",
+      "test-production-mirror"
+    ]
+  }
+}

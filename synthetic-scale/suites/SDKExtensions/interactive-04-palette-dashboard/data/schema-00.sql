@@ -1,0 +1,88 @@
+CREATE TABLE IF NOT EXISTS pack_interactive_04_palette_dashboard_00 (
+    id INTEGER PRIMARY KEY,
+    pack_id TEXT NOT NULL,
+    noun TEXT NOT NULL,
+    verb TEXT NOT NULL,
+    weight INTEGER NOT NULL
+);
+
+INSERT INTO pack_interactive_04_palette_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-palette-dashboard', 'toolkit', 'package', 1);
+INSERT INTO pack_interactive_04_palette_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-palette-dashboard', 'host', 'resolve', 2);
+INSERT INTO pack_interactive_04_palette_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-palette-dashboard', 'command', 'emit', 3);
+INSERT INTO pack_interactive_04_palette_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-palette-dashboard', 'palette', 'discover', 4);
+INSERT INTO pack_interactive_04_palette_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-palette-dashboard', 'launcher', 'compose', 5);
+INSERT INTO pack_interactive_04_palette_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-palette-dashboard', 'registry', 'host', 6);
+INSERT INTO pack_interactive_04_palette_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-palette-dashboard', 'toolkit', 'package', 7);
+INSERT INTO pack_interactive_04_palette_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-palette-dashboard', 'host', 'resolve', 8);
+INSERT INTO pack_interactive_04_palette_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-palette-dashboard', 'command', 'emit', 9);
+INSERT INTO pack_interactive_04_palette_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-palette-dashboard', 'palette', 'discover', 10);
+INSERT INTO pack_interactive_04_palette_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-palette-dashboard', 'launcher', 'compose', 11);
+INSERT INTO pack_interactive_04_palette_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-palette-dashboard', 'registry', 'host', 12);
+INSERT INTO pack_interactive_04_palette_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-palette-dashboard', 'toolkit', 'package', 13);
+INSERT INTO pack_interactive_04_palette_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-palette-dashboard', 'host', 'resolve', 14);
+INSERT INTO pack_interactive_04_palette_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-palette-dashboard', 'command', 'emit', 15);
+INSERT INTO pack_interactive_04_palette_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-palette-dashboard', 'palette', 'discover', 16);
+INSERT INTO pack_interactive_04_palette_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-palette-dashboard', 'launcher', 'compose', 17);
+INSERT INTO pack_interactive_04_palette_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-palette-dashboard', 'registry', 'host', 1);
+INSERT INTO pack_interactive_04_palette_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-palette-dashboard', 'toolkit', 'package', 2);
+INSERT INTO pack_interactive_04_palette_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-palette-dashboard', 'host', 'resolve', 3);
+INSERT INTO pack_interactive_04_palette_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-palette-dashboard', 'command', 'emit', 4);
+INSERT INTO pack_interactive_04_palette_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-palette-dashboard', 'palette', 'discover', 5);
+INSERT INTO pack_interactive_04_palette_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-palette-dashboard', 'launcher', 'compose', 6);
+INSERT INTO pack_interactive_04_palette_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-palette-dashboard', 'registry', 'host', 7);
+INSERT INTO pack_interactive_04_palette_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-palette-dashboard', 'toolkit', 'package', 8);
+INSERT INTO pack_interactive_04_palette_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-palette-dashboard', 'host', 'resolve', 9);
+INSERT INTO pack_interactive_04_palette_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-palette-dashboard', 'command', 'emit', 10);
+INSERT INTO pack_interactive_04_palette_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-palette-dashboard', 'palette', 'discover', 11);
+INSERT INTO pack_interactive_04_palette_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-palette-dashboard', 'launcher', 'compose', 12);
+INSERT INTO pack_interactive_04_palette_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-palette-dashboard', 'registry', 'host', 13);
+INSERT INTO pack_interactive_04_palette_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-palette-dashboard', 'toolkit', 'package', 14);
+INSERT INTO pack_interactive_04_palette_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-palette-dashboard', 'host', 'resolve', 15);
+INSERT INTO pack_interactive_04_palette_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-palette-dashboard', 'command', 'emit', 16);
+INSERT INTO pack_interactive_04_palette_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-palette-dashboard', 'palette', 'discover', 17);
+INSERT INTO pack_interactive_04_palette_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-palette-dashboard', 'launcher', 'compose', 1);
+INSERT INTO pack_interactive_04_palette_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-palette-dashboard', 'registry', 'host', 2);
+INSERT INTO pack_interactive_04_palette_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-palette-dashboard', 'toolkit', 'package', 3);
+INSERT INTO pack_interactive_04_palette_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-palette-dashboard', 'host', 'resolve', 4);
+INSERT INTO pack_interactive_04_palette_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-palette-dashboard', 'command', 'emit', 5);
+INSERT INTO pack_interactive_04_palette_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-palette-dashboard', 'palette', 'discover', 6);
+INSERT INTO pack_interactive_04_palette_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-palette-dashboard', 'launcher', 'compose', 7);
+INSERT INTO pack_interactive_04_palette_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-palette-dashboard', 'registry', 'host', 8);
+INSERT INTO pack_interactive_04_palette_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-palette-dashboard', 'toolkit', 'package', 9);
+INSERT INTO pack_interactive_04_palette_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-palette-dashboard', 'host', 'resolve', 10);
+INSERT INTO pack_interactive_04_palette_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-palette-dashboard', 'command', 'emit', 11);
+INSERT INTO pack_interactive_04_palette_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-palette-dashboard', 'palette', 'discover', 12);
+INSERT INTO pack_interactive_04_palette_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-palette-dashboard', 'launcher', 'compose', 13);
+INSERT INTO pack_interactive_04_palette_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-palette-dashboard', 'registry', 'host', 14);
+INSERT INTO pack_interactive_04_palette_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-palette-dashboard', 'toolkit', 'package', 15);
+INSERT INTO pack_interactive_04_palette_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-palette-dashboard', 'host', 'resolve', 16);
+INSERT INTO pack_interactive_04_palette_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-palette-dashboard', 'command', 'emit', 17);
+INSERT INTO pack_interactive_04_palette_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-palette-dashboard', 'palette', 'discover', 1);
+INSERT INTO pack_interactive_04_palette_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-palette-dashboard', 'launcher', 'compose', 2);
+INSERT INTO pack_interactive_04_palette_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-palette-dashboard', 'registry', 'host', 3);
+INSERT INTO pack_interactive_04_palette_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-palette-dashboard', 'toolkit', 'package', 4);
+INSERT INTO pack_interactive_04_palette_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-palette-dashboard', 'host', 'resolve', 5);
+INSERT INTO pack_interactive_04_palette_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-palette-dashboard', 'command', 'emit', 6);
+INSERT INTO pack_interactive_04_palette_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-palette-dashboard', 'palette', 'discover', 7);
+INSERT INTO pack_interactive_04_palette_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-palette-dashboard', 'launcher', 'compose', 8);
+INSERT INTO pack_interactive_04_palette_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-palette-dashboard', 'registry', 'host', 9);
+INSERT INTO pack_interactive_04_palette_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-palette-dashboard', 'toolkit', 'package', 10);
+INSERT INTO pack_interactive_04_palette_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-palette-dashboard', 'host', 'resolve', 11);
+INSERT INTO pack_interactive_04_palette_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-palette-dashboard', 'command', 'emit', 12);
+INSERT INTO pack_interactive_04_palette_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-palette-dashboard', 'palette', 'discover', 13);
+INSERT INTO pack_interactive_04_palette_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-palette-dashboard', 'launcher', 'compose', 14);
+INSERT INTO pack_interactive_04_palette_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-palette-dashboard', 'registry', 'host', 15);
+INSERT INTO pack_interactive_04_palette_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-palette-dashboard', 'toolkit', 'package', 16);
+INSERT INTO pack_interactive_04_palette_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-palette-dashboard', 'host', 'resolve', 17);
+INSERT INTO pack_interactive_04_palette_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-palette-dashboard', 'command', 'emit', 1);
+INSERT INTO pack_interactive_04_palette_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-palette-dashboard', 'palette', 'discover', 2);
+INSERT INTO pack_interactive_04_palette_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-palette-dashboard', 'launcher', 'compose', 3);
+INSERT INTO pack_interactive_04_palette_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-palette-dashboard', 'registry', 'host', 4);
+INSERT INTO pack_interactive_04_palette_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-palette-dashboard', 'toolkit', 'package', 5);
+INSERT INTO pack_interactive_04_palette_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-palette-dashboard', 'host', 'resolve', 6);
+INSERT INTO pack_interactive_04_palette_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-palette-dashboard', 'command', 'emit', 7);
+INSERT INTO pack_interactive_04_palette_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-palette-dashboard', 'palette', 'discover', 8);
+INSERT INTO pack_interactive_04_palette_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-palette-dashboard', 'launcher', 'compose', 9);
+INSERT INTO pack_interactive_04_palette_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-palette-dashboard', 'registry', 'host', 10);
+INSERT INTO pack_interactive_04_palette_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-palette-dashboard', 'toolkit', 'package', 11);
+INSERT INTO pack_interactive_04_palette_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-palette-dashboard', 'host', 'resolve', 12);

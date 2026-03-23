@@ -1,0 +1,88 @@
+CREATE TABLE IF NOT EXISTS pack_interactive_02_host_console_02 (
+    id INTEGER PRIMARY KEY,
+    pack_id TEXT NOT NULL,
+    noun TEXT NOT NULL,
+    verb TEXT NOT NULL,
+    weight INTEGER NOT NULL
+);
+
+INSERT INTO pack_interactive_02_host_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-host-console', 'extension', 'bind', 1);
+INSERT INTO pack_interactive_02_host_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-host-console', 'contract', 'surface', 2);
+INSERT INTO pack_interactive_02_host_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-host-console', 'toolkit', 'package', 3);
+INSERT INTO pack_interactive_02_host_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-host-console', 'host', 'resolve', 4);
+INSERT INTO pack_interactive_02_host_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-host-console', 'command', 'emit', 5);
+INSERT INTO pack_interactive_02_host_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-host-console', 'palette', 'discover', 6);
+INSERT INTO pack_interactive_02_host_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-host-console', 'extension', 'bind', 7);
+INSERT INTO pack_interactive_02_host_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-host-console', 'contract', 'surface', 8);
+INSERT INTO pack_interactive_02_host_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-host-console', 'toolkit', 'package', 9);
+INSERT INTO pack_interactive_02_host_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-host-console', 'host', 'resolve', 10);
+INSERT INTO pack_interactive_02_host_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-host-console', 'command', 'emit', 11);
+INSERT INTO pack_interactive_02_host_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-host-console', 'palette', 'discover', 12);
+INSERT INTO pack_interactive_02_host_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-host-console', 'extension', 'bind', 13);
+INSERT INTO pack_interactive_02_host_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-host-console', 'contract', 'surface', 14);
+INSERT INTO pack_interactive_02_host_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-host-console', 'toolkit', 'package', 15);
+INSERT INTO pack_interactive_02_host_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-host-console', 'host', 'resolve', 16);
+INSERT INTO pack_interactive_02_host_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-host-console', 'command', 'emit', 17);
+INSERT INTO pack_interactive_02_host_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-host-console', 'palette', 'discover', 1);
+INSERT INTO pack_interactive_02_host_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-host-console', 'extension', 'bind', 2);
+INSERT INTO pack_interactive_02_host_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-host-console', 'contract', 'surface', 3);
+INSERT INTO pack_interactive_02_host_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-host-console', 'toolkit', 'package', 4);
+INSERT INTO pack_interactive_02_host_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-host-console', 'host', 'resolve', 5);
+INSERT INTO pack_interactive_02_host_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-host-console', 'command', 'emit', 6);
+INSERT INTO pack_interactive_02_host_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-host-console', 'palette', 'discover', 7);
+INSERT INTO pack_interactive_02_host_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-host-console', 'extension', 'bind', 8);
+INSERT INTO pack_interactive_02_host_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-host-console', 'contract', 'surface', 9);
+INSERT INTO pack_interactive_02_host_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-host-console', 'toolkit', 'package', 10);
+INSERT INTO pack_interactive_02_host_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-host-console', 'host', 'resolve', 11);
+INSERT INTO pack_interactive_02_host_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-host-console', 'command', 'emit', 12);
+INSERT INTO pack_interactive_02_host_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-host-console', 'palette', 'discover', 13);
+INSERT INTO pack_interactive_02_host_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-host-console', 'extension', 'bind', 14);
+INSERT INTO pack_interactive_02_host_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-host-console', 'contract', 'surface', 15);
+INSERT INTO pack_interactive_02_host_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-host-console', 'toolkit', 'package', 16);
+INSERT INTO pack_interactive_02_host_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-host-console', 'host', 'resolve', 17);
+INSERT INTO pack_interactive_02_host_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-host-console', 'command', 'emit', 1);
+INSERT INTO pack_interactive_02_host_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-host-console', 'palette', 'discover', 2);
+INSERT INTO pack_interactive_02_host_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-host-console', 'extension', 'bind', 3);
+INSERT INTO pack_interactive_02_host_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-host-console', 'contract', 'surface', 4);
+INSERT INTO pack_interactive_02_host_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-host-console', 'toolkit', 'package', 5);
+INSERT INTO pack_interactive_02_host_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-host-console', 'host', 'resolve', 6);
+INSERT INTO pack_interactive_02_host_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-host-console', 'command', 'emit', 7);
+INSERT INTO pack_interactive_02_host_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-host-console', 'palette', 'discover', 8);
+INSERT INTO pack_interactive_02_host_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-host-console', 'extension', 'bind', 9);
+INSERT INTO pack_interactive_02_host_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-host-console', 'contract', 'surface', 10);
+INSERT INTO pack_interactive_02_host_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-host-console', 'toolkit', 'package', 11);
+INSERT INTO pack_interactive_02_host_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-host-console', 'host', 'resolve', 12);
+INSERT INTO pack_interactive_02_host_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-host-console', 'command', 'emit', 13);
+INSERT INTO pack_interactive_02_host_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-host-console', 'palette', 'discover', 14);
+INSERT INTO pack_interactive_02_host_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-host-console', 'extension', 'bind', 15);
+INSERT INTO pack_interactive_02_host_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-host-console', 'contract', 'surface', 16);
+INSERT INTO pack_interactive_02_host_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-host-console', 'toolkit', 'package', 17);
+INSERT INTO pack_interactive_02_host_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-host-console', 'host', 'resolve', 1);
+INSERT INTO pack_interactive_02_host_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-host-console', 'command', 'emit', 2);
+INSERT INTO pack_interactive_02_host_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-host-console', 'palette', 'discover', 3);
+INSERT INTO pack_interactive_02_host_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-host-console', 'extension', 'bind', 4);
+INSERT INTO pack_interactive_02_host_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-host-console', 'contract', 'surface', 5);
+INSERT INTO pack_interactive_02_host_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-host-console', 'toolkit', 'package', 6);
+INSERT INTO pack_interactive_02_host_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-host-console', 'host', 'resolve', 7);
+INSERT INTO pack_interactive_02_host_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-host-console', 'command', 'emit', 8);
+INSERT INTO pack_interactive_02_host_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-host-console', 'palette', 'discover', 9);
+INSERT INTO pack_interactive_02_host_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-host-console', 'extension', 'bind', 10);
+INSERT INTO pack_interactive_02_host_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-host-console', 'contract', 'surface', 11);
+INSERT INTO pack_interactive_02_host_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-host-console', 'toolkit', 'package', 12);
+INSERT INTO pack_interactive_02_host_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-host-console', 'host', 'resolve', 13);
+INSERT INTO pack_interactive_02_host_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-host-console', 'command', 'emit', 14);
+INSERT INTO pack_interactive_02_host_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-host-console', 'palette', 'discover', 15);
+INSERT INTO pack_interactive_02_host_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-host-console', 'extension', 'bind', 16);
+INSERT INTO pack_interactive_02_host_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-host-console', 'contract', 'surface', 17);
+INSERT INTO pack_interactive_02_host_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-host-console', 'toolkit', 'package', 1);
+INSERT INTO pack_interactive_02_host_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-host-console', 'host', 'resolve', 2);
+INSERT INTO pack_interactive_02_host_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-host-console', 'command', 'emit', 3);
+INSERT INTO pack_interactive_02_host_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-host-console', 'palette', 'discover', 4);
+INSERT INTO pack_interactive_02_host_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-host-console', 'extension', 'bind', 5);
+INSERT INTO pack_interactive_02_host_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-host-console', 'contract', 'surface', 6);
+INSERT INTO pack_interactive_02_host_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-host-console', 'toolkit', 'package', 7);
+INSERT INTO pack_interactive_02_host_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-host-console', 'host', 'resolve', 8);
+INSERT INTO pack_interactive_02_host_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-host-console', 'command', 'emit', 9);
+INSERT INTO pack_interactive_02_host_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-host-console', 'palette', 'discover', 10);
+INSERT INTO pack_interactive_02_host_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-host-console', 'extension', 'bind', 11);
+INSERT INTO pack_interactive_02_host_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-host-console', 'contract', 'surface', 12);

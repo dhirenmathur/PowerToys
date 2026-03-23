@@ -1,0 +1,119 @@
+{
+  "contract": "PackManifest",
+  "schemaVersion": "1.0",
+  "suite": "SDKExtensions",
+  "packId": "connector-05-binding-plugin",
+  "displayName": "Connector 05 Binding Plugin",
+  "description": "Connector 05 Binding Plugin handles SDK abstractions, extension hosting, plugin contracts, and toolkit packaging flows centered on host, command, palette.",
+  "archetype": "ConnectorPack",
+  "integrationMode": "isolated",
+  "sizeBudget": {
+    "targetFiles": 260,
+    "targetLines": 120000
+  },
+  "domainNouns": [
+    "Host",
+    "Command",
+    "Palette",
+    "Launcher",
+    "Registry",
+    "Schema"
+  ],
+  "behaviors": [
+    "resolve",
+    "emit",
+    "discover",
+    "compose",
+    "host",
+    "bind"
+  ],
+  "inheritanceTree": {
+    "csharp": [
+      "PackAgentBase<TContext, TResult>",
+      "ExecutionCoordinatorBase",
+      "PipelineStrategyBase<TState>"
+    ],
+    "native": [
+      "pack_runtime_state",
+      "pack_provider_vtable",
+      "pack_module_adapter"
+    ]
+  },
+  "settings": [
+    {
+      "name": "hostPolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how host data is processed during resolve flows."
+    },
+    {
+      "name": "commandPolicy",
+      "type": "int",
+      "default": 13,
+      "description": "Controls how command data is processed during emit flows."
+    },
+    {
+      "name": "palettePolicy",
+      "type": "string",
+      "default": "palette",
+      "description": "Controls how palette data is processed during discover flows."
+    },
+    {
+      "name": "launcherPolicy",
+      "type": "enum",
+      "default": "LauncherMode",
+      "description": "Controls how launcher data is processed during compose flows."
+    },
+    {
+      "name": "registryPolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how registry data is processed during host flows."
+    },
+    {
+      "name": "schemaPolicy",
+      "type": "int",
+      "default": 17,
+      "description": "Controls how schema data is processed during bind flows."
+    }
+  ],
+  "resources": [
+    "HostResource",
+    "CommandResource",
+    "PaletteResource",
+    "LauncherResource",
+    "RegistryResource",
+    "SchemaResource"
+  ],
+  "dependencies": [
+    "sdkextensions.shared.contracts",
+    "sdkextensions.shared.telemetry",
+    "connector-04-toolkit-gateway"
+  ],
+  "tests": [
+    "Validate host reconciliation under resolve flows",
+    "Validate command reconciliation under emit flows",
+    "Validate palette reconciliation under discover flows",
+    "Validate launcher reconciliation under compose flows"
+  ],
+  "schemas": [
+    "HostSchema",
+    "CommandSchema",
+    "PaletteSchema",
+    "LauncherSchema"
+  ],
+  "generatedArtifacts": {
+    "expectedFiles": 260,
+    "targetLines": 120000,
+    "templateRef": "templates/ConnectorPack.template.json",
+    "graphStressors": [
+      "duplicate-type-names",
+      "partial-classes",
+      "generic-repositories",
+      "xaml-code-behind",
+      "com-style-idl",
+      "schema-to-code-links",
+      "test-production-mirror"
+    ]
+  }
+}

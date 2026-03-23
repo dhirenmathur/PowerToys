@@ -1,0 +1,88 @@
+CREATE TABLE IF NOT EXISTS pack_interactive_05_binding_explorer_00 (
+    id INTEGER PRIMARY KEY,
+    pack_id TEXT NOT NULL,
+    noun TEXT NOT NULL,
+    verb TEXT NOT NULL,
+    weight INTEGER NOT NULL
+);
+
+INSERT INTO pack_interactive_05_binding_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-binding-explorer', 'host', 'resolve', 1);
+INSERT INTO pack_interactive_05_binding_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-binding-explorer', 'command', 'emit', 2);
+INSERT INTO pack_interactive_05_binding_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-binding-explorer', 'palette', 'discover', 3);
+INSERT INTO pack_interactive_05_binding_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-binding-explorer', 'launcher', 'compose', 4);
+INSERT INTO pack_interactive_05_binding_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-binding-explorer', 'registry', 'host', 5);
+INSERT INTO pack_interactive_05_binding_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-binding-explorer', 'schema', 'bind', 6);
+INSERT INTO pack_interactive_05_binding_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-binding-explorer', 'host', 'resolve', 7);
+INSERT INTO pack_interactive_05_binding_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-binding-explorer', 'command', 'emit', 8);
+INSERT INTO pack_interactive_05_binding_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-binding-explorer', 'palette', 'discover', 9);
+INSERT INTO pack_interactive_05_binding_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-binding-explorer', 'launcher', 'compose', 10);
+INSERT INTO pack_interactive_05_binding_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-binding-explorer', 'registry', 'host', 11);
+INSERT INTO pack_interactive_05_binding_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-binding-explorer', 'schema', 'bind', 12);
+INSERT INTO pack_interactive_05_binding_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-binding-explorer', 'host', 'resolve', 13);
+INSERT INTO pack_interactive_05_binding_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-binding-explorer', 'command', 'emit', 14);
+INSERT INTO pack_interactive_05_binding_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-binding-explorer', 'palette', 'discover', 15);
+INSERT INTO pack_interactive_05_binding_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-binding-explorer', 'launcher', 'compose', 16);
+INSERT INTO pack_interactive_05_binding_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-binding-explorer', 'registry', 'host', 17);
+INSERT INTO pack_interactive_05_binding_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-binding-explorer', 'schema', 'bind', 1);
+INSERT INTO pack_interactive_05_binding_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-binding-explorer', 'host', 'resolve', 2);
+INSERT INTO pack_interactive_05_binding_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-binding-explorer', 'command', 'emit', 3);
+INSERT INTO pack_interactive_05_binding_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-binding-explorer', 'palette', 'discover', 4);
+INSERT INTO pack_interactive_05_binding_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-binding-explorer', 'launcher', 'compose', 5);
+INSERT INTO pack_interactive_05_binding_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-binding-explorer', 'registry', 'host', 6);
+INSERT INTO pack_interactive_05_binding_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-binding-explorer', 'schema', 'bind', 7);
+INSERT INTO pack_interactive_05_binding_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-binding-explorer', 'host', 'resolve', 8);
+INSERT INTO pack_interactive_05_binding_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-binding-explorer', 'command', 'emit', 9);
+INSERT INTO pack_interactive_05_binding_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-binding-explorer', 'palette', 'discover', 10);
+INSERT INTO pack_interactive_05_binding_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-binding-explorer', 'launcher', 'compose', 11);
+INSERT INTO pack_interactive_05_binding_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-binding-explorer', 'registry', 'host', 12);
+INSERT INTO pack_interactive_05_binding_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-binding-explorer', 'schema', 'bind', 13);
+INSERT INTO pack_interactive_05_binding_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-binding-explorer', 'host', 'resolve', 14);
+INSERT INTO pack_interactive_05_binding_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-binding-explorer', 'command', 'emit', 15);
+INSERT INTO pack_interactive_05_binding_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-binding-explorer', 'palette', 'discover', 16);
+INSERT INTO pack_interactive_05_binding_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-binding-explorer', 'launcher', 'compose', 17);
+INSERT INTO pack_interactive_05_binding_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-binding-explorer', 'registry', 'host', 1);
+INSERT INTO pack_interactive_05_binding_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-binding-explorer', 'schema', 'bind', 2);
+INSERT INTO pack_interactive_05_binding_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-binding-explorer', 'host', 'resolve', 3);
+INSERT INTO pack_interactive_05_binding_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-binding-explorer', 'command', 'emit', 4);
+INSERT INTO pack_interactive_05_binding_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-binding-explorer', 'palette', 'discover', 5);
+INSERT INTO pack_interactive_05_binding_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-binding-explorer', 'launcher', 'compose', 6);
+INSERT INTO pack_interactive_05_binding_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-binding-explorer', 'registry', 'host', 7);
+INSERT INTO pack_interactive_05_binding_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-binding-explorer', 'schema', 'bind', 8);
+INSERT INTO pack_interactive_05_binding_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-binding-explorer', 'host', 'resolve', 9);
+INSERT INTO pack_interactive_05_binding_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-binding-explorer', 'command', 'emit', 10);
+INSERT INTO pack_interactive_05_binding_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-binding-explorer', 'palette', 'discover', 11);
+INSERT INTO pack_interactive_05_binding_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-binding-explorer', 'launcher', 'compose', 12);
+INSERT INTO pack_interactive_05_binding_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-binding-explorer', 'registry', 'host', 13);
+INSERT INTO pack_interactive_05_binding_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-binding-explorer', 'schema', 'bind', 14);
+INSERT INTO pack_interactive_05_binding_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-binding-explorer', 'host', 'resolve', 15);
+INSERT INTO pack_interactive_05_binding_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-binding-explorer', 'command', 'emit', 16);
+INSERT INTO pack_interactive_05_binding_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-binding-explorer', 'palette', 'discover', 17);
+INSERT INTO pack_interactive_05_binding_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-binding-explorer', 'launcher', 'compose', 1);
+INSERT INTO pack_interactive_05_binding_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-binding-explorer', 'registry', 'host', 2);
+INSERT INTO pack_interactive_05_binding_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-binding-explorer', 'schema', 'bind', 3);
+INSERT INTO pack_interactive_05_binding_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-binding-explorer', 'host', 'resolve', 4);
+INSERT INTO pack_interactive_05_binding_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-binding-explorer', 'command', 'emit', 5);
+INSERT INTO pack_interactive_05_binding_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-binding-explorer', 'palette', 'discover', 6);
+INSERT INTO pack_interactive_05_binding_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-binding-explorer', 'launcher', 'compose', 7);
+INSERT INTO pack_interactive_05_binding_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-binding-explorer', 'registry', 'host', 8);
+INSERT INTO pack_interactive_05_binding_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-binding-explorer', 'schema', 'bind', 9);
+INSERT INTO pack_interactive_05_binding_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-binding-explorer', 'host', 'resolve', 10);
+INSERT INTO pack_interactive_05_binding_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-binding-explorer', 'command', 'emit', 11);
+INSERT INTO pack_interactive_05_binding_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-binding-explorer', 'palette', 'discover', 12);
+INSERT INTO pack_interactive_05_binding_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-binding-explorer', 'launcher', 'compose', 13);
+INSERT INTO pack_interactive_05_binding_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-binding-explorer', 'registry', 'host', 14);
+INSERT INTO pack_interactive_05_binding_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-binding-explorer', 'schema', 'bind', 15);
+INSERT INTO pack_interactive_05_binding_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-binding-explorer', 'host', 'resolve', 16);
+INSERT INTO pack_interactive_05_binding_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-binding-explorer', 'command', 'emit', 17);
+INSERT INTO pack_interactive_05_binding_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-binding-explorer', 'palette', 'discover', 1);
+INSERT INTO pack_interactive_05_binding_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-binding-explorer', 'launcher', 'compose', 2);
+INSERT INTO pack_interactive_05_binding_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-binding-explorer', 'registry', 'host', 3);
+INSERT INTO pack_interactive_05_binding_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-binding-explorer', 'schema', 'bind', 4);
+INSERT INTO pack_interactive_05_binding_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-binding-explorer', 'host', 'resolve', 5);
+INSERT INTO pack_interactive_05_binding_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-binding-explorer', 'command', 'emit', 6);
+INSERT INTO pack_interactive_05_binding_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-binding-explorer', 'palette', 'discover', 7);
+INSERT INTO pack_interactive_05_binding_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-binding-explorer', 'launcher', 'compose', 8);
+INSERT INTO pack_interactive_05_binding_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-binding-explorer', 'registry', 'host', 9);
+INSERT INTO pack_interactive_05_binding_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-binding-explorer', 'schema', 'bind', 10);
+INSERT INTO pack_interactive_05_binding_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-binding-explorer', 'host', 'resolve', 11);
+INSERT INTO pack_interactive_05_binding_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-binding-explorer', 'command', 'emit', 12);

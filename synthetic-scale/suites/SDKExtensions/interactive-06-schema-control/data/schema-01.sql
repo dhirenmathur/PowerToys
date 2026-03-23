@@ -1,0 +1,88 @@
+CREATE TABLE IF NOT EXISTS pack_interactive_06_schema_control_01 (
+    id INTEGER PRIMARY KEY,
+    pack_id TEXT NOT NULL,
+    noun TEXT NOT NULL,
+    verb TEXT NOT NULL,
+    weight INTEGER NOT NULL
+);
+
+INSERT INTO pack_interactive_06_schema_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-schema-control', 'command', 'emit', 1);
+INSERT INTO pack_interactive_06_schema_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-schema-control', 'palette', 'discover', 2);
+INSERT INTO pack_interactive_06_schema_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-schema-control', 'launcher', 'compose', 3);
+INSERT INTO pack_interactive_06_schema_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-schema-control', 'registry', 'host', 4);
+INSERT INTO pack_interactive_06_schema_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-schema-control', 'schema', 'bind', 5);
+INSERT INTO pack_interactive_06_schema_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-schema-control', 'surface', 'surface', 6);
+INSERT INTO pack_interactive_06_schema_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-schema-control', 'command', 'emit', 7);
+INSERT INTO pack_interactive_06_schema_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-schema-control', 'palette', 'discover', 8);
+INSERT INTO pack_interactive_06_schema_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-schema-control', 'launcher', 'compose', 9);
+INSERT INTO pack_interactive_06_schema_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-schema-control', 'registry', 'host', 10);
+INSERT INTO pack_interactive_06_schema_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-schema-control', 'schema', 'bind', 11);
+INSERT INTO pack_interactive_06_schema_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-schema-control', 'surface', 'surface', 12);
+INSERT INTO pack_interactive_06_schema_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-schema-control', 'command', 'emit', 13);
+INSERT INTO pack_interactive_06_schema_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-schema-control', 'palette', 'discover', 14);
+INSERT INTO pack_interactive_06_schema_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-schema-control', 'launcher', 'compose', 15);
+INSERT INTO pack_interactive_06_schema_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-schema-control', 'registry', 'host', 16);
+INSERT INTO pack_interactive_06_schema_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-schema-control', 'schema', 'bind', 17);
+INSERT INTO pack_interactive_06_schema_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-schema-control', 'surface', 'surface', 1);
+INSERT INTO pack_interactive_06_schema_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-schema-control', 'command', 'emit', 2);
+INSERT INTO pack_interactive_06_schema_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-schema-control', 'palette', 'discover', 3);
+INSERT INTO pack_interactive_06_schema_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-schema-control', 'launcher', 'compose', 4);
+INSERT INTO pack_interactive_06_schema_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-schema-control', 'registry', 'host', 5);
+INSERT INTO pack_interactive_06_schema_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-schema-control', 'schema', 'bind', 6);
+INSERT INTO pack_interactive_06_schema_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-schema-control', 'surface', 'surface', 7);
+INSERT INTO pack_interactive_06_schema_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-schema-control', 'command', 'emit', 8);
+INSERT INTO pack_interactive_06_schema_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-schema-control', 'palette', 'discover', 9);
+INSERT INTO pack_interactive_06_schema_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-schema-control', 'launcher', 'compose', 10);
+INSERT INTO pack_interactive_06_schema_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-schema-control', 'registry', 'host', 11);
+INSERT INTO pack_interactive_06_schema_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-schema-control', 'schema', 'bind', 12);
+INSERT INTO pack_interactive_06_schema_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-schema-control', 'surface', 'surface', 13);
+INSERT INTO pack_interactive_06_schema_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-schema-control', 'command', 'emit', 14);
+INSERT INTO pack_interactive_06_schema_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-schema-control', 'palette', 'discover', 15);
+INSERT INTO pack_interactive_06_schema_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-schema-control', 'launcher', 'compose', 16);
+INSERT INTO pack_interactive_06_schema_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-schema-control', 'registry', 'host', 17);
+INSERT INTO pack_interactive_06_schema_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-schema-control', 'schema', 'bind', 1);
+INSERT INTO pack_interactive_06_schema_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-schema-control', 'surface', 'surface', 2);
+INSERT INTO pack_interactive_06_schema_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-schema-control', 'command', 'emit', 3);
+INSERT INTO pack_interactive_06_schema_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-schema-control', 'palette', 'discover', 4);
+INSERT INTO pack_interactive_06_schema_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-schema-control', 'launcher', 'compose', 5);
+INSERT INTO pack_interactive_06_schema_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-schema-control', 'registry', 'host', 6);
+INSERT INTO pack_interactive_06_schema_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-schema-control', 'schema', 'bind', 7);
+INSERT INTO pack_interactive_06_schema_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-schema-control', 'surface', 'surface', 8);
+INSERT INTO pack_interactive_06_schema_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-schema-control', 'command', 'emit', 9);
+INSERT INTO pack_interactive_06_schema_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-schema-control', 'palette', 'discover', 10);
+INSERT INTO pack_interactive_06_schema_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-schema-control', 'launcher', 'compose', 11);
+INSERT INTO pack_interactive_06_schema_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-schema-control', 'registry', 'host', 12);
+INSERT INTO pack_interactive_06_schema_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-schema-control', 'schema', 'bind', 13);
+INSERT INTO pack_interactive_06_schema_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-schema-control', 'surface', 'surface', 14);
+INSERT INTO pack_interactive_06_schema_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-schema-control', 'command', 'emit', 15);
+INSERT INTO pack_interactive_06_schema_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-schema-control', 'palette', 'discover', 16);
+INSERT INTO pack_interactive_06_schema_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-schema-control', 'launcher', 'compose', 17);
+INSERT INTO pack_interactive_06_schema_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-schema-control', 'registry', 'host', 1);
+INSERT INTO pack_interactive_06_schema_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-schema-control', 'schema', 'bind', 2);
+INSERT INTO pack_interactive_06_schema_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-schema-control', 'surface', 'surface', 3);
+INSERT INTO pack_interactive_06_schema_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-schema-control', 'command', 'emit', 4);
+INSERT INTO pack_interactive_06_schema_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-schema-control', 'palette', 'discover', 5);
+INSERT INTO pack_interactive_06_schema_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-schema-control', 'launcher', 'compose', 6);
+INSERT INTO pack_interactive_06_schema_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-schema-control', 'registry', 'host', 7);
+INSERT INTO pack_interactive_06_schema_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-schema-control', 'schema', 'bind', 8);
+INSERT INTO pack_interactive_06_schema_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-schema-control', 'surface', 'surface', 9);
+INSERT INTO pack_interactive_06_schema_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-schema-control', 'command', 'emit', 10);
+INSERT INTO pack_interactive_06_schema_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-schema-control', 'palette', 'discover', 11);
+INSERT INTO pack_interactive_06_schema_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-schema-control', 'launcher', 'compose', 12);
+INSERT INTO pack_interactive_06_schema_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-schema-control', 'registry', 'host', 13);
+INSERT INTO pack_interactive_06_schema_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-schema-control', 'schema', 'bind', 14);
+INSERT INTO pack_interactive_06_schema_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-schema-control', 'surface', 'surface', 15);
+INSERT INTO pack_interactive_06_schema_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-schema-control', 'command', 'emit', 16);
+INSERT INTO pack_interactive_06_schema_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-schema-control', 'palette', 'discover', 17);
+INSERT INTO pack_interactive_06_schema_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-schema-control', 'launcher', 'compose', 1);
+INSERT INTO pack_interactive_06_schema_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-schema-control', 'registry', 'host', 2);
+INSERT INTO pack_interactive_06_schema_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-schema-control', 'schema', 'bind', 3);
+INSERT INTO pack_interactive_06_schema_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-schema-control', 'surface', 'surface', 4);
+INSERT INTO pack_interactive_06_schema_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-schema-control', 'command', 'emit', 5);
+INSERT INTO pack_interactive_06_schema_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-schema-control', 'palette', 'discover', 6);
+INSERT INTO pack_interactive_06_schema_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-schema-control', 'launcher', 'compose', 7);
+INSERT INTO pack_interactive_06_schema_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-schema-control', 'registry', 'host', 8);
+INSERT INTO pack_interactive_06_schema_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-schema-control', 'schema', 'bind', 9);
+INSERT INTO pack_interactive_06_schema_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-schema-control', 'surface', 'surface', 10);
+INSERT INTO pack_interactive_06_schema_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-schema-control', 'command', 'emit', 11);
+INSERT INTO pack_interactive_06_schema_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-schema-control', 'palette', 'discover', 12);

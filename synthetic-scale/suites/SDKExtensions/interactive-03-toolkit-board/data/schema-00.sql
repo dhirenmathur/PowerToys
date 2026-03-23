@@ -1,0 +1,88 @@
+CREATE TABLE IF NOT EXISTS pack_interactive_03_toolkit_board_00 (
+    id INTEGER PRIMARY KEY,
+    pack_id TEXT NOT NULL,
+    noun TEXT NOT NULL,
+    verb TEXT NOT NULL,
+    weight INTEGER NOT NULL
+);
+
+INSERT INTO pack_interactive_03_toolkit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-toolkit-board', 'contract', 'surface', 1);
+INSERT INTO pack_interactive_03_toolkit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-toolkit-board', 'toolkit', 'package', 2);
+INSERT INTO pack_interactive_03_toolkit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-toolkit-board', 'host', 'resolve', 3);
+INSERT INTO pack_interactive_03_toolkit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-toolkit-board', 'command', 'emit', 4);
+INSERT INTO pack_interactive_03_toolkit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-toolkit-board', 'palette', 'discover', 5);
+INSERT INTO pack_interactive_03_toolkit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-toolkit-board', 'launcher', 'compose', 6);
+INSERT INTO pack_interactive_03_toolkit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-toolkit-board', 'contract', 'surface', 7);
+INSERT INTO pack_interactive_03_toolkit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-toolkit-board', 'toolkit', 'package', 8);
+INSERT INTO pack_interactive_03_toolkit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-toolkit-board', 'host', 'resolve', 9);
+INSERT INTO pack_interactive_03_toolkit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-toolkit-board', 'command', 'emit', 10);
+INSERT INTO pack_interactive_03_toolkit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-toolkit-board', 'palette', 'discover', 11);
+INSERT INTO pack_interactive_03_toolkit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-toolkit-board', 'launcher', 'compose', 12);
+INSERT INTO pack_interactive_03_toolkit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-toolkit-board', 'contract', 'surface', 13);
+INSERT INTO pack_interactive_03_toolkit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-toolkit-board', 'toolkit', 'package', 14);
+INSERT INTO pack_interactive_03_toolkit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-toolkit-board', 'host', 'resolve', 15);
+INSERT INTO pack_interactive_03_toolkit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-toolkit-board', 'command', 'emit', 16);
+INSERT INTO pack_interactive_03_toolkit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-toolkit-board', 'palette', 'discover', 17);
+INSERT INTO pack_interactive_03_toolkit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-toolkit-board', 'launcher', 'compose', 1);
+INSERT INTO pack_interactive_03_toolkit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-toolkit-board', 'contract', 'surface', 2);
+INSERT INTO pack_interactive_03_toolkit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-toolkit-board', 'toolkit', 'package', 3);
+INSERT INTO pack_interactive_03_toolkit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-toolkit-board', 'host', 'resolve', 4);
+INSERT INTO pack_interactive_03_toolkit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-toolkit-board', 'command', 'emit', 5);
+INSERT INTO pack_interactive_03_toolkit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-toolkit-board', 'palette', 'discover', 6);
+INSERT INTO pack_interactive_03_toolkit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-toolkit-board', 'launcher', 'compose', 7);
+INSERT INTO pack_interactive_03_toolkit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-toolkit-board', 'contract', 'surface', 8);
+INSERT INTO pack_interactive_03_toolkit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-toolkit-board', 'toolkit', 'package', 9);
+INSERT INTO pack_interactive_03_toolkit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-toolkit-board', 'host', 'resolve', 10);
+INSERT INTO pack_interactive_03_toolkit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-toolkit-board', 'command', 'emit', 11);
+INSERT INTO pack_interactive_03_toolkit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-toolkit-board', 'palette', 'discover', 12);
+INSERT INTO pack_interactive_03_toolkit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-toolkit-board', 'launcher', 'compose', 13);
+INSERT INTO pack_interactive_03_toolkit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-toolkit-board', 'contract', 'surface', 14);
+INSERT INTO pack_interactive_03_toolkit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-toolkit-board', 'toolkit', 'package', 15);
+INSERT INTO pack_interactive_03_toolkit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-toolkit-board', 'host', 'resolve', 16);
+INSERT INTO pack_interactive_03_toolkit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-toolkit-board', 'command', 'emit', 17);
+INSERT INTO pack_interactive_03_toolkit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-toolkit-board', 'palette', 'discover', 1);
+INSERT INTO pack_interactive_03_toolkit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-toolkit-board', 'launcher', 'compose', 2);
+INSERT INTO pack_interactive_03_toolkit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-toolkit-board', 'contract', 'surface', 3);
+INSERT INTO pack_interactive_03_toolkit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-toolkit-board', 'toolkit', 'package', 4);
+INSERT INTO pack_interactive_03_toolkit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-toolkit-board', 'host', 'resolve', 5);
+INSERT INTO pack_interactive_03_toolkit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-toolkit-board', 'command', 'emit', 6);
+INSERT INTO pack_interactive_03_toolkit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-toolkit-board', 'palette', 'discover', 7);
+INSERT INTO pack_interactive_03_toolkit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-toolkit-board', 'launcher', 'compose', 8);
+INSERT INTO pack_interactive_03_toolkit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-toolkit-board', 'contract', 'surface', 9);
+INSERT INTO pack_interactive_03_toolkit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-toolkit-board', 'toolkit', 'package', 10);
+INSERT INTO pack_interactive_03_toolkit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-toolkit-board', 'host', 'resolve', 11);
+INSERT INTO pack_interactive_03_toolkit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-toolkit-board', 'command', 'emit', 12);
+INSERT INTO pack_interactive_03_toolkit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-toolkit-board', 'palette', 'discover', 13);
+INSERT INTO pack_interactive_03_toolkit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-toolkit-board', 'launcher', 'compose', 14);
+INSERT INTO pack_interactive_03_toolkit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-toolkit-board', 'contract', 'surface', 15);
+INSERT INTO pack_interactive_03_toolkit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-toolkit-board', 'toolkit', 'package', 16);
+INSERT INTO pack_interactive_03_toolkit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-toolkit-board', 'host', 'resolve', 17);
+INSERT INTO pack_interactive_03_toolkit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-toolkit-board', 'command', 'emit', 1);
+INSERT INTO pack_interactive_03_toolkit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-toolkit-board', 'palette', 'discover', 2);
+INSERT INTO pack_interactive_03_toolkit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-toolkit-board', 'launcher', 'compose', 3);
+INSERT INTO pack_interactive_03_toolkit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-toolkit-board', 'contract', 'surface', 4);
+INSERT INTO pack_interactive_03_toolkit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-toolkit-board', 'toolkit', 'package', 5);
+INSERT INTO pack_interactive_03_toolkit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-toolkit-board', 'host', 'resolve', 6);
+INSERT INTO pack_interactive_03_toolkit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-toolkit-board', 'command', 'emit', 7);
+INSERT INTO pack_interactive_03_toolkit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-toolkit-board', 'palette', 'discover', 8);
+INSERT INTO pack_interactive_03_toolkit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-toolkit-board', 'launcher', 'compose', 9);
+INSERT INTO pack_interactive_03_toolkit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-toolkit-board', 'contract', 'surface', 10);
+INSERT INTO pack_interactive_03_toolkit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-toolkit-board', 'toolkit', 'package', 11);
+INSERT INTO pack_interactive_03_toolkit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-toolkit-board', 'host', 'resolve', 12);
+INSERT INTO pack_interactive_03_toolkit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-toolkit-board', 'command', 'emit', 13);
+INSERT INTO pack_interactive_03_toolkit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-toolkit-board', 'palette', 'discover', 14);
+INSERT INTO pack_interactive_03_toolkit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-toolkit-board', 'launcher', 'compose', 15);
+INSERT INTO pack_interactive_03_toolkit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-toolkit-board', 'contract', 'surface', 16);
+INSERT INTO pack_interactive_03_toolkit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-toolkit-board', 'toolkit', 'package', 17);
+INSERT INTO pack_interactive_03_toolkit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-toolkit-board', 'host', 'resolve', 1);
+INSERT INTO pack_interactive_03_toolkit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-toolkit-board', 'command', 'emit', 2);
+INSERT INTO pack_interactive_03_toolkit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-toolkit-board', 'palette', 'discover', 3);
+INSERT INTO pack_interactive_03_toolkit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-toolkit-board', 'launcher', 'compose', 4);
+INSERT INTO pack_interactive_03_toolkit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-toolkit-board', 'contract', 'surface', 5);
+INSERT INTO pack_interactive_03_toolkit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-toolkit-board', 'toolkit', 'package', 6);
+INSERT INTO pack_interactive_03_toolkit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-toolkit-board', 'host', 'resolve', 7);
+INSERT INTO pack_interactive_03_toolkit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-toolkit-board', 'command', 'emit', 8);
+INSERT INTO pack_interactive_03_toolkit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-toolkit-board', 'palette', 'discover', 9);
+INSERT INTO pack_interactive_03_toolkit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-toolkit-board', 'launcher', 'compose', 10);
+INSERT INTO pack_interactive_03_toolkit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-toolkit-board', 'contract', 'surface', 11);
+INSERT INTO pack_interactive_03_toolkit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-toolkit-board', 'toolkit', 'package', 12);

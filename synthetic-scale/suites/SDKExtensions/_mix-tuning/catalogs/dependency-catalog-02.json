@@ -1,0 +1,605 @@
+{
+  "packId": "sdkextensions-catalog-02",
+  "rules": [
+    {
+      "id": "sdkextensions-catalog-02-02-000",
+      "handler": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Services.SDKService00",
+      "strategy": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Strategies.SDKStrategy00",
+      "action": "host",
+      "priority": 1,
+      "enabled": false
+    },
+    {
+      "id": "sdkextensions-catalog-02-02-001",
+      "handler": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Services.ExtensionService01",
+      "strategy": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Strategies.ExtensionStrategy01",
+      "action": "bind",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "sdkextensions-catalog-02-02-002",
+      "handler": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Services.ContractService02",
+      "strategy": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Strategies.ContractStrategy02",
+      "action": "surface",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "sdkextensions-catalog-02-02-003",
+      "handler": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Services.ToolkitService03",
+      "strategy": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Strategies.ToolkitStrategy03",
+      "action": "package",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "sdkextensions-catalog-02-02-004",
+      "handler": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Services.HostService04",
+      "strategy": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Strategies.HostStrategy04",
+      "action": "resolve",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "sdkextensions-catalog-02-02-005",
+      "handler": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Services.CommandService05",
+      "strategy": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Strategies.CommandStrategy05",
+      "action": "emit",
+      "priority": 6,
+      "enabled": false
+    },
+    {
+      "id": "sdkextensions-catalog-02-02-006",
+      "handler": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Services.PaletteService06",
+      "strategy": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Strategies.PaletteStrategy06",
+      "action": "discover",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "sdkextensions-catalog-02-02-007",
+      "handler": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Services.LauncherService07",
+      "strategy": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Strategies.LauncherStrategy07",
+      "action": "compose",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "sdkextensions-catalog-02-02-008",
+      "handler": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Services.RegistryService08",
+      "strategy": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Strategies.RegistryStrategy08",
+      "action": "host",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "sdkextensions-catalog-02-02-009",
+      "handler": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Services.SchemaService09",
+      "strategy": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Strategies.SchemaStrategy09",
+      "action": "bind",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "sdkextensions-catalog-02-02-010",
+      "handler": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Services.SurfaceService10",
+      "strategy": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Strategies.SurfaceStrategy10",
+      "action": "surface",
+      "priority": 4,
+      "enabled": false
+    },
+    {
+      "id": "sdkextensions-catalog-02-02-011",
+      "handler": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Services.BindingService11",
+      "strategy": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Strategies.BindingStrategy11",
+      "action": "package",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "sdkextensions-catalog-02-02-012",
+      "handler": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Services.SDKService12",
+      "strategy": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Strategies.SDKStrategy12",
+      "action": "resolve",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "sdkextensions-catalog-02-02-013",
+      "handler": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Services.ExtensionService13",
+      "strategy": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Strategies.ExtensionStrategy13",
+      "action": "emit",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "sdkextensions-catalog-02-02-014",
+      "handler": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Services.ContractService14",
+      "strategy": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Strategies.ContractStrategy14",
+      "action": "discover",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "sdkextensions-catalog-02-02-015",
+      "handler": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Services.ToolkitService15",
+      "strategy": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Strategies.ToolkitStrategy15",
+      "action": "compose",
+      "priority": 2,
+      "enabled": false
+    },
+    {
+      "id": "sdkextensions-catalog-02-02-016",
+      "handler": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Services.HostService16",
+      "strategy": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Strategies.HostStrategy16",
+      "action": "host",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "sdkextensions-catalog-02-02-017",
+      "handler": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Services.CommandService17",
+      "strategy": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Strategies.CommandStrategy17",
+      "action": "bind",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "sdkextensions-catalog-02-02-018",
+      "handler": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Services.PaletteService18",
+      "strategy": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Strategies.PaletteStrategy18",
+      "action": "surface",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "sdkextensions-catalog-02-02-019",
+      "handler": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Services.LauncherService19",
+      "strategy": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Strategies.LauncherStrategy19",
+      "action": "package",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "sdkextensions-catalog-02-02-020",
+      "handler": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Services.RegistryService20",
+      "strategy": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Strategies.RegistryStrategy20",
+      "action": "resolve",
+      "priority": 7,
+      "enabled": false
+    },
+    {
+      "id": "sdkextensions-catalog-02-02-021",
+      "handler": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Services.SchemaService21",
+      "strategy": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Strategies.SchemaStrategy21",
+      "action": "emit",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "sdkextensions-catalog-02-02-022",
+      "handler": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Services.SurfaceService22",
+      "strategy": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Strategies.SurfaceStrategy22",
+      "action": "discover",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "sdkextensions-catalog-02-02-023",
+      "handler": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Services.BindingService23",
+      "strategy": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Strategies.BindingStrategy23",
+      "action": "compose",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "sdkextensions-catalog-02-02-024",
+      "handler": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Services.SDKService24",
+      "strategy": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Strategies.SDKStrategy24",
+      "action": "host",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "sdkextensions-catalog-02-02-025",
+      "handler": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Services.ExtensionService25",
+      "strategy": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Strategies.ExtensionStrategy25",
+      "action": "bind",
+      "priority": 5,
+      "enabled": false
+    },
+    {
+      "id": "sdkextensions-catalog-02-02-026",
+      "handler": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Services.ContractService26",
+      "strategy": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Strategies.ContractStrategy26",
+      "action": "surface",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "sdkextensions-catalog-02-02-027",
+      "handler": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Services.ToolkitService27",
+      "strategy": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Strategies.ToolkitStrategy27",
+      "action": "package",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "sdkextensions-catalog-02-02-028",
+      "handler": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Services.HostService28",
+      "strategy": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Strategies.HostStrategy28",
+      "action": "resolve",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "sdkextensions-catalog-02-02-029",
+      "handler": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Services.CommandService29",
+      "strategy": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Strategies.CommandStrategy29",
+      "action": "emit",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "sdkextensions-catalog-02-02-030",
+      "handler": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Services.PaletteService30",
+      "strategy": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Strategies.PaletteStrategy30",
+      "action": "discover",
+      "priority": 3,
+      "enabled": false
+    },
+    {
+      "id": "sdkextensions-catalog-02-02-031",
+      "handler": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Services.LauncherService31",
+      "strategy": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Strategies.LauncherStrategy31",
+      "action": "compose",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "sdkextensions-catalog-02-02-032",
+      "handler": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Services.RegistryService32",
+      "strategy": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Strategies.RegistryStrategy32",
+      "action": "host",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "sdkextensions-catalog-02-02-033",
+      "handler": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Services.SchemaService33",
+      "strategy": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Strategies.SchemaStrategy33",
+      "action": "bind",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "sdkextensions-catalog-02-02-034",
+      "handler": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Services.SurfaceService34",
+      "strategy": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Strategies.SurfaceStrategy34",
+      "action": "surface",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "sdkextensions-catalog-02-02-035",
+      "handler": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Services.BindingService35",
+      "strategy": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Strategies.BindingStrategy35",
+      "action": "package",
+      "priority": 1,
+      "enabled": false
+    },
+    {
+      "id": "sdkextensions-catalog-02-02-036",
+      "handler": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Services.SDKService36",
+      "strategy": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Strategies.SDKStrategy36",
+      "action": "resolve",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "sdkextensions-catalog-02-02-037",
+      "handler": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Services.ExtensionService37",
+      "strategy": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Strategies.ExtensionStrategy37",
+      "action": "emit",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "sdkextensions-catalog-02-02-038",
+      "handler": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Services.ContractService38",
+      "strategy": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Strategies.ContractStrategy38",
+      "action": "discover",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "sdkextensions-catalog-02-02-039",
+      "handler": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Services.ToolkitService39",
+      "strategy": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Strategies.ToolkitStrategy39",
+      "action": "compose",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "sdkextensions-catalog-02-02-040",
+      "handler": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Services.HostService40",
+      "strategy": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Strategies.HostStrategy40",
+      "action": "host",
+      "priority": 6,
+      "enabled": false
+    },
+    {
+      "id": "sdkextensions-catalog-02-02-041",
+      "handler": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Services.CommandService41",
+      "strategy": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Strategies.CommandStrategy41",
+      "action": "bind",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "sdkextensions-catalog-02-02-042",
+      "handler": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Services.PaletteService42",
+      "strategy": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Strategies.PaletteStrategy42",
+      "action": "surface",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "sdkextensions-catalog-02-02-043",
+      "handler": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Services.LauncherService43",
+      "strategy": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Strategies.LauncherStrategy43",
+      "action": "package",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "sdkextensions-catalog-02-02-044",
+      "handler": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Services.RegistryService44",
+      "strategy": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Strategies.RegistryStrategy44",
+      "action": "resolve",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "sdkextensions-catalog-02-02-045",
+      "handler": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Services.SchemaService45",
+      "strategy": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Strategies.SchemaStrategy45",
+      "action": "emit",
+      "priority": 4,
+      "enabled": false
+    },
+    {
+      "id": "sdkextensions-catalog-02-02-046",
+      "handler": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Services.SurfaceService46",
+      "strategy": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Strategies.SurfaceStrategy46",
+      "action": "discover",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "sdkextensions-catalog-02-02-047",
+      "handler": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Services.BindingService47",
+      "strategy": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Strategies.BindingStrategy47",
+      "action": "compose",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "sdkextensions-catalog-02-02-048",
+      "handler": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Services.SDKService48",
+      "strategy": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Strategies.SDKStrategy48",
+      "action": "host",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "sdkextensions-catalog-02-02-049",
+      "handler": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Services.ExtensionService49",
+      "strategy": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Strategies.ExtensionStrategy49",
+      "action": "bind",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "sdkextensions-catalog-02-02-050",
+      "handler": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Services.ContractService50",
+      "strategy": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Strategies.ContractStrategy50",
+      "action": "surface",
+      "priority": 2,
+      "enabled": false
+    },
+    {
+      "id": "sdkextensions-catalog-02-02-051",
+      "handler": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Services.ToolkitService51",
+      "strategy": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Strategies.ToolkitStrategy51",
+      "action": "package",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "sdkextensions-catalog-02-02-052",
+      "handler": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Services.HostService52",
+      "strategy": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Strategies.HostStrategy52",
+      "action": "resolve",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "sdkextensions-catalog-02-02-053",
+      "handler": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Services.CommandService53",
+      "strategy": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Strategies.CommandStrategy53",
+      "action": "emit",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "sdkextensions-catalog-02-02-054",
+      "handler": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Services.PaletteService54",
+      "strategy": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Strategies.PaletteStrategy54",
+      "action": "discover",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "sdkextensions-catalog-02-02-055",
+      "handler": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Services.LauncherService55",
+      "strategy": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Strategies.LauncherStrategy55",
+      "action": "compose",
+      "priority": 7,
+      "enabled": false
+    },
+    {
+      "id": "sdkextensions-catalog-02-02-056",
+      "handler": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Services.RegistryService56",
+      "strategy": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Strategies.RegistryStrategy56",
+      "action": "host",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "sdkextensions-catalog-02-02-057",
+      "handler": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Services.SchemaService57",
+      "strategy": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Strategies.SchemaStrategy57",
+      "action": "bind",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "sdkextensions-catalog-02-02-058",
+      "handler": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Services.SurfaceService58",
+      "strategy": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Strategies.SurfaceStrategy58",
+      "action": "surface",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "sdkextensions-catalog-02-02-059",
+      "handler": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Services.BindingService59",
+      "strategy": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Strategies.BindingStrategy59",
+      "action": "package",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "sdkextensions-catalog-02-02-060",
+      "handler": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Services.SDKService60",
+      "strategy": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Strategies.SDKStrategy60",
+      "action": "resolve",
+      "priority": 5,
+      "enabled": false
+    },
+    {
+      "id": "sdkextensions-catalog-02-02-061",
+      "handler": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Services.ExtensionService61",
+      "strategy": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Strategies.ExtensionStrategy61",
+      "action": "emit",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "sdkextensions-catalog-02-02-062",
+      "handler": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Services.ContractService62",
+      "strategy": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Strategies.ContractStrategy62",
+      "action": "discover",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "sdkextensions-catalog-02-02-063",
+      "handler": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Services.ToolkitService63",
+      "strategy": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Strategies.ToolkitStrategy63",
+      "action": "compose",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "sdkextensions-catalog-02-02-064",
+      "handler": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Services.HostService64",
+      "strategy": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Strategies.HostStrategy64",
+      "action": "host",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "sdkextensions-catalog-02-02-065",
+      "handler": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Services.CommandService65",
+      "strategy": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Strategies.CommandStrategy65",
+      "action": "bind",
+      "priority": 3,
+      "enabled": false
+    },
+    {
+      "id": "sdkextensions-catalog-02-02-066",
+      "handler": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Services.PaletteService66",
+      "strategy": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Strategies.PaletteStrategy66",
+      "action": "surface",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "sdkextensions-catalog-02-02-067",
+      "handler": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Services.LauncherService67",
+      "strategy": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Strategies.LauncherStrategy67",
+      "action": "package",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "sdkextensions-catalog-02-02-068",
+      "handler": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Services.RegistryService68",
+      "strategy": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Strategies.RegistryStrategy68",
+      "action": "resolve",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "sdkextensions-catalog-02-02-069",
+      "handler": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Services.SchemaService69",
+      "strategy": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Strategies.SchemaStrategy69",
+      "action": "emit",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "sdkextensions-catalog-02-02-070",
+      "handler": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Services.SurfaceService70",
+      "strategy": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Strategies.SurfaceStrategy70",
+      "action": "discover",
+      "priority": 1,
+      "enabled": false
+    },
+    {
+      "id": "sdkextensions-catalog-02-02-071",
+      "handler": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Services.BindingService71",
+      "strategy": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Strategies.BindingStrategy71",
+      "action": "compose",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "sdkextensions-catalog-02-02-072",
+      "handler": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Services.SDKService72",
+      "strategy": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Strategies.SDKStrategy72",
+      "action": "host",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "sdkextensions-catalog-02-02-073",
+      "handler": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Services.ExtensionService73",
+      "strategy": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Strategies.ExtensionStrategy73",
+      "action": "bind",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "sdkextensions-catalog-02-02-074",
+      "handler": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Services.ContractService74",
+      "strategy": "SyntheticScale.SDKExtensions.SdkextensionsCatalog02.Strategies.ContractStrategy74",
+      "action": "surface",
+      "priority": 5,
+      "enabled": true
+    }
+  ]
+}

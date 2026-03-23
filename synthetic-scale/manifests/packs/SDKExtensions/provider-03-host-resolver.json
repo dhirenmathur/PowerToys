@@ -1,0 +1,119 @@
+{
+  "contract": "PackManifest",
+  "schemaVersion": "1.0",
+  "suite": "SDKExtensions",
+  "packId": "provider-03-host-resolver",
+  "displayName": "Provider 03 Host Resolver",
+  "description": "Provider 03 Host Resolver handles SDK abstractions, extension hosting, plugin contracts, and toolkit packaging flows centered on contract, toolkit, host.",
+  "archetype": "ProviderPack",
+  "integrationMode": "isolated",
+  "sizeBudget": {
+    "targetFiles": 250,
+    "targetLines": 105000
+  },
+  "domainNouns": [
+    "Contract",
+    "Toolkit",
+    "Host",
+    "Command",
+    "Palette",
+    "Launcher"
+  ],
+  "behaviors": [
+    "surface",
+    "package",
+    "resolve",
+    "emit",
+    "discover",
+    "compose"
+  ],
+  "inheritanceTree": {
+    "csharp": [
+      "PackAgentBase<TContext, TResult>",
+      "ExecutionCoordinatorBase",
+      "PipelineStrategyBase<TState>"
+    ],
+    "native": [
+      "pack_runtime_state",
+      "pack_provider_vtable",
+      "pack_module_adapter"
+    ]
+  },
+  "settings": [
+    {
+      "name": "contractPolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how contract data is processed during surface flows."
+    },
+    {
+      "name": "toolkitPolicy",
+      "type": "int",
+      "default": 13,
+      "description": "Controls how toolkit data is processed during package flows."
+    },
+    {
+      "name": "hostPolicy",
+      "type": "string",
+      "default": "host",
+      "description": "Controls how host data is processed during resolve flows."
+    },
+    {
+      "name": "commandPolicy",
+      "type": "enum",
+      "default": "CommandMode",
+      "description": "Controls how command data is processed during emit flows."
+    },
+    {
+      "name": "palettePolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how palette data is processed during discover flows."
+    },
+    {
+      "name": "launcherPolicy",
+      "type": "int",
+      "default": 17,
+      "description": "Controls how launcher data is processed during compose flows."
+    }
+  ],
+  "resources": [
+    "ContractResource",
+    "ToolkitResource",
+    "HostResource",
+    "CommandResource",
+    "PaletteResource",
+    "LauncherResource"
+  ],
+  "dependencies": [
+    "sdkextensions.shared.contracts",
+    "sdkextensions.shared.telemetry",
+    "provider-02-contract-catalog"
+  ],
+  "tests": [
+    "Validate contract reconciliation under surface flows",
+    "Validate toolkit reconciliation under package flows",
+    "Validate host reconciliation under resolve flows",
+    "Validate command reconciliation under emit flows"
+  ],
+  "schemas": [
+    "ContractSchema",
+    "ToolkitSchema",
+    "HostSchema",
+    "CommandSchema"
+  ],
+  "generatedArtifacts": {
+    "expectedFiles": 250,
+    "targetLines": 105000,
+    "templateRef": "templates/ProviderPack.template.json",
+    "graphStressors": [
+      "duplicate-type-names",
+      "partial-classes",
+      "generic-repositories",
+      "xaml-code-behind",
+      "com-style-idl",
+      "schema-to-code-links",
+      "test-production-mirror"
+    ]
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "contract": "PackManifest",
+  "schemaVersion": "1.0",
+  "suite": "SDKExtensions",
+  "packId": "toolchain-02-contract-assembler",
+  "displayName": "Toolchain 02 Contract Assembler",
+  "description": "Toolchain 02 Contract Assembler handles SDK abstractions, extension hosting, plugin contracts, and toolkit packaging flows centered on extension, contract, toolkit.",
+  "archetype": "ToolchainPack",
+  "integrationMode": "isolated",
+  "sizeBudget": {
+    "targetFiles": 320,
+    "targetLines": 150000
+  },
+  "domainNouns": [
+    "Extension",
+    "Contract",
+    "Toolkit",
+    "Host",
+    "Command",
+    "Palette"
+  ],
+  "behaviors": [
+    "bind",
+    "surface",
+    "package",
+    "resolve",
+    "emit",
+    "discover"
+  ],
+  "inheritanceTree": {
+    "csharp": [
+      "PackAgentBase<TContext, TResult>",
+      "ExecutionCoordinatorBase",
+      "PipelineStrategyBase<TState>"
+    ],
+    "native": [
+      "pack_runtime_state",
+      "pack_provider_vtable",
+      "pack_module_adapter"
+    ]
+  },
+  "settings": [
+    {
+      "name": "extensionPolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how extension data is processed during bind flows."
+    },
+    {
+      "name": "contractPolicy",
+      "type": "int",
+      "default": 13,
+      "description": "Controls how contract data is processed during surface flows."
+    },
+    {
+      "name": "toolkitPolicy",
+      "type": "string",
+      "default": "toolkit",
+      "description": "Controls how toolkit data is processed during package flows."
+    },
+    {
+      "name": "hostPolicy",
+      "type": "enum",
+      "default": "HostMode",
+      "description": "Controls how host data is processed during resolve flows."
+    },
+    {
+      "name": "commandPolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how command data is processed during emit flows."
+    },
+    {
+      "name": "palettePolicy",
+      "type": "int",
+      "default": 17,
+      "description": "Controls how palette data is processed during discover flows."
+    }
+  ],
+  "resources": [
+    "ExtensionResource",
+    "ContractResource",
+    "ToolkitResource",
+    "HostResource",
+    "CommandResource",
+    "PaletteResource"
+  ],
+  "dependencies": [
+    "sdkextensions.shared.contracts",
+    "sdkextensions.shared.telemetry",
+    "toolchain-01-sdk-forge"
+  ],
+  "tests": [
+    "Validate extension reconciliation under bind flows",
+    "Validate contract reconciliation under surface flows",
+    "Validate toolkit reconciliation under package flows",
+    "Validate host reconciliation under resolve flows"
+  ],
+  "schemas": [
+    "ExtensionSchema",
+    "ContractSchema",
+    "ToolkitSchema",
+    "HostSchema"
+  ],
+  "generatedArtifacts": {
+    "expectedFiles": 320,
+    "targetLines": 150000,
+    "templateRef": "templates/ToolchainPack.template.json",
+    "graphStressors": [
+      "duplicate-type-names",
+      "partial-classes",
+      "generic-repositories",
+      "xaml-code-behind",
+      "com-style-idl",
+      "schema-to-code-links",
+      "test-production-mirror"
+    ]
+  }
+}

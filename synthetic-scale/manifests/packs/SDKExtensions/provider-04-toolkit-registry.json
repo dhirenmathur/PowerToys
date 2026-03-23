@@ -1,0 +1,119 @@
+{
+  "contract": "PackManifest",
+  "schemaVersion": "1.0",
+  "suite": "SDKExtensions",
+  "packId": "provider-04-toolkit-registry",
+  "displayName": "Provider 04 Toolkit Registry",
+  "description": "Provider 04 Toolkit Registry handles SDK abstractions, extension hosting, plugin contracts, and toolkit packaging flows centered on toolkit, host, command.",
+  "archetype": "ProviderPack",
+  "integrationMode": "isolated",
+  "sizeBudget": {
+    "targetFiles": 250,
+    "targetLines": 105000
+  },
+  "domainNouns": [
+    "Toolkit",
+    "Host",
+    "Command",
+    "Palette",
+    "Launcher",
+    "Registry"
+  ],
+  "behaviors": [
+    "package",
+    "resolve",
+    "emit",
+    "discover",
+    "compose",
+    "host"
+  ],
+  "inheritanceTree": {
+    "csharp": [
+      "PackAgentBase<TContext, TResult>",
+      "ExecutionCoordinatorBase",
+      "PipelineStrategyBase<TState>"
+    ],
+    "native": [
+      "pack_runtime_state",
+      "pack_provider_vtable",
+      "pack_module_adapter"
+    ]
+  },
+  "settings": [
+    {
+      "name": "toolkitPolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how toolkit data is processed during package flows."
+    },
+    {
+      "name": "hostPolicy",
+      "type": "int",
+      "default": 13,
+      "description": "Controls how host data is processed during resolve flows."
+    },
+    {
+      "name": "commandPolicy",
+      "type": "string",
+      "default": "command",
+      "description": "Controls how command data is processed during emit flows."
+    },
+    {
+      "name": "palettePolicy",
+      "type": "enum",
+      "default": "PaletteMode",
+      "description": "Controls how palette data is processed during discover flows."
+    },
+    {
+      "name": "launcherPolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how launcher data is processed during compose flows."
+    },
+    {
+      "name": "registryPolicy",
+      "type": "int",
+      "default": 17,
+      "description": "Controls how registry data is processed during host flows."
+    }
+  ],
+  "resources": [
+    "ToolkitResource",
+    "HostResource",
+    "CommandResource",
+    "PaletteResource",
+    "LauncherResource",
+    "RegistryResource"
+  ],
+  "dependencies": [
+    "sdkextensions.shared.contracts",
+    "sdkextensions.shared.telemetry",
+    "provider-03-host-resolver"
+  ],
+  "tests": [
+    "Validate toolkit reconciliation under package flows",
+    "Validate host reconciliation under resolve flows",
+    "Validate command reconciliation under emit flows",
+    "Validate palette reconciliation under discover flows"
+  ],
+  "schemas": [
+    "ToolkitSchema",
+    "HostSchema",
+    "CommandSchema",
+    "PaletteSchema"
+  ],
+  "generatedArtifacts": {
+    "expectedFiles": 250,
+    "targetLines": 105000,
+    "templateRef": "templates/ProviderPack.template.json",
+    "graphStressors": [
+      "duplicate-type-names",
+      "partial-classes",
+      "generic-repositories",
+      "xaml-code-behind",
+      "com-style-idl",
+      "schema-to-code-links",
+      "test-production-mirror"
+    ]
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "contract": "PackManifest",
+  "schemaVersion": "1.0",
+  "suite": "SDKExtensions",
+  "packId": "interactive-06-schema-control",
+  "displayName": "Interactive 06 Schema Control",
+  "description": "Interactive 06 Schema Control handles SDK abstractions, extension hosting, plugin contracts, and toolkit packaging flows centered on command, palette, launcher.",
+  "archetype": "InteractiveModule",
+  "integrationMode": "isolated",
+  "sizeBudget": {
+    "targetFiles": 220,
+    "targetLines": 90000
+  },
+  "domainNouns": [
+    "Command",
+    "Palette",
+    "Launcher",
+    "Registry",
+    "Schema",
+    "Surface"
+  ],
+  "behaviors": [
+    "emit",
+    "discover",
+    "compose",
+    "host",
+    "bind",
+    "surface"
+  ],
+  "inheritanceTree": {
+    "csharp": [
+      "PackAgentBase<TContext, TResult>",
+      "ExecutionCoordinatorBase",
+      "PipelineStrategyBase<TState>"
+    ],
+    "native": [
+      "pack_runtime_state",
+      "pack_provider_vtable",
+      "pack_module_adapter"
+    ]
+  },
+  "settings": [
+    {
+      "name": "commandPolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how command data is processed during emit flows."
+    },
+    {
+      "name": "palettePolicy",
+      "type": "int",
+      "default": 13,
+      "description": "Controls how palette data is processed during discover flows."
+    },
+    {
+      "name": "launcherPolicy",
+      "type": "string",
+      "default": "launcher",
+      "description": "Controls how launcher data is processed during compose flows."
+    },
+    {
+      "name": "registryPolicy",
+      "type": "enum",
+      "default": "RegistryMode",
+      "description": "Controls how registry data is processed during host flows."
+    },
+    {
+      "name": "schemaPolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how schema data is processed during bind flows."
+    },
+    {
+      "name": "surfacePolicy",
+      "type": "int",
+      "default": 17,
+      "description": "Controls how surface data is processed during surface flows."
+    }
+  ],
+  "resources": [
+    "CommandResource",
+    "PaletteResource",
+    "LauncherResource",
+    "RegistryResource",
+    "SchemaResource",
+    "SurfaceResource"
+  ],
+  "dependencies": [
+    "sdkextensions.shared.contracts",
+    "sdkextensions.shared.telemetry",
+    "interactive-05-binding-explorer"
+  ],
+  "tests": [
+    "Validate command reconciliation under emit flows",
+    "Validate palette reconciliation under discover flows",
+    "Validate launcher reconciliation under compose flows",
+    "Validate registry reconciliation under host flows"
+  ],
+  "schemas": [
+    "CommandSchema",
+    "PaletteSchema",
+    "LauncherSchema",
+    "RegistrySchema"
+  ],
+  "generatedArtifacts": {
+    "expectedFiles": 220,
+    "targetLines": 90000,
+    "templateRef": "templates/InteractiveModule.template.json",
+    "graphStressors": [
+      "duplicate-type-names",
+      "partial-classes",
+      "generic-repositories",
+      "xaml-code-behind",
+      "com-style-idl",
+      "schema-to-code-links",
+      "test-production-mirror"
+    ]
+  }
+}

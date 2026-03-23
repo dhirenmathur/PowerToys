@@ -1,0 +1,88 @@
+CREATE TABLE IF NOT EXISTS pack_interactive_01_sdk_studio_00 (
+    id INTEGER PRIMARY KEY,
+    pack_id TEXT NOT NULL,
+    noun TEXT NOT NULL,
+    verb TEXT NOT NULL,
+    weight INTEGER NOT NULL
+);
+
+INSERT INTO pack_interactive_01_sdk_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-sdk-studio', 'sdk', 'host', 1);
+INSERT INTO pack_interactive_01_sdk_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-sdk-studio', 'extension', 'bind', 2);
+INSERT INTO pack_interactive_01_sdk_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-sdk-studio', 'contract', 'surface', 3);
+INSERT INTO pack_interactive_01_sdk_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-sdk-studio', 'toolkit', 'package', 4);
+INSERT INTO pack_interactive_01_sdk_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-sdk-studio', 'host', 'resolve', 5);
+INSERT INTO pack_interactive_01_sdk_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-sdk-studio', 'command', 'emit', 6);
+INSERT INTO pack_interactive_01_sdk_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-sdk-studio', 'sdk', 'host', 7);
+INSERT INTO pack_interactive_01_sdk_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-sdk-studio', 'extension', 'bind', 8);
+INSERT INTO pack_interactive_01_sdk_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-sdk-studio', 'contract', 'surface', 9);
+INSERT INTO pack_interactive_01_sdk_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-sdk-studio', 'toolkit', 'package', 10);
+INSERT INTO pack_interactive_01_sdk_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-sdk-studio', 'host', 'resolve', 11);
+INSERT INTO pack_interactive_01_sdk_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-sdk-studio', 'command', 'emit', 12);
+INSERT INTO pack_interactive_01_sdk_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-sdk-studio', 'sdk', 'host', 13);
+INSERT INTO pack_interactive_01_sdk_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-sdk-studio', 'extension', 'bind', 14);
+INSERT INTO pack_interactive_01_sdk_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-sdk-studio', 'contract', 'surface', 15);
+INSERT INTO pack_interactive_01_sdk_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-sdk-studio', 'toolkit', 'package', 16);
+INSERT INTO pack_interactive_01_sdk_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-sdk-studio', 'host', 'resolve', 17);
+INSERT INTO pack_interactive_01_sdk_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-sdk-studio', 'command', 'emit', 1);
+INSERT INTO pack_interactive_01_sdk_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-sdk-studio', 'sdk', 'host', 2);
+INSERT INTO pack_interactive_01_sdk_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-sdk-studio', 'extension', 'bind', 3);
+INSERT INTO pack_interactive_01_sdk_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-sdk-studio', 'contract', 'surface', 4);
+INSERT INTO pack_interactive_01_sdk_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-sdk-studio', 'toolkit', 'package', 5);
+INSERT INTO pack_interactive_01_sdk_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-sdk-studio', 'host', 'resolve', 6);
+INSERT INTO pack_interactive_01_sdk_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-sdk-studio', 'command', 'emit', 7);
+INSERT INTO pack_interactive_01_sdk_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-sdk-studio', 'sdk', 'host', 8);
+INSERT INTO pack_interactive_01_sdk_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-sdk-studio', 'extension', 'bind', 9);
+INSERT INTO pack_interactive_01_sdk_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-sdk-studio', 'contract', 'surface', 10);
+INSERT INTO pack_interactive_01_sdk_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-sdk-studio', 'toolkit', 'package', 11);
+INSERT INTO pack_interactive_01_sdk_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-sdk-studio', 'host', 'resolve', 12);
+INSERT INTO pack_interactive_01_sdk_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-sdk-studio', 'command', 'emit', 13);
+INSERT INTO pack_interactive_01_sdk_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-sdk-studio', 'sdk', 'host', 14);
+INSERT INTO pack_interactive_01_sdk_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-sdk-studio', 'extension', 'bind', 15);
+INSERT INTO pack_interactive_01_sdk_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-sdk-studio', 'contract', 'surface', 16);
+INSERT INTO pack_interactive_01_sdk_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-sdk-studio', 'toolkit', 'package', 17);
+INSERT INTO pack_interactive_01_sdk_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-sdk-studio', 'host', 'resolve', 1);
+INSERT INTO pack_interactive_01_sdk_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-sdk-studio', 'command', 'emit', 2);
+INSERT INTO pack_interactive_01_sdk_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-sdk-studio', 'sdk', 'host', 3);
+INSERT INTO pack_interactive_01_sdk_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-sdk-studio', 'extension', 'bind', 4);
+INSERT INTO pack_interactive_01_sdk_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-sdk-studio', 'contract', 'surface', 5);
+INSERT INTO pack_interactive_01_sdk_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-sdk-studio', 'toolkit', 'package', 6);
+INSERT INTO pack_interactive_01_sdk_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-sdk-studio', 'host', 'resolve', 7);
+INSERT INTO pack_interactive_01_sdk_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-sdk-studio', 'command', 'emit', 8);
+INSERT INTO pack_interactive_01_sdk_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-sdk-studio', 'sdk', 'host', 9);
+INSERT INTO pack_interactive_01_sdk_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-sdk-studio', 'extension', 'bind', 10);
+INSERT INTO pack_interactive_01_sdk_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-sdk-studio', 'contract', 'surface', 11);
+INSERT INTO pack_interactive_01_sdk_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-sdk-studio', 'toolkit', 'package', 12);
+INSERT INTO pack_interactive_01_sdk_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-sdk-studio', 'host', 'resolve', 13);
+INSERT INTO pack_interactive_01_sdk_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-sdk-studio', 'command', 'emit', 14);
+INSERT INTO pack_interactive_01_sdk_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-sdk-studio', 'sdk', 'host', 15);
+INSERT INTO pack_interactive_01_sdk_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-sdk-studio', 'extension', 'bind', 16);
+INSERT INTO pack_interactive_01_sdk_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-sdk-studio', 'contract', 'surface', 17);
+INSERT INTO pack_interactive_01_sdk_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-sdk-studio', 'toolkit', 'package', 1);
+INSERT INTO pack_interactive_01_sdk_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-sdk-studio', 'host', 'resolve', 2);
+INSERT INTO pack_interactive_01_sdk_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-sdk-studio', 'command', 'emit', 3);
+INSERT INTO pack_interactive_01_sdk_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-sdk-studio', 'sdk', 'host', 4);
+INSERT INTO pack_interactive_01_sdk_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-sdk-studio', 'extension', 'bind', 5);
+INSERT INTO pack_interactive_01_sdk_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-sdk-studio', 'contract', 'surface', 6);
+INSERT INTO pack_interactive_01_sdk_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-sdk-studio', 'toolkit', 'package', 7);
+INSERT INTO pack_interactive_01_sdk_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-sdk-studio', 'host', 'resolve', 8);
+INSERT INTO pack_interactive_01_sdk_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-sdk-studio', 'command', 'emit', 9);
+INSERT INTO pack_interactive_01_sdk_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-sdk-studio', 'sdk', 'host', 10);
+INSERT INTO pack_interactive_01_sdk_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-sdk-studio', 'extension', 'bind', 11);
+INSERT INTO pack_interactive_01_sdk_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-sdk-studio', 'contract', 'surface', 12);
+INSERT INTO pack_interactive_01_sdk_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-sdk-studio', 'toolkit', 'package', 13);
+INSERT INTO pack_interactive_01_sdk_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-sdk-studio', 'host', 'resolve', 14);
+INSERT INTO pack_interactive_01_sdk_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-sdk-studio', 'command', 'emit', 15);
+INSERT INTO pack_interactive_01_sdk_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-sdk-studio', 'sdk', 'host', 16);
+INSERT INTO pack_interactive_01_sdk_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-sdk-studio', 'extension', 'bind', 17);
+INSERT INTO pack_interactive_01_sdk_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-sdk-studio', 'contract', 'surface', 1);
+INSERT INTO pack_interactive_01_sdk_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-sdk-studio', 'toolkit', 'package', 2);
+INSERT INTO pack_interactive_01_sdk_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-sdk-studio', 'host', 'resolve', 3);
+INSERT INTO pack_interactive_01_sdk_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-sdk-studio', 'command', 'emit', 4);
+INSERT INTO pack_interactive_01_sdk_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-sdk-studio', 'sdk', 'host', 5);
+INSERT INTO pack_interactive_01_sdk_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-sdk-studio', 'extension', 'bind', 6);
+INSERT INTO pack_interactive_01_sdk_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-sdk-studio', 'contract', 'surface', 7);
+INSERT INTO pack_interactive_01_sdk_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-sdk-studio', 'toolkit', 'package', 8);
+INSERT INTO pack_interactive_01_sdk_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-sdk-studio', 'host', 'resolve', 9);
+INSERT INTO pack_interactive_01_sdk_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-sdk-studio', 'command', 'emit', 10);
+INSERT INTO pack_interactive_01_sdk_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-sdk-studio', 'sdk', 'host', 11);
+INSERT INTO pack_interactive_01_sdk_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-sdk-studio', 'extension', 'bind', 12);

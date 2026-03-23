@@ -1,0 +1,194 @@
+#ifndef sdkextensions_connector_05_binding_plugin_sdkextensions_connector_05_binding_plugin_policy_engine_10_h
+#define sdkextensions_connector_05_binding_plugin_sdkextensions_connector_05_binding_plugin_policy_engine_10_h
+
+#include <stdint.h>
+#include <stdbool.h>
+
+typedef struct pack_runtime_record
+{
+    const char* key;
+    int severity;
+    int revision;
+} pack_runtime_record;
+
+typedef struct host_descriptor_00
+{
+    const char* name;
+    int capacity;
+    bool enabled;
+} host_descriptor_00;
+
+int sdkextensions_connector_05_binding_plugin_policy_engine_10_host_00(const char* input, int mode);
+
+typedef struct command_descriptor_01
+{
+    const char* name;
+    int capacity;
+    bool enabled;
+} command_descriptor_01;
+
+int sdkextensions_connector_05_binding_plugin_policy_engine_10_command_01(const char* input, int mode);
+
+typedef struct palette_descriptor_02
+{
+    const char* name;
+    int capacity;
+    bool enabled;
+} palette_descriptor_02;
+
+int sdkextensions_connector_05_binding_plugin_policy_engine_10_palette_02(const char* input, int mode);
+
+typedef struct launcher_descriptor_03
+{
+    const char* name;
+    int capacity;
+    bool enabled;
+} launcher_descriptor_03;
+
+int sdkextensions_connector_05_binding_plugin_policy_engine_10_launcher_03(const char* input, int mode);
+
+typedef struct registry_descriptor_04
+{
+    const char* name;
+    int capacity;
+    bool enabled;
+} registry_descriptor_04;
+
+int sdkextensions_connector_05_binding_plugin_policy_engine_10_registry_04(const char* input, int mode);
+
+typedef struct schema_descriptor_05
+{
+    const char* name;
+    int capacity;
+    bool enabled;
+} schema_descriptor_05;
+
+int sdkextensions_connector_05_binding_plugin_policy_engine_10_schema_05(const char* input, int mode);
+
+typedef struct host_descriptor_06
+{
+    const char* name;
+    int capacity;
+    bool enabled;
+} host_descriptor_06;
+
+int sdkextensions_connector_05_binding_plugin_policy_engine_10_host_06(const char* input, int mode);
+
+typedef struct command_descriptor_07
+{
+    const char* name;
+    int capacity;
+    bool enabled;
+} command_descriptor_07;
+
+int sdkextensions_connector_05_binding_plugin_policy_engine_10_command_07(const char* input, int mode);
+
+typedef struct palette_descriptor_08
+{
+    const char* name;
+    int capacity;
+    bool enabled;
+} palette_descriptor_08;
+
+int sdkextensions_connector_05_binding_plugin_policy_engine_10_palette_08(const char* input, int mode);
+
+typedef struct launcher_descriptor_09
+{
+    const char* name;
+    int capacity;
+    bool enabled;
+} launcher_descriptor_09;
+
+int sdkextensions_connector_05_binding_plugin_policy_engine_10_launcher_09(const char* input, int mode);
+
+typedef struct registry_descriptor_10
+{
+    const char* name;
+    int capacity;
+    bool enabled;
+} registry_descriptor_10;
+
+int sdkextensions_connector_05_binding_plugin_policy_engine_10_registry_10(const char* input, int mode);
+
+typedef struct schema_descriptor_11
+{
+    const char* name;
+    int capacity;
+    bool enabled;
+} schema_descriptor_11;
+
+int sdkextensions_connector_05_binding_plugin_policy_engine_10_schema_11(const char* input, int mode);
+
+typedef struct host_descriptor_12
+{
+    const char* name;
+    int capacity;
+    bool enabled;
+} host_descriptor_12;
+
+int sdkextensions_connector_05_binding_plugin_policy_engine_10_host_12(const char* input, int mode);
+
+typedef struct command_descriptor_13
+{
+    const char* name;
+    int capacity;
+    bool enabled;
+} command_descriptor_13;
+
+int sdkextensions_connector_05_binding_plugin_policy_engine_10_command_13(const char* input, int mode);
+
+typedef struct palette_descriptor_14
+{
+    const char* name;
+    int capacity;
+    bool enabled;
+} palette_descriptor_14;
+
+int sdkextensions_connector_05_binding_plugin_policy_engine_10_palette_14(const char* input, int mode);
+
+typedef struct launcher_descriptor_15
+{
+    const char* name;
+    int capacity;
+    bool enabled;
+} launcher_descriptor_15;
+
+int sdkextensions_connector_05_binding_plugin_policy_engine_10_launcher_15(const char* input, int mode);
+
+typedef struct registry_descriptor_16
+{
+    const char* name;
+    int capacity;
+    bool enabled;
+} registry_descriptor_16;
+
+int sdkextensions_connector_05_binding_plugin_policy_engine_10_registry_16(const char* input, int mode);
+
+typedef struct schema_descriptor_17
+{
+    const char* name;
+    int capacity;
+    bool enabled;
+} schema_descriptor_17;
+
+int sdkextensions_connector_05_binding_plugin_policy_engine_10_schema_17(const char* input, int mode);
+
+typedef struct host_descriptor_18
+{
+    const char* name;
+    int capacity;
+    bool enabled;
+} host_descriptor_18;
+
+int sdkextensions_connector_05_binding_plugin_policy_engine_10_host_18(const char* input, int mode);
+
+typedef struct command_descriptor_19
+{
+    const char* name;
+    int capacity;
+    bool enabled;
+} command_descriptor_19;
+
+int sdkextensions_connector_05_binding_plugin_policy_engine_10_command_19(const char* input, int mode);
+
+#endif /* sdkextensions_connector_05_binding_plugin_sdkextensions_connector_05_binding_plugin_policy_engine_10_h */

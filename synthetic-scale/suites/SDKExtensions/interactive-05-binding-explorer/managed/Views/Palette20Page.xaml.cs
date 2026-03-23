@@ -1,0 +1,310 @@
+using System.Collections.Generic;
+
+namespace SyntheticScale.SDKExtensions.Interactive05BindingExplorer.Views
+{
+    public partial class Palette20Page
+    {
+        private readonly List<string> _events = new();
+
+        public string PageTitle => "Interactive 05 Binding Explorer Palette20Page";
+
+        public Palette20Page()
+        {
+            InitializeComponent();
+        }
+
+        private void InitializeComponent()
+        {
+            _events.Add(PageTitle);
+        }
+
+        public void LoadHost00(string state)
+        {
+            var payload = string.IsNullOrWhiteSpace(state) ? "default" : state.Trim();
+            _events.Add("Host:" + payload);
+        }
+
+        public void LoadCommand01(string state)
+        {
+            var payload = string.IsNullOrWhiteSpace(state) ? "default" : state.Trim();
+            _events.Add("Command:" + payload);
+        }
+
+        public void LoadPalette02(string state)
+        {
+            var payload = string.IsNullOrWhiteSpace(state) ? "default" : state.Trim();
+            _events.Add("Palette:" + payload);
+        }
+
+        public void LoadLauncher03(string state)
+        {
+            var payload = string.IsNullOrWhiteSpace(state) ? "default" : state.Trim();
+            _events.Add("Launcher:" + payload);
+        }
+
+        public void LoadRegistry04(string state)
+        {
+            var payload = string.IsNullOrWhiteSpace(state) ? "default" : state.Trim();
+            _events.Add("Registry:" + payload);
+        }
+
+        public void LoadSchema05(string state)
+        {
+            var payload = string.IsNullOrWhiteSpace(state) ? "default" : state.Trim();
+            _events.Add("Schema:" + payload);
+        }
+
+        public void LoadHost06(string state)
+        {
+            var payload = string.IsNullOrWhiteSpace(state) ? "default" : state.Trim();
+            _events.Add("Host:" + payload);
+        }
+
+        public void LoadCommand07(string state)
+        {
+            var payload = string.IsNullOrWhiteSpace(state) ? "default" : state.Trim();
+            _events.Add("Command:" + payload);
+        }
+
+        public void LoadPalette08(string state)
+        {
+            var payload = string.IsNullOrWhiteSpace(state) ? "default" : state.Trim();
+            _events.Add("Palette:" + payload);
+        }
+
+        public void LoadLauncher09(string state)
+        {
+            var payload = string.IsNullOrWhiteSpace(state) ? "default" : state.Trim();
+            _events.Add("Launcher:" + payload);
+        }
+
+        public void LoadRegistry10(string state)
+        {
+            var payload = string.IsNullOrWhiteSpace(state) ? "default" : state.Trim();
+            _events.Add("Registry:" + payload);
+        }
+
+        public void LoadSchema11(string state)
+        {
+            var payload = string.IsNullOrWhiteSpace(state) ? "default" : state.Trim();
+            _events.Add("Schema:" + payload);
+        }
+
+        public void LoadHost12(string state)
+        {
+            var payload = string.IsNullOrWhiteSpace(state) ? "default" : state.Trim();
+            _events.Add("Host:" + payload);
+        }
+
+        public void LoadCommand13(string state)
+        {
+            var payload = string.IsNullOrWhiteSpace(state) ? "default" : state.Trim();
+            _events.Add("Command:" + payload);
+        }
+
+        public void LoadPalette14(string state)
+        {
+            var payload = string.IsNullOrWhiteSpace(state) ? "default" : state.Trim();
+            _events.Add("Palette:" + payload);
+        }
+
+        public void LoadLauncher15(string state)
+        {
+            var payload = string.IsNullOrWhiteSpace(state) ? "default" : state.Trim();
+            _events.Add("Launcher:" + payload);
+        }
+
+        public void LoadRegistry16(string state)
+        {
+            var payload = string.IsNullOrWhiteSpace(state) ? "default" : state.Trim();
+            _events.Add("Registry:" + payload);
+        }
+
+        public void LoadSchema17(string state)
+        {
+            var payload = string.IsNullOrWhiteSpace(state) ? "default" : state.Trim();
+            _events.Add("Schema:" + payload);
+        }
+
+        public void LoadHost18(string state)
+        {
+            var payload = string.IsNullOrWhiteSpace(state) ? "default" : state.Trim();
+            _events.Add("Host:" + payload);
+        }
+
+        public void LoadCommand19(string state)
+        {
+            var payload = string.IsNullOrWhiteSpace(state) ? "default" : state.Trim();
+            _events.Add("Command:" + payload);
+        }
+
+        public void LoadPalette20(string state)
+        {
+            var payload = string.IsNullOrWhiteSpace(state) ? "default" : state.Trim();
+            _events.Add("Palette:" + payload);
+        }
+
+        public void LoadLauncher21(string state)
+        {
+            var payload = string.IsNullOrWhiteSpace(state) ? "default" : state.Trim();
+            _events.Add("Launcher:" + payload);
+        }
+
+        public void LoadRegistry22(string state)
+        {
+            var payload = string.IsNullOrWhiteSpace(state) ? "default" : state.Trim();
+            _events.Add("Registry:" + payload);
+        }
+
+        public void LoadSchema23(string state)
+        {
+            var payload = string.IsNullOrWhiteSpace(state) ? "default" : state.Trim();
+            _events.Add("Schema:" + payload);
+        }
+
+        public void LoadHost24(string state)
+        {
+            var payload = string.IsNullOrWhiteSpace(state) ? "default" : state.Trim();
+            _events.Add("Host:" + payload);
+        }
+
+        public void LoadCommand25(string state)
+        {
+            var payload = string.IsNullOrWhiteSpace(state) ? "default" : state.Trim();
+            _events.Add("Command:" + payload);
+        }
+
+        public void LoadPalette26(string state)
+        {
+            var payload = string.IsNullOrWhiteSpace(state) ? "default" : state.Trim();
+            _events.Add("Palette:" + payload);
+        }
+
+        public void LoadLauncher27(string state)
+        {
+            var payload = string.IsNullOrWhiteSpace(state) ? "default" : state.Trim();
+            _events.Add("Launcher:" + payload);
+        }
+
+        public void LoadRegistry28(string state)
+        {
+            var payload = string.IsNullOrWhiteSpace(state) ? "default" : state.Trim();
+            _events.Add("Registry:" + payload);
+        }
+
+        public void LoadSchema29(string state)
+        {
+            var payload = string.IsNullOrWhiteSpace(state) ? "default" : state.Trim();
+            _events.Add("Schema:" + payload);
+        }
+
+        public void LoadHost30(string state)
+        {
+            var payload = string.IsNullOrWhiteSpace(state) ? "default" : state.Trim();
+            _events.Add("Host:" + payload);
+        }
+
+        public void LoadCommand31(string state)
+        {
+            var payload = string.IsNullOrWhiteSpace(state) ? "default" : state.Trim();
+            _events.Add("Command:" + payload);
+        }
+
+        public void LoadPalette32(string state)
+        {
+            var payload = string.IsNullOrWhiteSpace(state) ? "default" : state.Trim();
+            _events.Add("Palette:" + payload);
+        }
+
+        public void LoadLauncher33(string state)
+        {
+            var payload = string.IsNullOrWhiteSpace(state) ? "default" : state.Trim();
+            _events.Add("Launcher:" + payload);
+        }
+
+        public void LoadRegistry34(string state)
+        {
+            var payload = string.IsNullOrWhiteSpace(state) ? "default" : state.Trim();
+            _events.Add("Registry:" + payload);
+        }
+
+        public void LoadSchema35(string state)
+        {
+            var payload = string.IsNullOrWhiteSpace(state) ? "default" : state.Trim();
+            _events.Add("Schema:" + payload);
+        }
+
+        public void LoadHost36(string state)
+        {
+            var payload = string.IsNullOrWhiteSpace(state) ? "default" : state.Trim();
+            _events.Add("Host:" + payload);
+        }
+
+        public void LoadCommand37(string state)
+        {
+            var payload = string.IsNullOrWhiteSpace(state) ? "default" : state.Trim();
+            _events.Add("Command:" + payload);
+        }
+
+        public void LoadPalette38(string state)
+        {
+            var payload = string.IsNullOrWhiteSpace(state) ? "default" : state.Trim();
+            _events.Add("Palette:" + payload);
+        }
+
+        public void LoadLauncher39(string state)
+        {
+            var payload = string.IsNullOrWhiteSpace(state) ? "default" : state.Trim();
+            _events.Add("Launcher:" + payload);
+        }
+
+        public void LoadRegistry40(string state)
+        {
+            var payload = string.IsNullOrWhiteSpace(state) ? "default" : state.Trim();
+            _events.Add("Registry:" + payload);
+        }
+
+        public void LoadSchema41(string state)
+        {
+            var payload = string.IsNullOrWhiteSpace(state) ? "default" : state.Trim();
+            _events.Add("Schema:" + payload);
+        }
+
+        public void LoadHost42(string state)
+        {
+            var payload = string.IsNullOrWhiteSpace(state) ? "default" : state.Trim();
+            _events.Add("Host:" + payload);
+        }
+
+        public void LoadCommand43(string state)
+        {
+            var payload = string.IsNullOrWhiteSpace(state) ? "default" : state.Trim();
+            _events.Add("Command:" + payload);
+        }
+
+        public void LoadPalette44(string state)
+        {
+            var payload = string.IsNullOrWhiteSpace(state) ? "default" : state.Trim();
+            _events.Add("Palette:" + payload);
+        }
+
+        public void LoadLauncher45(string state)
+        {
+            var payload = string.IsNullOrWhiteSpace(state) ? "default" : state.Trim();
+            _events.Add("Launcher:" + payload);
+        }
+
+        public void LoadRegistry46(string state)
+        {
+            var payload = string.IsNullOrWhiteSpace(state) ? "default" : state.Trim();
+            _events.Add("Registry:" + payload);
+        }
+
+        public void LoadSchema47(string state)
+        {
+            var payload = string.IsNullOrWhiteSpace(state) ? "default" : state.Trim();
+            _events.Add("Schema:" + payload);
+        }
+
+    }
+}
