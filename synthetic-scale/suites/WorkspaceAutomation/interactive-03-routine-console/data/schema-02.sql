@@ -1,0 +1,88 @@
+CREATE TABLE IF NOT EXISTS pack_interactive_03_routine_console_02 (
+    id INTEGER PRIMARY KEY,
+    pack_id TEXT NOT NULL,
+    noun TEXT NOT NULL,
+    verb TEXT NOT NULL,
+    weight INTEGER NOT NULL
+);
+
+INSERT INTO pack_interactive_03_routine_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-routine-console', 'template', 'activate', 1);
+INSERT INTO pack_interactive_03_routine_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-routine-console', 'macro', 'schedule', 2);
+INSERT INTO pack_interactive_03_routine_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-routine-console', 'session', 'checkpoint', 3);
+INSERT INTO pack_interactive_03_routine_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-routine-console', 'trigger', 'replay', 4);
+INSERT INTO pack_interactive_03_routine_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-routine-console', 'routine', 'branch', 5);
+INSERT INTO pack_interactive_03_routine_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-routine-console', 'schedule', 'compose', 6);
+INSERT INTO pack_interactive_03_routine_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-routine-console', 'template', 'activate', 7);
+INSERT INTO pack_interactive_03_routine_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-routine-console', 'macro', 'schedule', 8);
+INSERT INTO pack_interactive_03_routine_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-routine-console', 'session', 'checkpoint', 9);
+INSERT INTO pack_interactive_03_routine_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-routine-console', 'trigger', 'replay', 10);
+INSERT INTO pack_interactive_03_routine_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-routine-console', 'routine', 'branch', 11);
+INSERT INTO pack_interactive_03_routine_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-routine-console', 'schedule', 'compose', 12);
+INSERT INTO pack_interactive_03_routine_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-routine-console', 'template', 'activate', 13);
+INSERT INTO pack_interactive_03_routine_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-routine-console', 'macro', 'schedule', 14);
+INSERT INTO pack_interactive_03_routine_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-routine-console', 'session', 'checkpoint', 15);
+INSERT INTO pack_interactive_03_routine_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-routine-console', 'trigger', 'replay', 16);
+INSERT INTO pack_interactive_03_routine_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-routine-console', 'routine', 'branch', 17);
+INSERT INTO pack_interactive_03_routine_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-routine-console', 'schedule', 'compose', 1);
+INSERT INTO pack_interactive_03_routine_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-routine-console', 'template', 'activate', 2);
+INSERT INTO pack_interactive_03_routine_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-routine-console', 'macro', 'schedule', 3);
+INSERT INTO pack_interactive_03_routine_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-routine-console', 'session', 'checkpoint', 4);
+INSERT INTO pack_interactive_03_routine_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-routine-console', 'trigger', 'replay', 5);
+INSERT INTO pack_interactive_03_routine_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-routine-console', 'routine', 'branch', 6);
+INSERT INTO pack_interactive_03_routine_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-routine-console', 'schedule', 'compose', 7);
+INSERT INTO pack_interactive_03_routine_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-routine-console', 'template', 'activate', 8);
+INSERT INTO pack_interactive_03_routine_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-routine-console', 'macro', 'schedule', 9);
+INSERT INTO pack_interactive_03_routine_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-routine-console', 'session', 'checkpoint', 10);
+INSERT INTO pack_interactive_03_routine_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-routine-console', 'trigger', 'replay', 11);
+INSERT INTO pack_interactive_03_routine_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-routine-console', 'routine', 'branch', 12);
+INSERT INTO pack_interactive_03_routine_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-routine-console', 'schedule', 'compose', 13);
+INSERT INTO pack_interactive_03_routine_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-routine-console', 'template', 'activate', 14);
+INSERT INTO pack_interactive_03_routine_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-routine-console', 'macro', 'schedule', 15);
+INSERT INTO pack_interactive_03_routine_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-routine-console', 'session', 'checkpoint', 16);
+INSERT INTO pack_interactive_03_routine_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-routine-console', 'trigger', 'replay', 17);
+INSERT INTO pack_interactive_03_routine_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-routine-console', 'routine', 'branch', 1);
+INSERT INTO pack_interactive_03_routine_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-routine-console', 'schedule', 'compose', 2);
+INSERT INTO pack_interactive_03_routine_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-routine-console', 'template', 'activate', 3);
+INSERT INTO pack_interactive_03_routine_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-routine-console', 'macro', 'schedule', 4);
+INSERT INTO pack_interactive_03_routine_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-routine-console', 'session', 'checkpoint', 5);
+INSERT INTO pack_interactive_03_routine_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-routine-console', 'trigger', 'replay', 6);
+INSERT INTO pack_interactive_03_routine_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-routine-console', 'routine', 'branch', 7);
+INSERT INTO pack_interactive_03_routine_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-routine-console', 'schedule', 'compose', 8);
+INSERT INTO pack_interactive_03_routine_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-routine-console', 'template', 'activate', 9);
+INSERT INTO pack_interactive_03_routine_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-routine-console', 'macro', 'schedule', 10);
+INSERT INTO pack_interactive_03_routine_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-routine-console', 'session', 'checkpoint', 11);
+INSERT INTO pack_interactive_03_routine_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-routine-console', 'trigger', 'replay', 12);
+INSERT INTO pack_interactive_03_routine_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-routine-console', 'routine', 'branch', 13);
+INSERT INTO pack_interactive_03_routine_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-routine-console', 'schedule', 'compose', 14);
+INSERT INTO pack_interactive_03_routine_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-routine-console', 'template', 'activate', 15);
+INSERT INTO pack_interactive_03_routine_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-routine-console', 'macro', 'schedule', 16);
+INSERT INTO pack_interactive_03_routine_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-routine-console', 'session', 'checkpoint', 17);
+INSERT INTO pack_interactive_03_routine_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-routine-console', 'trigger', 'replay', 1);
+INSERT INTO pack_interactive_03_routine_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-routine-console', 'routine', 'branch', 2);
+INSERT INTO pack_interactive_03_routine_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-routine-console', 'schedule', 'compose', 3);
+INSERT INTO pack_interactive_03_routine_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-routine-console', 'template', 'activate', 4);
+INSERT INTO pack_interactive_03_routine_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-routine-console', 'macro', 'schedule', 5);
+INSERT INTO pack_interactive_03_routine_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-routine-console', 'session', 'checkpoint', 6);
+INSERT INTO pack_interactive_03_routine_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-routine-console', 'trigger', 'replay', 7);
+INSERT INTO pack_interactive_03_routine_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-routine-console', 'routine', 'branch', 8);
+INSERT INTO pack_interactive_03_routine_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-routine-console', 'schedule', 'compose', 9);
+INSERT INTO pack_interactive_03_routine_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-routine-console', 'template', 'activate', 10);
+INSERT INTO pack_interactive_03_routine_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-routine-console', 'macro', 'schedule', 11);
+INSERT INTO pack_interactive_03_routine_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-routine-console', 'session', 'checkpoint', 12);
+INSERT INTO pack_interactive_03_routine_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-routine-console', 'trigger', 'replay', 13);
+INSERT INTO pack_interactive_03_routine_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-routine-console', 'routine', 'branch', 14);
+INSERT INTO pack_interactive_03_routine_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-routine-console', 'schedule', 'compose', 15);
+INSERT INTO pack_interactive_03_routine_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-routine-console', 'template', 'activate', 16);
+INSERT INTO pack_interactive_03_routine_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-routine-console', 'macro', 'schedule', 17);
+INSERT INTO pack_interactive_03_routine_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-routine-console', 'session', 'checkpoint', 1);
+INSERT INTO pack_interactive_03_routine_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-routine-console', 'trigger', 'replay', 2);
+INSERT INTO pack_interactive_03_routine_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-routine-console', 'routine', 'branch', 3);
+INSERT INTO pack_interactive_03_routine_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-routine-console', 'schedule', 'compose', 4);
+INSERT INTO pack_interactive_03_routine_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-routine-console', 'template', 'activate', 5);
+INSERT INTO pack_interactive_03_routine_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-routine-console', 'macro', 'schedule', 6);
+INSERT INTO pack_interactive_03_routine_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-routine-console', 'session', 'checkpoint', 7);
+INSERT INTO pack_interactive_03_routine_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-routine-console', 'trigger', 'replay', 8);
+INSERT INTO pack_interactive_03_routine_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-routine-console', 'routine', 'branch', 9);
+INSERT INTO pack_interactive_03_routine_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-routine-console', 'schedule', 'compose', 10);
+INSERT INTO pack_interactive_03_routine_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-routine-console', 'template', 'activate', 11);
+INSERT INTO pack_interactive_03_routine_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-routine-console', 'macro', 'schedule', 12);

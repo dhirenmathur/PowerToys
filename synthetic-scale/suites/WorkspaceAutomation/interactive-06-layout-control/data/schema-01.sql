@@ -1,0 +1,88 @@
+CREATE TABLE IF NOT EXISTS pack_interactive_06_layout_control_01 (
+    id INTEGER PRIMARY KEY,
+    pack_id TEXT NOT NULL,
+    noun TEXT NOT NULL,
+    verb TEXT NOT NULL,
+    weight INTEGER NOT NULL
+);
+
+INSERT INTO pack_interactive_06_layout_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-layout-control', 'trigger', 'replay', 1);
+INSERT INTO pack_interactive_06_layout_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-layout-control', 'routine', 'branch', 2);
+INSERT INTO pack_interactive_06_layout_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-layout-control', 'schedule', 'compose', 3);
+INSERT INTO pack_interactive_06_layout_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-layout-control', 'state', 'restore', 4);
+INSERT INTO pack_interactive_06_layout_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-layout-control', 'layout', 'capture', 5);
+INSERT INTO pack_interactive_06_layout_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-layout-control', 'activation', 'activate', 6);
+INSERT INTO pack_interactive_06_layout_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-layout-control', 'trigger', 'replay', 7);
+INSERT INTO pack_interactive_06_layout_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-layout-control', 'routine', 'branch', 8);
+INSERT INTO pack_interactive_06_layout_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-layout-control', 'schedule', 'compose', 9);
+INSERT INTO pack_interactive_06_layout_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-layout-control', 'state', 'restore', 10);
+INSERT INTO pack_interactive_06_layout_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-layout-control', 'layout', 'capture', 11);
+INSERT INTO pack_interactive_06_layout_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-layout-control', 'activation', 'activate', 12);
+INSERT INTO pack_interactive_06_layout_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-layout-control', 'trigger', 'replay', 13);
+INSERT INTO pack_interactive_06_layout_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-layout-control', 'routine', 'branch', 14);
+INSERT INTO pack_interactive_06_layout_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-layout-control', 'schedule', 'compose', 15);
+INSERT INTO pack_interactive_06_layout_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-layout-control', 'state', 'restore', 16);
+INSERT INTO pack_interactive_06_layout_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-layout-control', 'layout', 'capture', 17);
+INSERT INTO pack_interactive_06_layout_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-layout-control', 'activation', 'activate', 1);
+INSERT INTO pack_interactive_06_layout_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-layout-control', 'trigger', 'replay', 2);
+INSERT INTO pack_interactive_06_layout_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-layout-control', 'routine', 'branch', 3);
+INSERT INTO pack_interactive_06_layout_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-layout-control', 'schedule', 'compose', 4);
+INSERT INTO pack_interactive_06_layout_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-layout-control', 'state', 'restore', 5);
+INSERT INTO pack_interactive_06_layout_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-layout-control', 'layout', 'capture', 6);
+INSERT INTO pack_interactive_06_layout_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-layout-control', 'activation', 'activate', 7);
+INSERT INTO pack_interactive_06_layout_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-layout-control', 'trigger', 'replay', 8);
+INSERT INTO pack_interactive_06_layout_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-layout-control', 'routine', 'branch', 9);
+INSERT INTO pack_interactive_06_layout_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-layout-control', 'schedule', 'compose', 10);
+INSERT INTO pack_interactive_06_layout_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-layout-control', 'state', 'restore', 11);
+INSERT INTO pack_interactive_06_layout_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-layout-control', 'layout', 'capture', 12);
+INSERT INTO pack_interactive_06_layout_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-layout-control', 'activation', 'activate', 13);
+INSERT INTO pack_interactive_06_layout_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-layout-control', 'trigger', 'replay', 14);
+INSERT INTO pack_interactive_06_layout_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-layout-control', 'routine', 'branch', 15);
+INSERT INTO pack_interactive_06_layout_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-layout-control', 'schedule', 'compose', 16);
+INSERT INTO pack_interactive_06_layout_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-layout-control', 'state', 'restore', 17);
+INSERT INTO pack_interactive_06_layout_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-layout-control', 'layout', 'capture', 1);
+INSERT INTO pack_interactive_06_layout_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-layout-control', 'activation', 'activate', 2);
+INSERT INTO pack_interactive_06_layout_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-layout-control', 'trigger', 'replay', 3);
+INSERT INTO pack_interactive_06_layout_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-layout-control', 'routine', 'branch', 4);
+INSERT INTO pack_interactive_06_layout_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-layout-control', 'schedule', 'compose', 5);
+INSERT INTO pack_interactive_06_layout_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-layout-control', 'state', 'restore', 6);
+INSERT INTO pack_interactive_06_layout_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-layout-control', 'layout', 'capture', 7);
+INSERT INTO pack_interactive_06_layout_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-layout-control', 'activation', 'activate', 8);
+INSERT INTO pack_interactive_06_layout_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-layout-control', 'trigger', 'replay', 9);
+INSERT INTO pack_interactive_06_layout_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-layout-control', 'routine', 'branch', 10);
+INSERT INTO pack_interactive_06_layout_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-layout-control', 'schedule', 'compose', 11);
+INSERT INTO pack_interactive_06_layout_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-layout-control', 'state', 'restore', 12);
+INSERT INTO pack_interactive_06_layout_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-layout-control', 'layout', 'capture', 13);
+INSERT INTO pack_interactive_06_layout_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-layout-control', 'activation', 'activate', 14);
+INSERT INTO pack_interactive_06_layout_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-layout-control', 'trigger', 'replay', 15);
+INSERT INTO pack_interactive_06_layout_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-layout-control', 'routine', 'branch', 16);
+INSERT INTO pack_interactive_06_layout_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-layout-control', 'schedule', 'compose', 17);
+INSERT INTO pack_interactive_06_layout_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-layout-control', 'state', 'restore', 1);
+INSERT INTO pack_interactive_06_layout_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-layout-control', 'layout', 'capture', 2);
+INSERT INTO pack_interactive_06_layout_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-layout-control', 'activation', 'activate', 3);
+INSERT INTO pack_interactive_06_layout_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-layout-control', 'trigger', 'replay', 4);
+INSERT INTO pack_interactive_06_layout_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-layout-control', 'routine', 'branch', 5);
+INSERT INTO pack_interactive_06_layout_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-layout-control', 'schedule', 'compose', 6);
+INSERT INTO pack_interactive_06_layout_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-layout-control', 'state', 'restore', 7);
+INSERT INTO pack_interactive_06_layout_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-layout-control', 'layout', 'capture', 8);
+INSERT INTO pack_interactive_06_layout_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-layout-control', 'activation', 'activate', 9);
+INSERT INTO pack_interactive_06_layout_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-layout-control', 'trigger', 'replay', 10);
+INSERT INTO pack_interactive_06_layout_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-layout-control', 'routine', 'branch', 11);
+INSERT INTO pack_interactive_06_layout_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-layout-control', 'schedule', 'compose', 12);
+INSERT INTO pack_interactive_06_layout_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-layout-control', 'state', 'restore', 13);
+INSERT INTO pack_interactive_06_layout_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-layout-control', 'layout', 'capture', 14);
+INSERT INTO pack_interactive_06_layout_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-layout-control', 'activation', 'activate', 15);
+INSERT INTO pack_interactive_06_layout_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-layout-control', 'trigger', 'replay', 16);
+INSERT INTO pack_interactive_06_layout_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-layout-control', 'routine', 'branch', 17);
+INSERT INTO pack_interactive_06_layout_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-layout-control', 'schedule', 'compose', 1);
+INSERT INTO pack_interactive_06_layout_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-layout-control', 'state', 'restore', 2);
+INSERT INTO pack_interactive_06_layout_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-layout-control', 'layout', 'capture', 3);
+INSERT INTO pack_interactive_06_layout_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-layout-control', 'activation', 'activate', 4);
+INSERT INTO pack_interactive_06_layout_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-layout-control', 'trigger', 'replay', 5);
+INSERT INTO pack_interactive_06_layout_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-layout-control', 'routine', 'branch', 6);
+INSERT INTO pack_interactive_06_layout_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-layout-control', 'schedule', 'compose', 7);
+INSERT INTO pack_interactive_06_layout_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-layout-control', 'state', 'restore', 8);
+INSERT INTO pack_interactive_06_layout_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-layout-control', 'layout', 'capture', 9);
+INSERT INTO pack_interactive_06_layout_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-layout-control', 'activation', 'activate', 10);
+INSERT INTO pack_interactive_06_layout_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-layout-control', 'trigger', 'replay', 11);
+INSERT INTO pack_interactive_06_layout_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-layout-control', 'routine', 'branch', 12);

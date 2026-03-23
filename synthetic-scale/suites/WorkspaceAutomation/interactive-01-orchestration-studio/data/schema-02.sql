@@ -1,0 +1,88 @@
+CREATE TABLE IF NOT EXISTS pack_interactive_01_orchestration_studio_02 (
+    id INTEGER PRIMARY KEY,
+    pack_id TEXT NOT NULL,
+    noun TEXT NOT NULL,
+    verb TEXT NOT NULL,
+    weight INTEGER NOT NULL
+);
+
+INSERT INTO pack_interactive_01_orchestration_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-orchestration-studio', 'workspace', 'restore', 1);
+INSERT INTO pack_interactive_01_orchestration_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-orchestration-studio', 'scenario', 'capture', 2);
+INSERT INTO pack_interactive_01_orchestration_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-orchestration-studio', 'template', 'activate', 3);
+INSERT INTO pack_interactive_01_orchestration_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-orchestration-studio', 'macro', 'schedule', 4);
+INSERT INTO pack_interactive_01_orchestration_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-orchestration-studio', 'session', 'checkpoint', 5);
+INSERT INTO pack_interactive_01_orchestration_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-orchestration-studio', 'trigger', 'replay', 6);
+INSERT INTO pack_interactive_01_orchestration_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-orchestration-studio', 'workspace', 'restore', 7);
+INSERT INTO pack_interactive_01_orchestration_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-orchestration-studio', 'scenario', 'capture', 8);
+INSERT INTO pack_interactive_01_orchestration_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-orchestration-studio', 'template', 'activate', 9);
+INSERT INTO pack_interactive_01_orchestration_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-orchestration-studio', 'macro', 'schedule', 10);
+INSERT INTO pack_interactive_01_orchestration_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-orchestration-studio', 'session', 'checkpoint', 11);
+INSERT INTO pack_interactive_01_orchestration_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-orchestration-studio', 'trigger', 'replay', 12);
+INSERT INTO pack_interactive_01_orchestration_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-orchestration-studio', 'workspace', 'restore', 13);
+INSERT INTO pack_interactive_01_orchestration_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-orchestration-studio', 'scenario', 'capture', 14);
+INSERT INTO pack_interactive_01_orchestration_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-orchestration-studio', 'template', 'activate', 15);
+INSERT INTO pack_interactive_01_orchestration_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-orchestration-studio', 'macro', 'schedule', 16);
+INSERT INTO pack_interactive_01_orchestration_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-orchestration-studio', 'session', 'checkpoint', 17);
+INSERT INTO pack_interactive_01_orchestration_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-orchestration-studio', 'trigger', 'replay', 1);
+INSERT INTO pack_interactive_01_orchestration_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-orchestration-studio', 'workspace', 'restore', 2);
+INSERT INTO pack_interactive_01_orchestration_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-orchestration-studio', 'scenario', 'capture', 3);
+INSERT INTO pack_interactive_01_orchestration_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-orchestration-studio', 'template', 'activate', 4);
+INSERT INTO pack_interactive_01_orchestration_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-orchestration-studio', 'macro', 'schedule', 5);
+INSERT INTO pack_interactive_01_orchestration_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-orchestration-studio', 'session', 'checkpoint', 6);
+INSERT INTO pack_interactive_01_orchestration_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-orchestration-studio', 'trigger', 'replay', 7);
+INSERT INTO pack_interactive_01_orchestration_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-orchestration-studio', 'workspace', 'restore', 8);
+INSERT INTO pack_interactive_01_orchestration_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-orchestration-studio', 'scenario', 'capture', 9);
+INSERT INTO pack_interactive_01_orchestration_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-orchestration-studio', 'template', 'activate', 10);
+INSERT INTO pack_interactive_01_orchestration_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-orchestration-studio', 'macro', 'schedule', 11);
+INSERT INTO pack_interactive_01_orchestration_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-orchestration-studio', 'session', 'checkpoint', 12);
+INSERT INTO pack_interactive_01_orchestration_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-orchestration-studio', 'trigger', 'replay', 13);
+INSERT INTO pack_interactive_01_orchestration_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-orchestration-studio', 'workspace', 'restore', 14);
+INSERT INTO pack_interactive_01_orchestration_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-orchestration-studio', 'scenario', 'capture', 15);
+INSERT INTO pack_interactive_01_orchestration_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-orchestration-studio', 'template', 'activate', 16);
+INSERT INTO pack_interactive_01_orchestration_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-orchestration-studio', 'macro', 'schedule', 17);
+INSERT INTO pack_interactive_01_orchestration_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-orchestration-studio', 'session', 'checkpoint', 1);
+INSERT INTO pack_interactive_01_orchestration_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-orchestration-studio', 'trigger', 'replay', 2);
+INSERT INTO pack_interactive_01_orchestration_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-orchestration-studio', 'workspace', 'restore', 3);
+INSERT INTO pack_interactive_01_orchestration_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-orchestration-studio', 'scenario', 'capture', 4);
+INSERT INTO pack_interactive_01_orchestration_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-orchestration-studio', 'template', 'activate', 5);
+INSERT INTO pack_interactive_01_orchestration_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-orchestration-studio', 'macro', 'schedule', 6);
+INSERT INTO pack_interactive_01_orchestration_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-orchestration-studio', 'session', 'checkpoint', 7);
+INSERT INTO pack_interactive_01_orchestration_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-orchestration-studio', 'trigger', 'replay', 8);
+INSERT INTO pack_interactive_01_orchestration_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-orchestration-studio', 'workspace', 'restore', 9);
+INSERT INTO pack_interactive_01_orchestration_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-orchestration-studio', 'scenario', 'capture', 10);
+INSERT INTO pack_interactive_01_orchestration_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-orchestration-studio', 'template', 'activate', 11);
+INSERT INTO pack_interactive_01_orchestration_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-orchestration-studio', 'macro', 'schedule', 12);
+INSERT INTO pack_interactive_01_orchestration_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-orchestration-studio', 'session', 'checkpoint', 13);
+INSERT INTO pack_interactive_01_orchestration_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-orchestration-studio', 'trigger', 'replay', 14);
+INSERT INTO pack_interactive_01_orchestration_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-orchestration-studio', 'workspace', 'restore', 15);
+INSERT INTO pack_interactive_01_orchestration_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-orchestration-studio', 'scenario', 'capture', 16);
+INSERT INTO pack_interactive_01_orchestration_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-orchestration-studio', 'template', 'activate', 17);
+INSERT INTO pack_interactive_01_orchestration_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-orchestration-studio', 'macro', 'schedule', 1);
+INSERT INTO pack_interactive_01_orchestration_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-orchestration-studio', 'session', 'checkpoint', 2);
+INSERT INTO pack_interactive_01_orchestration_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-orchestration-studio', 'trigger', 'replay', 3);
+INSERT INTO pack_interactive_01_orchestration_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-orchestration-studio', 'workspace', 'restore', 4);
+INSERT INTO pack_interactive_01_orchestration_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-orchestration-studio', 'scenario', 'capture', 5);
+INSERT INTO pack_interactive_01_orchestration_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-orchestration-studio', 'template', 'activate', 6);
+INSERT INTO pack_interactive_01_orchestration_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-orchestration-studio', 'macro', 'schedule', 7);
+INSERT INTO pack_interactive_01_orchestration_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-orchestration-studio', 'session', 'checkpoint', 8);
+INSERT INTO pack_interactive_01_orchestration_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-orchestration-studio', 'trigger', 'replay', 9);
+INSERT INTO pack_interactive_01_orchestration_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-orchestration-studio', 'workspace', 'restore', 10);
+INSERT INTO pack_interactive_01_orchestration_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-orchestration-studio', 'scenario', 'capture', 11);
+INSERT INTO pack_interactive_01_orchestration_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-orchestration-studio', 'template', 'activate', 12);
+INSERT INTO pack_interactive_01_orchestration_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-orchestration-studio', 'macro', 'schedule', 13);
+INSERT INTO pack_interactive_01_orchestration_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-orchestration-studio', 'session', 'checkpoint', 14);
+INSERT INTO pack_interactive_01_orchestration_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-orchestration-studio', 'trigger', 'replay', 15);
+INSERT INTO pack_interactive_01_orchestration_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-orchestration-studio', 'workspace', 'restore', 16);
+INSERT INTO pack_interactive_01_orchestration_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-orchestration-studio', 'scenario', 'capture', 17);
+INSERT INTO pack_interactive_01_orchestration_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-orchestration-studio', 'template', 'activate', 1);
+INSERT INTO pack_interactive_01_orchestration_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-orchestration-studio', 'macro', 'schedule', 2);
+INSERT INTO pack_interactive_01_orchestration_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-orchestration-studio', 'session', 'checkpoint', 3);
+INSERT INTO pack_interactive_01_orchestration_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-orchestration-studio', 'trigger', 'replay', 4);
+INSERT INTO pack_interactive_01_orchestration_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-orchestration-studio', 'workspace', 'restore', 5);
+INSERT INTO pack_interactive_01_orchestration_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-orchestration-studio', 'scenario', 'capture', 6);
+INSERT INTO pack_interactive_01_orchestration_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-orchestration-studio', 'template', 'activate', 7);
+INSERT INTO pack_interactive_01_orchestration_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-orchestration-studio', 'macro', 'schedule', 8);
+INSERT INTO pack_interactive_01_orchestration_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-orchestration-studio', 'session', 'checkpoint', 9);
+INSERT INTO pack_interactive_01_orchestration_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-orchestration-studio', 'trigger', 'replay', 10);
+INSERT INTO pack_interactive_01_orchestration_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-orchestration-studio', 'workspace', 'restore', 11);
+INSERT INTO pack_interactive_01_orchestration_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-orchestration-studio', 'scenario', 'capture', 12);

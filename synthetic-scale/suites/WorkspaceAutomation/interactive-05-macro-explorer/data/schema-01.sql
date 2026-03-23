@@ -1,0 +1,88 @@
+CREATE TABLE IF NOT EXISTS pack_interactive_05_macro_explorer_01 (
+    id INTEGER PRIMARY KEY,
+    pack_id TEXT NOT NULL,
+    noun TEXT NOT NULL,
+    verb TEXT NOT NULL,
+    weight INTEGER NOT NULL
+);
+
+INSERT INTO pack_interactive_05_macro_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-macro-explorer', 'session', 'checkpoint', 1);
+INSERT INTO pack_interactive_05_macro_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-macro-explorer', 'trigger', 'replay', 2);
+INSERT INTO pack_interactive_05_macro_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-macro-explorer', 'routine', 'branch', 3);
+INSERT INTO pack_interactive_05_macro_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-macro-explorer', 'schedule', 'compose', 4);
+INSERT INTO pack_interactive_05_macro_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-macro-explorer', 'state', 'restore', 5);
+INSERT INTO pack_interactive_05_macro_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-macro-explorer', 'layout', 'capture', 6);
+INSERT INTO pack_interactive_05_macro_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-macro-explorer', 'session', 'checkpoint', 7);
+INSERT INTO pack_interactive_05_macro_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-macro-explorer', 'trigger', 'replay', 8);
+INSERT INTO pack_interactive_05_macro_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-macro-explorer', 'routine', 'branch', 9);
+INSERT INTO pack_interactive_05_macro_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-macro-explorer', 'schedule', 'compose', 10);
+INSERT INTO pack_interactive_05_macro_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-macro-explorer', 'state', 'restore', 11);
+INSERT INTO pack_interactive_05_macro_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-macro-explorer', 'layout', 'capture', 12);
+INSERT INTO pack_interactive_05_macro_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-macro-explorer', 'session', 'checkpoint', 13);
+INSERT INTO pack_interactive_05_macro_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-macro-explorer', 'trigger', 'replay', 14);
+INSERT INTO pack_interactive_05_macro_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-macro-explorer', 'routine', 'branch', 15);
+INSERT INTO pack_interactive_05_macro_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-macro-explorer', 'schedule', 'compose', 16);
+INSERT INTO pack_interactive_05_macro_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-macro-explorer', 'state', 'restore', 17);
+INSERT INTO pack_interactive_05_macro_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-macro-explorer', 'layout', 'capture', 1);
+INSERT INTO pack_interactive_05_macro_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-macro-explorer', 'session', 'checkpoint', 2);
+INSERT INTO pack_interactive_05_macro_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-macro-explorer', 'trigger', 'replay', 3);
+INSERT INTO pack_interactive_05_macro_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-macro-explorer', 'routine', 'branch', 4);
+INSERT INTO pack_interactive_05_macro_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-macro-explorer', 'schedule', 'compose', 5);
+INSERT INTO pack_interactive_05_macro_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-macro-explorer', 'state', 'restore', 6);
+INSERT INTO pack_interactive_05_macro_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-macro-explorer', 'layout', 'capture', 7);
+INSERT INTO pack_interactive_05_macro_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-macro-explorer', 'session', 'checkpoint', 8);
+INSERT INTO pack_interactive_05_macro_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-macro-explorer', 'trigger', 'replay', 9);
+INSERT INTO pack_interactive_05_macro_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-macro-explorer', 'routine', 'branch', 10);
+INSERT INTO pack_interactive_05_macro_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-macro-explorer', 'schedule', 'compose', 11);
+INSERT INTO pack_interactive_05_macro_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-macro-explorer', 'state', 'restore', 12);
+INSERT INTO pack_interactive_05_macro_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-macro-explorer', 'layout', 'capture', 13);
+INSERT INTO pack_interactive_05_macro_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-macro-explorer', 'session', 'checkpoint', 14);
+INSERT INTO pack_interactive_05_macro_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-macro-explorer', 'trigger', 'replay', 15);
+INSERT INTO pack_interactive_05_macro_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-macro-explorer', 'routine', 'branch', 16);
+INSERT INTO pack_interactive_05_macro_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-macro-explorer', 'schedule', 'compose', 17);
+INSERT INTO pack_interactive_05_macro_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-macro-explorer', 'state', 'restore', 1);
+INSERT INTO pack_interactive_05_macro_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-macro-explorer', 'layout', 'capture', 2);
+INSERT INTO pack_interactive_05_macro_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-macro-explorer', 'session', 'checkpoint', 3);
+INSERT INTO pack_interactive_05_macro_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-macro-explorer', 'trigger', 'replay', 4);
+INSERT INTO pack_interactive_05_macro_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-macro-explorer', 'routine', 'branch', 5);
+INSERT INTO pack_interactive_05_macro_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-macro-explorer', 'schedule', 'compose', 6);
+INSERT INTO pack_interactive_05_macro_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-macro-explorer', 'state', 'restore', 7);
+INSERT INTO pack_interactive_05_macro_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-macro-explorer', 'layout', 'capture', 8);
+INSERT INTO pack_interactive_05_macro_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-macro-explorer', 'session', 'checkpoint', 9);
+INSERT INTO pack_interactive_05_macro_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-macro-explorer', 'trigger', 'replay', 10);
+INSERT INTO pack_interactive_05_macro_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-macro-explorer', 'routine', 'branch', 11);
+INSERT INTO pack_interactive_05_macro_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-macro-explorer', 'schedule', 'compose', 12);
+INSERT INTO pack_interactive_05_macro_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-macro-explorer', 'state', 'restore', 13);
+INSERT INTO pack_interactive_05_macro_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-macro-explorer', 'layout', 'capture', 14);
+INSERT INTO pack_interactive_05_macro_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-macro-explorer', 'session', 'checkpoint', 15);
+INSERT INTO pack_interactive_05_macro_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-macro-explorer', 'trigger', 'replay', 16);
+INSERT INTO pack_interactive_05_macro_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-macro-explorer', 'routine', 'branch', 17);
+INSERT INTO pack_interactive_05_macro_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-macro-explorer', 'schedule', 'compose', 1);
+INSERT INTO pack_interactive_05_macro_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-macro-explorer', 'state', 'restore', 2);
+INSERT INTO pack_interactive_05_macro_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-macro-explorer', 'layout', 'capture', 3);
+INSERT INTO pack_interactive_05_macro_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-macro-explorer', 'session', 'checkpoint', 4);
+INSERT INTO pack_interactive_05_macro_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-macro-explorer', 'trigger', 'replay', 5);
+INSERT INTO pack_interactive_05_macro_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-macro-explorer', 'routine', 'branch', 6);
+INSERT INTO pack_interactive_05_macro_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-macro-explorer', 'schedule', 'compose', 7);
+INSERT INTO pack_interactive_05_macro_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-macro-explorer', 'state', 'restore', 8);
+INSERT INTO pack_interactive_05_macro_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-macro-explorer', 'layout', 'capture', 9);
+INSERT INTO pack_interactive_05_macro_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-macro-explorer', 'session', 'checkpoint', 10);
+INSERT INTO pack_interactive_05_macro_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-macro-explorer', 'trigger', 'replay', 11);
+INSERT INTO pack_interactive_05_macro_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-macro-explorer', 'routine', 'branch', 12);
+INSERT INTO pack_interactive_05_macro_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-macro-explorer', 'schedule', 'compose', 13);
+INSERT INTO pack_interactive_05_macro_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-macro-explorer', 'state', 'restore', 14);
+INSERT INTO pack_interactive_05_macro_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-macro-explorer', 'layout', 'capture', 15);
+INSERT INTO pack_interactive_05_macro_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-macro-explorer', 'session', 'checkpoint', 16);
+INSERT INTO pack_interactive_05_macro_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-macro-explorer', 'trigger', 'replay', 17);
+INSERT INTO pack_interactive_05_macro_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-macro-explorer', 'routine', 'branch', 1);
+INSERT INTO pack_interactive_05_macro_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-macro-explorer', 'schedule', 'compose', 2);
+INSERT INTO pack_interactive_05_macro_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-macro-explorer', 'state', 'restore', 3);
+INSERT INTO pack_interactive_05_macro_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-macro-explorer', 'layout', 'capture', 4);
+INSERT INTO pack_interactive_05_macro_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-macro-explorer', 'session', 'checkpoint', 5);
+INSERT INTO pack_interactive_05_macro_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-macro-explorer', 'trigger', 'replay', 6);
+INSERT INTO pack_interactive_05_macro_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-macro-explorer', 'routine', 'branch', 7);
+INSERT INTO pack_interactive_05_macro_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-macro-explorer', 'schedule', 'compose', 8);
+INSERT INTO pack_interactive_05_macro_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-macro-explorer', 'state', 'restore', 9);
+INSERT INTO pack_interactive_05_macro_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-macro-explorer', 'layout', 'capture', 10);
+INSERT INTO pack_interactive_05_macro_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-macro-explorer', 'session', 'checkpoint', 11);
+INSERT INTO pack_interactive_05_macro_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-macro-explorer', 'trigger', 'replay', 12);

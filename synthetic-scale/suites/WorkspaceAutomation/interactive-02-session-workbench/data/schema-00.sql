@@ -1,0 +1,88 @@
+CREATE TABLE IF NOT EXISTS pack_interactive_02_session_workbench_00 (
+    id INTEGER PRIMARY KEY,
+    pack_id TEXT NOT NULL,
+    noun TEXT NOT NULL,
+    verb TEXT NOT NULL,
+    weight INTEGER NOT NULL
+);
+
+INSERT INTO pack_interactive_02_session_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-workbench', 'scenario', 'capture', 1);
+INSERT INTO pack_interactive_02_session_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-workbench', 'template', 'activate', 2);
+INSERT INTO pack_interactive_02_session_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-workbench', 'macro', 'schedule', 3);
+INSERT INTO pack_interactive_02_session_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-workbench', 'session', 'checkpoint', 4);
+INSERT INTO pack_interactive_02_session_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-workbench', 'trigger', 'replay', 5);
+INSERT INTO pack_interactive_02_session_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-workbench', 'routine', 'branch', 6);
+INSERT INTO pack_interactive_02_session_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-workbench', 'scenario', 'capture', 7);
+INSERT INTO pack_interactive_02_session_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-workbench', 'template', 'activate', 8);
+INSERT INTO pack_interactive_02_session_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-workbench', 'macro', 'schedule', 9);
+INSERT INTO pack_interactive_02_session_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-workbench', 'session', 'checkpoint', 10);
+INSERT INTO pack_interactive_02_session_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-workbench', 'trigger', 'replay', 11);
+INSERT INTO pack_interactive_02_session_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-workbench', 'routine', 'branch', 12);
+INSERT INTO pack_interactive_02_session_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-workbench', 'scenario', 'capture', 13);
+INSERT INTO pack_interactive_02_session_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-workbench', 'template', 'activate', 14);
+INSERT INTO pack_interactive_02_session_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-workbench', 'macro', 'schedule', 15);
+INSERT INTO pack_interactive_02_session_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-workbench', 'session', 'checkpoint', 16);
+INSERT INTO pack_interactive_02_session_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-workbench', 'trigger', 'replay', 17);
+INSERT INTO pack_interactive_02_session_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-workbench', 'routine', 'branch', 1);
+INSERT INTO pack_interactive_02_session_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-workbench', 'scenario', 'capture', 2);
+INSERT INTO pack_interactive_02_session_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-workbench', 'template', 'activate', 3);
+INSERT INTO pack_interactive_02_session_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-workbench', 'macro', 'schedule', 4);
+INSERT INTO pack_interactive_02_session_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-workbench', 'session', 'checkpoint', 5);
+INSERT INTO pack_interactive_02_session_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-workbench', 'trigger', 'replay', 6);
+INSERT INTO pack_interactive_02_session_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-workbench', 'routine', 'branch', 7);
+INSERT INTO pack_interactive_02_session_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-workbench', 'scenario', 'capture', 8);
+INSERT INTO pack_interactive_02_session_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-workbench', 'template', 'activate', 9);
+INSERT INTO pack_interactive_02_session_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-workbench', 'macro', 'schedule', 10);
+INSERT INTO pack_interactive_02_session_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-workbench', 'session', 'checkpoint', 11);
+INSERT INTO pack_interactive_02_session_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-workbench', 'trigger', 'replay', 12);
+INSERT INTO pack_interactive_02_session_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-workbench', 'routine', 'branch', 13);
+INSERT INTO pack_interactive_02_session_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-workbench', 'scenario', 'capture', 14);
+INSERT INTO pack_interactive_02_session_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-workbench', 'template', 'activate', 15);
+INSERT INTO pack_interactive_02_session_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-workbench', 'macro', 'schedule', 16);
+INSERT INTO pack_interactive_02_session_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-workbench', 'session', 'checkpoint', 17);
+INSERT INTO pack_interactive_02_session_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-workbench', 'trigger', 'replay', 1);
+INSERT INTO pack_interactive_02_session_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-workbench', 'routine', 'branch', 2);
+INSERT INTO pack_interactive_02_session_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-workbench', 'scenario', 'capture', 3);
+INSERT INTO pack_interactive_02_session_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-workbench', 'template', 'activate', 4);
+INSERT INTO pack_interactive_02_session_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-workbench', 'macro', 'schedule', 5);
+INSERT INTO pack_interactive_02_session_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-workbench', 'session', 'checkpoint', 6);
+INSERT INTO pack_interactive_02_session_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-workbench', 'trigger', 'replay', 7);
+INSERT INTO pack_interactive_02_session_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-workbench', 'routine', 'branch', 8);
+INSERT INTO pack_interactive_02_session_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-workbench', 'scenario', 'capture', 9);
+INSERT INTO pack_interactive_02_session_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-workbench', 'template', 'activate', 10);
+INSERT INTO pack_interactive_02_session_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-workbench', 'macro', 'schedule', 11);
+INSERT INTO pack_interactive_02_session_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-workbench', 'session', 'checkpoint', 12);
+INSERT INTO pack_interactive_02_session_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-workbench', 'trigger', 'replay', 13);
+INSERT INTO pack_interactive_02_session_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-workbench', 'routine', 'branch', 14);
+INSERT INTO pack_interactive_02_session_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-workbench', 'scenario', 'capture', 15);
+INSERT INTO pack_interactive_02_session_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-workbench', 'template', 'activate', 16);
+INSERT INTO pack_interactive_02_session_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-workbench', 'macro', 'schedule', 17);
+INSERT INTO pack_interactive_02_session_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-workbench', 'session', 'checkpoint', 1);
+INSERT INTO pack_interactive_02_session_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-workbench', 'trigger', 'replay', 2);
+INSERT INTO pack_interactive_02_session_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-workbench', 'routine', 'branch', 3);
+INSERT INTO pack_interactive_02_session_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-workbench', 'scenario', 'capture', 4);
+INSERT INTO pack_interactive_02_session_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-workbench', 'template', 'activate', 5);
+INSERT INTO pack_interactive_02_session_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-workbench', 'macro', 'schedule', 6);
+INSERT INTO pack_interactive_02_session_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-workbench', 'session', 'checkpoint', 7);
+INSERT INTO pack_interactive_02_session_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-workbench', 'trigger', 'replay', 8);
+INSERT INTO pack_interactive_02_session_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-workbench', 'routine', 'branch', 9);
+INSERT INTO pack_interactive_02_session_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-workbench', 'scenario', 'capture', 10);
+INSERT INTO pack_interactive_02_session_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-workbench', 'template', 'activate', 11);
+INSERT INTO pack_interactive_02_session_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-workbench', 'macro', 'schedule', 12);
+INSERT INTO pack_interactive_02_session_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-workbench', 'session', 'checkpoint', 13);
+INSERT INTO pack_interactive_02_session_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-workbench', 'trigger', 'replay', 14);
+INSERT INTO pack_interactive_02_session_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-workbench', 'routine', 'branch', 15);
+INSERT INTO pack_interactive_02_session_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-workbench', 'scenario', 'capture', 16);
+INSERT INTO pack_interactive_02_session_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-workbench', 'template', 'activate', 17);
+INSERT INTO pack_interactive_02_session_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-workbench', 'macro', 'schedule', 1);
+INSERT INTO pack_interactive_02_session_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-workbench', 'session', 'checkpoint', 2);
+INSERT INTO pack_interactive_02_session_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-workbench', 'trigger', 'replay', 3);
+INSERT INTO pack_interactive_02_session_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-workbench', 'routine', 'branch', 4);
+INSERT INTO pack_interactive_02_session_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-workbench', 'scenario', 'capture', 5);
+INSERT INTO pack_interactive_02_session_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-workbench', 'template', 'activate', 6);
+INSERT INTO pack_interactive_02_session_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-workbench', 'macro', 'schedule', 7);
+INSERT INTO pack_interactive_02_session_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-workbench', 'session', 'checkpoint', 8);
+INSERT INTO pack_interactive_02_session_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-workbench', 'trigger', 'replay', 9);
+INSERT INTO pack_interactive_02_session_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-workbench', 'routine', 'branch', 10);
+INSERT INTO pack_interactive_02_session_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-workbench', 'scenario', 'capture', 11);
+INSERT INTO pack_interactive_02_session_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-workbench', 'template', 'activate', 12);

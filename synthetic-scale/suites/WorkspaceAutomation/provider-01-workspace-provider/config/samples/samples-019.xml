@@ -1,0 +1,761 @@
+<catalog name="provider-01-workspace-provider-samples-019" namespace="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider">
+  <entry id="0000" noun="workspace" verb="restore">
+    <handler type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Services.WorkspaceService00" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Strategies.WorkspaceStrategy00" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Telemetry.WorkspaceSignal00" />
+    <resource key="Workspace.Resource.00" culture="en-US" />
+    <steps>
+      <step order="1" action="restore" />
+      <step order="2" action="validate-workspace" />
+      <step order="3" action="commit-workspace" />
+    </steps>
+  </entry>
+  <entry id="0001" noun="scenario" verb="capture">
+    <handler type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Services.ScenarioService01" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Strategies.ScenarioStrategy01" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Telemetry.ScenarioSignal01" />
+    <resource key="Scenario.Resource.01" culture="en-US" />
+    <steps>
+      <step order="1" action="capture" />
+      <step order="2" action="validate-scenario" />
+      <step order="3" action="commit-scenario" />
+    </steps>
+  </entry>
+  <entry id="0002" noun="template" verb="activate">
+    <handler type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Services.TemplateService02" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Strategies.TemplateStrategy02" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Telemetry.TemplateSignal02" />
+    <resource key="Template.Resource.02" culture="en-US" />
+    <steps>
+      <step order="1" action="activate" />
+      <step order="2" action="validate-template" />
+      <step order="3" action="commit-template" />
+    </steps>
+  </entry>
+  <entry id="0003" noun="macro" verb="schedule">
+    <handler type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Services.MacroService03" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Strategies.MacroStrategy03" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Telemetry.MacroSignal03" />
+    <resource key="Macro.Resource.03" culture="en-US" />
+    <steps>
+      <step order="1" action="schedule" />
+      <step order="2" action="validate-macro" />
+      <step order="3" action="commit-macro" />
+    </steps>
+  </entry>
+  <entry id="0004" noun="session" verb="checkpoint">
+    <handler type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Services.SessionService04" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Strategies.SessionStrategy04" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Telemetry.SessionSignal04" />
+    <resource key="Session.Resource.04" culture="en-US" />
+    <steps>
+      <step order="1" action="checkpoint" />
+      <step order="2" action="validate-session" />
+      <step order="3" action="commit-session" />
+    </steps>
+  </entry>
+  <entry id="0005" noun="trigger" verb="replay">
+    <handler type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Services.TriggerService05" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Strategies.TriggerStrategy05" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Telemetry.TriggerSignal05" />
+    <resource key="Trigger.Resource.05" culture="en-US" />
+    <steps>
+      <step order="1" action="replay" />
+      <step order="2" action="validate-trigger" />
+      <step order="3" action="commit-trigger" />
+    </steps>
+  </entry>
+  <entry id="0006" noun="workspace" verb="restore">
+    <handler type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Services.WorkspaceService06" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Strategies.WorkspaceStrategy06" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Telemetry.WorkspaceSignal06" />
+    <resource key="Workspace.Resource.06" culture="en-US" />
+    <steps>
+      <step order="1" action="restore" />
+      <step order="2" action="validate-workspace" />
+      <step order="3" action="commit-workspace" />
+    </steps>
+  </entry>
+  <entry id="0007" noun="scenario" verb="capture">
+    <handler type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Services.ScenarioService07" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Strategies.ScenarioStrategy07" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Telemetry.ScenarioSignal07" />
+    <resource key="Scenario.Resource.07" culture="en-US" />
+    <steps>
+      <step order="1" action="capture" />
+      <step order="2" action="validate-scenario" />
+      <step order="3" action="commit-scenario" />
+    </steps>
+  </entry>
+  <entry id="0008" noun="template" verb="activate">
+    <handler type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Services.TemplateService08" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Strategies.TemplateStrategy08" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Telemetry.TemplateSignal08" />
+    <resource key="Template.Resource.08" culture="en-US" />
+    <steps>
+      <step order="1" action="activate" />
+      <step order="2" action="validate-template" />
+      <step order="3" action="commit-template" />
+    </steps>
+  </entry>
+  <entry id="0009" noun="macro" verb="schedule">
+    <handler type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Services.MacroService09" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Strategies.MacroStrategy09" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Telemetry.MacroSignal09" />
+    <resource key="Macro.Resource.09" culture="en-US" />
+    <steps>
+      <step order="1" action="schedule" />
+      <step order="2" action="validate-macro" />
+      <step order="3" action="commit-macro" />
+    </steps>
+  </entry>
+  <entry id="0010" noun="session" verb="checkpoint">
+    <handler type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Services.SessionService10" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Strategies.SessionStrategy10" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Telemetry.SessionSignal10" />
+    <resource key="Session.Resource.10" culture="en-US" />
+    <steps>
+      <step order="1" action="checkpoint" />
+      <step order="2" action="validate-session" />
+      <step order="3" action="commit-session" />
+    </steps>
+  </entry>
+  <entry id="0011" noun="trigger" verb="replay">
+    <handler type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Services.TriggerService11" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Strategies.TriggerStrategy11" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Telemetry.TriggerSignal11" />
+    <resource key="Trigger.Resource.11" culture="en-US" />
+    <steps>
+      <step order="1" action="replay" />
+      <step order="2" action="validate-trigger" />
+      <step order="3" action="commit-trigger" />
+    </steps>
+  </entry>
+  <entry id="0012" noun="workspace" verb="restore">
+    <handler type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Services.WorkspaceService12" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Strategies.WorkspaceStrategy12" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Telemetry.WorkspaceSignal12" />
+    <resource key="Workspace.Resource.12" culture="en-US" />
+    <steps>
+      <step order="1" action="restore" />
+      <step order="2" action="validate-workspace" />
+      <step order="3" action="commit-workspace" />
+    </steps>
+  </entry>
+  <entry id="0013" noun="scenario" verb="capture">
+    <handler type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Services.ScenarioService13" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Strategies.ScenarioStrategy13" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Telemetry.ScenarioSignal13" />
+    <resource key="Scenario.Resource.13" culture="en-US" />
+    <steps>
+      <step order="1" action="capture" />
+      <step order="2" action="validate-scenario" />
+      <step order="3" action="commit-scenario" />
+    </steps>
+  </entry>
+  <entry id="0014" noun="template" verb="activate">
+    <handler type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Services.TemplateService14" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Strategies.TemplateStrategy14" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Telemetry.TemplateSignal14" />
+    <resource key="Template.Resource.14" culture="en-US" />
+    <steps>
+      <step order="1" action="activate" />
+      <step order="2" action="validate-template" />
+      <step order="3" action="commit-template" />
+    </steps>
+  </entry>
+  <entry id="0015" noun="macro" verb="schedule">
+    <handler type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Services.MacroService15" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Strategies.MacroStrategy15" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Telemetry.MacroSignal15" />
+    <resource key="Macro.Resource.15" culture="en-US" />
+    <steps>
+      <step order="1" action="schedule" />
+      <step order="2" action="validate-macro" />
+      <step order="3" action="commit-macro" />
+    </steps>
+  </entry>
+  <entry id="0016" noun="session" verb="checkpoint">
+    <handler type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Services.SessionService16" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Strategies.SessionStrategy16" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Telemetry.SessionSignal16" />
+    <resource key="Session.Resource.16" culture="en-US" />
+    <steps>
+      <step order="1" action="checkpoint" />
+      <step order="2" action="validate-session" />
+      <step order="3" action="commit-session" />
+    </steps>
+  </entry>
+  <entry id="0017" noun="trigger" verb="replay">
+    <handler type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Services.TriggerService17" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Strategies.TriggerStrategy17" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Telemetry.TriggerSignal17" />
+    <resource key="Trigger.Resource.17" culture="en-US" />
+    <steps>
+      <step order="1" action="replay" />
+      <step order="2" action="validate-trigger" />
+      <step order="3" action="commit-trigger" />
+    </steps>
+  </entry>
+  <entry id="0018" noun="workspace" verb="restore">
+    <handler type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Services.WorkspaceService18" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Strategies.WorkspaceStrategy18" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Telemetry.WorkspaceSignal18" />
+    <resource key="Workspace.Resource.18" culture="en-US" />
+    <steps>
+      <step order="1" action="restore" />
+      <step order="2" action="validate-workspace" />
+      <step order="3" action="commit-workspace" />
+    </steps>
+  </entry>
+  <entry id="0019" noun="scenario" verb="capture">
+    <handler type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Services.ScenarioService19" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Strategies.ScenarioStrategy19" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Telemetry.ScenarioSignal19" />
+    <resource key="Scenario.Resource.19" culture="en-US" />
+    <steps>
+      <step order="1" action="capture" />
+      <step order="2" action="validate-scenario" />
+      <step order="3" action="commit-scenario" />
+    </steps>
+  </entry>
+  <entry id="0020" noun="template" verb="activate">
+    <handler type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Services.TemplateService20" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Strategies.TemplateStrategy20" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Telemetry.TemplateSignal20" />
+    <resource key="Template.Resource.20" culture="en-US" />
+    <steps>
+      <step order="1" action="activate" />
+      <step order="2" action="validate-template" />
+      <step order="3" action="commit-template" />
+    </steps>
+  </entry>
+  <entry id="0021" noun="macro" verb="schedule">
+    <handler type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Services.MacroService21" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Strategies.MacroStrategy21" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Telemetry.MacroSignal21" />
+    <resource key="Macro.Resource.21" culture="en-US" />
+    <steps>
+      <step order="1" action="schedule" />
+      <step order="2" action="validate-macro" />
+      <step order="3" action="commit-macro" />
+    </steps>
+  </entry>
+  <entry id="0022" noun="session" verb="checkpoint">
+    <handler type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Services.SessionService22" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Strategies.SessionStrategy22" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Telemetry.SessionSignal22" />
+    <resource key="Session.Resource.22" culture="en-US" />
+    <steps>
+      <step order="1" action="checkpoint" />
+      <step order="2" action="validate-session" />
+      <step order="3" action="commit-session" />
+    </steps>
+  </entry>
+  <entry id="0023" noun="trigger" verb="replay">
+    <handler type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Services.TriggerService23" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Strategies.TriggerStrategy23" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Telemetry.TriggerSignal23" />
+    <resource key="Trigger.Resource.23" culture="en-US" />
+    <steps>
+      <step order="1" action="replay" />
+      <step order="2" action="validate-trigger" />
+      <step order="3" action="commit-trigger" />
+    </steps>
+  </entry>
+  <entry id="0024" noun="workspace" verb="restore">
+    <handler type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Services.WorkspaceService24" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Strategies.WorkspaceStrategy24" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Telemetry.WorkspaceSignal24" />
+    <resource key="Workspace.Resource.24" culture="en-US" />
+    <steps>
+      <step order="1" action="restore" />
+      <step order="2" action="validate-workspace" />
+      <step order="3" action="commit-workspace" />
+    </steps>
+  </entry>
+  <entry id="0025" noun="scenario" verb="capture">
+    <handler type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Services.ScenarioService25" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Strategies.ScenarioStrategy25" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Telemetry.ScenarioSignal25" />
+    <resource key="Scenario.Resource.25" culture="en-US" />
+    <steps>
+      <step order="1" action="capture" />
+      <step order="2" action="validate-scenario" />
+      <step order="3" action="commit-scenario" />
+    </steps>
+  </entry>
+  <entry id="0026" noun="template" verb="activate">
+    <handler type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Services.TemplateService26" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Strategies.TemplateStrategy26" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Telemetry.TemplateSignal26" />
+    <resource key="Template.Resource.26" culture="en-US" />
+    <steps>
+      <step order="1" action="activate" />
+      <step order="2" action="validate-template" />
+      <step order="3" action="commit-template" />
+    </steps>
+  </entry>
+  <entry id="0027" noun="macro" verb="schedule">
+    <handler type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Services.MacroService27" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Strategies.MacroStrategy27" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Telemetry.MacroSignal27" />
+    <resource key="Macro.Resource.27" culture="en-US" />
+    <steps>
+      <step order="1" action="schedule" />
+      <step order="2" action="validate-macro" />
+      <step order="3" action="commit-macro" />
+    </steps>
+  </entry>
+  <entry id="0028" noun="session" verb="checkpoint">
+    <handler type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Services.SessionService28" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Strategies.SessionStrategy28" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Telemetry.SessionSignal28" />
+    <resource key="Session.Resource.28" culture="en-US" />
+    <steps>
+      <step order="1" action="checkpoint" />
+      <step order="2" action="validate-session" />
+      <step order="3" action="commit-session" />
+    </steps>
+  </entry>
+  <entry id="0029" noun="trigger" verb="replay">
+    <handler type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Services.TriggerService29" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Strategies.TriggerStrategy29" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Telemetry.TriggerSignal29" />
+    <resource key="Trigger.Resource.29" culture="en-US" />
+    <steps>
+      <step order="1" action="replay" />
+      <step order="2" action="validate-trigger" />
+      <step order="3" action="commit-trigger" />
+    </steps>
+  </entry>
+  <entry id="0030" noun="workspace" verb="restore">
+    <handler type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Services.WorkspaceService30" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Strategies.WorkspaceStrategy30" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Telemetry.WorkspaceSignal30" />
+    <resource key="Workspace.Resource.30" culture="en-US" />
+    <steps>
+      <step order="1" action="restore" />
+      <step order="2" action="validate-workspace" />
+      <step order="3" action="commit-workspace" />
+    </steps>
+  </entry>
+  <entry id="0031" noun="scenario" verb="capture">
+    <handler type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Services.ScenarioService31" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Strategies.ScenarioStrategy31" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Telemetry.ScenarioSignal31" />
+    <resource key="Scenario.Resource.31" culture="en-US" />
+    <steps>
+      <step order="1" action="capture" />
+      <step order="2" action="validate-scenario" />
+      <step order="3" action="commit-scenario" />
+    </steps>
+  </entry>
+  <entry id="0032" noun="template" verb="activate">
+    <handler type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Services.TemplateService32" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Strategies.TemplateStrategy32" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Telemetry.TemplateSignal32" />
+    <resource key="Template.Resource.32" culture="en-US" />
+    <steps>
+      <step order="1" action="activate" />
+      <step order="2" action="validate-template" />
+      <step order="3" action="commit-template" />
+    </steps>
+  </entry>
+  <entry id="0033" noun="macro" verb="schedule">
+    <handler type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Services.MacroService33" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Strategies.MacroStrategy33" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Telemetry.MacroSignal33" />
+    <resource key="Macro.Resource.33" culture="en-US" />
+    <steps>
+      <step order="1" action="schedule" />
+      <step order="2" action="validate-macro" />
+      <step order="3" action="commit-macro" />
+    </steps>
+  </entry>
+  <entry id="0034" noun="session" verb="checkpoint">
+    <handler type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Services.SessionService34" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Strategies.SessionStrategy34" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Telemetry.SessionSignal34" />
+    <resource key="Session.Resource.34" culture="en-US" />
+    <steps>
+      <step order="1" action="checkpoint" />
+      <step order="2" action="validate-session" />
+      <step order="3" action="commit-session" />
+    </steps>
+  </entry>
+  <entry id="0035" noun="trigger" verb="replay">
+    <handler type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Services.TriggerService35" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Strategies.TriggerStrategy35" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Telemetry.TriggerSignal35" />
+    <resource key="Trigger.Resource.35" culture="en-US" />
+    <steps>
+      <step order="1" action="replay" />
+      <step order="2" action="validate-trigger" />
+      <step order="3" action="commit-trigger" />
+    </steps>
+  </entry>
+  <entry id="0036" noun="workspace" verb="restore">
+    <handler type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Services.WorkspaceService36" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Strategies.WorkspaceStrategy36" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Telemetry.WorkspaceSignal36" />
+    <resource key="Workspace.Resource.36" culture="en-US" />
+    <steps>
+      <step order="1" action="restore" />
+      <step order="2" action="validate-workspace" />
+      <step order="3" action="commit-workspace" />
+    </steps>
+  </entry>
+  <entry id="0037" noun="scenario" verb="capture">
+    <handler type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Services.ScenarioService37" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Strategies.ScenarioStrategy37" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Telemetry.ScenarioSignal37" />
+    <resource key="Scenario.Resource.37" culture="en-US" />
+    <steps>
+      <step order="1" action="capture" />
+      <step order="2" action="validate-scenario" />
+      <step order="3" action="commit-scenario" />
+    </steps>
+  </entry>
+  <entry id="0038" noun="template" verb="activate">
+    <handler type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Services.TemplateService38" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Strategies.TemplateStrategy38" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Telemetry.TemplateSignal38" />
+    <resource key="Template.Resource.38" culture="en-US" />
+    <steps>
+      <step order="1" action="activate" />
+      <step order="2" action="validate-template" />
+      <step order="3" action="commit-template" />
+    </steps>
+  </entry>
+  <entry id="0039" noun="macro" verb="schedule">
+    <handler type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Services.MacroService39" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Strategies.MacroStrategy39" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Telemetry.MacroSignal39" />
+    <resource key="Macro.Resource.39" culture="en-US" />
+    <steps>
+      <step order="1" action="schedule" />
+      <step order="2" action="validate-macro" />
+      <step order="3" action="commit-macro" />
+    </steps>
+  </entry>
+  <entry id="0040" noun="session" verb="checkpoint">
+    <handler type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Services.SessionService40" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Strategies.SessionStrategy40" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Telemetry.SessionSignal40" />
+    <resource key="Session.Resource.40" culture="en-US" />
+    <steps>
+      <step order="1" action="checkpoint" />
+      <step order="2" action="validate-session" />
+      <step order="3" action="commit-session" />
+    </steps>
+  </entry>
+  <entry id="0041" noun="trigger" verb="replay">
+    <handler type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Services.TriggerService41" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Strategies.TriggerStrategy41" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Telemetry.TriggerSignal41" />
+    <resource key="Trigger.Resource.41" culture="en-US" />
+    <steps>
+      <step order="1" action="replay" />
+      <step order="2" action="validate-trigger" />
+      <step order="3" action="commit-trigger" />
+    </steps>
+  </entry>
+  <entry id="0042" noun="workspace" verb="restore">
+    <handler type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Services.WorkspaceService42" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Strategies.WorkspaceStrategy42" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Telemetry.WorkspaceSignal42" />
+    <resource key="Workspace.Resource.42" culture="en-US" />
+    <steps>
+      <step order="1" action="restore" />
+      <step order="2" action="validate-workspace" />
+      <step order="3" action="commit-workspace" />
+    </steps>
+  </entry>
+  <entry id="0043" noun="scenario" verb="capture">
+    <handler type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Services.ScenarioService43" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Strategies.ScenarioStrategy43" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Telemetry.ScenarioSignal43" />
+    <resource key="Scenario.Resource.43" culture="en-US" />
+    <steps>
+      <step order="1" action="capture" />
+      <step order="2" action="validate-scenario" />
+      <step order="3" action="commit-scenario" />
+    </steps>
+  </entry>
+  <entry id="0044" noun="template" verb="activate">
+    <handler type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Services.TemplateService44" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Strategies.TemplateStrategy44" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Telemetry.TemplateSignal44" />
+    <resource key="Template.Resource.44" culture="en-US" />
+    <steps>
+      <step order="1" action="activate" />
+      <step order="2" action="validate-template" />
+      <step order="3" action="commit-template" />
+    </steps>
+  </entry>
+  <entry id="0045" noun="macro" verb="schedule">
+    <handler type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Services.MacroService45" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Strategies.MacroStrategy45" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Telemetry.MacroSignal45" />
+    <resource key="Macro.Resource.45" culture="en-US" />
+    <steps>
+      <step order="1" action="schedule" />
+      <step order="2" action="validate-macro" />
+      <step order="3" action="commit-macro" />
+    </steps>
+  </entry>
+  <entry id="0046" noun="session" verb="checkpoint">
+    <handler type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Services.SessionService46" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Strategies.SessionStrategy46" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Telemetry.SessionSignal46" />
+    <resource key="Session.Resource.46" culture="en-US" />
+    <steps>
+      <step order="1" action="checkpoint" />
+      <step order="2" action="validate-session" />
+      <step order="3" action="commit-session" />
+    </steps>
+  </entry>
+  <entry id="0047" noun="trigger" verb="replay">
+    <handler type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Services.TriggerService47" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Strategies.TriggerStrategy47" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Telemetry.TriggerSignal47" />
+    <resource key="Trigger.Resource.47" culture="en-US" />
+    <steps>
+      <step order="1" action="replay" />
+      <step order="2" action="validate-trigger" />
+      <step order="3" action="commit-trigger" />
+    </steps>
+  </entry>
+  <entry id="0048" noun="workspace" verb="restore">
+    <handler type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Services.WorkspaceService48" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Strategies.WorkspaceStrategy48" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Telemetry.WorkspaceSignal48" />
+    <resource key="Workspace.Resource.48" culture="en-US" />
+    <steps>
+      <step order="1" action="restore" />
+      <step order="2" action="validate-workspace" />
+      <step order="3" action="commit-workspace" />
+    </steps>
+  </entry>
+  <entry id="0049" noun="scenario" verb="capture">
+    <handler type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Services.ScenarioService49" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Strategies.ScenarioStrategy49" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Telemetry.ScenarioSignal49" />
+    <resource key="Scenario.Resource.49" culture="en-US" />
+    <steps>
+      <step order="1" action="capture" />
+      <step order="2" action="validate-scenario" />
+      <step order="3" action="commit-scenario" />
+    </steps>
+  </entry>
+  <entry id="0050" noun="template" verb="activate">
+    <handler type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Services.TemplateService50" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Strategies.TemplateStrategy50" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Telemetry.TemplateSignal50" />
+    <resource key="Template.Resource.50" culture="en-US" />
+    <steps>
+      <step order="1" action="activate" />
+      <step order="2" action="validate-template" />
+      <step order="3" action="commit-template" />
+    </steps>
+  </entry>
+  <entry id="0051" noun="macro" verb="schedule">
+    <handler type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Services.MacroService51" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Strategies.MacroStrategy51" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Telemetry.MacroSignal51" />
+    <resource key="Macro.Resource.51" culture="en-US" />
+    <steps>
+      <step order="1" action="schedule" />
+      <step order="2" action="validate-macro" />
+      <step order="3" action="commit-macro" />
+    </steps>
+  </entry>
+  <entry id="0052" noun="session" verb="checkpoint">
+    <handler type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Services.SessionService52" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Strategies.SessionStrategy52" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Telemetry.SessionSignal52" />
+    <resource key="Session.Resource.52" culture="en-US" />
+    <steps>
+      <step order="1" action="checkpoint" />
+      <step order="2" action="validate-session" />
+      <step order="3" action="commit-session" />
+    </steps>
+  </entry>
+  <entry id="0053" noun="trigger" verb="replay">
+    <handler type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Services.TriggerService53" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Strategies.TriggerStrategy53" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Telemetry.TriggerSignal53" />
+    <resource key="Trigger.Resource.53" culture="en-US" />
+    <steps>
+      <step order="1" action="replay" />
+      <step order="2" action="validate-trigger" />
+      <step order="3" action="commit-trigger" />
+    </steps>
+  </entry>
+  <entry id="0054" noun="workspace" verb="restore">
+    <handler type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Services.WorkspaceService54" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Strategies.WorkspaceStrategy54" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Telemetry.WorkspaceSignal54" />
+    <resource key="Workspace.Resource.54" culture="en-US" />
+    <steps>
+      <step order="1" action="restore" />
+      <step order="2" action="validate-workspace" />
+      <step order="3" action="commit-workspace" />
+    </steps>
+  </entry>
+  <entry id="0055" noun="scenario" verb="capture">
+    <handler type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Services.ScenarioService55" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Strategies.ScenarioStrategy55" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Telemetry.ScenarioSignal55" />
+    <resource key="Scenario.Resource.55" culture="en-US" />
+    <steps>
+      <step order="1" action="capture" />
+      <step order="2" action="validate-scenario" />
+      <step order="3" action="commit-scenario" />
+    </steps>
+  </entry>
+  <entry id="0056" noun="template" verb="activate">
+    <handler type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Services.TemplateService56" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Strategies.TemplateStrategy56" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Telemetry.TemplateSignal56" />
+    <resource key="Template.Resource.56" culture="en-US" />
+    <steps>
+      <step order="1" action="activate" />
+      <step order="2" action="validate-template" />
+      <step order="3" action="commit-template" />
+    </steps>
+  </entry>
+  <entry id="0057" noun="macro" verb="schedule">
+    <handler type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Services.MacroService57" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Strategies.MacroStrategy57" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Telemetry.MacroSignal57" />
+    <resource key="Macro.Resource.57" culture="en-US" />
+    <steps>
+      <step order="1" action="schedule" />
+      <step order="2" action="validate-macro" />
+      <step order="3" action="commit-macro" />
+    </steps>
+  </entry>
+  <entry id="0058" noun="session" verb="checkpoint">
+    <handler type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Services.SessionService58" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Strategies.SessionStrategy58" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Telemetry.SessionSignal58" />
+    <resource key="Session.Resource.58" culture="en-US" />
+    <steps>
+      <step order="1" action="checkpoint" />
+      <step order="2" action="validate-session" />
+      <step order="3" action="commit-session" />
+    </steps>
+  </entry>
+  <entry id="0059" noun="trigger" verb="replay">
+    <handler type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Services.TriggerService59" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Strategies.TriggerStrategy59" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Telemetry.TriggerSignal59" />
+    <resource key="Trigger.Resource.59" culture="en-US" />
+    <steps>
+      <step order="1" action="replay" />
+      <step order="2" action="validate-trigger" />
+      <step order="3" action="commit-trigger" />
+    </steps>
+  </entry>
+  <entry id="0060" noun="workspace" verb="restore">
+    <handler type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Services.WorkspaceService60" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Strategies.WorkspaceStrategy60" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Telemetry.WorkspaceSignal60" />
+    <resource key="Workspace.Resource.60" culture="en-US" />
+    <steps>
+      <step order="1" action="restore" />
+      <step order="2" action="validate-workspace" />
+      <step order="3" action="commit-workspace" />
+    </steps>
+  </entry>
+  <entry id="0061" noun="scenario" verb="capture">
+    <handler type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Services.ScenarioService61" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Strategies.ScenarioStrategy61" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Telemetry.ScenarioSignal61" />
+    <resource key="Scenario.Resource.61" culture="en-US" />
+    <steps>
+      <step order="1" action="capture" />
+      <step order="2" action="validate-scenario" />
+      <step order="3" action="commit-scenario" />
+    </steps>
+  </entry>
+  <entry id="0062" noun="template" verb="activate">
+    <handler type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Services.TemplateService62" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Strategies.TemplateStrategy62" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Telemetry.TemplateSignal62" />
+    <resource key="Template.Resource.62" culture="en-US" />
+    <steps>
+      <step order="1" action="activate" />
+      <step order="2" action="validate-template" />
+      <step order="3" action="commit-template" />
+    </steps>
+  </entry>
+  <entry id="0063" noun="macro" verb="schedule">
+    <handler type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Services.MacroService63" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Strategies.MacroStrategy63" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Telemetry.MacroSignal63" />
+    <resource key="Macro.Resource.63" culture="en-US" />
+    <steps>
+      <step order="1" action="schedule" />
+      <step order="2" action="validate-macro" />
+      <step order="3" action="commit-macro" />
+    </steps>
+  </entry>
+  <entry id="0064" noun="session" verb="checkpoint">
+    <handler type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Services.SessionService64" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Strategies.SessionStrategy64" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Telemetry.SessionSignal64" />
+    <resource key="Session.Resource.64" culture="en-US" />
+    <steps>
+      <step order="1" action="checkpoint" />
+      <step order="2" action="validate-session" />
+      <step order="3" action="commit-session" />
+    </steps>
+  </entry>
+  <entry id="0065" noun="trigger" verb="replay">
+    <handler type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Services.TriggerService65" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Strategies.TriggerStrategy65" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Telemetry.TriggerSignal65" />
+    <resource key="Trigger.Resource.65" culture="en-US" />
+    <steps>
+      <step order="1" action="replay" />
+      <step order="2" action="validate-trigger" />
+      <step order="3" action="commit-trigger" />
+    </steps>
+  </entry>
+  <entry id="0066" noun="workspace" verb="restore">
+    <handler type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Services.WorkspaceService66" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Strategies.WorkspaceStrategy66" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Telemetry.WorkspaceSignal66" />
+    <resource key="Workspace.Resource.66" culture="en-US" />
+    <steps>
+      <step order="1" action="restore" />
+      <step order="2" action="validate-workspace" />
+      <step order="3" action="commit-workspace" />
+    </steps>
+  </entry>
+  <entry id="0067" noun="scenario" verb="capture">
+    <handler type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Services.ScenarioService67" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Strategies.ScenarioStrategy67" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Telemetry.ScenarioSignal67" />
+    <resource key="Scenario.Resource.67" culture="en-US" />
+    <steps>
+      <step order="1" action="capture" />
+      <step order="2" action="validate-scenario" />
+      <step order="3" action="commit-scenario" />
+    </steps>
+  </entry>
+  <entry id="0068" noun="template" verb="activate">
+    <handler type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Services.TemplateService68" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Strategies.TemplateStrategy68" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Provider01WorkspaceProvider.Telemetry.TemplateSignal68" />
+    <resource key="Template.Resource.68" culture="en-US" />
+    <steps>
+      <step order="1" action="activate" />
+      <step order="2" action="validate-template" />
+      <step order="3" action="commit-template" />
+    </steps>
+  </entry>
+</catalog>

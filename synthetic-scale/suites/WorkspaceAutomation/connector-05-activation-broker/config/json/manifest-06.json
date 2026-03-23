@@ -1,0 +1,205 @@
+{
+  "packId": "connector-05-activation-broker",
+  "rules": [
+    {
+      "id": "connector-05-activation-broker-06-000",
+      "handler": "SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Services.SessionService00",
+      "strategy": "SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Strategies.SessionStrategy00",
+      "action": "checkpoint",
+      "priority": 1,
+      "enabled": false
+    },
+    {
+      "id": "connector-05-activation-broker-06-001",
+      "handler": "SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Services.TriggerService01",
+      "strategy": "SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Strategies.TriggerStrategy01",
+      "action": "replay",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "connector-05-activation-broker-06-002",
+      "handler": "SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Services.RoutineService02",
+      "strategy": "SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Strategies.RoutineStrategy02",
+      "action": "branch",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "connector-05-activation-broker-06-003",
+      "handler": "SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Services.ScheduleService03",
+      "strategy": "SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Strategies.ScheduleStrategy03",
+      "action": "compose",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "connector-05-activation-broker-06-004",
+      "handler": "SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Services.StateService04",
+      "strategy": "SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Strategies.StateStrategy04",
+      "action": "restore",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "connector-05-activation-broker-06-005",
+      "handler": "SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Services.LayoutService05",
+      "strategy": "SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Strategies.LayoutStrategy05",
+      "action": "capture",
+      "priority": 6,
+      "enabled": false
+    },
+    {
+      "id": "connector-05-activation-broker-06-006",
+      "handler": "SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Services.SessionService06",
+      "strategy": "SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Strategies.SessionStrategy06",
+      "action": "checkpoint",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "connector-05-activation-broker-06-007",
+      "handler": "SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Services.TriggerService07",
+      "strategy": "SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Strategies.TriggerStrategy07",
+      "action": "replay",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "connector-05-activation-broker-06-008",
+      "handler": "SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Services.RoutineService08",
+      "strategy": "SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Strategies.RoutineStrategy08",
+      "action": "branch",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "connector-05-activation-broker-06-009",
+      "handler": "SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Services.ScheduleService09",
+      "strategy": "SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Strategies.ScheduleStrategy09",
+      "action": "compose",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "connector-05-activation-broker-06-010",
+      "handler": "SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Services.StateService10",
+      "strategy": "SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Strategies.StateStrategy10",
+      "action": "restore",
+      "priority": 4,
+      "enabled": false
+    },
+    {
+      "id": "connector-05-activation-broker-06-011",
+      "handler": "SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Services.LayoutService11",
+      "strategy": "SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Strategies.LayoutStrategy11",
+      "action": "capture",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "connector-05-activation-broker-06-012",
+      "handler": "SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Services.SessionService12",
+      "strategy": "SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Strategies.SessionStrategy12",
+      "action": "checkpoint",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "connector-05-activation-broker-06-013",
+      "handler": "SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Services.TriggerService13",
+      "strategy": "SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Strategies.TriggerStrategy13",
+      "action": "replay",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "connector-05-activation-broker-06-014",
+      "handler": "SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Services.RoutineService14",
+      "strategy": "SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Strategies.RoutineStrategy14",
+      "action": "branch",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "connector-05-activation-broker-06-015",
+      "handler": "SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Services.ScheduleService15",
+      "strategy": "SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Strategies.ScheduleStrategy15",
+      "action": "compose",
+      "priority": 2,
+      "enabled": false
+    },
+    {
+      "id": "connector-05-activation-broker-06-016",
+      "handler": "SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Services.StateService16",
+      "strategy": "SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Strategies.StateStrategy16",
+      "action": "restore",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "connector-05-activation-broker-06-017",
+      "handler": "SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Services.LayoutService17",
+      "strategy": "SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Strategies.LayoutStrategy17",
+      "action": "capture",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "connector-05-activation-broker-06-018",
+      "handler": "SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Services.SessionService18",
+      "strategy": "SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Strategies.SessionStrategy18",
+      "action": "checkpoint",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "connector-05-activation-broker-06-019",
+      "handler": "SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Services.TriggerService19",
+      "strategy": "SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Strategies.TriggerStrategy19",
+      "action": "replay",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "connector-05-activation-broker-06-020",
+      "handler": "SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Services.RoutineService20",
+      "strategy": "SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Strategies.RoutineStrategy20",
+      "action": "branch",
+      "priority": 7,
+      "enabled": false
+    },
+    {
+      "id": "connector-05-activation-broker-06-021",
+      "handler": "SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Services.ScheduleService21",
+      "strategy": "SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Strategies.ScheduleStrategy21",
+      "action": "compose",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "connector-05-activation-broker-06-022",
+      "handler": "SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Services.StateService22",
+      "strategy": "SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Strategies.StateStrategy22",
+      "action": "restore",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "connector-05-activation-broker-06-023",
+      "handler": "SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Services.LayoutService23",
+      "strategy": "SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Strategies.LayoutStrategy23",
+      "action": "capture",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "connector-05-activation-broker-06-024",
+      "handler": "SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Services.SessionService24",
+      "strategy": "SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Strategies.SessionStrategy24",
+      "action": "checkpoint",
+      "priority": 4,
+      "enabled": true
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "contract": "PackManifest",
+  "schemaVersion": "1.0",
+  "suite": "WorkspaceAutomation",
+  "packId": "connector-04-routine-gateway",
+  "displayName": "Connector 04 Routine Gateway",
+  "description": "Connector 04 Routine Gateway handles workspace orchestration, macro playback, templates, and automation policies flows centered on macro, session, trigger.",
+  "archetype": "ConnectorPack",
+  "integrationMode": "isolated",
+  "sizeBudget": {
+    "targetFiles": 260,
+    "targetLines": 120000
+  },
+  "domainNouns": [
+    "Macro",
+    "Session",
+    "Trigger",
+    "Routine",
+    "Schedule",
+    "State"
+  ],
+  "behaviors": [
+    "schedule",
+    "checkpoint",
+    "replay",
+    "branch",
+    "compose",
+    "restore"
+  ],
+  "inheritanceTree": {
+    "csharp": [
+      "PackAgentBase<TContext, TResult>",
+      "ExecutionCoordinatorBase",
+      "PipelineStrategyBase<TState>"
+    ],
+    "native": [
+      "pack_runtime_state",
+      "pack_provider_vtable",
+      "pack_module_adapter"
+    ]
+  },
+  "settings": [
+    {
+      "name": "macroPolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how macro data is processed during schedule flows."
+    },
+    {
+      "name": "sessionPolicy",
+      "type": "int",
+      "default": 13,
+      "description": "Controls how session data is processed during checkpoint flows."
+    },
+    {
+      "name": "triggerPolicy",
+      "type": "string",
+      "default": "trigger",
+      "description": "Controls how trigger data is processed during replay flows."
+    },
+    {
+      "name": "routinePolicy",
+      "type": "enum",
+      "default": "RoutineMode",
+      "description": "Controls how routine data is processed during branch flows."
+    },
+    {
+      "name": "schedulePolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how schedule data is processed during compose flows."
+    },
+    {
+      "name": "statePolicy",
+      "type": "int",
+      "default": 17,
+      "description": "Controls how state data is processed during restore flows."
+    }
+  ],
+  "resources": [
+    "MacroResource",
+    "SessionResource",
+    "TriggerResource",
+    "RoutineResource",
+    "ScheduleResource",
+    "StateResource"
+  ],
+  "dependencies": [
+    "workspaceautomation.shared.contracts",
+    "workspaceautomation.shared.telemetry",
+    "connector-03-schedule-connector"
+  ],
+  "tests": [
+    "Validate macro reconciliation under schedule flows",
+    "Validate session reconciliation under checkpoint flows",
+    "Validate trigger reconciliation under replay flows",
+    "Validate routine reconciliation under branch flows"
+  ],
+  "schemas": [
+    "MacroSchema",
+    "SessionSchema",
+    "TriggerSchema",
+    "RoutineSchema"
+  ],
+  "generatedArtifacts": {
+    "expectedFiles": 260,
+    "targetLines": 120000,
+    "templateRef": "templates/ConnectorPack.template.json",
+    "graphStressors": [
+      "duplicate-type-names",
+      "partial-classes",
+      "generic-repositories",
+      "xaml-code-behind",
+      "com-style-idl",
+      "schema-to-code-links",
+      "test-production-mirror"
+    ]
+  }
+}

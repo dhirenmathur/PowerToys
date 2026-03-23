@@ -1,0 +1,119 @@
+{
+  "contract": "PackManifest",
+  "schemaVersion": "1.0",
+  "suite": "WorkspaceAutomation",
+  "packId": "toolchain-03-template-toolkit",
+  "displayName": "Toolchain 03 Template Toolkit",
+  "description": "Toolchain 03 Template Toolkit handles workspace orchestration, macro playback, templates, and automation policies flows centered on template, macro, session.",
+  "archetype": "ToolchainPack",
+  "integrationMode": "isolated",
+  "sizeBudget": {
+    "targetFiles": 320,
+    "targetLines": 150000
+  },
+  "domainNouns": [
+    "Template",
+    "Macro",
+    "Session",
+    "Trigger",
+    "Routine",
+    "Schedule"
+  ],
+  "behaviors": [
+    "activate",
+    "schedule",
+    "checkpoint",
+    "replay",
+    "branch",
+    "compose"
+  ],
+  "inheritanceTree": {
+    "csharp": [
+      "PackAgentBase<TContext, TResult>",
+      "ExecutionCoordinatorBase",
+      "PipelineStrategyBase<TState>"
+    ],
+    "native": [
+      "pack_runtime_state",
+      "pack_provider_vtable",
+      "pack_module_adapter"
+    ]
+  },
+  "settings": [
+    {
+      "name": "templatePolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how template data is processed during activate flows."
+    },
+    {
+      "name": "macroPolicy",
+      "type": "int",
+      "default": 13,
+      "description": "Controls how macro data is processed during schedule flows."
+    },
+    {
+      "name": "sessionPolicy",
+      "type": "string",
+      "default": "session",
+      "description": "Controls how session data is processed during checkpoint flows."
+    },
+    {
+      "name": "triggerPolicy",
+      "type": "enum",
+      "default": "TriggerMode",
+      "description": "Controls how trigger data is processed during replay flows."
+    },
+    {
+      "name": "routinePolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how routine data is processed during branch flows."
+    },
+    {
+      "name": "schedulePolicy",
+      "type": "int",
+      "default": 17,
+      "description": "Controls how schedule data is processed during compose flows."
+    }
+  ],
+  "resources": [
+    "TemplateResource",
+    "MacroResource",
+    "SessionResource",
+    "TriggerResource",
+    "RoutineResource",
+    "ScheduleResource"
+  ],
+  "dependencies": [
+    "workspaceautomation.shared.contracts",
+    "workspaceautomation.shared.telemetry",
+    "toolchain-02-routine-migrator"
+  ],
+  "tests": [
+    "Validate template reconciliation under activate flows",
+    "Validate macro reconciliation under schedule flows",
+    "Validate session reconciliation under checkpoint flows",
+    "Validate trigger reconciliation under replay flows"
+  ],
+  "schemas": [
+    "TemplateSchema",
+    "MacroSchema",
+    "SessionSchema",
+    "TriggerSchema"
+  ],
+  "generatedArtifacts": {
+    "expectedFiles": 320,
+    "targetLines": 150000,
+    "templateRef": "templates/ToolchainPack.template.json",
+    "graphStressors": [
+      "duplicate-type-names",
+      "partial-classes",
+      "generic-repositories",
+      "xaml-code-behind",
+      "com-style-idl",
+      "schema-to-code-links",
+      "test-production-mirror"
+    ]
+  }
+}

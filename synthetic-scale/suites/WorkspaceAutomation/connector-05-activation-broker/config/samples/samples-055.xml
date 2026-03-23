@@ -1,0 +1,783 @@
+<catalog name="connector-05-activation-broker-samples-055" namespace="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker">
+  <entry id="0000" noun="session" verb="checkpoint">
+    <handler type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Services.SessionService00" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Strategies.SessionStrategy00" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Telemetry.SessionSignal00" />
+    <resource key="Session.Resource.00" culture="en-US" />
+    <steps>
+      <step order="1" action="checkpoint" />
+      <step order="2" action="validate-session" />
+      <step order="3" action="commit-session" />
+    </steps>
+  </entry>
+  <entry id="0001" noun="trigger" verb="replay">
+    <handler type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Services.TriggerService01" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Strategies.TriggerStrategy01" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Telemetry.TriggerSignal01" />
+    <resource key="Trigger.Resource.01" culture="en-US" />
+    <steps>
+      <step order="1" action="replay" />
+      <step order="2" action="validate-trigger" />
+      <step order="3" action="commit-trigger" />
+    </steps>
+  </entry>
+  <entry id="0002" noun="routine" verb="branch">
+    <handler type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Services.RoutineService02" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Strategies.RoutineStrategy02" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Telemetry.RoutineSignal02" />
+    <resource key="Routine.Resource.02" culture="en-US" />
+    <steps>
+      <step order="1" action="branch" />
+      <step order="2" action="validate-routine" />
+      <step order="3" action="commit-routine" />
+    </steps>
+  </entry>
+  <entry id="0003" noun="schedule" verb="compose">
+    <handler type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Services.ScheduleService03" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Strategies.ScheduleStrategy03" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Telemetry.ScheduleSignal03" />
+    <resource key="Schedule.Resource.03" culture="en-US" />
+    <steps>
+      <step order="1" action="compose" />
+      <step order="2" action="validate-schedule" />
+      <step order="3" action="commit-schedule" />
+    </steps>
+  </entry>
+  <entry id="0004" noun="state" verb="restore">
+    <handler type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Services.StateService04" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Strategies.StateStrategy04" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Telemetry.StateSignal04" />
+    <resource key="State.Resource.04" culture="en-US" />
+    <steps>
+      <step order="1" action="restore" />
+      <step order="2" action="validate-state" />
+      <step order="3" action="commit-state" />
+    </steps>
+  </entry>
+  <entry id="0005" noun="layout" verb="capture">
+    <handler type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Services.LayoutService05" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Strategies.LayoutStrategy05" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Telemetry.LayoutSignal05" />
+    <resource key="Layout.Resource.05" culture="en-US" />
+    <steps>
+      <step order="1" action="capture" />
+      <step order="2" action="validate-layout" />
+      <step order="3" action="commit-layout" />
+    </steps>
+  </entry>
+  <entry id="0006" noun="session" verb="checkpoint">
+    <handler type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Services.SessionService06" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Strategies.SessionStrategy06" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Telemetry.SessionSignal06" />
+    <resource key="Session.Resource.06" culture="en-US" />
+    <steps>
+      <step order="1" action="checkpoint" />
+      <step order="2" action="validate-session" />
+      <step order="3" action="commit-session" />
+    </steps>
+  </entry>
+  <entry id="0007" noun="trigger" verb="replay">
+    <handler type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Services.TriggerService07" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Strategies.TriggerStrategy07" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Telemetry.TriggerSignal07" />
+    <resource key="Trigger.Resource.07" culture="en-US" />
+    <steps>
+      <step order="1" action="replay" />
+      <step order="2" action="validate-trigger" />
+      <step order="3" action="commit-trigger" />
+    </steps>
+  </entry>
+  <entry id="0008" noun="routine" verb="branch">
+    <handler type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Services.RoutineService08" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Strategies.RoutineStrategy08" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Telemetry.RoutineSignal08" />
+    <resource key="Routine.Resource.08" culture="en-US" />
+    <steps>
+      <step order="1" action="branch" />
+      <step order="2" action="validate-routine" />
+      <step order="3" action="commit-routine" />
+    </steps>
+  </entry>
+  <entry id="0009" noun="schedule" verb="compose">
+    <handler type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Services.ScheduleService09" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Strategies.ScheduleStrategy09" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Telemetry.ScheduleSignal09" />
+    <resource key="Schedule.Resource.09" culture="en-US" />
+    <steps>
+      <step order="1" action="compose" />
+      <step order="2" action="validate-schedule" />
+      <step order="3" action="commit-schedule" />
+    </steps>
+  </entry>
+  <entry id="0010" noun="state" verb="restore">
+    <handler type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Services.StateService10" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Strategies.StateStrategy10" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Telemetry.StateSignal10" />
+    <resource key="State.Resource.10" culture="en-US" />
+    <steps>
+      <step order="1" action="restore" />
+      <step order="2" action="validate-state" />
+      <step order="3" action="commit-state" />
+    </steps>
+  </entry>
+  <entry id="0011" noun="layout" verb="capture">
+    <handler type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Services.LayoutService11" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Strategies.LayoutStrategy11" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Telemetry.LayoutSignal11" />
+    <resource key="Layout.Resource.11" culture="en-US" />
+    <steps>
+      <step order="1" action="capture" />
+      <step order="2" action="validate-layout" />
+      <step order="3" action="commit-layout" />
+    </steps>
+  </entry>
+  <entry id="0012" noun="session" verb="checkpoint">
+    <handler type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Services.SessionService12" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Strategies.SessionStrategy12" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Telemetry.SessionSignal12" />
+    <resource key="Session.Resource.12" culture="en-US" />
+    <steps>
+      <step order="1" action="checkpoint" />
+      <step order="2" action="validate-session" />
+      <step order="3" action="commit-session" />
+    </steps>
+  </entry>
+  <entry id="0013" noun="trigger" verb="replay">
+    <handler type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Services.TriggerService13" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Strategies.TriggerStrategy13" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Telemetry.TriggerSignal13" />
+    <resource key="Trigger.Resource.13" culture="en-US" />
+    <steps>
+      <step order="1" action="replay" />
+      <step order="2" action="validate-trigger" />
+      <step order="3" action="commit-trigger" />
+    </steps>
+  </entry>
+  <entry id="0014" noun="routine" verb="branch">
+    <handler type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Services.RoutineService14" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Strategies.RoutineStrategy14" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Telemetry.RoutineSignal14" />
+    <resource key="Routine.Resource.14" culture="en-US" />
+    <steps>
+      <step order="1" action="branch" />
+      <step order="2" action="validate-routine" />
+      <step order="3" action="commit-routine" />
+    </steps>
+  </entry>
+  <entry id="0015" noun="schedule" verb="compose">
+    <handler type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Services.ScheduleService15" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Strategies.ScheduleStrategy15" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Telemetry.ScheduleSignal15" />
+    <resource key="Schedule.Resource.15" culture="en-US" />
+    <steps>
+      <step order="1" action="compose" />
+      <step order="2" action="validate-schedule" />
+      <step order="3" action="commit-schedule" />
+    </steps>
+  </entry>
+  <entry id="0016" noun="state" verb="restore">
+    <handler type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Services.StateService16" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Strategies.StateStrategy16" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Telemetry.StateSignal16" />
+    <resource key="State.Resource.16" culture="en-US" />
+    <steps>
+      <step order="1" action="restore" />
+      <step order="2" action="validate-state" />
+      <step order="3" action="commit-state" />
+    </steps>
+  </entry>
+  <entry id="0017" noun="layout" verb="capture">
+    <handler type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Services.LayoutService17" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Strategies.LayoutStrategy17" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Telemetry.LayoutSignal17" />
+    <resource key="Layout.Resource.17" culture="en-US" />
+    <steps>
+      <step order="1" action="capture" />
+      <step order="2" action="validate-layout" />
+      <step order="3" action="commit-layout" />
+    </steps>
+  </entry>
+  <entry id="0018" noun="session" verb="checkpoint">
+    <handler type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Services.SessionService18" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Strategies.SessionStrategy18" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Telemetry.SessionSignal18" />
+    <resource key="Session.Resource.18" culture="en-US" />
+    <steps>
+      <step order="1" action="checkpoint" />
+      <step order="2" action="validate-session" />
+      <step order="3" action="commit-session" />
+    </steps>
+  </entry>
+  <entry id="0019" noun="trigger" verb="replay">
+    <handler type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Services.TriggerService19" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Strategies.TriggerStrategy19" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Telemetry.TriggerSignal19" />
+    <resource key="Trigger.Resource.19" culture="en-US" />
+    <steps>
+      <step order="1" action="replay" />
+      <step order="2" action="validate-trigger" />
+      <step order="3" action="commit-trigger" />
+    </steps>
+  </entry>
+  <entry id="0020" noun="routine" verb="branch">
+    <handler type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Services.RoutineService20" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Strategies.RoutineStrategy20" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Telemetry.RoutineSignal20" />
+    <resource key="Routine.Resource.20" culture="en-US" />
+    <steps>
+      <step order="1" action="branch" />
+      <step order="2" action="validate-routine" />
+      <step order="3" action="commit-routine" />
+    </steps>
+  </entry>
+  <entry id="0021" noun="schedule" verb="compose">
+    <handler type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Services.ScheduleService21" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Strategies.ScheduleStrategy21" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Telemetry.ScheduleSignal21" />
+    <resource key="Schedule.Resource.21" culture="en-US" />
+    <steps>
+      <step order="1" action="compose" />
+      <step order="2" action="validate-schedule" />
+      <step order="3" action="commit-schedule" />
+    </steps>
+  </entry>
+  <entry id="0022" noun="state" verb="restore">
+    <handler type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Services.StateService22" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Strategies.StateStrategy22" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Telemetry.StateSignal22" />
+    <resource key="State.Resource.22" culture="en-US" />
+    <steps>
+      <step order="1" action="restore" />
+      <step order="2" action="validate-state" />
+      <step order="3" action="commit-state" />
+    </steps>
+  </entry>
+  <entry id="0023" noun="layout" verb="capture">
+    <handler type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Services.LayoutService23" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Strategies.LayoutStrategy23" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Telemetry.LayoutSignal23" />
+    <resource key="Layout.Resource.23" culture="en-US" />
+    <steps>
+      <step order="1" action="capture" />
+      <step order="2" action="validate-layout" />
+      <step order="3" action="commit-layout" />
+    </steps>
+  </entry>
+  <entry id="0024" noun="session" verb="checkpoint">
+    <handler type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Services.SessionService24" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Strategies.SessionStrategy24" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Telemetry.SessionSignal24" />
+    <resource key="Session.Resource.24" culture="en-US" />
+    <steps>
+      <step order="1" action="checkpoint" />
+      <step order="2" action="validate-session" />
+      <step order="3" action="commit-session" />
+    </steps>
+  </entry>
+  <entry id="0025" noun="trigger" verb="replay">
+    <handler type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Services.TriggerService25" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Strategies.TriggerStrategy25" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Telemetry.TriggerSignal25" />
+    <resource key="Trigger.Resource.25" culture="en-US" />
+    <steps>
+      <step order="1" action="replay" />
+      <step order="2" action="validate-trigger" />
+      <step order="3" action="commit-trigger" />
+    </steps>
+  </entry>
+  <entry id="0026" noun="routine" verb="branch">
+    <handler type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Services.RoutineService26" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Strategies.RoutineStrategy26" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Telemetry.RoutineSignal26" />
+    <resource key="Routine.Resource.26" culture="en-US" />
+    <steps>
+      <step order="1" action="branch" />
+      <step order="2" action="validate-routine" />
+      <step order="3" action="commit-routine" />
+    </steps>
+  </entry>
+  <entry id="0027" noun="schedule" verb="compose">
+    <handler type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Services.ScheduleService27" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Strategies.ScheduleStrategy27" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Telemetry.ScheduleSignal27" />
+    <resource key="Schedule.Resource.27" culture="en-US" />
+    <steps>
+      <step order="1" action="compose" />
+      <step order="2" action="validate-schedule" />
+      <step order="3" action="commit-schedule" />
+    </steps>
+  </entry>
+  <entry id="0028" noun="state" verb="restore">
+    <handler type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Services.StateService28" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Strategies.StateStrategy28" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Telemetry.StateSignal28" />
+    <resource key="State.Resource.28" culture="en-US" />
+    <steps>
+      <step order="1" action="restore" />
+      <step order="2" action="validate-state" />
+      <step order="3" action="commit-state" />
+    </steps>
+  </entry>
+  <entry id="0029" noun="layout" verb="capture">
+    <handler type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Services.LayoutService29" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Strategies.LayoutStrategy29" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Telemetry.LayoutSignal29" />
+    <resource key="Layout.Resource.29" culture="en-US" />
+    <steps>
+      <step order="1" action="capture" />
+      <step order="2" action="validate-layout" />
+      <step order="3" action="commit-layout" />
+    </steps>
+  </entry>
+  <entry id="0030" noun="session" verb="checkpoint">
+    <handler type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Services.SessionService30" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Strategies.SessionStrategy30" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Telemetry.SessionSignal30" />
+    <resource key="Session.Resource.30" culture="en-US" />
+    <steps>
+      <step order="1" action="checkpoint" />
+      <step order="2" action="validate-session" />
+      <step order="3" action="commit-session" />
+    </steps>
+  </entry>
+  <entry id="0031" noun="trigger" verb="replay">
+    <handler type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Services.TriggerService31" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Strategies.TriggerStrategy31" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Telemetry.TriggerSignal31" />
+    <resource key="Trigger.Resource.31" culture="en-US" />
+    <steps>
+      <step order="1" action="replay" />
+      <step order="2" action="validate-trigger" />
+      <step order="3" action="commit-trigger" />
+    </steps>
+  </entry>
+  <entry id="0032" noun="routine" verb="branch">
+    <handler type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Services.RoutineService32" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Strategies.RoutineStrategy32" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Telemetry.RoutineSignal32" />
+    <resource key="Routine.Resource.32" culture="en-US" />
+    <steps>
+      <step order="1" action="branch" />
+      <step order="2" action="validate-routine" />
+      <step order="3" action="commit-routine" />
+    </steps>
+  </entry>
+  <entry id="0033" noun="schedule" verb="compose">
+    <handler type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Services.ScheduleService33" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Strategies.ScheduleStrategy33" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Telemetry.ScheduleSignal33" />
+    <resource key="Schedule.Resource.33" culture="en-US" />
+    <steps>
+      <step order="1" action="compose" />
+      <step order="2" action="validate-schedule" />
+      <step order="3" action="commit-schedule" />
+    </steps>
+  </entry>
+  <entry id="0034" noun="state" verb="restore">
+    <handler type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Services.StateService34" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Strategies.StateStrategy34" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Telemetry.StateSignal34" />
+    <resource key="State.Resource.34" culture="en-US" />
+    <steps>
+      <step order="1" action="restore" />
+      <step order="2" action="validate-state" />
+      <step order="3" action="commit-state" />
+    </steps>
+  </entry>
+  <entry id="0035" noun="layout" verb="capture">
+    <handler type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Services.LayoutService35" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Strategies.LayoutStrategy35" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Telemetry.LayoutSignal35" />
+    <resource key="Layout.Resource.35" culture="en-US" />
+    <steps>
+      <step order="1" action="capture" />
+      <step order="2" action="validate-layout" />
+      <step order="3" action="commit-layout" />
+    </steps>
+  </entry>
+  <entry id="0036" noun="session" verb="checkpoint">
+    <handler type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Services.SessionService36" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Strategies.SessionStrategy36" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Telemetry.SessionSignal36" />
+    <resource key="Session.Resource.36" culture="en-US" />
+    <steps>
+      <step order="1" action="checkpoint" />
+      <step order="2" action="validate-session" />
+      <step order="3" action="commit-session" />
+    </steps>
+  </entry>
+  <entry id="0037" noun="trigger" verb="replay">
+    <handler type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Services.TriggerService37" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Strategies.TriggerStrategy37" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Telemetry.TriggerSignal37" />
+    <resource key="Trigger.Resource.37" culture="en-US" />
+    <steps>
+      <step order="1" action="replay" />
+      <step order="2" action="validate-trigger" />
+      <step order="3" action="commit-trigger" />
+    </steps>
+  </entry>
+  <entry id="0038" noun="routine" verb="branch">
+    <handler type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Services.RoutineService38" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Strategies.RoutineStrategy38" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Telemetry.RoutineSignal38" />
+    <resource key="Routine.Resource.38" culture="en-US" />
+    <steps>
+      <step order="1" action="branch" />
+      <step order="2" action="validate-routine" />
+      <step order="3" action="commit-routine" />
+    </steps>
+  </entry>
+  <entry id="0039" noun="schedule" verb="compose">
+    <handler type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Services.ScheduleService39" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Strategies.ScheduleStrategy39" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Telemetry.ScheduleSignal39" />
+    <resource key="Schedule.Resource.39" culture="en-US" />
+    <steps>
+      <step order="1" action="compose" />
+      <step order="2" action="validate-schedule" />
+      <step order="3" action="commit-schedule" />
+    </steps>
+  </entry>
+  <entry id="0040" noun="state" verb="restore">
+    <handler type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Services.StateService40" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Strategies.StateStrategy40" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Telemetry.StateSignal40" />
+    <resource key="State.Resource.40" culture="en-US" />
+    <steps>
+      <step order="1" action="restore" />
+      <step order="2" action="validate-state" />
+      <step order="3" action="commit-state" />
+    </steps>
+  </entry>
+  <entry id="0041" noun="layout" verb="capture">
+    <handler type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Services.LayoutService41" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Strategies.LayoutStrategy41" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Telemetry.LayoutSignal41" />
+    <resource key="Layout.Resource.41" culture="en-US" />
+    <steps>
+      <step order="1" action="capture" />
+      <step order="2" action="validate-layout" />
+      <step order="3" action="commit-layout" />
+    </steps>
+  </entry>
+  <entry id="0042" noun="session" verb="checkpoint">
+    <handler type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Services.SessionService42" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Strategies.SessionStrategy42" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Telemetry.SessionSignal42" />
+    <resource key="Session.Resource.42" culture="en-US" />
+    <steps>
+      <step order="1" action="checkpoint" />
+      <step order="2" action="validate-session" />
+      <step order="3" action="commit-session" />
+    </steps>
+  </entry>
+  <entry id="0043" noun="trigger" verb="replay">
+    <handler type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Services.TriggerService43" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Strategies.TriggerStrategy43" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Telemetry.TriggerSignal43" />
+    <resource key="Trigger.Resource.43" culture="en-US" />
+    <steps>
+      <step order="1" action="replay" />
+      <step order="2" action="validate-trigger" />
+      <step order="3" action="commit-trigger" />
+    </steps>
+  </entry>
+  <entry id="0044" noun="routine" verb="branch">
+    <handler type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Services.RoutineService44" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Strategies.RoutineStrategy44" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Telemetry.RoutineSignal44" />
+    <resource key="Routine.Resource.44" culture="en-US" />
+    <steps>
+      <step order="1" action="branch" />
+      <step order="2" action="validate-routine" />
+      <step order="3" action="commit-routine" />
+    </steps>
+  </entry>
+  <entry id="0045" noun="schedule" verb="compose">
+    <handler type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Services.ScheduleService45" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Strategies.ScheduleStrategy45" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Telemetry.ScheduleSignal45" />
+    <resource key="Schedule.Resource.45" culture="en-US" />
+    <steps>
+      <step order="1" action="compose" />
+      <step order="2" action="validate-schedule" />
+      <step order="3" action="commit-schedule" />
+    </steps>
+  </entry>
+  <entry id="0046" noun="state" verb="restore">
+    <handler type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Services.StateService46" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Strategies.StateStrategy46" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Telemetry.StateSignal46" />
+    <resource key="State.Resource.46" culture="en-US" />
+    <steps>
+      <step order="1" action="restore" />
+      <step order="2" action="validate-state" />
+      <step order="3" action="commit-state" />
+    </steps>
+  </entry>
+  <entry id="0047" noun="layout" verb="capture">
+    <handler type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Services.LayoutService47" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Strategies.LayoutStrategy47" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Telemetry.LayoutSignal47" />
+    <resource key="Layout.Resource.47" culture="en-US" />
+    <steps>
+      <step order="1" action="capture" />
+      <step order="2" action="validate-layout" />
+      <step order="3" action="commit-layout" />
+    </steps>
+  </entry>
+  <entry id="0048" noun="session" verb="checkpoint">
+    <handler type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Services.SessionService48" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Strategies.SessionStrategy48" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Telemetry.SessionSignal48" />
+    <resource key="Session.Resource.48" culture="en-US" />
+    <steps>
+      <step order="1" action="checkpoint" />
+      <step order="2" action="validate-session" />
+      <step order="3" action="commit-session" />
+    </steps>
+  </entry>
+  <entry id="0049" noun="trigger" verb="replay">
+    <handler type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Services.TriggerService49" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Strategies.TriggerStrategy49" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Telemetry.TriggerSignal49" />
+    <resource key="Trigger.Resource.49" culture="en-US" />
+    <steps>
+      <step order="1" action="replay" />
+      <step order="2" action="validate-trigger" />
+      <step order="3" action="commit-trigger" />
+    </steps>
+  </entry>
+  <entry id="0050" noun="routine" verb="branch">
+    <handler type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Services.RoutineService50" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Strategies.RoutineStrategy50" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Telemetry.RoutineSignal50" />
+    <resource key="Routine.Resource.50" culture="en-US" />
+    <steps>
+      <step order="1" action="branch" />
+      <step order="2" action="validate-routine" />
+      <step order="3" action="commit-routine" />
+    </steps>
+  </entry>
+  <entry id="0051" noun="schedule" verb="compose">
+    <handler type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Services.ScheduleService51" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Strategies.ScheduleStrategy51" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Telemetry.ScheduleSignal51" />
+    <resource key="Schedule.Resource.51" culture="en-US" />
+    <steps>
+      <step order="1" action="compose" />
+      <step order="2" action="validate-schedule" />
+      <step order="3" action="commit-schedule" />
+    </steps>
+  </entry>
+  <entry id="0052" noun="state" verb="restore">
+    <handler type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Services.StateService52" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Strategies.StateStrategy52" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Telemetry.StateSignal52" />
+    <resource key="State.Resource.52" culture="en-US" />
+    <steps>
+      <step order="1" action="restore" />
+      <step order="2" action="validate-state" />
+      <step order="3" action="commit-state" />
+    </steps>
+  </entry>
+  <entry id="0053" noun="layout" verb="capture">
+    <handler type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Services.LayoutService53" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Strategies.LayoutStrategy53" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Telemetry.LayoutSignal53" />
+    <resource key="Layout.Resource.53" culture="en-US" />
+    <steps>
+      <step order="1" action="capture" />
+      <step order="2" action="validate-layout" />
+      <step order="3" action="commit-layout" />
+    </steps>
+  </entry>
+  <entry id="0054" noun="session" verb="checkpoint">
+    <handler type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Services.SessionService54" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Strategies.SessionStrategy54" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Telemetry.SessionSignal54" />
+    <resource key="Session.Resource.54" culture="en-US" />
+    <steps>
+      <step order="1" action="checkpoint" />
+      <step order="2" action="validate-session" />
+      <step order="3" action="commit-session" />
+    </steps>
+  </entry>
+  <entry id="0055" noun="trigger" verb="replay">
+    <handler type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Services.TriggerService55" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Strategies.TriggerStrategy55" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Telemetry.TriggerSignal55" />
+    <resource key="Trigger.Resource.55" culture="en-US" />
+    <steps>
+      <step order="1" action="replay" />
+      <step order="2" action="validate-trigger" />
+      <step order="3" action="commit-trigger" />
+    </steps>
+  </entry>
+  <entry id="0056" noun="routine" verb="branch">
+    <handler type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Services.RoutineService56" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Strategies.RoutineStrategy56" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Telemetry.RoutineSignal56" />
+    <resource key="Routine.Resource.56" culture="en-US" />
+    <steps>
+      <step order="1" action="branch" />
+      <step order="2" action="validate-routine" />
+      <step order="3" action="commit-routine" />
+    </steps>
+  </entry>
+  <entry id="0057" noun="schedule" verb="compose">
+    <handler type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Services.ScheduleService57" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Strategies.ScheduleStrategy57" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Telemetry.ScheduleSignal57" />
+    <resource key="Schedule.Resource.57" culture="en-US" />
+    <steps>
+      <step order="1" action="compose" />
+      <step order="2" action="validate-schedule" />
+      <step order="3" action="commit-schedule" />
+    </steps>
+  </entry>
+  <entry id="0058" noun="state" verb="restore">
+    <handler type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Services.StateService58" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Strategies.StateStrategy58" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Telemetry.StateSignal58" />
+    <resource key="State.Resource.58" culture="en-US" />
+    <steps>
+      <step order="1" action="restore" />
+      <step order="2" action="validate-state" />
+      <step order="3" action="commit-state" />
+    </steps>
+  </entry>
+  <entry id="0059" noun="layout" verb="capture">
+    <handler type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Services.LayoutService59" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Strategies.LayoutStrategy59" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Telemetry.LayoutSignal59" />
+    <resource key="Layout.Resource.59" culture="en-US" />
+    <steps>
+      <step order="1" action="capture" />
+      <step order="2" action="validate-layout" />
+      <step order="3" action="commit-layout" />
+    </steps>
+  </entry>
+  <entry id="0060" noun="session" verb="checkpoint">
+    <handler type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Services.SessionService60" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Strategies.SessionStrategy60" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Telemetry.SessionSignal60" />
+    <resource key="Session.Resource.60" culture="en-US" />
+    <steps>
+      <step order="1" action="checkpoint" />
+      <step order="2" action="validate-session" />
+      <step order="3" action="commit-session" />
+    </steps>
+  </entry>
+  <entry id="0061" noun="trigger" verb="replay">
+    <handler type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Services.TriggerService61" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Strategies.TriggerStrategy61" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Telemetry.TriggerSignal61" />
+    <resource key="Trigger.Resource.61" culture="en-US" />
+    <steps>
+      <step order="1" action="replay" />
+      <step order="2" action="validate-trigger" />
+      <step order="3" action="commit-trigger" />
+    </steps>
+  </entry>
+  <entry id="0062" noun="routine" verb="branch">
+    <handler type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Services.RoutineService62" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Strategies.RoutineStrategy62" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Telemetry.RoutineSignal62" />
+    <resource key="Routine.Resource.62" culture="en-US" />
+    <steps>
+      <step order="1" action="branch" />
+      <step order="2" action="validate-routine" />
+      <step order="3" action="commit-routine" />
+    </steps>
+  </entry>
+  <entry id="0063" noun="schedule" verb="compose">
+    <handler type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Services.ScheduleService63" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Strategies.ScheduleStrategy63" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Telemetry.ScheduleSignal63" />
+    <resource key="Schedule.Resource.63" culture="en-US" />
+    <steps>
+      <step order="1" action="compose" />
+      <step order="2" action="validate-schedule" />
+      <step order="3" action="commit-schedule" />
+    </steps>
+  </entry>
+  <entry id="0064" noun="state" verb="restore">
+    <handler type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Services.StateService64" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Strategies.StateStrategy64" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Telemetry.StateSignal64" />
+    <resource key="State.Resource.64" culture="en-US" />
+    <steps>
+      <step order="1" action="restore" />
+      <step order="2" action="validate-state" />
+      <step order="3" action="commit-state" />
+    </steps>
+  </entry>
+  <entry id="0065" noun="layout" verb="capture">
+    <handler type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Services.LayoutService65" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Strategies.LayoutStrategy65" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Telemetry.LayoutSignal65" />
+    <resource key="Layout.Resource.65" culture="en-US" />
+    <steps>
+      <step order="1" action="capture" />
+      <step order="2" action="validate-layout" />
+      <step order="3" action="commit-layout" />
+    </steps>
+  </entry>
+  <entry id="0066" noun="session" verb="checkpoint">
+    <handler type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Services.SessionService66" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Strategies.SessionStrategy66" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Telemetry.SessionSignal66" />
+    <resource key="Session.Resource.66" culture="en-US" />
+    <steps>
+      <step order="1" action="checkpoint" />
+      <step order="2" action="validate-session" />
+      <step order="3" action="commit-session" />
+    </steps>
+  </entry>
+  <entry id="0067" noun="trigger" verb="replay">
+    <handler type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Services.TriggerService67" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Strategies.TriggerStrategy67" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Telemetry.TriggerSignal67" />
+    <resource key="Trigger.Resource.67" culture="en-US" />
+    <steps>
+      <step order="1" action="replay" />
+      <step order="2" action="validate-trigger" />
+      <step order="3" action="commit-trigger" />
+    </steps>
+  </entry>
+  <entry id="0068" noun="routine" verb="branch">
+    <handler type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Services.RoutineService68" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Strategies.RoutineStrategy68" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Telemetry.RoutineSignal68" />
+    <resource key="Routine.Resource.68" culture="en-US" />
+    <steps>
+      <step order="1" action="branch" />
+      <step order="2" action="validate-routine" />
+      <step order="3" action="commit-routine" />
+    </steps>
+  </entry>
+  <entry id="0069" noun="schedule" verb="compose">
+    <handler type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Services.ScheduleService69" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Strategies.ScheduleStrategy69" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Telemetry.ScheduleSignal69" />
+    <resource key="Schedule.Resource.69" culture="en-US" />
+    <steps>
+      <step order="1" action="compose" />
+      <step order="2" action="validate-schedule" />
+      <step order="3" action="commit-schedule" />
+    </steps>
+  </entry>
+  <entry id="0070" noun="state" verb="restore">
+    <handler type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Services.StateService70" />
+    <validator type="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Strategies.StateStrategy70" />
+    <telemetry event="SyntheticScale.WorkspaceAutomation.Connector05ActivationBroker.Telemetry.StateSignal70" />
+    <resource key="State.Resource.70" culture="en-US" />
+    <steps>
+      <step order="1" action="restore" />
+      <step order="2" action="validate-state" />
+      <step order="3" action="commit-state" />
+    </steps>
+  </entry>
+</catalog>

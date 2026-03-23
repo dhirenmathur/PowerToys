@@ -1,0 +1,157 @@
+{
+  "packId": "provider-05-checkpoint-store",
+  "rules": [
+    {
+      "id": "provider-05-checkpoint-store-00-000",
+      "handler": "SyntheticScale.WorkspaceAutomation.Provider05CheckpointStore.Services.SessionService00",
+      "strategy": "SyntheticScale.WorkspaceAutomation.Provider05CheckpointStore.Strategies.SessionStrategy00",
+      "action": "checkpoint",
+      "priority": 1,
+      "enabled": false
+    },
+    {
+      "id": "provider-05-checkpoint-store-00-001",
+      "handler": "SyntheticScale.WorkspaceAutomation.Provider05CheckpointStore.Services.TriggerService01",
+      "strategy": "SyntheticScale.WorkspaceAutomation.Provider05CheckpointStore.Strategies.TriggerStrategy01",
+      "action": "replay",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "provider-05-checkpoint-store-00-002",
+      "handler": "SyntheticScale.WorkspaceAutomation.Provider05CheckpointStore.Services.RoutineService02",
+      "strategy": "SyntheticScale.WorkspaceAutomation.Provider05CheckpointStore.Strategies.RoutineStrategy02",
+      "action": "branch",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "provider-05-checkpoint-store-00-003",
+      "handler": "SyntheticScale.WorkspaceAutomation.Provider05CheckpointStore.Services.ScheduleService03",
+      "strategy": "SyntheticScale.WorkspaceAutomation.Provider05CheckpointStore.Strategies.ScheduleStrategy03",
+      "action": "compose",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "provider-05-checkpoint-store-00-004",
+      "handler": "SyntheticScale.WorkspaceAutomation.Provider05CheckpointStore.Services.StateService04",
+      "strategy": "SyntheticScale.WorkspaceAutomation.Provider05CheckpointStore.Strategies.StateStrategy04",
+      "action": "restore",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "provider-05-checkpoint-store-00-005",
+      "handler": "SyntheticScale.WorkspaceAutomation.Provider05CheckpointStore.Services.LayoutService05",
+      "strategy": "SyntheticScale.WorkspaceAutomation.Provider05CheckpointStore.Strategies.LayoutStrategy05",
+      "action": "capture",
+      "priority": 6,
+      "enabled": false
+    },
+    {
+      "id": "provider-05-checkpoint-store-00-006",
+      "handler": "SyntheticScale.WorkspaceAutomation.Provider05CheckpointStore.Services.SessionService06",
+      "strategy": "SyntheticScale.WorkspaceAutomation.Provider05CheckpointStore.Strategies.SessionStrategy06",
+      "action": "checkpoint",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "provider-05-checkpoint-store-00-007",
+      "handler": "SyntheticScale.WorkspaceAutomation.Provider05CheckpointStore.Services.TriggerService07",
+      "strategy": "SyntheticScale.WorkspaceAutomation.Provider05CheckpointStore.Strategies.TriggerStrategy07",
+      "action": "replay",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "provider-05-checkpoint-store-00-008",
+      "handler": "SyntheticScale.WorkspaceAutomation.Provider05CheckpointStore.Services.RoutineService08",
+      "strategy": "SyntheticScale.WorkspaceAutomation.Provider05CheckpointStore.Strategies.RoutineStrategy08",
+      "action": "branch",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "provider-05-checkpoint-store-00-009",
+      "handler": "SyntheticScale.WorkspaceAutomation.Provider05CheckpointStore.Services.ScheduleService09",
+      "strategy": "SyntheticScale.WorkspaceAutomation.Provider05CheckpointStore.Strategies.ScheduleStrategy09",
+      "action": "compose",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "provider-05-checkpoint-store-00-010",
+      "handler": "SyntheticScale.WorkspaceAutomation.Provider05CheckpointStore.Services.StateService10",
+      "strategy": "SyntheticScale.WorkspaceAutomation.Provider05CheckpointStore.Strategies.StateStrategy10",
+      "action": "restore",
+      "priority": 4,
+      "enabled": false
+    },
+    {
+      "id": "provider-05-checkpoint-store-00-011",
+      "handler": "SyntheticScale.WorkspaceAutomation.Provider05CheckpointStore.Services.LayoutService11",
+      "strategy": "SyntheticScale.WorkspaceAutomation.Provider05CheckpointStore.Strategies.LayoutStrategy11",
+      "action": "capture",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "provider-05-checkpoint-store-00-012",
+      "handler": "SyntheticScale.WorkspaceAutomation.Provider05CheckpointStore.Services.SessionService12",
+      "strategy": "SyntheticScale.WorkspaceAutomation.Provider05CheckpointStore.Strategies.SessionStrategy12",
+      "action": "checkpoint",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "provider-05-checkpoint-store-00-013",
+      "handler": "SyntheticScale.WorkspaceAutomation.Provider05CheckpointStore.Services.TriggerService13",
+      "strategy": "SyntheticScale.WorkspaceAutomation.Provider05CheckpointStore.Strategies.TriggerStrategy13",
+      "action": "replay",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "provider-05-checkpoint-store-00-014",
+      "handler": "SyntheticScale.WorkspaceAutomation.Provider05CheckpointStore.Services.RoutineService14",
+      "strategy": "SyntheticScale.WorkspaceAutomation.Provider05CheckpointStore.Strategies.RoutineStrategy14",
+      "action": "branch",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "provider-05-checkpoint-store-00-015",
+      "handler": "SyntheticScale.WorkspaceAutomation.Provider05CheckpointStore.Services.ScheduleService15",
+      "strategy": "SyntheticScale.WorkspaceAutomation.Provider05CheckpointStore.Strategies.ScheduleStrategy15",
+      "action": "compose",
+      "priority": 2,
+      "enabled": false
+    },
+    {
+      "id": "provider-05-checkpoint-store-00-016",
+      "handler": "SyntheticScale.WorkspaceAutomation.Provider05CheckpointStore.Services.StateService16",
+      "strategy": "SyntheticScale.WorkspaceAutomation.Provider05CheckpointStore.Strategies.StateStrategy16",
+      "action": "restore",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "provider-05-checkpoint-store-00-017",
+      "handler": "SyntheticScale.WorkspaceAutomation.Provider05CheckpointStore.Services.LayoutService17",
+      "strategy": "SyntheticScale.WorkspaceAutomation.Provider05CheckpointStore.Strategies.LayoutStrategy17",
+      "action": "capture",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "provider-05-checkpoint-store-00-018",
+      "handler": "SyntheticScale.WorkspaceAutomation.Provider05CheckpointStore.Services.SessionService18",
+      "strategy": "SyntheticScale.WorkspaceAutomation.Provider05CheckpointStore.Strategies.SessionStrategy18",
+      "action": "checkpoint",
+      "priority": 5,
+      "enabled": true
+    }
+  ]
+}

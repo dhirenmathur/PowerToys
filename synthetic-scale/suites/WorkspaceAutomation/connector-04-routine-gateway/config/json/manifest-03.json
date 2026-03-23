@@ -1,0 +1,205 @@
+{
+  "packId": "connector-04-routine-gateway",
+  "rules": [
+    {
+      "id": "connector-04-routine-gateway-03-000",
+      "handler": "SyntheticScale.WorkspaceAutomation.Connector04RoutineGateway.Services.MacroService00",
+      "strategy": "SyntheticScale.WorkspaceAutomation.Connector04RoutineGateway.Strategies.MacroStrategy00",
+      "action": "schedule",
+      "priority": 1,
+      "enabled": false
+    },
+    {
+      "id": "connector-04-routine-gateway-03-001",
+      "handler": "SyntheticScale.WorkspaceAutomation.Connector04RoutineGateway.Services.SessionService01",
+      "strategy": "SyntheticScale.WorkspaceAutomation.Connector04RoutineGateway.Strategies.SessionStrategy01",
+      "action": "checkpoint",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-routine-gateway-03-002",
+      "handler": "SyntheticScale.WorkspaceAutomation.Connector04RoutineGateway.Services.TriggerService02",
+      "strategy": "SyntheticScale.WorkspaceAutomation.Connector04RoutineGateway.Strategies.TriggerStrategy02",
+      "action": "replay",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-routine-gateway-03-003",
+      "handler": "SyntheticScale.WorkspaceAutomation.Connector04RoutineGateway.Services.RoutineService03",
+      "strategy": "SyntheticScale.WorkspaceAutomation.Connector04RoutineGateway.Strategies.RoutineStrategy03",
+      "action": "branch",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-routine-gateway-03-004",
+      "handler": "SyntheticScale.WorkspaceAutomation.Connector04RoutineGateway.Services.ScheduleService04",
+      "strategy": "SyntheticScale.WorkspaceAutomation.Connector04RoutineGateway.Strategies.ScheduleStrategy04",
+      "action": "compose",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-routine-gateway-03-005",
+      "handler": "SyntheticScale.WorkspaceAutomation.Connector04RoutineGateway.Services.StateService05",
+      "strategy": "SyntheticScale.WorkspaceAutomation.Connector04RoutineGateway.Strategies.StateStrategy05",
+      "action": "restore",
+      "priority": 6,
+      "enabled": false
+    },
+    {
+      "id": "connector-04-routine-gateway-03-006",
+      "handler": "SyntheticScale.WorkspaceAutomation.Connector04RoutineGateway.Services.MacroService06",
+      "strategy": "SyntheticScale.WorkspaceAutomation.Connector04RoutineGateway.Strategies.MacroStrategy06",
+      "action": "schedule",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-routine-gateway-03-007",
+      "handler": "SyntheticScale.WorkspaceAutomation.Connector04RoutineGateway.Services.SessionService07",
+      "strategy": "SyntheticScale.WorkspaceAutomation.Connector04RoutineGateway.Strategies.SessionStrategy07",
+      "action": "checkpoint",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-routine-gateway-03-008",
+      "handler": "SyntheticScale.WorkspaceAutomation.Connector04RoutineGateway.Services.TriggerService08",
+      "strategy": "SyntheticScale.WorkspaceAutomation.Connector04RoutineGateway.Strategies.TriggerStrategy08",
+      "action": "replay",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-routine-gateway-03-009",
+      "handler": "SyntheticScale.WorkspaceAutomation.Connector04RoutineGateway.Services.RoutineService09",
+      "strategy": "SyntheticScale.WorkspaceAutomation.Connector04RoutineGateway.Strategies.RoutineStrategy09",
+      "action": "branch",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-routine-gateway-03-010",
+      "handler": "SyntheticScale.WorkspaceAutomation.Connector04RoutineGateway.Services.ScheduleService10",
+      "strategy": "SyntheticScale.WorkspaceAutomation.Connector04RoutineGateway.Strategies.ScheduleStrategy10",
+      "action": "compose",
+      "priority": 4,
+      "enabled": false
+    },
+    {
+      "id": "connector-04-routine-gateway-03-011",
+      "handler": "SyntheticScale.WorkspaceAutomation.Connector04RoutineGateway.Services.StateService11",
+      "strategy": "SyntheticScale.WorkspaceAutomation.Connector04RoutineGateway.Strategies.StateStrategy11",
+      "action": "restore",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-routine-gateway-03-012",
+      "handler": "SyntheticScale.WorkspaceAutomation.Connector04RoutineGateway.Services.MacroService12",
+      "strategy": "SyntheticScale.WorkspaceAutomation.Connector04RoutineGateway.Strategies.MacroStrategy12",
+      "action": "schedule",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-routine-gateway-03-013",
+      "handler": "SyntheticScale.WorkspaceAutomation.Connector04RoutineGateway.Services.SessionService13",
+      "strategy": "SyntheticScale.WorkspaceAutomation.Connector04RoutineGateway.Strategies.SessionStrategy13",
+      "action": "checkpoint",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-routine-gateway-03-014",
+      "handler": "SyntheticScale.WorkspaceAutomation.Connector04RoutineGateway.Services.TriggerService14",
+      "strategy": "SyntheticScale.WorkspaceAutomation.Connector04RoutineGateway.Strategies.TriggerStrategy14",
+      "action": "replay",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-routine-gateway-03-015",
+      "handler": "SyntheticScale.WorkspaceAutomation.Connector04RoutineGateway.Services.RoutineService15",
+      "strategy": "SyntheticScale.WorkspaceAutomation.Connector04RoutineGateway.Strategies.RoutineStrategy15",
+      "action": "branch",
+      "priority": 2,
+      "enabled": false
+    },
+    {
+      "id": "connector-04-routine-gateway-03-016",
+      "handler": "SyntheticScale.WorkspaceAutomation.Connector04RoutineGateway.Services.ScheduleService16",
+      "strategy": "SyntheticScale.WorkspaceAutomation.Connector04RoutineGateway.Strategies.ScheduleStrategy16",
+      "action": "compose",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-routine-gateway-03-017",
+      "handler": "SyntheticScale.WorkspaceAutomation.Connector04RoutineGateway.Services.StateService17",
+      "strategy": "SyntheticScale.WorkspaceAutomation.Connector04RoutineGateway.Strategies.StateStrategy17",
+      "action": "restore",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-routine-gateway-03-018",
+      "handler": "SyntheticScale.WorkspaceAutomation.Connector04RoutineGateway.Services.MacroService18",
+      "strategy": "SyntheticScale.WorkspaceAutomation.Connector04RoutineGateway.Strategies.MacroStrategy18",
+      "action": "schedule",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-routine-gateway-03-019",
+      "handler": "SyntheticScale.WorkspaceAutomation.Connector04RoutineGateway.Services.SessionService19",
+      "strategy": "SyntheticScale.WorkspaceAutomation.Connector04RoutineGateway.Strategies.SessionStrategy19",
+      "action": "checkpoint",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-routine-gateway-03-020",
+      "handler": "SyntheticScale.WorkspaceAutomation.Connector04RoutineGateway.Services.TriggerService20",
+      "strategy": "SyntheticScale.WorkspaceAutomation.Connector04RoutineGateway.Strategies.TriggerStrategy20",
+      "action": "replay",
+      "priority": 7,
+      "enabled": false
+    },
+    {
+      "id": "connector-04-routine-gateway-03-021",
+      "handler": "SyntheticScale.WorkspaceAutomation.Connector04RoutineGateway.Services.RoutineService21",
+      "strategy": "SyntheticScale.WorkspaceAutomation.Connector04RoutineGateway.Strategies.RoutineStrategy21",
+      "action": "branch",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-routine-gateway-03-022",
+      "handler": "SyntheticScale.WorkspaceAutomation.Connector04RoutineGateway.Services.ScheduleService22",
+      "strategy": "SyntheticScale.WorkspaceAutomation.Connector04RoutineGateway.Strategies.ScheduleStrategy22",
+      "action": "compose",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-routine-gateway-03-023",
+      "handler": "SyntheticScale.WorkspaceAutomation.Connector04RoutineGateway.Services.StateService23",
+      "strategy": "SyntheticScale.WorkspaceAutomation.Connector04RoutineGateway.Strategies.StateStrategy23",
+      "action": "restore",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-routine-gateway-03-024",
+      "handler": "SyntheticScale.WorkspaceAutomation.Connector04RoutineGateway.Services.MacroService24",
+      "strategy": "SyntheticScale.WorkspaceAutomation.Connector04RoutineGateway.Strategies.MacroStrategy24",
+      "action": "schedule",
+      "priority": 4,
+      "enabled": true
+    }
+  ]
+}

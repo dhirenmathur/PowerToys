@@ -1,0 +1,119 @@
+{
+  "contract": "PackManifest",
+  "schemaVersion": "1.0",
+  "suite": "WorkspaceAutomation",
+  "packId": "connector-07-scenario-plugin",
+  "displayName": "Connector 07 Scenario Plugin",
+  "description": "Connector 07 Scenario Plugin handles workspace orchestration, macro playback, templates, and automation policies flows centered on routine, schedule, state.",
+  "archetype": "ConnectorPack",
+  "integrationMode": "isolated",
+  "sizeBudget": {
+    "targetFiles": 260,
+    "targetLines": 120000
+  },
+  "domainNouns": [
+    "Routine",
+    "Schedule",
+    "State",
+    "Layout",
+    "Activation",
+    "Checkpoint"
+  ],
+  "behaviors": [
+    "branch",
+    "compose",
+    "restore",
+    "capture",
+    "activate",
+    "schedule"
+  ],
+  "inheritanceTree": {
+    "csharp": [
+      "PackAgentBase<TContext, TResult>",
+      "ExecutionCoordinatorBase",
+      "PipelineStrategyBase<TState>"
+    ],
+    "native": [
+      "pack_runtime_state",
+      "pack_provider_vtable",
+      "pack_module_adapter"
+    ]
+  },
+  "settings": [
+    {
+      "name": "routinePolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how routine data is processed during branch flows."
+    },
+    {
+      "name": "schedulePolicy",
+      "type": "int",
+      "default": 13,
+      "description": "Controls how schedule data is processed during compose flows."
+    },
+    {
+      "name": "statePolicy",
+      "type": "string",
+      "default": "state",
+      "description": "Controls how state data is processed during restore flows."
+    },
+    {
+      "name": "layoutPolicy",
+      "type": "enum",
+      "default": "LayoutMode",
+      "description": "Controls how layout data is processed during capture flows."
+    },
+    {
+      "name": "activationPolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how activation data is processed during activate flows."
+    },
+    {
+      "name": "checkpointPolicy",
+      "type": "int",
+      "default": 17,
+      "description": "Controls how checkpoint data is processed during schedule flows."
+    }
+  ],
+  "resources": [
+    "RoutineResource",
+    "ScheduleResource",
+    "StateResource",
+    "LayoutResource",
+    "ActivationResource",
+    "CheckpointResource"
+  ],
+  "dependencies": [
+    "workspaceautomation.shared.contracts",
+    "workspaceautomation.shared.telemetry",
+    "connector-06-macro-extension"
+  ],
+  "tests": [
+    "Validate routine reconciliation under branch flows",
+    "Validate schedule reconciliation under compose flows",
+    "Validate state reconciliation under restore flows",
+    "Validate layout reconciliation under capture flows"
+  ],
+  "schemas": [
+    "RoutineSchema",
+    "ScheduleSchema",
+    "StateSchema",
+    "LayoutSchema"
+  ],
+  "generatedArtifacts": {
+    "expectedFiles": 260,
+    "targetLines": 120000,
+    "templateRef": "templates/ConnectorPack.template.json",
+    "graphStressors": [
+      "duplicate-type-names",
+      "partial-classes",
+      "generic-repositories",
+      "xaml-code-behind",
+      "com-style-idl",
+      "schema-to-code-links",
+      "test-production-mirror"
+    ]
+  }
+}

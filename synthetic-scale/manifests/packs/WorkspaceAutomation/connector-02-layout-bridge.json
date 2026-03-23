@@ -1,0 +1,119 @@
+{
+  "contract": "PackManifest",
+  "schemaVersion": "1.0",
+  "suite": "WorkspaceAutomation",
+  "packId": "connector-02-layout-bridge",
+  "displayName": "Connector 02 Layout Bridge",
+  "description": "Connector 02 Layout Bridge handles workspace orchestration, macro playback, templates, and automation policies flows centered on scenario, template, macro.",
+  "archetype": "ConnectorPack",
+  "integrationMode": "isolated",
+  "sizeBudget": {
+    "targetFiles": 260,
+    "targetLines": 120000
+  },
+  "domainNouns": [
+    "Scenario",
+    "Template",
+    "Macro",
+    "Session",
+    "Trigger",
+    "Routine"
+  ],
+  "behaviors": [
+    "capture",
+    "activate",
+    "schedule",
+    "checkpoint",
+    "replay",
+    "branch"
+  ],
+  "inheritanceTree": {
+    "csharp": [
+      "PackAgentBase<TContext, TResult>",
+      "ExecutionCoordinatorBase",
+      "PipelineStrategyBase<TState>"
+    ],
+    "native": [
+      "pack_runtime_state",
+      "pack_provider_vtable",
+      "pack_module_adapter"
+    ]
+  },
+  "settings": [
+    {
+      "name": "scenarioPolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how scenario data is processed during capture flows."
+    },
+    {
+      "name": "templatePolicy",
+      "type": "int",
+      "default": 13,
+      "description": "Controls how template data is processed during activate flows."
+    },
+    {
+      "name": "macroPolicy",
+      "type": "string",
+      "default": "macro",
+      "description": "Controls how macro data is processed during schedule flows."
+    },
+    {
+      "name": "sessionPolicy",
+      "type": "enum",
+      "default": "SessionMode",
+      "description": "Controls how session data is processed during checkpoint flows."
+    },
+    {
+      "name": "triggerPolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how trigger data is processed during replay flows."
+    },
+    {
+      "name": "routinePolicy",
+      "type": "int",
+      "default": 17,
+      "description": "Controls how routine data is processed during branch flows."
+    }
+  ],
+  "resources": [
+    "ScenarioResource",
+    "TemplateResource",
+    "MacroResource",
+    "SessionResource",
+    "TriggerResource",
+    "RoutineResource"
+  ],
+  "dependencies": [
+    "workspaceautomation.shared.contracts",
+    "workspaceautomation.shared.telemetry",
+    "connector-01-workspace-extension"
+  ],
+  "tests": [
+    "Validate scenario reconciliation under capture flows",
+    "Validate template reconciliation under activate flows",
+    "Validate macro reconciliation under schedule flows",
+    "Validate session reconciliation under checkpoint flows"
+  ],
+  "schemas": [
+    "ScenarioSchema",
+    "TemplateSchema",
+    "MacroSchema",
+    "SessionSchema"
+  ],
+  "generatedArtifacts": {
+    "expectedFiles": 260,
+    "targetLines": 120000,
+    "templateRef": "templates/ConnectorPack.template.json",
+    "graphStressors": [
+      "duplicate-type-names",
+      "partial-classes",
+      "generic-repositories",
+      "xaml-code-behind",
+      "com-style-idl",
+      "schema-to-code-links",
+      "test-production-mirror"
+    ]
+  }
+}

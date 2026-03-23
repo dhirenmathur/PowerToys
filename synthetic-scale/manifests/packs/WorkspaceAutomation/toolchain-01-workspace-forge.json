@@ -1,0 +1,118 @@
+{
+  "contract": "PackManifest",
+  "schemaVersion": "1.0",
+  "suite": "WorkspaceAutomation",
+  "packId": "toolchain-01-workspace-forge",
+  "displayName": "Toolchain 01 Workspace Forge",
+  "description": "Toolchain 01 Workspace Forge handles workspace orchestration, macro playback, templates, and automation policies flows centered on workspace, scenario, template.",
+  "archetype": "ToolchainPack",
+  "integrationMode": "isolated",
+  "sizeBudget": {
+    "targetFiles": 320,
+    "targetLines": 150000
+  },
+  "domainNouns": [
+    "Workspace",
+    "Scenario",
+    "Template",
+    "Macro",
+    "Session",
+    "Trigger"
+  ],
+  "behaviors": [
+    "restore",
+    "capture",
+    "activate",
+    "schedule",
+    "checkpoint",
+    "replay"
+  ],
+  "inheritanceTree": {
+    "csharp": [
+      "PackAgentBase<TContext, TResult>",
+      "ExecutionCoordinatorBase",
+      "PipelineStrategyBase<TState>"
+    ],
+    "native": [
+      "pack_runtime_state",
+      "pack_provider_vtable",
+      "pack_module_adapter"
+    ]
+  },
+  "settings": [
+    {
+      "name": "workspacePolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how workspace data is processed during restore flows."
+    },
+    {
+      "name": "scenarioPolicy",
+      "type": "int",
+      "default": 13,
+      "description": "Controls how scenario data is processed during capture flows."
+    },
+    {
+      "name": "templatePolicy",
+      "type": "string",
+      "default": "template",
+      "description": "Controls how template data is processed during activate flows."
+    },
+    {
+      "name": "macroPolicy",
+      "type": "enum",
+      "default": "MacroMode",
+      "description": "Controls how macro data is processed during schedule flows."
+    },
+    {
+      "name": "sessionPolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how session data is processed during checkpoint flows."
+    },
+    {
+      "name": "triggerPolicy",
+      "type": "int",
+      "default": 17,
+      "description": "Controls how trigger data is processed during replay flows."
+    }
+  ],
+  "resources": [
+    "WorkspaceResource",
+    "ScenarioResource",
+    "TemplateResource",
+    "MacroResource",
+    "SessionResource",
+    "TriggerResource"
+  ],
+  "dependencies": [
+    "workspaceautomation.shared.contracts",
+    "workspaceautomation.shared.telemetry"
+  ],
+  "tests": [
+    "Validate workspace reconciliation under restore flows",
+    "Validate scenario reconciliation under capture flows",
+    "Validate template reconciliation under activate flows",
+    "Validate macro reconciliation under schedule flows"
+  ],
+  "schemas": [
+    "WorkspaceSchema",
+    "ScenarioSchema",
+    "TemplateSchema",
+    "MacroSchema"
+  ],
+  "generatedArtifacts": {
+    "expectedFiles": 320,
+    "targetLines": 150000,
+    "templateRef": "templates/ToolchainPack.template.json",
+    "graphStressors": [
+      "duplicate-type-names",
+      "partial-classes",
+      "generic-repositories",
+      "xaml-code-behind",
+      "com-style-idl",
+      "schema-to-code-links",
+      "test-production-mirror"
+    ]
+  }
+}

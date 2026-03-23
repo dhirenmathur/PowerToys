@@ -1,0 +1,119 @@
+{
+  "contract": "PackManifest",
+  "schemaVersion": "1.0",
+  "suite": "WorkspaceAutomation",
+  "packId": "provider-05-checkpoint-store",
+  "displayName": "Provider 05 Checkpoint Store",
+  "description": "Provider 05 Checkpoint Store handles workspace orchestration, macro playback, templates, and automation policies flows centered on session, trigger, routine.",
+  "archetype": "ProviderPack",
+  "integrationMode": "isolated",
+  "sizeBudget": {
+    "targetFiles": 250,
+    "targetLines": 105000
+  },
+  "domainNouns": [
+    "Session",
+    "Trigger",
+    "Routine",
+    "Schedule",
+    "State",
+    "Layout"
+  ],
+  "behaviors": [
+    "checkpoint",
+    "replay",
+    "branch",
+    "compose",
+    "restore",
+    "capture"
+  ],
+  "inheritanceTree": {
+    "csharp": [
+      "PackAgentBase<TContext, TResult>",
+      "ExecutionCoordinatorBase",
+      "PipelineStrategyBase<TState>"
+    ],
+    "native": [
+      "pack_runtime_state",
+      "pack_provider_vtable",
+      "pack_module_adapter"
+    ]
+  },
+  "settings": [
+    {
+      "name": "sessionPolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how session data is processed during checkpoint flows."
+    },
+    {
+      "name": "triggerPolicy",
+      "type": "int",
+      "default": 13,
+      "description": "Controls how trigger data is processed during replay flows."
+    },
+    {
+      "name": "routinePolicy",
+      "type": "string",
+      "default": "routine",
+      "description": "Controls how routine data is processed during branch flows."
+    },
+    {
+      "name": "schedulePolicy",
+      "type": "enum",
+      "default": "ScheduleMode",
+      "description": "Controls how schedule data is processed during compose flows."
+    },
+    {
+      "name": "statePolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how state data is processed during restore flows."
+    },
+    {
+      "name": "layoutPolicy",
+      "type": "int",
+      "default": 17,
+      "description": "Controls how layout data is processed during capture flows."
+    }
+  ],
+  "resources": [
+    "SessionResource",
+    "TriggerResource",
+    "RoutineResource",
+    "ScheduleResource",
+    "StateResource",
+    "LayoutResource"
+  ],
+  "dependencies": [
+    "workspaceautomation.shared.contracts",
+    "workspaceautomation.shared.telemetry",
+    "provider-04-routine-registry"
+  ],
+  "tests": [
+    "Validate session reconciliation under checkpoint flows",
+    "Validate trigger reconciliation under replay flows",
+    "Validate routine reconciliation under branch flows",
+    "Validate schedule reconciliation under compose flows"
+  ],
+  "schemas": [
+    "SessionSchema",
+    "TriggerSchema",
+    "RoutineSchema",
+    "ScheduleSchema"
+  ],
+  "generatedArtifacts": {
+    "expectedFiles": 250,
+    "targetLines": 105000,
+    "templateRef": "templates/ProviderPack.template.json",
+    "graphStressors": [
+      "duplicate-type-names",
+      "partial-classes",
+      "generic-repositories",
+      "xaml-code-behind",
+      "com-style-idl",
+      "schema-to-code-links",
+      "test-production-mirror"
+    ]
+  }
+}

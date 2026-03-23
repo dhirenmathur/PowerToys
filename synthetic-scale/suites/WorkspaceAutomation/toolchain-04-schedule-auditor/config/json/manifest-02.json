@@ -1,0 +1,189 @@
+{
+  "packId": "toolchain-04-schedule-auditor",
+  "rules": [
+    {
+      "id": "toolchain-04-schedule-auditor-02-000",
+      "handler": "SyntheticScale.WorkspaceAutomation.Toolchain04ScheduleAuditor.Services.MacroService00",
+      "strategy": "SyntheticScale.WorkspaceAutomation.Toolchain04ScheduleAuditor.Strategies.MacroStrategy00",
+      "action": "schedule",
+      "priority": 1,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-04-schedule-auditor-02-001",
+      "handler": "SyntheticScale.WorkspaceAutomation.Toolchain04ScheduleAuditor.Services.SessionService01",
+      "strategy": "SyntheticScale.WorkspaceAutomation.Toolchain04ScheduleAuditor.Strategies.SessionStrategy01",
+      "action": "checkpoint",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-04-schedule-auditor-02-002",
+      "handler": "SyntheticScale.WorkspaceAutomation.Toolchain04ScheduleAuditor.Services.TriggerService02",
+      "strategy": "SyntheticScale.WorkspaceAutomation.Toolchain04ScheduleAuditor.Strategies.TriggerStrategy02",
+      "action": "replay",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-04-schedule-auditor-02-003",
+      "handler": "SyntheticScale.WorkspaceAutomation.Toolchain04ScheduleAuditor.Services.RoutineService03",
+      "strategy": "SyntheticScale.WorkspaceAutomation.Toolchain04ScheduleAuditor.Strategies.RoutineStrategy03",
+      "action": "branch",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-04-schedule-auditor-02-004",
+      "handler": "SyntheticScale.WorkspaceAutomation.Toolchain04ScheduleAuditor.Services.ScheduleService04",
+      "strategy": "SyntheticScale.WorkspaceAutomation.Toolchain04ScheduleAuditor.Strategies.ScheduleStrategy04",
+      "action": "compose",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-04-schedule-auditor-02-005",
+      "handler": "SyntheticScale.WorkspaceAutomation.Toolchain04ScheduleAuditor.Services.StateService05",
+      "strategy": "SyntheticScale.WorkspaceAutomation.Toolchain04ScheduleAuditor.Strategies.StateStrategy05",
+      "action": "restore",
+      "priority": 6,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-04-schedule-auditor-02-006",
+      "handler": "SyntheticScale.WorkspaceAutomation.Toolchain04ScheduleAuditor.Services.MacroService06",
+      "strategy": "SyntheticScale.WorkspaceAutomation.Toolchain04ScheduleAuditor.Strategies.MacroStrategy06",
+      "action": "schedule",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-04-schedule-auditor-02-007",
+      "handler": "SyntheticScale.WorkspaceAutomation.Toolchain04ScheduleAuditor.Services.SessionService07",
+      "strategy": "SyntheticScale.WorkspaceAutomation.Toolchain04ScheduleAuditor.Strategies.SessionStrategy07",
+      "action": "checkpoint",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-04-schedule-auditor-02-008",
+      "handler": "SyntheticScale.WorkspaceAutomation.Toolchain04ScheduleAuditor.Services.TriggerService08",
+      "strategy": "SyntheticScale.WorkspaceAutomation.Toolchain04ScheduleAuditor.Strategies.TriggerStrategy08",
+      "action": "replay",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-04-schedule-auditor-02-009",
+      "handler": "SyntheticScale.WorkspaceAutomation.Toolchain04ScheduleAuditor.Services.RoutineService09",
+      "strategy": "SyntheticScale.WorkspaceAutomation.Toolchain04ScheduleAuditor.Strategies.RoutineStrategy09",
+      "action": "branch",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-04-schedule-auditor-02-010",
+      "handler": "SyntheticScale.WorkspaceAutomation.Toolchain04ScheduleAuditor.Services.ScheduleService10",
+      "strategy": "SyntheticScale.WorkspaceAutomation.Toolchain04ScheduleAuditor.Strategies.ScheduleStrategy10",
+      "action": "compose",
+      "priority": 4,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-04-schedule-auditor-02-011",
+      "handler": "SyntheticScale.WorkspaceAutomation.Toolchain04ScheduleAuditor.Services.StateService11",
+      "strategy": "SyntheticScale.WorkspaceAutomation.Toolchain04ScheduleAuditor.Strategies.StateStrategy11",
+      "action": "restore",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-04-schedule-auditor-02-012",
+      "handler": "SyntheticScale.WorkspaceAutomation.Toolchain04ScheduleAuditor.Services.MacroService12",
+      "strategy": "SyntheticScale.WorkspaceAutomation.Toolchain04ScheduleAuditor.Strategies.MacroStrategy12",
+      "action": "schedule",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-04-schedule-auditor-02-013",
+      "handler": "SyntheticScale.WorkspaceAutomation.Toolchain04ScheduleAuditor.Services.SessionService13",
+      "strategy": "SyntheticScale.WorkspaceAutomation.Toolchain04ScheduleAuditor.Strategies.SessionStrategy13",
+      "action": "checkpoint",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-04-schedule-auditor-02-014",
+      "handler": "SyntheticScale.WorkspaceAutomation.Toolchain04ScheduleAuditor.Services.TriggerService14",
+      "strategy": "SyntheticScale.WorkspaceAutomation.Toolchain04ScheduleAuditor.Strategies.TriggerStrategy14",
+      "action": "replay",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-04-schedule-auditor-02-015",
+      "handler": "SyntheticScale.WorkspaceAutomation.Toolchain04ScheduleAuditor.Services.RoutineService15",
+      "strategy": "SyntheticScale.WorkspaceAutomation.Toolchain04ScheduleAuditor.Strategies.RoutineStrategy15",
+      "action": "branch",
+      "priority": 2,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-04-schedule-auditor-02-016",
+      "handler": "SyntheticScale.WorkspaceAutomation.Toolchain04ScheduleAuditor.Services.ScheduleService16",
+      "strategy": "SyntheticScale.WorkspaceAutomation.Toolchain04ScheduleAuditor.Strategies.ScheduleStrategy16",
+      "action": "compose",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-04-schedule-auditor-02-017",
+      "handler": "SyntheticScale.WorkspaceAutomation.Toolchain04ScheduleAuditor.Services.StateService17",
+      "strategy": "SyntheticScale.WorkspaceAutomation.Toolchain04ScheduleAuditor.Strategies.StateStrategy17",
+      "action": "restore",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-04-schedule-auditor-02-018",
+      "handler": "SyntheticScale.WorkspaceAutomation.Toolchain04ScheduleAuditor.Services.MacroService18",
+      "strategy": "SyntheticScale.WorkspaceAutomation.Toolchain04ScheduleAuditor.Strategies.MacroStrategy18",
+      "action": "schedule",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-04-schedule-auditor-02-019",
+      "handler": "SyntheticScale.WorkspaceAutomation.Toolchain04ScheduleAuditor.Services.SessionService19",
+      "strategy": "SyntheticScale.WorkspaceAutomation.Toolchain04ScheduleAuditor.Strategies.SessionStrategy19",
+      "action": "checkpoint",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-04-schedule-auditor-02-020",
+      "handler": "SyntheticScale.WorkspaceAutomation.Toolchain04ScheduleAuditor.Services.TriggerService20",
+      "strategy": "SyntheticScale.WorkspaceAutomation.Toolchain04ScheduleAuditor.Strategies.TriggerStrategy20",
+      "action": "replay",
+      "priority": 7,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-04-schedule-auditor-02-021",
+      "handler": "SyntheticScale.WorkspaceAutomation.Toolchain04ScheduleAuditor.Services.RoutineService21",
+      "strategy": "SyntheticScale.WorkspaceAutomation.Toolchain04ScheduleAuditor.Strategies.RoutineStrategy21",
+      "action": "branch",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-04-schedule-auditor-02-022",
+      "handler": "SyntheticScale.WorkspaceAutomation.Toolchain04ScheduleAuditor.Services.ScheduleService22",
+      "strategy": "SyntheticScale.WorkspaceAutomation.Toolchain04ScheduleAuditor.Strategies.ScheduleStrategy22",
+      "action": "compose",
+      "priority": 2,
+      "enabled": true
+    }
+  ]
+}

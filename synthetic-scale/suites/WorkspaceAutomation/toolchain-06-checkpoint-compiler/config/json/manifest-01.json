@@ -1,0 +1,189 @@
+{
+  "packId": "toolchain-06-checkpoint-compiler",
+  "rules": [
+    {
+      "id": "toolchain-06-checkpoint-compiler-01-000",
+      "handler": "SyntheticScale.WorkspaceAutomation.Toolchain06CheckpointCompiler.Services.TriggerService00",
+      "strategy": "SyntheticScale.WorkspaceAutomation.Toolchain06CheckpointCompiler.Strategies.TriggerStrategy00",
+      "action": "replay",
+      "priority": 1,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-06-checkpoint-compiler-01-001",
+      "handler": "SyntheticScale.WorkspaceAutomation.Toolchain06CheckpointCompiler.Services.RoutineService01",
+      "strategy": "SyntheticScale.WorkspaceAutomation.Toolchain06CheckpointCompiler.Strategies.RoutineStrategy01",
+      "action": "branch",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-06-checkpoint-compiler-01-002",
+      "handler": "SyntheticScale.WorkspaceAutomation.Toolchain06CheckpointCompiler.Services.ScheduleService02",
+      "strategy": "SyntheticScale.WorkspaceAutomation.Toolchain06CheckpointCompiler.Strategies.ScheduleStrategy02",
+      "action": "compose",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-06-checkpoint-compiler-01-003",
+      "handler": "SyntheticScale.WorkspaceAutomation.Toolchain06CheckpointCompiler.Services.StateService03",
+      "strategy": "SyntheticScale.WorkspaceAutomation.Toolchain06CheckpointCompiler.Strategies.StateStrategy03",
+      "action": "restore",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-06-checkpoint-compiler-01-004",
+      "handler": "SyntheticScale.WorkspaceAutomation.Toolchain06CheckpointCompiler.Services.LayoutService04",
+      "strategy": "SyntheticScale.WorkspaceAutomation.Toolchain06CheckpointCompiler.Strategies.LayoutStrategy04",
+      "action": "capture",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-06-checkpoint-compiler-01-005",
+      "handler": "SyntheticScale.WorkspaceAutomation.Toolchain06CheckpointCompiler.Services.ActivationService05",
+      "strategy": "SyntheticScale.WorkspaceAutomation.Toolchain06CheckpointCompiler.Strategies.ActivationStrategy05",
+      "action": "activate",
+      "priority": 6,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-06-checkpoint-compiler-01-006",
+      "handler": "SyntheticScale.WorkspaceAutomation.Toolchain06CheckpointCompiler.Services.TriggerService06",
+      "strategy": "SyntheticScale.WorkspaceAutomation.Toolchain06CheckpointCompiler.Strategies.TriggerStrategy06",
+      "action": "replay",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-06-checkpoint-compiler-01-007",
+      "handler": "SyntheticScale.WorkspaceAutomation.Toolchain06CheckpointCompiler.Services.RoutineService07",
+      "strategy": "SyntheticScale.WorkspaceAutomation.Toolchain06CheckpointCompiler.Strategies.RoutineStrategy07",
+      "action": "branch",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-06-checkpoint-compiler-01-008",
+      "handler": "SyntheticScale.WorkspaceAutomation.Toolchain06CheckpointCompiler.Services.ScheduleService08",
+      "strategy": "SyntheticScale.WorkspaceAutomation.Toolchain06CheckpointCompiler.Strategies.ScheduleStrategy08",
+      "action": "compose",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-06-checkpoint-compiler-01-009",
+      "handler": "SyntheticScale.WorkspaceAutomation.Toolchain06CheckpointCompiler.Services.StateService09",
+      "strategy": "SyntheticScale.WorkspaceAutomation.Toolchain06CheckpointCompiler.Strategies.StateStrategy09",
+      "action": "restore",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-06-checkpoint-compiler-01-010",
+      "handler": "SyntheticScale.WorkspaceAutomation.Toolchain06CheckpointCompiler.Services.LayoutService10",
+      "strategy": "SyntheticScale.WorkspaceAutomation.Toolchain06CheckpointCompiler.Strategies.LayoutStrategy10",
+      "action": "capture",
+      "priority": 4,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-06-checkpoint-compiler-01-011",
+      "handler": "SyntheticScale.WorkspaceAutomation.Toolchain06CheckpointCompiler.Services.ActivationService11",
+      "strategy": "SyntheticScale.WorkspaceAutomation.Toolchain06CheckpointCompiler.Strategies.ActivationStrategy11",
+      "action": "activate",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-06-checkpoint-compiler-01-012",
+      "handler": "SyntheticScale.WorkspaceAutomation.Toolchain06CheckpointCompiler.Services.TriggerService12",
+      "strategy": "SyntheticScale.WorkspaceAutomation.Toolchain06CheckpointCompiler.Strategies.TriggerStrategy12",
+      "action": "replay",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-06-checkpoint-compiler-01-013",
+      "handler": "SyntheticScale.WorkspaceAutomation.Toolchain06CheckpointCompiler.Services.RoutineService13",
+      "strategy": "SyntheticScale.WorkspaceAutomation.Toolchain06CheckpointCompiler.Strategies.RoutineStrategy13",
+      "action": "branch",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-06-checkpoint-compiler-01-014",
+      "handler": "SyntheticScale.WorkspaceAutomation.Toolchain06CheckpointCompiler.Services.ScheduleService14",
+      "strategy": "SyntheticScale.WorkspaceAutomation.Toolchain06CheckpointCompiler.Strategies.ScheduleStrategy14",
+      "action": "compose",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-06-checkpoint-compiler-01-015",
+      "handler": "SyntheticScale.WorkspaceAutomation.Toolchain06CheckpointCompiler.Services.StateService15",
+      "strategy": "SyntheticScale.WorkspaceAutomation.Toolchain06CheckpointCompiler.Strategies.StateStrategy15",
+      "action": "restore",
+      "priority": 2,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-06-checkpoint-compiler-01-016",
+      "handler": "SyntheticScale.WorkspaceAutomation.Toolchain06CheckpointCompiler.Services.LayoutService16",
+      "strategy": "SyntheticScale.WorkspaceAutomation.Toolchain06CheckpointCompiler.Strategies.LayoutStrategy16",
+      "action": "capture",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-06-checkpoint-compiler-01-017",
+      "handler": "SyntheticScale.WorkspaceAutomation.Toolchain06CheckpointCompiler.Services.ActivationService17",
+      "strategy": "SyntheticScale.WorkspaceAutomation.Toolchain06CheckpointCompiler.Strategies.ActivationStrategy17",
+      "action": "activate",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-06-checkpoint-compiler-01-018",
+      "handler": "SyntheticScale.WorkspaceAutomation.Toolchain06CheckpointCompiler.Services.TriggerService18",
+      "strategy": "SyntheticScale.WorkspaceAutomation.Toolchain06CheckpointCompiler.Strategies.TriggerStrategy18",
+      "action": "replay",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-06-checkpoint-compiler-01-019",
+      "handler": "SyntheticScale.WorkspaceAutomation.Toolchain06CheckpointCompiler.Services.RoutineService19",
+      "strategy": "SyntheticScale.WorkspaceAutomation.Toolchain06CheckpointCompiler.Strategies.RoutineStrategy19",
+      "action": "branch",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-06-checkpoint-compiler-01-020",
+      "handler": "SyntheticScale.WorkspaceAutomation.Toolchain06CheckpointCompiler.Services.ScheduleService20",
+      "strategy": "SyntheticScale.WorkspaceAutomation.Toolchain06CheckpointCompiler.Strategies.ScheduleStrategy20",
+      "action": "compose",
+      "priority": 7,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-06-checkpoint-compiler-01-021",
+      "handler": "SyntheticScale.WorkspaceAutomation.Toolchain06CheckpointCompiler.Services.StateService21",
+      "strategy": "SyntheticScale.WorkspaceAutomation.Toolchain06CheckpointCompiler.Strategies.StateStrategy21",
+      "action": "restore",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-06-checkpoint-compiler-01-022",
+      "handler": "SyntheticScale.WorkspaceAutomation.Toolchain06CheckpointCompiler.Services.LayoutService22",
+      "strategy": "SyntheticScale.WorkspaceAutomation.Toolchain06CheckpointCompiler.Strategies.LayoutStrategy22",
+      "action": "capture",
+      "priority": 2,
+      "enabled": true
+    }
+  ]
+}

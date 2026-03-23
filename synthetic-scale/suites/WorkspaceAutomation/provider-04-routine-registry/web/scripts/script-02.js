@@ -1,0 +1,141 @@
+const packId = 'provider-04-routine-registry';
+const segmentIndex = 2;
+
+function buildSegment00(input) {
+  const value = (input || '').trim();
+  const normalized = value.length === 0 ? 'default' : value;
+  return `${packId}:00:${segmentIndex}:${normalized}`;
+}
+
+function buildSegment01(input) {
+  const value = (input || '').trim();
+  const normalized = value.length === 0 ? 'default' : value;
+  return `${packId}:01:${segmentIndex}:${normalized}`;
+}
+
+function buildSegment02(input) {
+  const value = (input || '').trim();
+  const normalized = value.length === 0 ? 'default' : value;
+  return `${packId}:02:${segmentIndex}:${normalized}`;
+}
+
+function buildSegment03(input) {
+  const value = (input || '').trim();
+  const normalized = value.length === 0 ? 'default' : value;
+  return `${packId}:03:${segmentIndex}:${normalized}`;
+}
+
+function buildSegment04(input) {
+  const value = (input || '').trim();
+  const normalized = value.length === 0 ? 'default' : value;
+  return `${packId}:04:${segmentIndex}:${normalized}`;
+}
+
+function buildSegment05(input) {
+  const value = (input || '').trim();
+  const normalized = value.length === 0 ? 'default' : value;
+  return `${packId}:05:${segmentIndex}:${normalized}`;
+}
+
+function buildSegment06(input) {
+  const value = (input || '').trim();
+  const normalized = value.length === 0 ? 'default' : value;
+  return `${packId}:06:${segmentIndex}:${normalized}`;
+}
+
+function buildSegment07(input) {
+  const value = (input || '').trim();
+  const normalized = value.length === 0 ? 'default' : value;
+  return `${packId}:07:${segmentIndex}:${normalized}`;
+}
+
+function buildSegment08(input) {
+  const value = (input || '').trim();
+  const normalized = value.length === 0 ? 'default' : value;
+  return `${packId}:08:${segmentIndex}:${normalized}`;
+}
+
+function buildSegment09(input) {
+  const value = (input || '').trim();
+  const normalized = value.length === 0 ? 'default' : value;
+  return `${packId}:09:${segmentIndex}:${normalized}`;
+}
+
+function buildSegment10(input) {
+  const value = (input || '').trim();
+  const normalized = value.length === 0 ? 'default' : value;
+  return `${packId}:10:${segmentIndex}:${normalized}`;
+}
+
+function buildSegment11(input) {
+  const value = (input || '').trim();
+  const normalized = value.length === 0 ? 'default' : value;
+  return `${packId}:11:${segmentIndex}:${normalized}`;
+}
+
+function buildSegment12(input) {
+  const value = (input || '').trim();
+  const normalized = value.length === 0 ? 'default' : value;
+  return `${packId}:12:${segmentIndex}:${normalized}`;
+}
+
+function buildSegment13(input) {
+  const value = (input || '').trim();
+  const normalized = value.length === 0 ? 'default' : value;
+  return `${packId}:13:${segmentIndex}:${normalized}`;
+}
+
+function buildSegment14(input) {
+  const value = (input || '').trim();
+  const normalized = value.length === 0 ? 'default' : value;
+  return `${packId}:14:${segmentIndex}:${normalized}`;
+}
+
+function buildSegment15(input) {
+  const value = (input || '').trim();
+  const normalized = value.length === 0 ? 'default' : value;
+  return `${packId}:15:${segmentIndex}:${normalized}`;
+}
+
+function buildSegment16(input) {
+  const value = (input || '').trim();
+  const normalized = value.length === 0 ? 'default' : value;
+  return `${packId}:16:${segmentIndex}:${normalized}`;
+}
+
+function buildSegment17(input) {
+  const value = (input || '').trim();
+  const normalized = value.length === 0 ? 'default' : value;
+  return `${packId}:17:${segmentIndex}:${normalized}`;
+}
+
+function buildSegment18(input) {
+  const value = (input || '').trim();
+  const normalized = value.length === 0 ? 'default' : value;
+  return `${packId}:18:${segmentIndex}:${normalized}`;
+}
+
+function buildSegment19(input) {
+  const value = (input || '').trim();
+  const normalized = value.length === 0 ? 'default' : value;
+  return `${packId}:19:${segmentIndex}:${normalized}`;
+}
+
+function buildSegment20(input) {
+  const value = (input || '').trim();
+  const normalized = value.length === 0 ? 'default' : value;
+  return `${packId}:20:${segmentIndex}:${normalized}`;
+}
+
+function buildSegment21(input) {
+  const value = (input || '').trim();
+  const normalized = value.length === 0 ? 'default' : value;
+  return `${packId}:21:${segmentIndex}:${normalized}`;
+}
+
+function buildSegment22(input) {
+  const value = (input || '').trim();
+  const normalized = value.length === 0 ? 'default' : value;
+  return `${packId}:22:${segmentIndex}:${normalized}`;
+}
+

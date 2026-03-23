@@ -1,0 +1,88 @@
+CREATE TABLE IF NOT EXISTS pack_interactive_04_template_board_01 (
+    id INTEGER PRIMARY KEY,
+    pack_id TEXT NOT NULL,
+    noun TEXT NOT NULL,
+    verb TEXT NOT NULL,
+    weight INTEGER NOT NULL
+);
+
+INSERT INTO pack_interactive_04_template_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-template-board', 'macro', 'schedule', 1);
+INSERT INTO pack_interactive_04_template_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-template-board', 'session', 'checkpoint', 2);
+INSERT INTO pack_interactive_04_template_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-template-board', 'trigger', 'replay', 3);
+INSERT INTO pack_interactive_04_template_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-template-board', 'routine', 'branch', 4);
+INSERT INTO pack_interactive_04_template_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-template-board', 'schedule', 'compose', 5);
+INSERT INTO pack_interactive_04_template_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-template-board', 'state', 'restore', 6);
+INSERT INTO pack_interactive_04_template_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-template-board', 'macro', 'schedule', 7);
+INSERT INTO pack_interactive_04_template_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-template-board', 'session', 'checkpoint', 8);
+INSERT INTO pack_interactive_04_template_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-template-board', 'trigger', 'replay', 9);
+INSERT INTO pack_interactive_04_template_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-template-board', 'routine', 'branch', 10);
+INSERT INTO pack_interactive_04_template_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-template-board', 'schedule', 'compose', 11);
+INSERT INTO pack_interactive_04_template_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-template-board', 'state', 'restore', 12);
+INSERT INTO pack_interactive_04_template_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-template-board', 'macro', 'schedule', 13);
+INSERT INTO pack_interactive_04_template_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-template-board', 'session', 'checkpoint', 14);
+INSERT INTO pack_interactive_04_template_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-template-board', 'trigger', 'replay', 15);
+INSERT INTO pack_interactive_04_template_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-template-board', 'routine', 'branch', 16);
+INSERT INTO pack_interactive_04_template_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-template-board', 'schedule', 'compose', 17);
+INSERT INTO pack_interactive_04_template_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-template-board', 'state', 'restore', 1);
+INSERT INTO pack_interactive_04_template_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-template-board', 'macro', 'schedule', 2);
+INSERT INTO pack_interactive_04_template_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-template-board', 'session', 'checkpoint', 3);
+INSERT INTO pack_interactive_04_template_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-template-board', 'trigger', 'replay', 4);
+INSERT INTO pack_interactive_04_template_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-template-board', 'routine', 'branch', 5);
+INSERT INTO pack_interactive_04_template_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-template-board', 'schedule', 'compose', 6);
+INSERT INTO pack_interactive_04_template_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-template-board', 'state', 'restore', 7);
+INSERT INTO pack_interactive_04_template_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-template-board', 'macro', 'schedule', 8);
+INSERT INTO pack_interactive_04_template_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-template-board', 'session', 'checkpoint', 9);
+INSERT INTO pack_interactive_04_template_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-template-board', 'trigger', 'replay', 10);
+INSERT INTO pack_interactive_04_template_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-template-board', 'routine', 'branch', 11);
+INSERT INTO pack_interactive_04_template_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-template-board', 'schedule', 'compose', 12);
+INSERT INTO pack_interactive_04_template_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-template-board', 'state', 'restore', 13);
+INSERT INTO pack_interactive_04_template_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-template-board', 'macro', 'schedule', 14);
+INSERT INTO pack_interactive_04_template_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-template-board', 'session', 'checkpoint', 15);
+INSERT INTO pack_interactive_04_template_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-template-board', 'trigger', 'replay', 16);
+INSERT INTO pack_interactive_04_template_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-template-board', 'routine', 'branch', 17);
+INSERT INTO pack_interactive_04_template_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-template-board', 'schedule', 'compose', 1);
+INSERT INTO pack_interactive_04_template_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-template-board', 'state', 'restore', 2);
+INSERT INTO pack_interactive_04_template_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-template-board', 'macro', 'schedule', 3);
+INSERT INTO pack_interactive_04_template_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-template-board', 'session', 'checkpoint', 4);
+INSERT INTO pack_interactive_04_template_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-template-board', 'trigger', 'replay', 5);
+INSERT INTO pack_interactive_04_template_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-template-board', 'routine', 'branch', 6);
+INSERT INTO pack_interactive_04_template_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-template-board', 'schedule', 'compose', 7);
+INSERT INTO pack_interactive_04_template_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-template-board', 'state', 'restore', 8);
+INSERT INTO pack_interactive_04_template_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-template-board', 'macro', 'schedule', 9);
+INSERT INTO pack_interactive_04_template_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-template-board', 'session', 'checkpoint', 10);
+INSERT INTO pack_interactive_04_template_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-template-board', 'trigger', 'replay', 11);
+INSERT INTO pack_interactive_04_template_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-template-board', 'routine', 'branch', 12);
+INSERT INTO pack_interactive_04_template_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-template-board', 'schedule', 'compose', 13);
+INSERT INTO pack_interactive_04_template_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-template-board', 'state', 'restore', 14);
+INSERT INTO pack_interactive_04_template_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-template-board', 'macro', 'schedule', 15);
+INSERT INTO pack_interactive_04_template_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-template-board', 'session', 'checkpoint', 16);
+INSERT INTO pack_interactive_04_template_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-template-board', 'trigger', 'replay', 17);
+INSERT INTO pack_interactive_04_template_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-template-board', 'routine', 'branch', 1);
+INSERT INTO pack_interactive_04_template_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-template-board', 'schedule', 'compose', 2);
+INSERT INTO pack_interactive_04_template_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-template-board', 'state', 'restore', 3);
+INSERT INTO pack_interactive_04_template_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-template-board', 'macro', 'schedule', 4);
+INSERT INTO pack_interactive_04_template_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-template-board', 'session', 'checkpoint', 5);
+INSERT INTO pack_interactive_04_template_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-template-board', 'trigger', 'replay', 6);
+INSERT INTO pack_interactive_04_template_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-template-board', 'routine', 'branch', 7);
+INSERT INTO pack_interactive_04_template_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-template-board', 'schedule', 'compose', 8);
+INSERT INTO pack_interactive_04_template_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-template-board', 'state', 'restore', 9);
+INSERT INTO pack_interactive_04_template_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-template-board', 'macro', 'schedule', 10);
+INSERT INTO pack_interactive_04_template_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-template-board', 'session', 'checkpoint', 11);
+INSERT INTO pack_interactive_04_template_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-template-board', 'trigger', 'replay', 12);
+INSERT INTO pack_interactive_04_template_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-template-board', 'routine', 'branch', 13);
+INSERT INTO pack_interactive_04_template_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-template-board', 'schedule', 'compose', 14);
+INSERT INTO pack_interactive_04_template_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-template-board', 'state', 'restore', 15);
+INSERT INTO pack_interactive_04_template_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-template-board', 'macro', 'schedule', 16);
+INSERT INTO pack_interactive_04_template_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-template-board', 'session', 'checkpoint', 17);
+INSERT INTO pack_interactive_04_template_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-template-board', 'trigger', 'replay', 1);
+INSERT INTO pack_interactive_04_template_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-template-board', 'routine', 'branch', 2);
+INSERT INTO pack_interactive_04_template_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-template-board', 'schedule', 'compose', 3);
+INSERT INTO pack_interactive_04_template_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-template-board', 'state', 'restore', 4);
+INSERT INTO pack_interactive_04_template_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-template-board', 'macro', 'schedule', 5);
+INSERT INTO pack_interactive_04_template_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-template-board', 'session', 'checkpoint', 6);
+INSERT INTO pack_interactive_04_template_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-template-board', 'trigger', 'replay', 7);
+INSERT INTO pack_interactive_04_template_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-template-board', 'routine', 'branch', 8);
+INSERT INTO pack_interactive_04_template_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-template-board', 'schedule', 'compose', 9);
+INSERT INTO pack_interactive_04_template_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-template-board', 'state', 'restore', 10);
+INSERT INTO pack_interactive_04_template_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-template-board', 'macro', 'schedule', 11);
+INSERT INTO pack_interactive_04_template_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-template-board', 'session', 'checkpoint', 12);
