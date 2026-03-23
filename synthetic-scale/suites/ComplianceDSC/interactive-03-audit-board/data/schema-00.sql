@@ -1,0 +1,88 @@
+CREATE TABLE IF NOT EXISTS pack_interactive_03_audit_board_00 (
+    id INTEGER PRIMARY KEY,
+    pack_id TEXT NOT NULL,
+    noun TEXT NOT NULL,
+    verb TEXT NOT NULL,
+    weight INTEGER NOT NULL
+);
+
+INSERT INTO pack_interactive_03_audit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-audit-board', 'configuration', 'remediate', 1);
+INSERT INTO pack_interactive_03_audit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-audit-board', 'drift', 'snapshot', 2);
+INSERT INTO pack_interactive_03_audit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-audit-board', 'resource', 'evaluate', 3);
+INSERT INTO pack_interactive_03_audit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-audit-board', 'audit', 'report', 4);
+INSERT INTO pack_interactive_03_audit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-audit-board', 'state', 'diff', 5);
+INSERT INTO pack_interactive_03_audit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-audit-board', 'evidence', 'baseline', 6);
+INSERT INTO pack_interactive_03_audit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-audit-board', 'configuration', 'remediate', 7);
+INSERT INTO pack_interactive_03_audit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-audit-board', 'drift', 'snapshot', 8);
+INSERT INTO pack_interactive_03_audit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-audit-board', 'resource', 'evaluate', 9);
+INSERT INTO pack_interactive_03_audit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-audit-board', 'audit', 'report', 10);
+INSERT INTO pack_interactive_03_audit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-audit-board', 'state', 'diff', 11);
+INSERT INTO pack_interactive_03_audit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-audit-board', 'evidence', 'baseline', 12);
+INSERT INTO pack_interactive_03_audit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-audit-board', 'configuration', 'remediate', 13);
+INSERT INTO pack_interactive_03_audit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-audit-board', 'drift', 'snapshot', 14);
+INSERT INTO pack_interactive_03_audit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-audit-board', 'resource', 'evaluate', 15);
+INSERT INTO pack_interactive_03_audit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-audit-board', 'audit', 'report', 16);
+INSERT INTO pack_interactive_03_audit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-audit-board', 'state', 'diff', 17);
+INSERT INTO pack_interactive_03_audit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-audit-board', 'evidence', 'baseline', 1);
+INSERT INTO pack_interactive_03_audit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-audit-board', 'configuration', 'remediate', 2);
+INSERT INTO pack_interactive_03_audit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-audit-board', 'drift', 'snapshot', 3);
+INSERT INTO pack_interactive_03_audit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-audit-board', 'resource', 'evaluate', 4);
+INSERT INTO pack_interactive_03_audit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-audit-board', 'audit', 'report', 5);
+INSERT INTO pack_interactive_03_audit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-audit-board', 'state', 'diff', 6);
+INSERT INTO pack_interactive_03_audit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-audit-board', 'evidence', 'baseline', 7);
+INSERT INTO pack_interactive_03_audit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-audit-board', 'configuration', 'remediate', 8);
+INSERT INTO pack_interactive_03_audit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-audit-board', 'drift', 'snapshot', 9);
+INSERT INTO pack_interactive_03_audit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-audit-board', 'resource', 'evaluate', 10);
+INSERT INTO pack_interactive_03_audit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-audit-board', 'audit', 'report', 11);
+INSERT INTO pack_interactive_03_audit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-audit-board', 'state', 'diff', 12);
+INSERT INTO pack_interactive_03_audit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-audit-board', 'evidence', 'baseline', 13);
+INSERT INTO pack_interactive_03_audit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-audit-board', 'configuration', 'remediate', 14);
+INSERT INTO pack_interactive_03_audit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-audit-board', 'drift', 'snapshot', 15);
+INSERT INTO pack_interactive_03_audit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-audit-board', 'resource', 'evaluate', 16);
+INSERT INTO pack_interactive_03_audit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-audit-board', 'audit', 'report', 17);
+INSERT INTO pack_interactive_03_audit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-audit-board', 'state', 'diff', 1);
+INSERT INTO pack_interactive_03_audit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-audit-board', 'evidence', 'baseline', 2);
+INSERT INTO pack_interactive_03_audit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-audit-board', 'configuration', 'remediate', 3);
+INSERT INTO pack_interactive_03_audit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-audit-board', 'drift', 'snapshot', 4);
+INSERT INTO pack_interactive_03_audit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-audit-board', 'resource', 'evaluate', 5);
+INSERT INTO pack_interactive_03_audit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-audit-board', 'audit', 'report', 6);
+INSERT INTO pack_interactive_03_audit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-audit-board', 'state', 'diff', 7);
+INSERT INTO pack_interactive_03_audit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-audit-board', 'evidence', 'baseline', 8);
+INSERT INTO pack_interactive_03_audit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-audit-board', 'configuration', 'remediate', 9);
+INSERT INTO pack_interactive_03_audit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-audit-board', 'drift', 'snapshot', 10);
+INSERT INTO pack_interactive_03_audit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-audit-board', 'resource', 'evaluate', 11);
+INSERT INTO pack_interactive_03_audit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-audit-board', 'audit', 'report', 12);
+INSERT INTO pack_interactive_03_audit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-audit-board', 'state', 'diff', 13);
+INSERT INTO pack_interactive_03_audit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-audit-board', 'evidence', 'baseline', 14);
+INSERT INTO pack_interactive_03_audit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-audit-board', 'configuration', 'remediate', 15);
+INSERT INTO pack_interactive_03_audit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-audit-board', 'drift', 'snapshot', 16);
+INSERT INTO pack_interactive_03_audit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-audit-board', 'resource', 'evaluate', 17);
+INSERT INTO pack_interactive_03_audit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-audit-board', 'audit', 'report', 1);
+INSERT INTO pack_interactive_03_audit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-audit-board', 'state', 'diff', 2);
+INSERT INTO pack_interactive_03_audit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-audit-board', 'evidence', 'baseline', 3);
+INSERT INTO pack_interactive_03_audit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-audit-board', 'configuration', 'remediate', 4);
+INSERT INTO pack_interactive_03_audit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-audit-board', 'drift', 'snapshot', 5);
+INSERT INTO pack_interactive_03_audit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-audit-board', 'resource', 'evaluate', 6);
+INSERT INTO pack_interactive_03_audit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-audit-board', 'audit', 'report', 7);
+INSERT INTO pack_interactive_03_audit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-audit-board', 'state', 'diff', 8);
+INSERT INTO pack_interactive_03_audit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-audit-board', 'evidence', 'baseline', 9);
+INSERT INTO pack_interactive_03_audit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-audit-board', 'configuration', 'remediate', 10);
+INSERT INTO pack_interactive_03_audit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-audit-board', 'drift', 'snapshot', 11);
+INSERT INTO pack_interactive_03_audit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-audit-board', 'resource', 'evaluate', 12);
+INSERT INTO pack_interactive_03_audit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-audit-board', 'audit', 'report', 13);
+INSERT INTO pack_interactive_03_audit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-audit-board', 'state', 'diff', 14);
+INSERT INTO pack_interactive_03_audit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-audit-board', 'evidence', 'baseline', 15);
+INSERT INTO pack_interactive_03_audit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-audit-board', 'configuration', 'remediate', 16);
+INSERT INTO pack_interactive_03_audit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-audit-board', 'drift', 'snapshot', 17);
+INSERT INTO pack_interactive_03_audit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-audit-board', 'resource', 'evaluate', 1);
+INSERT INTO pack_interactive_03_audit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-audit-board', 'audit', 'report', 2);
+INSERT INTO pack_interactive_03_audit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-audit-board', 'state', 'diff', 3);
+INSERT INTO pack_interactive_03_audit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-audit-board', 'evidence', 'baseline', 4);
+INSERT INTO pack_interactive_03_audit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-audit-board', 'configuration', 'remediate', 5);
+INSERT INTO pack_interactive_03_audit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-audit-board', 'drift', 'snapshot', 6);
+INSERT INTO pack_interactive_03_audit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-audit-board', 'resource', 'evaluate', 7);
+INSERT INTO pack_interactive_03_audit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-audit-board', 'audit', 'report', 8);
+INSERT INTO pack_interactive_03_audit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-audit-board', 'state', 'diff', 9);
+INSERT INTO pack_interactive_03_audit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-audit-board', 'evidence', 'baseline', 10);
+INSERT INTO pack_interactive_03_audit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-audit-board', 'configuration', 'remediate', 11);
+INSERT INTO pack_interactive_03_audit_board_00 (pack_id, noun, verb, weight) VALUES ('interactive-03-audit-board', 'drift', 'snapshot', 12);

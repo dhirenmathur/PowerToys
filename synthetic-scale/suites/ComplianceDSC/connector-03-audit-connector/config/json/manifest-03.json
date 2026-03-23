@@ -1,0 +1,205 @@
+{
+  "packId": "connector-03-audit-connector",
+  "rules": [
+    {
+      "id": "connector-03-audit-connector-03-000",
+      "handler": "SyntheticScale.ComplianceDSC.Connector03AuditConnector.Services.ConfigurationService00",
+      "strategy": "SyntheticScale.ComplianceDSC.Connector03AuditConnector.Strategies.ConfigurationStrategy00",
+      "action": "remediate",
+      "priority": 1,
+      "enabled": false
+    },
+    {
+      "id": "connector-03-audit-connector-03-001",
+      "handler": "SyntheticScale.ComplianceDSC.Connector03AuditConnector.Services.DriftService01",
+      "strategy": "SyntheticScale.ComplianceDSC.Connector03AuditConnector.Strategies.DriftStrategy01",
+      "action": "snapshot",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "connector-03-audit-connector-03-002",
+      "handler": "SyntheticScale.ComplianceDSC.Connector03AuditConnector.Services.ResourceService02",
+      "strategy": "SyntheticScale.ComplianceDSC.Connector03AuditConnector.Strategies.ResourceStrategy02",
+      "action": "evaluate",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "connector-03-audit-connector-03-003",
+      "handler": "SyntheticScale.ComplianceDSC.Connector03AuditConnector.Services.AuditService03",
+      "strategy": "SyntheticScale.ComplianceDSC.Connector03AuditConnector.Strategies.AuditStrategy03",
+      "action": "report",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "connector-03-audit-connector-03-004",
+      "handler": "SyntheticScale.ComplianceDSC.Connector03AuditConnector.Services.StateService04",
+      "strategy": "SyntheticScale.ComplianceDSC.Connector03AuditConnector.Strategies.StateStrategy04",
+      "action": "diff",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "connector-03-audit-connector-03-005",
+      "handler": "SyntheticScale.ComplianceDSC.Connector03AuditConnector.Services.EvidenceService05",
+      "strategy": "SyntheticScale.ComplianceDSC.Connector03AuditConnector.Strategies.EvidenceStrategy05",
+      "action": "baseline",
+      "priority": 6,
+      "enabled": false
+    },
+    {
+      "id": "connector-03-audit-connector-03-006",
+      "handler": "SyntheticScale.ComplianceDSC.Connector03AuditConnector.Services.ConfigurationService06",
+      "strategy": "SyntheticScale.ComplianceDSC.Connector03AuditConnector.Strategies.ConfigurationStrategy06",
+      "action": "remediate",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "connector-03-audit-connector-03-007",
+      "handler": "SyntheticScale.ComplianceDSC.Connector03AuditConnector.Services.DriftService07",
+      "strategy": "SyntheticScale.ComplianceDSC.Connector03AuditConnector.Strategies.DriftStrategy07",
+      "action": "snapshot",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "connector-03-audit-connector-03-008",
+      "handler": "SyntheticScale.ComplianceDSC.Connector03AuditConnector.Services.ResourceService08",
+      "strategy": "SyntheticScale.ComplianceDSC.Connector03AuditConnector.Strategies.ResourceStrategy08",
+      "action": "evaluate",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "connector-03-audit-connector-03-009",
+      "handler": "SyntheticScale.ComplianceDSC.Connector03AuditConnector.Services.AuditService09",
+      "strategy": "SyntheticScale.ComplianceDSC.Connector03AuditConnector.Strategies.AuditStrategy09",
+      "action": "report",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "connector-03-audit-connector-03-010",
+      "handler": "SyntheticScale.ComplianceDSC.Connector03AuditConnector.Services.StateService10",
+      "strategy": "SyntheticScale.ComplianceDSC.Connector03AuditConnector.Strategies.StateStrategy10",
+      "action": "diff",
+      "priority": 4,
+      "enabled": false
+    },
+    {
+      "id": "connector-03-audit-connector-03-011",
+      "handler": "SyntheticScale.ComplianceDSC.Connector03AuditConnector.Services.EvidenceService11",
+      "strategy": "SyntheticScale.ComplianceDSC.Connector03AuditConnector.Strategies.EvidenceStrategy11",
+      "action": "baseline",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "connector-03-audit-connector-03-012",
+      "handler": "SyntheticScale.ComplianceDSC.Connector03AuditConnector.Services.ConfigurationService12",
+      "strategy": "SyntheticScale.ComplianceDSC.Connector03AuditConnector.Strategies.ConfigurationStrategy12",
+      "action": "remediate",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "connector-03-audit-connector-03-013",
+      "handler": "SyntheticScale.ComplianceDSC.Connector03AuditConnector.Services.DriftService13",
+      "strategy": "SyntheticScale.ComplianceDSC.Connector03AuditConnector.Strategies.DriftStrategy13",
+      "action": "snapshot",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "connector-03-audit-connector-03-014",
+      "handler": "SyntheticScale.ComplianceDSC.Connector03AuditConnector.Services.ResourceService14",
+      "strategy": "SyntheticScale.ComplianceDSC.Connector03AuditConnector.Strategies.ResourceStrategy14",
+      "action": "evaluate",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "connector-03-audit-connector-03-015",
+      "handler": "SyntheticScale.ComplianceDSC.Connector03AuditConnector.Services.AuditService15",
+      "strategy": "SyntheticScale.ComplianceDSC.Connector03AuditConnector.Strategies.AuditStrategy15",
+      "action": "report",
+      "priority": 2,
+      "enabled": false
+    },
+    {
+      "id": "connector-03-audit-connector-03-016",
+      "handler": "SyntheticScale.ComplianceDSC.Connector03AuditConnector.Services.StateService16",
+      "strategy": "SyntheticScale.ComplianceDSC.Connector03AuditConnector.Strategies.StateStrategy16",
+      "action": "diff",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "connector-03-audit-connector-03-017",
+      "handler": "SyntheticScale.ComplianceDSC.Connector03AuditConnector.Services.EvidenceService17",
+      "strategy": "SyntheticScale.ComplianceDSC.Connector03AuditConnector.Strategies.EvidenceStrategy17",
+      "action": "baseline",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "connector-03-audit-connector-03-018",
+      "handler": "SyntheticScale.ComplianceDSC.Connector03AuditConnector.Services.ConfigurationService18",
+      "strategy": "SyntheticScale.ComplianceDSC.Connector03AuditConnector.Strategies.ConfigurationStrategy18",
+      "action": "remediate",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "connector-03-audit-connector-03-019",
+      "handler": "SyntheticScale.ComplianceDSC.Connector03AuditConnector.Services.DriftService19",
+      "strategy": "SyntheticScale.ComplianceDSC.Connector03AuditConnector.Strategies.DriftStrategy19",
+      "action": "snapshot",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "connector-03-audit-connector-03-020",
+      "handler": "SyntheticScale.ComplianceDSC.Connector03AuditConnector.Services.ResourceService20",
+      "strategy": "SyntheticScale.ComplianceDSC.Connector03AuditConnector.Strategies.ResourceStrategy20",
+      "action": "evaluate",
+      "priority": 7,
+      "enabled": false
+    },
+    {
+      "id": "connector-03-audit-connector-03-021",
+      "handler": "SyntheticScale.ComplianceDSC.Connector03AuditConnector.Services.AuditService21",
+      "strategy": "SyntheticScale.ComplianceDSC.Connector03AuditConnector.Strategies.AuditStrategy21",
+      "action": "report",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "connector-03-audit-connector-03-022",
+      "handler": "SyntheticScale.ComplianceDSC.Connector03AuditConnector.Services.StateService22",
+      "strategy": "SyntheticScale.ComplianceDSC.Connector03AuditConnector.Strategies.StateStrategy22",
+      "action": "diff",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "connector-03-audit-connector-03-023",
+      "handler": "SyntheticScale.ComplianceDSC.Connector03AuditConnector.Services.EvidenceService23",
+      "strategy": "SyntheticScale.ComplianceDSC.Connector03AuditConnector.Strategies.EvidenceStrategy23",
+      "action": "baseline",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "connector-03-audit-connector-03-024",
+      "handler": "SyntheticScale.ComplianceDSC.Connector03AuditConnector.Services.ConfigurationService24",
+      "strategy": "SyntheticScale.ComplianceDSC.Connector03AuditConnector.Strategies.ConfigurationStrategy24",
+      "action": "remediate",
+      "priority": 4,
+      "enabled": true
+    }
+  ]
+}

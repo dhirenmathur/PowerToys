@@ -1,0 +1,119 @@
+{
+  "contract": "PackManifest",
+  "schemaVersion": "1.0",
+  "suite": "ComplianceDSC",
+  "packId": "toolchain-03-audit-migrator",
+  "displayName": "Toolchain 03 Audit Migrator",
+  "description": "Toolchain 03 Audit Migrator handles policy baselines, DSC resources, configuration drift, and compliance reporting flows centered on configuration, drift, resource.",
+  "archetype": "ToolchainPack",
+  "integrationMode": "isolated",
+  "sizeBudget": {
+    "targetFiles": 320,
+    "targetLines": 150000
+  },
+  "domainNouns": [
+    "Configuration",
+    "Drift",
+    "Resource",
+    "Audit",
+    "State",
+    "Evidence"
+  ],
+  "behaviors": [
+    "remediate",
+    "snapshot",
+    "evaluate",
+    "report",
+    "diff",
+    "baseline"
+  ],
+  "inheritanceTree": {
+    "csharp": [
+      "PackAgentBase<TContext, TResult>",
+      "ExecutionCoordinatorBase",
+      "PipelineStrategyBase<TState>"
+    ],
+    "native": [
+      "pack_runtime_state",
+      "pack_provider_vtable",
+      "pack_module_adapter"
+    ]
+  },
+  "settings": [
+    {
+      "name": "configurationPolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how configuration data is processed during remediate flows."
+    },
+    {
+      "name": "driftPolicy",
+      "type": "int",
+      "default": 13,
+      "description": "Controls how drift data is processed during snapshot flows."
+    },
+    {
+      "name": "resourcePolicy",
+      "type": "string",
+      "default": "resource",
+      "description": "Controls how resource data is processed during evaluate flows."
+    },
+    {
+      "name": "auditPolicy",
+      "type": "enum",
+      "default": "AuditMode",
+      "description": "Controls how audit data is processed during report flows."
+    },
+    {
+      "name": "statePolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how state data is processed during diff flows."
+    },
+    {
+      "name": "evidencePolicy",
+      "type": "int",
+      "default": 17,
+      "description": "Controls how evidence data is processed during baseline flows."
+    }
+  ],
+  "resources": [
+    "ConfigurationResource",
+    "DriftResource",
+    "ResourceResource",
+    "AuditResource",
+    "StateResource",
+    "EvidenceResource"
+  ],
+  "dependencies": [
+    "compliancedsc.shared.contracts",
+    "compliancedsc.shared.telemetry",
+    "toolchain-02-resource-assembler"
+  ],
+  "tests": [
+    "Validate configuration reconciliation under remediate flows",
+    "Validate drift reconciliation under snapshot flows",
+    "Validate resource reconciliation under evaluate flows",
+    "Validate audit reconciliation under report flows"
+  ],
+  "schemas": [
+    "ConfigurationSchema",
+    "DriftSchema",
+    "ResourceSchema",
+    "AuditSchema"
+  ],
+  "generatedArtifacts": {
+    "expectedFiles": 320,
+    "targetLines": 150000,
+    "templateRef": "templates/ToolchainPack.template.json",
+    "graphStressors": [
+      "duplicate-type-names",
+      "partial-classes",
+      "generic-repositories",
+      "xaml-code-behind",
+      "com-style-idl",
+      "schema-to-code-links",
+      "test-production-mirror"
+    ]
+  }
+}

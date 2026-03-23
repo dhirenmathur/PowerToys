@@ -1,0 +1,205 @@
+{
+  "packId": "connector-04-evidence-gateway",
+  "rules": [
+    {
+      "id": "connector-04-evidence-gateway-02-000",
+      "handler": "SyntheticScale.ComplianceDSC.Connector04EvidenceGateway.Services.DriftService00",
+      "strategy": "SyntheticScale.ComplianceDSC.Connector04EvidenceGateway.Strategies.DriftStrategy00",
+      "action": "snapshot",
+      "priority": 1,
+      "enabled": false
+    },
+    {
+      "id": "connector-04-evidence-gateway-02-001",
+      "handler": "SyntheticScale.ComplianceDSC.Connector04EvidenceGateway.Services.ResourceService01",
+      "strategy": "SyntheticScale.ComplianceDSC.Connector04EvidenceGateway.Strategies.ResourceStrategy01",
+      "action": "evaluate",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-evidence-gateway-02-002",
+      "handler": "SyntheticScale.ComplianceDSC.Connector04EvidenceGateway.Services.AuditService02",
+      "strategy": "SyntheticScale.ComplianceDSC.Connector04EvidenceGateway.Strategies.AuditStrategy02",
+      "action": "report",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-evidence-gateway-02-003",
+      "handler": "SyntheticScale.ComplianceDSC.Connector04EvidenceGateway.Services.StateService03",
+      "strategy": "SyntheticScale.ComplianceDSC.Connector04EvidenceGateway.Strategies.StateStrategy03",
+      "action": "diff",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-evidence-gateway-02-004",
+      "handler": "SyntheticScale.ComplianceDSC.Connector04EvidenceGateway.Services.EvidenceService04",
+      "strategy": "SyntheticScale.ComplianceDSC.Connector04EvidenceGateway.Strategies.EvidenceStrategy04",
+      "action": "baseline",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-evidence-gateway-02-005",
+      "handler": "SyntheticScale.ComplianceDSC.Connector04EvidenceGateway.Services.ReportService05",
+      "strategy": "SyntheticScale.ComplianceDSC.Connector04EvidenceGateway.Strategies.ReportStrategy05",
+      "action": "audit",
+      "priority": 6,
+      "enabled": false
+    },
+    {
+      "id": "connector-04-evidence-gateway-02-006",
+      "handler": "SyntheticScale.ComplianceDSC.Connector04EvidenceGateway.Services.DriftService06",
+      "strategy": "SyntheticScale.ComplianceDSC.Connector04EvidenceGateway.Strategies.DriftStrategy06",
+      "action": "snapshot",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-evidence-gateway-02-007",
+      "handler": "SyntheticScale.ComplianceDSC.Connector04EvidenceGateway.Services.ResourceService07",
+      "strategy": "SyntheticScale.ComplianceDSC.Connector04EvidenceGateway.Strategies.ResourceStrategy07",
+      "action": "evaluate",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-evidence-gateway-02-008",
+      "handler": "SyntheticScale.ComplianceDSC.Connector04EvidenceGateway.Services.AuditService08",
+      "strategy": "SyntheticScale.ComplianceDSC.Connector04EvidenceGateway.Strategies.AuditStrategy08",
+      "action": "report",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-evidence-gateway-02-009",
+      "handler": "SyntheticScale.ComplianceDSC.Connector04EvidenceGateway.Services.StateService09",
+      "strategy": "SyntheticScale.ComplianceDSC.Connector04EvidenceGateway.Strategies.StateStrategy09",
+      "action": "diff",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-evidence-gateway-02-010",
+      "handler": "SyntheticScale.ComplianceDSC.Connector04EvidenceGateway.Services.EvidenceService10",
+      "strategy": "SyntheticScale.ComplianceDSC.Connector04EvidenceGateway.Strategies.EvidenceStrategy10",
+      "action": "baseline",
+      "priority": 4,
+      "enabled": false
+    },
+    {
+      "id": "connector-04-evidence-gateway-02-011",
+      "handler": "SyntheticScale.ComplianceDSC.Connector04EvidenceGateway.Services.ReportService11",
+      "strategy": "SyntheticScale.ComplianceDSC.Connector04EvidenceGateway.Strategies.ReportStrategy11",
+      "action": "audit",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-evidence-gateway-02-012",
+      "handler": "SyntheticScale.ComplianceDSC.Connector04EvidenceGateway.Services.DriftService12",
+      "strategy": "SyntheticScale.ComplianceDSC.Connector04EvidenceGateway.Strategies.DriftStrategy12",
+      "action": "snapshot",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-evidence-gateway-02-013",
+      "handler": "SyntheticScale.ComplianceDSC.Connector04EvidenceGateway.Services.ResourceService13",
+      "strategy": "SyntheticScale.ComplianceDSC.Connector04EvidenceGateway.Strategies.ResourceStrategy13",
+      "action": "evaluate",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-evidence-gateway-02-014",
+      "handler": "SyntheticScale.ComplianceDSC.Connector04EvidenceGateway.Services.AuditService14",
+      "strategy": "SyntheticScale.ComplianceDSC.Connector04EvidenceGateway.Strategies.AuditStrategy14",
+      "action": "report",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-evidence-gateway-02-015",
+      "handler": "SyntheticScale.ComplianceDSC.Connector04EvidenceGateway.Services.StateService15",
+      "strategy": "SyntheticScale.ComplianceDSC.Connector04EvidenceGateway.Strategies.StateStrategy15",
+      "action": "diff",
+      "priority": 2,
+      "enabled": false
+    },
+    {
+      "id": "connector-04-evidence-gateway-02-016",
+      "handler": "SyntheticScale.ComplianceDSC.Connector04EvidenceGateway.Services.EvidenceService16",
+      "strategy": "SyntheticScale.ComplianceDSC.Connector04EvidenceGateway.Strategies.EvidenceStrategy16",
+      "action": "baseline",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-evidence-gateway-02-017",
+      "handler": "SyntheticScale.ComplianceDSC.Connector04EvidenceGateway.Services.ReportService17",
+      "strategy": "SyntheticScale.ComplianceDSC.Connector04EvidenceGateway.Strategies.ReportStrategy17",
+      "action": "audit",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-evidence-gateway-02-018",
+      "handler": "SyntheticScale.ComplianceDSC.Connector04EvidenceGateway.Services.DriftService18",
+      "strategy": "SyntheticScale.ComplianceDSC.Connector04EvidenceGateway.Strategies.DriftStrategy18",
+      "action": "snapshot",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-evidence-gateway-02-019",
+      "handler": "SyntheticScale.ComplianceDSC.Connector04EvidenceGateway.Services.ResourceService19",
+      "strategy": "SyntheticScale.ComplianceDSC.Connector04EvidenceGateway.Strategies.ResourceStrategy19",
+      "action": "evaluate",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-evidence-gateway-02-020",
+      "handler": "SyntheticScale.ComplianceDSC.Connector04EvidenceGateway.Services.AuditService20",
+      "strategy": "SyntheticScale.ComplianceDSC.Connector04EvidenceGateway.Strategies.AuditStrategy20",
+      "action": "report",
+      "priority": 7,
+      "enabled": false
+    },
+    {
+      "id": "connector-04-evidence-gateway-02-021",
+      "handler": "SyntheticScale.ComplianceDSC.Connector04EvidenceGateway.Services.StateService21",
+      "strategy": "SyntheticScale.ComplianceDSC.Connector04EvidenceGateway.Strategies.StateStrategy21",
+      "action": "diff",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-evidence-gateway-02-022",
+      "handler": "SyntheticScale.ComplianceDSC.Connector04EvidenceGateway.Services.EvidenceService22",
+      "strategy": "SyntheticScale.ComplianceDSC.Connector04EvidenceGateway.Strategies.EvidenceStrategy22",
+      "action": "baseline",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-evidence-gateway-02-023",
+      "handler": "SyntheticScale.ComplianceDSC.Connector04EvidenceGateway.Services.ReportService23",
+      "strategy": "SyntheticScale.ComplianceDSC.Connector04EvidenceGateway.Strategies.ReportStrategy23",
+      "action": "audit",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-evidence-gateway-02-024",
+      "handler": "SyntheticScale.ComplianceDSC.Connector04EvidenceGateway.Services.DriftService24",
+      "strategy": "SyntheticScale.ComplianceDSC.Connector04EvidenceGateway.Strategies.DriftStrategy24",
+      "action": "snapshot",
+      "priority": 4,
+      "enabled": true
+    }
+  ]
+}

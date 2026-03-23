@@ -1,0 +1,88 @@
+CREATE TABLE IF NOT EXISTS pack_interactive_05_evidence_explorer_01 (
+    id INTEGER PRIMARY KEY,
+    pack_id TEXT NOT NULL,
+    noun TEXT NOT NULL,
+    verb TEXT NOT NULL,
+    weight INTEGER NOT NULL
+);
+
+INSERT INTO pack_interactive_05_evidence_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-evidence-explorer', 'resource', 'evaluate', 1);
+INSERT INTO pack_interactive_05_evidence_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-evidence-explorer', 'audit', 'report', 2);
+INSERT INTO pack_interactive_05_evidence_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-evidence-explorer', 'state', 'diff', 3);
+INSERT INTO pack_interactive_05_evidence_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-evidence-explorer', 'evidence', 'baseline', 4);
+INSERT INTO pack_interactive_05_evidence_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-evidence-explorer', 'report', 'audit', 5);
+INSERT INTO pack_interactive_05_evidence_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-evidence-explorer', 'remediation', 'enforce', 6);
+INSERT INTO pack_interactive_05_evidence_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-evidence-explorer', 'resource', 'evaluate', 7);
+INSERT INTO pack_interactive_05_evidence_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-evidence-explorer', 'audit', 'report', 8);
+INSERT INTO pack_interactive_05_evidence_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-evidence-explorer', 'state', 'diff', 9);
+INSERT INTO pack_interactive_05_evidence_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-evidence-explorer', 'evidence', 'baseline', 10);
+INSERT INTO pack_interactive_05_evidence_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-evidence-explorer', 'report', 'audit', 11);
+INSERT INTO pack_interactive_05_evidence_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-evidence-explorer', 'remediation', 'enforce', 12);
+INSERT INTO pack_interactive_05_evidence_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-evidence-explorer', 'resource', 'evaluate', 13);
+INSERT INTO pack_interactive_05_evidence_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-evidence-explorer', 'audit', 'report', 14);
+INSERT INTO pack_interactive_05_evidence_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-evidence-explorer', 'state', 'diff', 15);
+INSERT INTO pack_interactive_05_evidence_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-evidence-explorer', 'evidence', 'baseline', 16);
+INSERT INTO pack_interactive_05_evidence_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-evidence-explorer', 'report', 'audit', 17);
+INSERT INTO pack_interactive_05_evidence_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-evidence-explorer', 'remediation', 'enforce', 1);
+INSERT INTO pack_interactive_05_evidence_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-evidence-explorer', 'resource', 'evaluate', 2);
+INSERT INTO pack_interactive_05_evidence_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-evidence-explorer', 'audit', 'report', 3);
+INSERT INTO pack_interactive_05_evidence_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-evidence-explorer', 'state', 'diff', 4);
+INSERT INTO pack_interactive_05_evidence_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-evidence-explorer', 'evidence', 'baseline', 5);
+INSERT INTO pack_interactive_05_evidence_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-evidence-explorer', 'report', 'audit', 6);
+INSERT INTO pack_interactive_05_evidence_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-evidence-explorer', 'remediation', 'enforce', 7);
+INSERT INTO pack_interactive_05_evidence_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-evidence-explorer', 'resource', 'evaluate', 8);
+INSERT INTO pack_interactive_05_evidence_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-evidence-explorer', 'audit', 'report', 9);
+INSERT INTO pack_interactive_05_evidence_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-evidence-explorer', 'state', 'diff', 10);
+INSERT INTO pack_interactive_05_evidence_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-evidence-explorer', 'evidence', 'baseline', 11);
+INSERT INTO pack_interactive_05_evidence_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-evidence-explorer', 'report', 'audit', 12);
+INSERT INTO pack_interactive_05_evidence_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-evidence-explorer', 'remediation', 'enforce', 13);
+INSERT INTO pack_interactive_05_evidence_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-evidence-explorer', 'resource', 'evaluate', 14);
+INSERT INTO pack_interactive_05_evidence_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-evidence-explorer', 'audit', 'report', 15);
+INSERT INTO pack_interactive_05_evidence_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-evidence-explorer', 'state', 'diff', 16);
+INSERT INTO pack_interactive_05_evidence_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-evidence-explorer', 'evidence', 'baseline', 17);
+INSERT INTO pack_interactive_05_evidence_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-evidence-explorer', 'report', 'audit', 1);
+INSERT INTO pack_interactive_05_evidence_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-evidence-explorer', 'remediation', 'enforce', 2);
+INSERT INTO pack_interactive_05_evidence_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-evidence-explorer', 'resource', 'evaluate', 3);
+INSERT INTO pack_interactive_05_evidence_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-evidence-explorer', 'audit', 'report', 4);
+INSERT INTO pack_interactive_05_evidence_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-evidence-explorer', 'state', 'diff', 5);
+INSERT INTO pack_interactive_05_evidence_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-evidence-explorer', 'evidence', 'baseline', 6);
+INSERT INTO pack_interactive_05_evidence_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-evidence-explorer', 'report', 'audit', 7);
+INSERT INTO pack_interactive_05_evidence_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-evidence-explorer', 'remediation', 'enforce', 8);
+INSERT INTO pack_interactive_05_evidence_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-evidence-explorer', 'resource', 'evaluate', 9);
+INSERT INTO pack_interactive_05_evidence_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-evidence-explorer', 'audit', 'report', 10);
+INSERT INTO pack_interactive_05_evidence_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-evidence-explorer', 'state', 'diff', 11);
+INSERT INTO pack_interactive_05_evidence_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-evidence-explorer', 'evidence', 'baseline', 12);
+INSERT INTO pack_interactive_05_evidence_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-evidence-explorer', 'report', 'audit', 13);
+INSERT INTO pack_interactive_05_evidence_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-evidence-explorer', 'remediation', 'enforce', 14);
+INSERT INTO pack_interactive_05_evidence_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-evidence-explorer', 'resource', 'evaluate', 15);
+INSERT INTO pack_interactive_05_evidence_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-evidence-explorer', 'audit', 'report', 16);
+INSERT INTO pack_interactive_05_evidence_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-evidence-explorer', 'state', 'diff', 17);
+INSERT INTO pack_interactive_05_evidence_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-evidence-explorer', 'evidence', 'baseline', 1);
+INSERT INTO pack_interactive_05_evidence_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-evidence-explorer', 'report', 'audit', 2);
+INSERT INTO pack_interactive_05_evidence_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-evidence-explorer', 'remediation', 'enforce', 3);
+INSERT INTO pack_interactive_05_evidence_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-evidence-explorer', 'resource', 'evaluate', 4);
+INSERT INTO pack_interactive_05_evidence_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-evidence-explorer', 'audit', 'report', 5);
+INSERT INTO pack_interactive_05_evidence_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-evidence-explorer', 'state', 'diff', 6);
+INSERT INTO pack_interactive_05_evidence_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-evidence-explorer', 'evidence', 'baseline', 7);
+INSERT INTO pack_interactive_05_evidence_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-evidence-explorer', 'report', 'audit', 8);
+INSERT INTO pack_interactive_05_evidence_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-evidence-explorer', 'remediation', 'enforce', 9);
+INSERT INTO pack_interactive_05_evidence_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-evidence-explorer', 'resource', 'evaluate', 10);
+INSERT INTO pack_interactive_05_evidence_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-evidence-explorer', 'audit', 'report', 11);
+INSERT INTO pack_interactive_05_evidence_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-evidence-explorer', 'state', 'diff', 12);
+INSERT INTO pack_interactive_05_evidence_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-evidence-explorer', 'evidence', 'baseline', 13);
+INSERT INTO pack_interactive_05_evidence_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-evidence-explorer', 'report', 'audit', 14);
+INSERT INTO pack_interactive_05_evidence_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-evidence-explorer', 'remediation', 'enforce', 15);
+INSERT INTO pack_interactive_05_evidence_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-evidence-explorer', 'resource', 'evaluate', 16);
+INSERT INTO pack_interactive_05_evidence_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-evidence-explorer', 'audit', 'report', 17);
+INSERT INTO pack_interactive_05_evidence_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-evidence-explorer', 'state', 'diff', 1);
+INSERT INTO pack_interactive_05_evidence_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-evidence-explorer', 'evidence', 'baseline', 2);
+INSERT INTO pack_interactive_05_evidence_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-evidence-explorer', 'report', 'audit', 3);
+INSERT INTO pack_interactive_05_evidence_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-evidence-explorer', 'remediation', 'enforce', 4);
+INSERT INTO pack_interactive_05_evidence_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-evidence-explorer', 'resource', 'evaluate', 5);
+INSERT INTO pack_interactive_05_evidence_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-evidence-explorer', 'audit', 'report', 6);
+INSERT INTO pack_interactive_05_evidence_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-evidence-explorer', 'state', 'diff', 7);
+INSERT INTO pack_interactive_05_evidence_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-evidence-explorer', 'evidence', 'baseline', 8);
+INSERT INTO pack_interactive_05_evidence_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-evidence-explorer', 'report', 'audit', 9);
+INSERT INTO pack_interactive_05_evidence_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-evidence-explorer', 'remediation', 'enforce', 10);
+INSERT INTO pack_interactive_05_evidence_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-evidence-explorer', 'resource', 'evaluate', 11);
+INSERT INTO pack_interactive_05_evidence_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-evidence-explorer', 'audit', 'report', 12);

@@ -1,0 +1,157 @@
+{
+  "packId": "provider-04-resource-registry",
+  "rules": [
+    {
+      "id": "provider-04-resource-registry-05-000",
+      "handler": "SyntheticScale.ComplianceDSC.Provider04ResourceRegistry.Services.DriftService00",
+      "strategy": "SyntheticScale.ComplianceDSC.Provider04ResourceRegistry.Strategies.DriftStrategy00",
+      "action": "snapshot",
+      "priority": 1,
+      "enabled": false
+    },
+    {
+      "id": "provider-04-resource-registry-05-001",
+      "handler": "SyntheticScale.ComplianceDSC.Provider04ResourceRegistry.Services.ResourceService01",
+      "strategy": "SyntheticScale.ComplianceDSC.Provider04ResourceRegistry.Strategies.ResourceStrategy01",
+      "action": "evaluate",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "provider-04-resource-registry-05-002",
+      "handler": "SyntheticScale.ComplianceDSC.Provider04ResourceRegistry.Services.AuditService02",
+      "strategy": "SyntheticScale.ComplianceDSC.Provider04ResourceRegistry.Strategies.AuditStrategy02",
+      "action": "report",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "provider-04-resource-registry-05-003",
+      "handler": "SyntheticScale.ComplianceDSC.Provider04ResourceRegistry.Services.StateService03",
+      "strategy": "SyntheticScale.ComplianceDSC.Provider04ResourceRegistry.Strategies.StateStrategy03",
+      "action": "diff",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "provider-04-resource-registry-05-004",
+      "handler": "SyntheticScale.ComplianceDSC.Provider04ResourceRegistry.Services.EvidenceService04",
+      "strategy": "SyntheticScale.ComplianceDSC.Provider04ResourceRegistry.Strategies.EvidenceStrategy04",
+      "action": "baseline",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "provider-04-resource-registry-05-005",
+      "handler": "SyntheticScale.ComplianceDSC.Provider04ResourceRegistry.Services.ReportService05",
+      "strategy": "SyntheticScale.ComplianceDSC.Provider04ResourceRegistry.Strategies.ReportStrategy05",
+      "action": "audit",
+      "priority": 6,
+      "enabled": false
+    },
+    {
+      "id": "provider-04-resource-registry-05-006",
+      "handler": "SyntheticScale.ComplianceDSC.Provider04ResourceRegistry.Services.DriftService06",
+      "strategy": "SyntheticScale.ComplianceDSC.Provider04ResourceRegistry.Strategies.DriftStrategy06",
+      "action": "snapshot",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "provider-04-resource-registry-05-007",
+      "handler": "SyntheticScale.ComplianceDSC.Provider04ResourceRegistry.Services.ResourceService07",
+      "strategy": "SyntheticScale.ComplianceDSC.Provider04ResourceRegistry.Strategies.ResourceStrategy07",
+      "action": "evaluate",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "provider-04-resource-registry-05-008",
+      "handler": "SyntheticScale.ComplianceDSC.Provider04ResourceRegistry.Services.AuditService08",
+      "strategy": "SyntheticScale.ComplianceDSC.Provider04ResourceRegistry.Strategies.AuditStrategy08",
+      "action": "report",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "provider-04-resource-registry-05-009",
+      "handler": "SyntheticScale.ComplianceDSC.Provider04ResourceRegistry.Services.StateService09",
+      "strategy": "SyntheticScale.ComplianceDSC.Provider04ResourceRegistry.Strategies.StateStrategy09",
+      "action": "diff",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "provider-04-resource-registry-05-010",
+      "handler": "SyntheticScale.ComplianceDSC.Provider04ResourceRegistry.Services.EvidenceService10",
+      "strategy": "SyntheticScale.ComplianceDSC.Provider04ResourceRegistry.Strategies.EvidenceStrategy10",
+      "action": "baseline",
+      "priority": 4,
+      "enabled": false
+    },
+    {
+      "id": "provider-04-resource-registry-05-011",
+      "handler": "SyntheticScale.ComplianceDSC.Provider04ResourceRegistry.Services.ReportService11",
+      "strategy": "SyntheticScale.ComplianceDSC.Provider04ResourceRegistry.Strategies.ReportStrategy11",
+      "action": "audit",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "provider-04-resource-registry-05-012",
+      "handler": "SyntheticScale.ComplianceDSC.Provider04ResourceRegistry.Services.DriftService12",
+      "strategy": "SyntheticScale.ComplianceDSC.Provider04ResourceRegistry.Strategies.DriftStrategy12",
+      "action": "snapshot",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "provider-04-resource-registry-05-013",
+      "handler": "SyntheticScale.ComplianceDSC.Provider04ResourceRegistry.Services.ResourceService13",
+      "strategy": "SyntheticScale.ComplianceDSC.Provider04ResourceRegistry.Strategies.ResourceStrategy13",
+      "action": "evaluate",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "provider-04-resource-registry-05-014",
+      "handler": "SyntheticScale.ComplianceDSC.Provider04ResourceRegistry.Services.AuditService14",
+      "strategy": "SyntheticScale.ComplianceDSC.Provider04ResourceRegistry.Strategies.AuditStrategy14",
+      "action": "report",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "provider-04-resource-registry-05-015",
+      "handler": "SyntheticScale.ComplianceDSC.Provider04ResourceRegistry.Services.StateService15",
+      "strategy": "SyntheticScale.ComplianceDSC.Provider04ResourceRegistry.Strategies.StateStrategy15",
+      "action": "diff",
+      "priority": 2,
+      "enabled": false
+    },
+    {
+      "id": "provider-04-resource-registry-05-016",
+      "handler": "SyntheticScale.ComplianceDSC.Provider04ResourceRegistry.Services.EvidenceService16",
+      "strategy": "SyntheticScale.ComplianceDSC.Provider04ResourceRegistry.Strategies.EvidenceStrategy16",
+      "action": "baseline",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "provider-04-resource-registry-05-017",
+      "handler": "SyntheticScale.ComplianceDSC.Provider04ResourceRegistry.Services.ReportService17",
+      "strategy": "SyntheticScale.ComplianceDSC.Provider04ResourceRegistry.Strategies.ReportStrategy17",
+      "action": "audit",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "provider-04-resource-registry-05-018",
+      "handler": "SyntheticScale.ComplianceDSC.Provider04ResourceRegistry.Services.DriftService18",
+      "strategy": "SyntheticScale.ComplianceDSC.Provider04ResourceRegistry.Strategies.DriftStrategy18",
+      "action": "snapshot",
+      "priority": 5,
+      "enabled": true
+    }
+  ]
+}

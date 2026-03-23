@@ -1,0 +1,117 @@
+{
+  "packId": "interactive-01-policy-studio",
+  "rules": [
+    {
+      "id": "interactive-01-policy-studio-05-000",
+      "handler": "SyntheticScale.ComplianceDSC.Interactive01PolicyStudio.Services.PolicyService00",
+      "strategy": "SyntheticScale.ComplianceDSC.Interactive01PolicyStudio.Strategies.PolicyStrategy00",
+      "action": "audit",
+      "priority": 1,
+      "enabled": false
+    },
+    {
+      "id": "interactive-01-policy-studio-05-001",
+      "handler": "SyntheticScale.ComplianceDSC.Interactive01PolicyStudio.Services.BaselineService01",
+      "strategy": "SyntheticScale.ComplianceDSC.Interactive01PolicyStudio.Strategies.BaselineStrategy01",
+      "action": "enforce",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "interactive-01-policy-studio-05-002",
+      "handler": "SyntheticScale.ComplianceDSC.Interactive01PolicyStudio.Services.ConfigurationService02",
+      "strategy": "SyntheticScale.ComplianceDSC.Interactive01PolicyStudio.Strategies.ConfigurationStrategy02",
+      "action": "remediate",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "interactive-01-policy-studio-05-003",
+      "handler": "SyntheticScale.ComplianceDSC.Interactive01PolicyStudio.Services.DriftService03",
+      "strategy": "SyntheticScale.ComplianceDSC.Interactive01PolicyStudio.Strategies.DriftStrategy03",
+      "action": "snapshot",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "interactive-01-policy-studio-05-004",
+      "handler": "SyntheticScale.ComplianceDSC.Interactive01PolicyStudio.Services.ResourceService04",
+      "strategy": "SyntheticScale.ComplianceDSC.Interactive01PolicyStudio.Strategies.ResourceStrategy04",
+      "action": "evaluate",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "interactive-01-policy-studio-05-005",
+      "handler": "SyntheticScale.ComplianceDSC.Interactive01PolicyStudio.Services.AuditService05",
+      "strategy": "SyntheticScale.ComplianceDSC.Interactive01PolicyStudio.Strategies.AuditStrategy05",
+      "action": "report",
+      "priority": 6,
+      "enabled": false
+    },
+    {
+      "id": "interactive-01-policy-studio-05-006",
+      "handler": "SyntheticScale.ComplianceDSC.Interactive01PolicyStudio.Services.PolicyService06",
+      "strategy": "SyntheticScale.ComplianceDSC.Interactive01PolicyStudio.Strategies.PolicyStrategy06",
+      "action": "audit",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "interactive-01-policy-studio-05-007",
+      "handler": "SyntheticScale.ComplianceDSC.Interactive01PolicyStudio.Services.BaselineService07",
+      "strategy": "SyntheticScale.ComplianceDSC.Interactive01PolicyStudio.Strategies.BaselineStrategy07",
+      "action": "enforce",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "interactive-01-policy-studio-05-008",
+      "handler": "SyntheticScale.ComplianceDSC.Interactive01PolicyStudio.Services.ConfigurationService08",
+      "strategy": "SyntheticScale.ComplianceDSC.Interactive01PolicyStudio.Strategies.ConfigurationStrategy08",
+      "action": "remediate",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "interactive-01-policy-studio-05-009",
+      "handler": "SyntheticScale.ComplianceDSC.Interactive01PolicyStudio.Services.DriftService09",
+      "strategy": "SyntheticScale.ComplianceDSC.Interactive01PolicyStudio.Strategies.DriftStrategy09",
+      "action": "snapshot",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "interactive-01-policy-studio-05-010",
+      "handler": "SyntheticScale.ComplianceDSC.Interactive01PolicyStudio.Services.ResourceService10",
+      "strategy": "SyntheticScale.ComplianceDSC.Interactive01PolicyStudio.Strategies.ResourceStrategy10",
+      "action": "evaluate",
+      "priority": 4,
+      "enabled": false
+    },
+    {
+      "id": "interactive-01-policy-studio-05-011",
+      "handler": "SyntheticScale.ComplianceDSC.Interactive01PolicyStudio.Services.AuditService11",
+      "strategy": "SyntheticScale.ComplianceDSC.Interactive01PolicyStudio.Strategies.AuditStrategy11",
+      "action": "report",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "interactive-01-policy-studio-05-012",
+      "handler": "SyntheticScale.ComplianceDSC.Interactive01PolicyStudio.Services.PolicyService12",
+      "strategy": "SyntheticScale.ComplianceDSC.Interactive01PolicyStudio.Strategies.PolicyStrategy12",
+      "action": "audit",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "interactive-01-policy-studio-05-013",
+      "handler": "SyntheticScale.ComplianceDSC.Interactive01PolicyStudio.Services.BaselineService13",
+      "strategy": "SyntheticScale.ComplianceDSC.Interactive01PolicyStudio.Strategies.BaselineStrategy13",
+      "action": "enforce",
+      "priority": 7,
+      "enabled": true
+    }
+  ]
+}

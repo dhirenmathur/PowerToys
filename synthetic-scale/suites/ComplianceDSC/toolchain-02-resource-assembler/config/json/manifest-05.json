@@ -1,0 +1,189 @@
+{
+  "packId": "toolchain-02-resource-assembler",
+  "rules": [
+    {
+      "id": "toolchain-02-resource-assembler-05-000",
+      "handler": "SyntheticScale.ComplianceDSC.Toolchain02ResourceAssembler.Services.BaselineService00",
+      "strategy": "SyntheticScale.ComplianceDSC.Toolchain02ResourceAssembler.Strategies.BaselineStrategy00",
+      "action": "enforce",
+      "priority": 1,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-02-resource-assembler-05-001",
+      "handler": "SyntheticScale.ComplianceDSC.Toolchain02ResourceAssembler.Services.ConfigurationService01",
+      "strategy": "SyntheticScale.ComplianceDSC.Toolchain02ResourceAssembler.Strategies.ConfigurationStrategy01",
+      "action": "remediate",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-02-resource-assembler-05-002",
+      "handler": "SyntheticScale.ComplianceDSC.Toolchain02ResourceAssembler.Services.DriftService02",
+      "strategy": "SyntheticScale.ComplianceDSC.Toolchain02ResourceAssembler.Strategies.DriftStrategy02",
+      "action": "snapshot",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-02-resource-assembler-05-003",
+      "handler": "SyntheticScale.ComplianceDSC.Toolchain02ResourceAssembler.Services.ResourceService03",
+      "strategy": "SyntheticScale.ComplianceDSC.Toolchain02ResourceAssembler.Strategies.ResourceStrategy03",
+      "action": "evaluate",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-02-resource-assembler-05-004",
+      "handler": "SyntheticScale.ComplianceDSC.Toolchain02ResourceAssembler.Services.AuditService04",
+      "strategy": "SyntheticScale.ComplianceDSC.Toolchain02ResourceAssembler.Strategies.AuditStrategy04",
+      "action": "report",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-02-resource-assembler-05-005",
+      "handler": "SyntheticScale.ComplianceDSC.Toolchain02ResourceAssembler.Services.StateService05",
+      "strategy": "SyntheticScale.ComplianceDSC.Toolchain02ResourceAssembler.Strategies.StateStrategy05",
+      "action": "diff",
+      "priority": 6,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-02-resource-assembler-05-006",
+      "handler": "SyntheticScale.ComplianceDSC.Toolchain02ResourceAssembler.Services.BaselineService06",
+      "strategy": "SyntheticScale.ComplianceDSC.Toolchain02ResourceAssembler.Strategies.BaselineStrategy06",
+      "action": "enforce",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-02-resource-assembler-05-007",
+      "handler": "SyntheticScale.ComplianceDSC.Toolchain02ResourceAssembler.Services.ConfigurationService07",
+      "strategy": "SyntheticScale.ComplianceDSC.Toolchain02ResourceAssembler.Strategies.ConfigurationStrategy07",
+      "action": "remediate",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-02-resource-assembler-05-008",
+      "handler": "SyntheticScale.ComplianceDSC.Toolchain02ResourceAssembler.Services.DriftService08",
+      "strategy": "SyntheticScale.ComplianceDSC.Toolchain02ResourceAssembler.Strategies.DriftStrategy08",
+      "action": "snapshot",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-02-resource-assembler-05-009",
+      "handler": "SyntheticScale.ComplianceDSC.Toolchain02ResourceAssembler.Services.ResourceService09",
+      "strategy": "SyntheticScale.ComplianceDSC.Toolchain02ResourceAssembler.Strategies.ResourceStrategy09",
+      "action": "evaluate",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-02-resource-assembler-05-010",
+      "handler": "SyntheticScale.ComplianceDSC.Toolchain02ResourceAssembler.Services.AuditService10",
+      "strategy": "SyntheticScale.ComplianceDSC.Toolchain02ResourceAssembler.Strategies.AuditStrategy10",
+      "action": "report",
+      "priority": 4,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-02-resource-assembler-05-011",
+      "handler": "SyntheticScale.ComplianceDSC.Toolchain02ResourceAssembler.Services.StateService11",
+      "strategy": "SyntheticScale.ComplianceDSC.Toolchain02ResourceAssembler.Strategies.StateStrategy11",
+      "action": "diff",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-02-resource-assembler-05-012",
+      "handler": "SyntheticScale.ComplianceDSC.Toolchain02ResourceAssembler.Services.BaselineService12",
+      "strategy": "SyntheticScale.ComplianceDSC.Toolchain02ResourceAssembler.Strategies.BaselineStrategy12",
+      "action": "enforce",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-02-resource-assembler-05-013",
+      "handler": "SyntheticScale.ComplianceDSC.Toolchain02ResourceAssembler.Services.ConfigurationService13",
+      "strategy": "SyntheticScale.ComplianceDSC.Toolchain02ResourceAssembler.Strategies.ConfigurationStrategy13",
+      "action": "remediate",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-02-resource-assembler-05-014",
+      "handler": "SyntheticScale.ComplianceDSC.Toolchain02ResourceAssembler.Services.DriftService14",
+      "strategy": "SyntheticScale.ComplianceDSC.Toolchain02ResourceAssembler.Strategies.DriftStrategy14",
+      "action": "snapshot",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-02-resource-assembler-05-015",
+      "handler": "SyntheticScale.ComplianceDSC.Toolchain02ResourceAssembler.Services.ResourceService15",
+      "strategy": "SyntheticScale.ComplianceDSC.Toolchain02ResourceAssembler.Strategies.ResourceStrategy15",
+      "action": "evaluate",
+      "priority": 2,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-02-resource-assembler-05-016",
+      "handler": "SyntheticScale.ComplianceDSC.Toolchain02ResourceAssembler.Services.AuditService16",
+      "strategy": "SyntheticScale.ComplianceDSC.Toolchain02ResourceAssembler.Strategies.AuditStrategy16",
+      "action": "report",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-02-resource-assembler-05-017",
+      "handler": "SyntheticScale.ComplianceDSC.Toolchain02ResourceAssembler.Services.StateService17",
+      "strategy": "SyntheticScale.ComplianceDSC.Toolchain02ResourceAssembler.Strategies.StateStrategy17",
+      "action": "diff",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-02-resource-assembler-05-018",
+      "handler": "SyntheticScale.ComplianceDSC.Toolchain02ResourceAssembler.Services.BaselineService18",
+      "strategy": "SyntheticScale.ComplianceDSC.Toolchain02ResourceAssembler.Strategies.BaselineStrategy18",
+      "action": "enforce",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-02-resource-assembler-05-019",
+      "handler": "SyntheticScale.ComplianceDSC.Toolchain02ResourceAssembler.Services.ConfigurationService19",
+      "strategy": "SyntheticScale.ComplianceDSC.Toolchain02ResourceAssembler.Strategies.ConfigurationStrategy19",
+      "action": "remediate",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-02-resource-assembler-05-020",
+      "handler": "SyntheticScale.ComplianceDSC.Toolchain02ResourceAssembler.Services.DriftService20",
+      "strategy": "SyntheticScale.ComplianceDSC.Toolchain02ResourceAssembler.Strategies.DriftStrategy20",
+      "action": "snapshot",
+      "priority": 7,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-02-resource-assembler-05-021",
+      "handler": "SyntheticScale.ComplianceDSC.Toolchain02ResourceAssembler.Services.ResourceService21",
+      "strategy": "SyntheticScale.ComplianceDSC.Toolchain02ResourceAssembler.Strategies.ResourceStrategy21",
+      "action": "evaluate",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-02-resource-assembler-05-022",
+      "handler": "SyntheticScale.ComplianceDSC.Toolchain02ResourceAssembler.Services.AuditService22",
+      "strategy": "SyntheticScale.ComplianceDSC.Toolchain02ResourceAssembler.Strategies.AuditStrategy22",
+      "action": "report",
+      "priority": 2,
+      "enabled": true
+    }
+  ]
+}

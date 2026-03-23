@@ -1,0 +1,119 @@
+{
+  "contract": "PackManifest",
+  "schemaVersion": "1.0",
+  "suite": "ComplianceDSC",
+  "packId": "connector-02-drift-bridge",
+  "displayName": "Connector 02 Drift Bridge",
+  "description": "Connector 02 Drift Bridge handles policy baselines, DSC resources, configuration drift, and compliance reporting flows centered on baseline, configuration, drift.",
+  "archetype": "ConnectorPack",
+  "integrationMode": "isolated",
+  "sizeBudget": {
+    "targetFiles": 260,
+    "targetLines": 120000
+  },
+  "domainNouns": [
+    "Baseline",
+    "Configuration",
+    "Drift",
+    "Resource",
+    "Audit",
+    "State"
+  ],
+  "behaviors": [
+    "enforce",
+    "remediate",
+    "snapshot",
+    "evaluate",
+    "report",
+    "diff"
+  ],
+  "inheritanceTree": {
+    "csharp": [
+      "PackAgentBase<TContext, TResult>",
+      "ExecutionCoordinatorBase",
+      "PipelineStrategyBase<TState>"
+    ],
+    "native": [
+      "pack_runtime_state",
+      "pack_provider_vtable",
+      "pack_module_adapter"
+    ]
+  },
+  "settings": [
+    {
+      "name": "baselinePolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how baseline data is processed during enforce flows."
+    },
+    {
+      "name": "configurationPolicy",
+      "type": "int",
+      "default": 13,
+      "description": "Controls how configuration data is processed during remediate flows."
+    },
+    {
+      "name": "driftPolicy",
+      "type": "string",
+      "default": "drift",
+      "description": "Controls how drift data is processed during snapshot flows."
+    },
+    {
+      "name": "resourcePolicy",
+      "type": "enum",
+      "default": "ResourceMode",
+      "description": "Controls how resource data is processed during evaluate flows."
+    },
+    {
+      "name": "auditPolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how audit data is processed during report flows."
+    },
+    {
+      "name": "statePolicy",
+      "type": "int",
+      "default": 17,
+      "description": "Controls how state data is processed during diff flows."
+    }
+  ],
+  "resources": [
+    "BaselineResource",
+    "ConfigurationResource",
+    "DriftResource",
+    "ResourceResource",
+    "AuditResource",
+    "StateResource"
+  ],
+  "dependencies": [
+    "compliancedsc.shared.contracts",
+    "compliancedsc.shared.telemetry",
+    "connector-01-policy-extension"
+  ],
+  "tests": [
+    "Validate baseline reconciliation under enforce flows",
+    "Validate configuration reconciliation under remediate flows",
+    "Validate drift reconciliation under snapshot flows",
+    "Validate resource reconciliation under evaluate flows"
+  ],
+  "schemas": [
+    "BaselineSchema",
+    "ConfigurationSchema",
+    "DriftSchema",
+    "ResourceSchema"
+  ],
+  "generatedArtifacts": {
+    "expectedFiles": 260,
+    "targetLines": 120000,
+    "templateRef": "templates/ConnectorPack.template.json",
+    "graphStressors": [
+      "duplicate-type-names",
+      "partial-classes",
+      "generic-repositories",
+      "xaml-code-behind",
+      "com-style-idl",
+      "schema-to-code-links",
+      "test-production-mirror"
+    ]
+  }
+}

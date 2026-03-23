@@ -1,0 +1,189 @@
+{
+  "packId": "toolchain-03-audit-migrator",
+  "rules": [
+    {
+      "id": "toolchain-03-audit-migrator-05-000",
+      "handler": "SyntheticScale.ComplianceDSC.Toolchain03AuditMigrator.Services.ConfigurationService00",
+      "strategy": "SyntheticScale.ComplianceDSC.Toolchain03AuditMigrator.Strategies.ConfigurationStrategy00",
+      "action": "remediate",
+      "priority": 1,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-03-audit-migrator-05-001",
+      "handler": "SyntheticScale.ComplianceDSC.Toolchain03AuditMigrator.Services.DriftService01",
+      "strategy": "SyntheticScale.ComplianceDSC.Toolchain03AuditMigrator.Strategies.DriftStrategy01",
+      "action": "snapshot",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-03-audit-migrator-05-002",
+      "handler": "SyntheticScale.ComplianceDSC.Toolchain03AuditMigrator.Services.ResourceService02",
+      "strategy": "SyntheticScale.ComplianceDSC.Toolchain03AuditMigrator.Strategies.ResourceStrategy02",
+      "action": "evaluate",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-03-audit-migrator-05-003",
+      "handler": "SyntheticScale.ComplianceDSC.Toolchain03AuditMigrator.Services.AuditService03",
+      "strategy": "SyntheticScale.ComplianceDSC.Toolchain03AuditMigrator.Strategies.AuditStrategy03",
+      "action": "report",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-03-audit-migrator-05-004",
+      "handler": "SyntheticScale.ComplianceDSC.Toolchain03AuditMigrator.Services.StateService04",
+      "strategy": "SyntheticScale.ComplianceDSC.Toolchain03AuditMigrator.Strategies.StateStrategy04",
+      "action": "diff",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-03-audit-migrator-05-005",
+      "handler": "SyntheticScale.ComplianceDSC.Toolchain03AuditMigrator.Services.EvidenceService05",
+      "strategy": "SyntheticScale.ComplianceDSC.Toolchain03AuditMigrator.Strategies.EvidenceStrategy05",
+      "action": "baseline",
+      "priority": 6,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-03-audit-migrator-05-006",
+      "handler": "SyntheticScale.ComplianceDSC.Toolchain03AuditMigrator.Services.ConfigurationService06",
+      "strategy": "SyntheticScale.ComplianceDSC.Toolchain03AuditMigrator.Strategies.ConfigurationStrategy06",
+      "action": "remediate",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-03-audit-migrator-05-007",
+      "handler": "SyntheticScale.ComplianceDSC.Toolchain03AuditMigrator.Services.DriftService07",
+      "strategy": "SyntheticScale.ComplianceDSC.Toolchain03AuditMigrator.Strategies.DriftStrategy07",
+      "action": "snapshot",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-03-audit-migrator-05-008",
+      "handler": "SyntheticScale.ComplianceDSC.Toolchain03AuditMigrator.Services.ResourceService08",
+      "strategy": "SyntheticScale.ComplianceDSC.Toolchain03AuditMigrator.Strategies.ResourceStrategy08",
+      "action": "evaluate",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-03-audit-migrator-05-009",
+      "handler": "SyntheticScale.ComplianceDSC.Toolchain03AuditMigrator.Services.AuditService09",
+      "strategy": "SyntheticScale.ComplianceDSC.Toolchain03AuditMigrator.Strategies.AuditStrategy09",
+      "action": "report",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-03-audit-migrator-05-010",
+      "handler": "SyntheticScale.ComplianceDSC.Toolchain03AuditMigrator.Services.StateService10",
+      "strategy": "SyntheticScale.ComplianceDSC.Toolchain03AuditMigrator.Strategies.StateStrategy10",
+      "action": "diff",
+      "priority": 4,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-03-audit-migrator-05-011",
+      "handler": "SyntheticScale.ComplianceDSC.Toolchain03AuditMigrator.Services.EvidenceService11",
+      "strategy": "SyntheticScale.ComplianceDSC.Toolchain03AuditMigrator.Strategies.EvidenceStrategy11",
+      "action": "baseline",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-03-audit-migrator-05-012",
+      "handler": "SyntheticScale.ComplianceDSC.Toolchain03AuditMigrator.Services.ConfigurationService12",
+      "strategy": "SyntheticScale.ComplianceDSC.Toolchain03AuditMigrator.Strategies.ConfigurationStrategy12",
+      "action": "remediate",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-03-audit-migrator-05-013",
+      "handler": "SyntheticScale.ComplianceDSC.Toolchain03AuditMigrator.Services.DriftService13",
+      "strategy": "SyntheticScale.ComplianceDSC.Toolchain03AuditMigrator.Strategies.DriftStrategy13",
+      "action": "snapshot",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-03-audit-migrator-05-014",
+      "handler": "SyntheticScale.ComplianceDSC.Toolchain03AuditMigrator.Services.ResourceService14",
+      "strategy": "SyntheticScale.ComplianceDSC.Toolchain03AuditMigrator.Strategies.ResourceStrategy14",
+      "action": "evaluate",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-03-audit-migrator-05-015",
+      "handler": "SyntheticScale.ComplianceDSC.Toolchain03AuditMigrator.Services.AuditService15",
+      "strategy": "SyntheticScale.ComplianceDSC.Toolchain03AuditMigrator.Strategies.AuditStrategy15",
+      "action": "report",
+      "priority": 2,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-03-audit-migrator-05-016",
+      "handler": "SyntheticScale.ComplianceDSC.Toolchain03AuditMigrator.Services.StateService16",
+      "strategy": "SyntheticScale.ComplianceDSC.Toolchain03AuditMigrator.Strategies.StateStrategy16",
+      "action": "diff",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-03-audit-migrator-05-017",
+      "handler": "SyntheticScale.ComplianceDSC.Toolchain03AuditMigrator.Services.EvidenceService17",
+      "strategy": "SyntheticScale.ComplianceDSC.Toolchain03AuditMigrator.Strategies.EvidenceStrategy17",
+      "action": "baseline",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-03-audit-migrator-05-018",
+      "handler": "SyntheticScale.ComplianceDSC.Toolchain03AuditMigrator.Services.ConfigurationService18",
+      "strategy": "SyntheticScale.ComplianceDSC.Toolchain03AuditMigrator.Strategies.ConfigurationStrategy18",
+      "action": "remediate",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-03-audit-migrator-05-019",
+      "handler": "SyntheticScale.ComplianceDSC.Toolchain03AuditMigrator.Services.DriftService19",
+      "strategy": "SyntheticScale.ComplianceDSC.Toolchain03AuditMigrator.Strategies.DriftStrategy19",
+      "action": "snapshot",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-03-audit-migrator-05-020",
+      "handler": "SyntheticScale.ComplianceDSC.Toolchain03AuditMigrator.Services.ResourceService20",
+      "strategy": "SyntheticScale.ComplianceDSC.Toolchain03AuditMigrator.Strategies.ResourceStrategy20",
+      "action": "evaluate",
+      "priority": 7,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-03-audit-migrator-05-021",
+      "handler": "SyntheticScale.ComplianceDSC.Toolchain03AuditMigrator.Services.AuditService21",
+      "strategy": "SyntheticScale.ComplianceDSC.Toolchain03AuditMigrator.Strategies.AuditStrategy21",
+      "action": "report",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-03-audit-migrator-05-022",
+      "handler": "SyntheticScale.ComplianceDSC.Toolchain03AuditMigrator.Services.StateService22",
+      "strategy": "SyntheticScale.ComplianceDSC.Toolchain03AuditMigrator.Strategies.StateStrategy22",
+      "action": "diff",
+      "priority": 2,
+      "enabled": true
+    }
+  ]
+}

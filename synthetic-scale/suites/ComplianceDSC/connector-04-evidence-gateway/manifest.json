@@ -1,0 +1,119 @@
+{
+  "contract": "PackManifest",
+  "schemaVersion": "1.0",
+  "suite": "ComplianceDSC",
+  "packId": "connector-04-evidence-gateway",
+  "displayName": "Connector 04 Evidence Gateway",
+  "description": "Connector 04 Evidence Gateway handles policy baselines, DSC resources, configuration drift, and compliance reporting flows centered on drift, resource, audit.",
+  "archetype": "ConnectorPack",
+  "integrationMode": "isolated",
+  "sizeBudget": {
+    "targetFiles": 260,
+    "targetLines": 120000
+  },
+  "domainNouns": [
+    "Drift",
+    "Resource",
+    "Audit",
+    "State",
+    "Evidence",
+    "Report"
+  ],
+  "behaviors": [
+    "snapshot",
+    "evaluate",
+    "report",
+    "diff",
+    "baseline",
+    "audit"
+  ],
+  "inheritanceTree": {
+    "csharp": [
+      "PackAgentBase<TContext, TResult>",
+      "ExecutionCoordinatorBase",
+      "PipelineStrategyBase<TState>"
+    ],
+    "native": [
+      "pack_runtime_state",
+      "pack_provider_vtable",
+      "pack_module_adapter"
+    ]
+  },
+  "settings": [
+    {
+      "name": "driftPolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how drift data is processed during snapshot flows."
+    },
+    {
+      "name": "resourcePolicy",
+      "type": "int",
+      "default": 13,
+      "description": "Controls how resource data is processed during evaluate flows."
+    },
+    {
+      "name": "auditPolicy",
+      "type": "string",
+      "default": "audit",
+      "description": "Controls how audit data is processed during report flows."
+    },
+    {
+      "name": "statePolicy",
+      "type": "enum",
+      "default": "StateMode",
+      "description": "Controls how state data is processed during diff flows."
+    },
+    {
+      "name": "evidencePolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how evidence data is processed during baseline flows."
+    },
+    {
+      "name": "reportPolicy",
+      "type": "int",
+      "default": 17,
+      "description": "Controls how report data is processed during audit flows."
+    }
+  ],
+  "resources": [
+    "DriftResource",
+    "ResourceResource",
+    "AuditResource",
+    "StateResource",
+    "EvidenceResource",
+    "ReportResource"
+  ],
+  "dependencies": [
+    "compliancedsc.shared.contracts",
+    "compliancedsc.shared.telemetry",
+    "connector-03-audit-connector"
+  ],
+  "tests": [
+    "Validate drift reconciliation under snapshot flows",
+    "Validate resource reconciliation under evaluate flows",
+    "Validate audit reconciliation under report flows",
+    "Validate state reconciliation under diff flows"
+  ],
+  "schemas": [
+    "DriftSchema",
+    "ResourceSchema",
+    "AuditSchema",
+    "StateSchema"
+  ],
+  "generatedArtifacts": {
+    "expectedFiles": 260,
+    "targetLines": 120000,
+    "templateRef": "templates/ConnectorPack.template.json",
+    "graphStressors": [
+      "duplicate-type-names",
+      "partial-classes",
+      "generic-repositories",
+      "xaml-code-behind",
+      "com-style-idl",
+      "schema-to-code-links",
+      "test-production-mirror"
+    ]
+  }
+}

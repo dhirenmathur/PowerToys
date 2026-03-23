@@ -1,0 +1,205 @@
+{
+  "packId": "connector-07-baseline-broker",
+  "rules": [
+    {
+      "id": "connector-07-baseline-broker-06-000",
+      "handler": "SyntheticScale.ComplianceDSC.Connector07BaselineBroker.Services.StateService00",
+      "strategy": "SyntheticScale.ComplianceDSC.Connector07BaselineBroker.Strategies.StateStrategy00",
+      "action": "diff",
+      "priority": 1,
+      "enabled": false
+    },
+    {
+      "id": "connector-07-baseline-broker-06-001",
+      "handler": "SyntheticScale.ComplianceDSC.Connector07BaselineBroker.Services.EvidenceService01",
+      "strategy": "SyntheticScale.ComplianceDSC.Connector07BaselineBroker.Strategies.EvidenceStrategy01",
+      "action": "baseline",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "connector-07-baseline-broker-06-002",
+      "handler": "SyntheticScale.ComplianceDSC.Connector07BaselineBroker.Services.ReportService02",
+      "strategy": "SyntheticScale.ComplianceDSC.Connector07BaselineBroker.Strategies.ReportStrategy02",
+      "action": "audit",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "connector-07-baseline-broker-06-003",
+      "handler": "SyntheticScale.ComplianceDSC.Connector07BaselineBroker.Services.RemediationService03",
+      "strategy": "SyntheticScale.ComplianceDSC.Connector07BaselineBroker.Strategies.RemediationStrategy03",
+      "action": "enforce",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "connector-07-baseline-broker-06-004",
+      "handler": "SyntheticScale.ComplianceDSC.Connector07BaselineBroker.Services.TemplateService04",
+      "strategy": "SyntheticScale.ComplianceDSC.Connector07BaselineBroker.Strategies.TemplateStrategy04",
+      "action": "remediate",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "connector-07-baseline-broker-06-005",
+      "handler": "SyntheticScale.ComplianceDSC.Connector07BaselineBroker.Services.ControlService05",
+      "strategy": "SyntheticScale.ComplianceDSC.Connector07BaselineBroker.Strategies.ControlStrategy05",
+      "action": "snapshot",
+      "priority": 6,
+      "enabled": false
+    },
+    {
+      "id": "connector-07-baseline-broker-06-006",
+      "handler": "SyntheticScale.ComplianceDSC.Connector07BaselineBroker.Services.StateService06",
+      "strategy": "SyntheticScale.ComplianceDSC.Connector07BaselineBroker.Strategies.StateStrategy06",
+      "action": "diff",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "connector-07-baseline-broker-06-007",
+      "handler": "SyntheticScale.ComplianceDSC.Connector07BaselineBroker.Services.EvidenceService07",
+      "strategy": "SyntheticScale.ComplianceDSC.Connector07BaselineBroker.Strategies.EvidenceStrategy07",
+      "action": "baseline",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "connector-07-baseline-broker-06-008",
+      "handler": "SyntheticScale.ComplianceDSC.Connector07BaselineBroker.Services.ReportService08",
+      "strategy": "SyntheticScale.ComplianceDSC.Connector07BaselineBroker.Strategies.ReportStrategy08",
+      "action": "audit",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "connector-07-baseline-broker-06-009",
+      "handler": "SyntheticScale.ComplianceDSC.Connector07BaselineBroker.Services.RemediationService09",
+      "strategy": "SyntheticScale.ComplianceDSC.Connector07BaselineBroker.Strategies.RemediationStrategy09",
+      "action": "enforce",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "connector-07-baseline-broker-06-010",
+      "handler": "SyntheticScale.ComplianceDSC.Connector07BaselineBroker.Services.TemplateService10",
+      "strategy": "SyntheticScale.ComplianceDSC.Connector07BaselineBroker.Strategies.TemplateStrategy10",
+      "action": "remediate",
+      "priority": 4,
+      "enabled": false
+    },
+    {
+      "id": "connector-07-baseline-broker-06-011",
+      "handler": "SyntheticScale.ComplianceDSC.Connector07BaselineBroker.Services.ControlService11",
+      "strategy": "SyntheticScale.ComplianceDSC.Connector07BaselineBroker.Strategies.ControlStrategy11",
+      "action": "snapshot",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "connector-07-baseline-broker-06-012",
+      "handler": "SyntheticScale.ComplianceDSC.Connector07BaselineBroker.Services.StateService12",
+      "strategy": "SyntheticScale.ComplianceDSC.Connector07BaselineBroker.Strategies.StateStrategy12",
+      "action": "diff",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "connector-07-baseline-broker-06-013",
+      "handler": "SyntheticScale.ComplianceDSC.Connector07BaselineBroker.Services.EvidenceService13",
+      "strategy": "SyntheticScale.ComplianceDSC.Connector07BaselineBroker.Strategies.EvidenceStrategy13",
+      "action": "baseline",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "connector-07-baseline-broker-06-014",
+      "handler": "SyntheticScale.ComplianceDSC.Connector07BaselineBroker.Services.ReportService14",
+      "strategy": "SyntheticScale.ComplianceDSC.Connector07BaselineBroker.Strategies.ReportStrategy14",
+      "action": "audit",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "connector-07-baseline-broker-06-015",
+      "handler": "SyntheticScale.ComplianceDSC.Connector07BaselineBroker.Services.RemediationService15",
+      "strategy": "SyntheticScale.ComplianceDSC.Connector07BaselineBroker.Strategies.RemediationStrategy15",
+      "action": "enforce",
+      "priority": 2,
+      "enabled": false
+    },
+    {
+      "id": "connector-07-baseline-broker-06-016",
+      "handler": "SyntheticScale.ComplianceDSC.Connector07BaselineBroker.Services.TemplateService16",
+      "strategy": "SyntheticScale.ComplianceDSC.Connector07BaselineBroker.Strategies.TemplateStrategy16",
+      "action": "remediate",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "connector-07-baseline-broker-06-017",
+      "handler": "SyntheticScale.ComplianceDSC.Connector07BaselineBroker.Services.ControlService17",
+      "strategy": "SyntheticScale.ComplianceDSC.Connector07BaselineBroker.Strategies.ControlStrategy17",
+      "action": "snapshot",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "connector-07-baseline-broker-06-018",
+      "handler": "SyntheticScale.ComplianceDSC.Connector07BaselineBroker.Services.StateService18",
+      "strategy": "SyntheticScale.ComplianceDSC.Connector07BaselineBroker.Strategies.StateStrategy18",
+      "action": "diff",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "connector-07-baseline-broker-06-019",
+      "handler": "SyntheticScale.ComplianceDSC.Connector07BaselineBroker.Services.EvidenceService19",
+      "strategy": "SyntheticScale.ComplianceDSC.Connector07BaselineBroker.Strategies.EvidenceStrategy19",
+      "action": "baseline",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "connector-07-baseline-broker-06-020",
+      "handler": "SyntheticScale.ComplianceDSC.Connector07BaselineBroker.Services.ReportService20",
+      "strategy": "SyntheticScale.ComplianceDSC.Connector07BaselineBroker.Strategies.ReportStrategy20",
+      "action": "audit",
+      "priority": 7,
+      "enabled": false
+    },
+    {
+      "id": "connector-07-baseline-broker-06-021",
+      "handler": "SyntheticScale.ComplianceDSC.Connector07BaselineBroker.Services.RemediationService21",
+      "strategy": "SyntheticScale.ComplianceDSC.Connector07BaselineBroker.Strategies.RemediationStrategy21",
+      "action": "enforce",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "connector-07-baseline-broker-06-022",
+      "handler": "SyntheticScale.ComplianceDSC.Connector07BaselineBroker.Services.TemplateService22",
+      "strategy": "SyntheticScale.ComplianceDSC.Connector07BaselineBroker.Strategies.TemplateStrategy22",
+      "action": "remediate",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "connector-07-baseline-broker-06-023",
+      "handler": "SyntheticScale.ComplianceDSC.Connector07BaselineBroker.Services.ControlService23",
+      "strategy": "SyntheticScale.ComplianceDSC.Connector07BaselineBroker.Strategies.ControlStrategy23",
+      "action": "snapshot",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "connector-07-baseline-broker-06-024",
+      "handler": "SyntheticScale.ComplianceDSC.Connector07BaselineBroker.Services.StateService24",
+      "strategy": "SyntheticScale.ComplianceDSC.Connector07BaselineBroker.Strategies.StateStrategy24",
+      "action": "diff",
+      "priority": 4,
+      "enabled": true
+    }
+  ]
+}

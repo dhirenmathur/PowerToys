@@ -1,0 +1,88 @@
+CREATE TABLE IF NOT EXISTS pack_interactive_06_remediation_control_01 (
+    id INTEGER PRIMARY KEY,
+    pack_id TEXT NOT NULL,
+    noun TEXT NOT NULL,
+    verb TEXT NOT NULL,
+    weight INTEGER NOT NULL
+);
+
+INSERT INTO pack_interactive_06_remediation_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-remediation-control', 'audit', 'report', 1);
+INSERT INTO pack_interactive_06_remediation_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-remediation-control', 'state', 'diff', 2);
+INSERT INTO pack_interactive_06_remediation_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-remediation-control', 'evidence', 'baseline', 3);
+INSERT INTO pack_interactive_06_remediation_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-remediation-control', 'report', 'audit', 4);
+INSERT INTO pack_interactive_06_remediation_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-remediation-control', 'remediation', 'enforce', 5);
+INSERT INTO pack_interactive_06_remediation_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-remediation-control', 'template', 'remediate', 6);
+INSERT INTO pack_interactive_06_remediation_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-remediation-control', 'audit', 'report', 7);
+INSERT INTO pack_interactive_06_remediation_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-remediation-control', 'state', 'diff', 8);
+INSERT INTO pack_interactive_06_remediation_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-remediation-control', 'evidence', 'baseline', 9);
+INSERT INTO pack_interactive_06_remediation_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-remediation-control', 'report', 'audit', 10);
+INSERT INTO pack_interactive_06_remediation_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-remediation-control', 'remediation', 'enforce', 11);
+INSERT INTO pack_interactive_06_remediation_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-remediation-control', 'template', 'remediate', 12);
+INSERT INTO pack_interactive_06_remediation_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-remediation-control', 'audit', 'report', 13);
+INSERT INTO pack_interactive_06_remediation_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-remediation-control', 'state', 'diff', 14);
+INSERT INTO pack_interactive_06_remediation_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-remediation-control', 'evidence', 'baseline', 15);
+INSERT INTO pack_interactive_06_remediation_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-remediation-control', 'report', 'audit', 16);
+INSERT INTO pack_interactive_06_remediation_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-remediation-control', 'remediation', 'enforce', 17);
+INSERT INTO pack_interactive_06_remediation_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-remediation-control', 'template', 'remediate', 1);
+INSERT INTO pack_interactive_06_remediation_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-remediation-control', 'audit', 'report', 2);
+INSERT INTO pack_interactive_06_remediation_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-remediation-control', 'state', 'diff', 3);
+INSERT INTO pack_interactive_06_remediation_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-remediation-control', 'evidence', 'baseline', 4);
+INSERT INTO pack_interactive_06_remediation_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-remediation-control', 'report', 'audit', 5);
+INSERT INTO pack_interactive_06_remediation_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-remediation-control', 'remediation', 'enforce', 6);
+INSERT INTO pack_interactive_06_remediation_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-remediation-control', 'template', 'remediate', 7);
+INSERT INTO pack_interactive_06_remediation_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-remediation-control', 'audit', 'report', 8);
+INSERT INTO pack_interactive_06_remediation_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-remediation-control', 'state', 'diff', 9);
+INSERT INTO pack_interactive_06_remediation_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-remediation-control', 'evidence', 'baseline', 10);
+INSERT INTO pack_interactive_06_remediation_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-remediation-control', 'report', 'audit', 11);
+INSERT INTO pack_interactive_06_remediation_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-remediation-control', 'remediation', 'enforce', 12);
+INSERT INTO pack_interactive_06_remediation_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-remediation-control', 'template', 'remediate', 13);
+INSERT INTO pack_interactive_06_remediation_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-remediation-control', 'audit', 'report', 14);
+INSERT INTO pack_interactive_06_remediation_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-remediation-control', 'state', 'diff', 15);
+INSERT INTO pack_interactive_06_remediation_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-remediation-control', 'evidence', 'baseline', 16);
+INSERT INTO pack_interactive_06_remediation_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-remediation-control', 'report', 'audit', 17);
+INSERT INTO pack_interactive_06_remediation_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-remediation-control', 'remediation', 'enforce', 1);
+INSERT INTO pack_interactive_06_remediation_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-remediation-control', 'template', 'remediate', 2);
+INSERT INTO pack_interactive_06_remediation_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-remediation-control', 'audit', 'report', 3);
+INSERT INTO pack_interactive_06_remediation_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-remediation-control', 'state', 'diff', 4);
+INSERT INTO pack_interactive_06_remediation_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-remediation-control', 'evidence', 'baseline', 5);
+INSERT INTO pack_interactive_06_remediation_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-remediation-control', 'report', 'audit', 6);
+INSERT INTO pack_interactive_06_remediation_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-remediation-control', 'remediation', 'enforce', 7);
+INSERT INTO pack_interactive_06_remediation_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-remediation-control', 'template', 'remediate', 8);
+INSERT INTO pack_interactive_06_remediation_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-remediation-control', 'audit', 'report', 9);
+INSERT INTO pack_interactive_06_remediation_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-remediation-control', 'state', 'diff', 10);
+INSERT INTO pack_interactive_06_remediation_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-remediation-control', 'evidence', 'baseline', 11);
+INSERT INTO pack_interactive_06_remediation_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-remediation-control', 'report', 'audit', 12);
+INSERT INTO pack_interactive_06_remediation_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-remediation-control', 'remediation', 'enforce', 13);
+INSERT INTO pack_interactive_06_remediation_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-remediation-control', 'template', 'remediate', 14);
+INSERT INTO pack_interactive_06_remediation_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-remediation-control', 'audit', 'report', 15);
+INSERT INTO pack_interactive_06_remediation_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-remediation-control', 'state', 'diff', 16);
+INSERT INTO pack_interactive_06_remediation_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-remediation-control', 'evidence', 'baseline', 17);
+INSERT INTO pack_interactive_06_remediation_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-remediation-control', 'report', 'audit', 1);
+INSERT INTO pack_interactive_06_remediation_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-remediation-control', 'remediation', 'enforce', 2);
+INSERT INTO pack_interactive_06_remediation_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-remediation-control', 'template', 'remediate', 3);
+INSERT INTO pack_interactive_06_remediation_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-remediation-control', 'audit', 'report', 4);
+INSERT INTO pack_interactive_06_remediation_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-remediation-control', 'state', 'diff', 5);
+INSERT INTO pack_interactive_06_remediation_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-remediation-control', 'evidence', 'baseline', 6);
+INSERT INTO pack_interactive_06_remediation_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-remediation-control', 'report', 'audit', 7);
+INSERT INTO pack_interactive_06_remediation_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-remediation-control', 'remediation', 'enforce', 8);
+INSERT INTO pack_interactive_06_remediation_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-remediation-control', 'template', 'remediate', 9);
+INSERT INTO pack_interactive_06_remediation_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-remediation-control', 'audit', 'report', 10);
+INSERT INTO pack_interactive_06_remediation_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-remediation-control', 'state', 'diff', 11);
+INSERT INTO pack_interactive_06_remediation_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-remediation-control', 'evidence', 'baseline', 12);
+INSERT INTO pack_interactive_06_remediation_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-remediation-control', 'report', 'audit', 13);
+INSERT INTO pack_interactive_06_remediation_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-remediation-control', 'remediation', 'enforce', 14);
+INSERT INTO pack_interactive_06_remediation_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-remediation-control', 'template', 'remediate', 15);
+INSERT INTO pack_interactive_06_remediation_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-remediation-control', 'audit', 'report', 16);
+INSERT INTO pack_interactive_06_remediation_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-remediation-control', 'state', 'diff', 17);
+INSERT INTO pack_interactive_06_remediation_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-remediation-control', 'evidence', 'baseline', 1);
+INSERT INTO pack_interactive_06_remediation_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-remediation-control', 'report', 'audit', 2);
+INSERT INTO pack_interactive_06_remediation_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-remediation-control', 'remediation', 'enforce', 3);
+INSERT INTO pack_interactive_06_remediation_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-remediation-control', 'template', 'remediate', 4);
+INSERT INTO pack_interactive_06_remediation_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-remediation-control', 'audit', 'report', 5);
+INSERT INTO pack_interactive_06_remediation_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-remediation-control', 'state', 'diff', 6);
+INSERT INTO pack_interactive_06_remediation_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-remediation-control', 'evidence', 'baseline', 7);
+INSERT INTO pack_interactive_06_remediation_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-remediation-control', 'report', 'audit', 8);
+INSERT INTO pack_interactive_06_remediation_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-remediation-control', 'remediation', 'enforce', 9);
+INSERT INTO pack_interactive_06_remediation_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-remediation-control', 'template', 'remediate', 10);
+INSERT INTO pack_interactive_06_remediation_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-remediation-control', 'audit', 'report', 11);
+INSERT INTO pack_interactive_06_remediation_control_01 (pack_id, noun, verb, weight) VALUES ('interactive-06-remediation-control', 'state', 'diff', 12);

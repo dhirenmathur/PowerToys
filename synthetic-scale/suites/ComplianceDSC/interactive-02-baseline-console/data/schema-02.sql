@@ -1,0 +1,88 @@
+CREATE TABLE IF NOT EXISTS pack_interactive_02_baseline_console_02 (
+    id INTEGER PRIMARY KEY,
+    pack_id TEXT NOT NULL,
+    noun TEXT NOT NULL,
+    verb TEXT NOT NULL,
+    weight INTEGER NOT NULL
+);
+
+INSERT INTO pack_interactive_02_baseline_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-baseline-console', 'baseline', 'enforce', 1);
+INSERT INTO pack_interactive_02_baseline_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-baseline-console', 'configuration', 'remediate', 2);
+INSERT INTO pack_interactive_02_baseline_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-baseline-console', 'drift', 'snapshot', 3);
+INSERT INTO pack_interactive_02_baseline_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-baseline-console', 'resource', 'evaluate', 4);
+INSERT INTO pack_interactive_02_baseline_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-baseline-console', 'audit', 'report', 5);
+INSERT INTO pack_interactive_02_baseline_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-baseline-console', 'state', 'diff', 6);
+INSERT INTO pack_interactive_02_baseline_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-baseline-console', 'baseline', 'enforce', 7);
+INSERT INTO pack_interactive_02_baseline_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-baseline-console', 'configuration', 'remediate', 8);
+INSERT INTO pack_interactive_02_baseline_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-baseline-console', 'drift', 'snapshot', 9);
+INSERT INTO pack_interactive_02_baseline_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-baseline-console', 'resource', 'evaluate', 10);
+INSERT INTO pack_interactive_02_baseline_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-baseline-console', 'audit', 'report', 11);
+INSERT INTO pack_interactive_02_baseline_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-baseline-console', 'state', 'diff', 12);
+INSERT INTO pack_interactive_02_baseline_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-baseline-console', 'baseline', 'enforce', 13);
+INSERT INTO pack_interactive_02_baseline_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-baseline-console', 'configuration', 'remediate', 14);
+INSERT INTO pack_interactive_02_baseline_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-baseline-console', 'drift', 'snapshot', 15);
+INSERT INTO pack_interactive_02_baseline_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-baseline-console', 'resource', 'evaluate', 16);
+INSERT INTO pack_interactive_02_baseline_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-baseline-console', 'audit', 'report', 17);
+INSERT INTO pack_interactive_02_baseline_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-baseline-console', 'state', 'diff', 1);
+INSERT INTO pack_interactive_02_baseline_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-baseline-console', 'baseline', 'enforce', 2);
+INSERT INTO pack_interactive_02_baseline_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-baseline-console', 'configuration', 'remediate', 3);
+INSERT INTO pack_interactive_02_baseline_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-baseline-console', 'drift', 'snapshot', 4);
+INSERT INTO pack_interactive_02_baseline_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-baseline-console', 'resource', 'evaluate', 5);
+INSERT INTO pack_interactive_02_baseline_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-baseline-console', 'audit', 'report', 6);
+INSERT INTO pack_interactive_02_baseline_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-baseline-console', 'state', 'diff', 7);
+INSERT INTO pack_interactive_02_baseline_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-baseline-console', 'baseline', 'enforce', 8);
+INSERT INTO pack_interactive_02_baseline_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-baseline-console', 'configuration', 'remediate', 9);
+INSERT INTO pack_interactive_02_baseline_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-baseline-console', 'drift', 'snapshot', 10);
+INSERT INTO pack_interactive_02_baseline_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-baseline-console', 'resource', 'evaluate', 11);
+INSERT INTO pack_interactive_02_baseline_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-baseline-console', 'audit', 'report', 12);
+INSERT INTO pack_interactive_02_baseline_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-baseline-console', 'state', 'diff', 13);
+INSERT INTO pack_interactive_02_baseline_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-baseline-console', 'baseline', 'enforce', 14);
+INSERT INTO pack_interactive_02_baseline_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-baseline-console', 'configuration', 'remediate', 15);
+INSERT INTO pack_interactive_02_baseline_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-baseline-console', 'drift', 'snapshot', 16);
+INSERT INTO pack_interactive_02_baseline_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-baseline-console', 'resource', 'evaluate', 17);
+INSERT INTO pack_interactive_02_baseline_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-baseline-console', 'audit', 'report', 1);
+INSERT INTO pack_interactive_02_baseline_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-baseline-console', 'state', 'diff', 2);
+INSERT INTO pack_interactive_02_baseline_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-baseline-console', 'baseline', 'enforce', 3);
+INSERT INTO pack_interactive_02_baseline_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-baseline-console', 'configuration', 'remediate', 4);
+INSERT INTO pack_interactive_02_baseline_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-baseline-console', 'drift', 'snapshot', 5);
+INSERT INTO pack_interactive_02_baseline_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-baseline-console', 'resource', 'evaluate', 6);
+INSERT INTO pack_interactive_02_baseline_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-baseline-console', 'audit', 'report', 7);
+INSERT INTO pack_interactive_02_baseline_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-baseline-console', 'state', 'diff', 8);
+INSERT INTO pack_interactive_02_baseline_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-baseline-console', 'baseline', 'enforce', 9);
+INSERT INTO pack_interactive_02_baseline_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-baseline-console', 'configuration', 'remediate', 10);
+INSERT INTO pack_interactive_02_baseline_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-baseline-console', 'drift', 'snapshot', 11);
+INSERT INTO pack_interactive_02_baseline_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-baseline-console', 'resource', 'evaluate', 12);
+INSERT INTO pack_interactive_02_baseline_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-baseline-console', 'audit', 'report', 13);
+INSERT INTO pack_interactive_02_baseline_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-baseline-console', 'state', 'diff', 14);
+INSERT INTO pack_interactive_02_baseline_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-baseline-console', 'baseline', 'enforce', 15);
+INSERT INTO pack_interactive_02_baseline_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-baseline-console', 'configuration', 'remediate', 16);
+INSERT INTO pack_interactive_02_baseline_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-baseline-console', 'drift', 'snapshot', 17);
+INSERT INTO pack_interactive_02_baseline_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-baseline-console', 'resource', 'evaluate', 1);
+INSERT INTO pack_interactive_02_baseline_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-baseline-console', 'audit', 'report', 2);
+INSERT INTO pack_interactive_02_baseline_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-baseline-console', 'state', 'diff', 3);
+INSERT INTO pack_interactive_02_baseline_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-baseline-console', 'baseline', 'enforce', 4);
+INSERT INTO pack_interactive_02_baseline_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-baseline-console', 'configuration', 'remediate', 5);
+INSERT INTO pack_interactive_02_baseline_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-baseline-console', 'drift', 'snapshot', 6);
+INSERT INTO pack_interactive_02_baseline_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-baseline-console', 'resource', 'evaluate', 7);
+INSERT INTO pack_interactive_02_baseline_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-baseline-console', 'audit', 'report', 8);
+INSERT INTO pack_interactive_02_baseline_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-baseline-console', 'state', 'diff', 9);
+INSERT INTO pack_interactive_02_baseline_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-baseline-console', 'baseline', 'enforce', 10);
+INSERT INTO pack_interactive_02_baseline_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-baseline-console', 'configuration', 'remediate', 11);
+INSERT INTO pack_interactive_02_baseline_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-baseline-console', 'drift', 'snapshot', 12);
+INSERT INTO pack_interactive_02_baseline_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-baseline-console', 'resource', 'evaluate', 13);
+INSERT INTO pack_interactive_02_baseline_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-baseline-console', 'audit', 'report', 14);
+INSERT INTO pack_interactive_02_baseline_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-baseline-console', 'state', 'diff', 15);
+INSERT INTO pack_interactive_02_baseline_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-baseline-console', 'baseline', 'enforce', 16);
+INSERT INTO pack_interactive_02_baseline_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-baseline-console', 'configuration', 'remediate', 17);
+INSERT INTO pack_interactive_02_baseline_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-baseline-console', 'drift', 'snapshot', 1);
+INSERT INTO pack_interactive_02_baseline_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-baseline-console', 'resource', 'evaluate', 2);
+INSERT INTO pack_interactive_02_baseline_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-baseline-console', 'audit', 'report', 3);
+INSERT INTO pack_interactive_02_baseline_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-baseline-console', 'state', 'diff', 4);
+INSERT INTO pack_interactive_02_baseline_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-baseline-console', 'baseline', 'enforce', 5);
+INSERT INTO pack_interactive_02_baseline_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-baseline-console', 'configuration', 'remediate', 6);
+INSERT INTO pack_interactive_02_baseline_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-baseline-console', 'drift', 'snapshot', 7);
+INSERT INTO pack_interactive_02_baseline_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-baseline-console', 'resource', 'evaluate', 8);
+INSERT INTO pack_interactive_02_baseline_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-baseline-console', 'audit', 'report', 9);
+INSERT INTO pack_interactive_02_baseline_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-baseline-console', 'state', 'diff', 10);
+INSERT INTO pack_interactive_02_baseline_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-baseline-console', 'baseline', 'enforce', 11);
+INSERT INTO pack_interactive_02_baseline_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-baseline-console', 'configuration', 'remediate', 12);

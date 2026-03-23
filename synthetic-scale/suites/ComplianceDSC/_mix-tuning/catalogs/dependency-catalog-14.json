@@ -1,0 +1,605 @@
+{
+  "packId": "compliancedsc-catalog-14",
+  "rules": [
+    {
+      "id": "compliancedsc-catalog-14-14-000",
+      "handler": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Services.PolicyService00",
+      "strategy": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Strategies.PolicyStrategy00",
+      "action": "audit",
+      "priority": 1,
+      "enabled": false
+    },
+    {
+      "id": "compliancedsc-catalog-14-14-001",
+      "handler": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Services.BaselineService01",
+      "strategy": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Strategies.BaselineStrategy01",
+      "action": "enforce",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "compliancedsc-catalog-14-14-002",
+      "handler": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Services.ConfigurationService02",
+      "strategy": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Strategies.ConfigurationStrategy02",
+      "action": "remediate",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "compliancedsc-catalog-14-14-003",
+      "handler": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Services.DriftService03",
+      "strategy": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Strategies.DriftStrategy03",
+      "action": "snapshot",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "compliancedsc-catalog-14-14-004",
+      "handler": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Services.ResourceService04",
+      "strategy": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Strategies.ResourceStrategy04",
+      "action": "evaluate",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "compliancedsc-catalog-14-14-005",
+      "handler": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Services.AuditService05",
+      "strategy": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Strategies.AuditStrategy05",
+      "action": "report",
+      "priority": 6,
+      "enabled": false
+    },
+    {
+      "id": "compliancedsc-catalog-14-14-006",
+      "handler": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Services.StateService06",
+      "strategy": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Strategies.StateStrategy06",
+      "action": "diff",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "compliancedsc-catalog-14-14-007",
+      "handler": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Services.EvidenceService07",
+      "strategy": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Strategies.EvidenceStrategy07",
+      "action": "baseline",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "compliancedsc-catalog-14-14-008",
+      "handler": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Services.ReportService08",
+      "strategy": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Strategies.ReportStrategy08",
+      "action": "audit",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "compliancedsc-catalog-14-14-009",
+      "handler": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Services.RemediationService09",
+      "strategy": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Strategies.RemediationStrategy09",
+      "action": "enforce",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "compliancedsc-catalog-14-14-010",
+      "handler": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Services.TemplateService10",
+      "strategy": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Strategies.TemplateStrategy10",
+      "action": "remediate",
+      "priority": 4,
+      "enabled": false
+    },
+    {
+      "id": "compliancedsc-catalog-14-14-011",
+      "handler": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Services.ControlService11",
+      "strategy": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Strategies.ControlStrategy11",
+      "action": "snapshot",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "compliancedsc-catalog-14-14-012",
+      "handler": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Services.PolicyService12",
+      "strategy": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Strategies.PolicyStrategy12",
+      "action": "evaluate",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "compliancedsc-catalog-14-14-013",
+      "handler": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Services.BaselineService13",
+      "strategy": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Strategies.BaselineStrategy13",
+      "action": "report",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "compliancedsc-catalog-14-14-014",
+      "handler": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Services.ConfigurationService14",
+      "strategy": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Strategies.ConfigurationStrategy14",
+      "action": "diff",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "compliancedsc-catalog-14-14-015",
+      "handler": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Services.DriftService15",
+      "strategy": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Strategies.DriftStrategy15",
+      "action": "baseline",
+      "priority": 2,
+      "enabled": false
+    },
+    {
+      "id": "compliancedsc-catalog-14-14-016",
+      "handler": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Services.ResourceService16",
+      "strategy": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Strategies.ResourceStrategy16",
+      "action": "audit",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "compliancedsc-catalog-14-14-017",
+      "handler": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Services.AuditService17",
+      "strategy": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Strategies.AuditStrategy17",
+      "action": "enforce",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "compliancedsc-catalog-14-14-018",
+      "handler": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Services.StateService18",
+      "strategy": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Strategies.StateStrategy18",
+      "action": "remediate",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "compliancedsc-catalog-14-14-019",
+      "handler": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Services.EvidenceService19",
+      "strategy": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Strategies.EvidenceStrategy19",
+      "action": "snapshot",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "compliancedsc-catalog-14-14-020",
+      "handler": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Services.ReportService20",
+      "strategy": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Strategies.ReportStrategy20",
+      "action": "evaluate",
+      "priority": 7,
+      "enabled": false
+    },
+    {
+      "id": "compliancedsc-catalog-14-14-021",
+      "handler": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Services.RemediationService21",
+      "strategy": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Strategies.RemediationStrategy21",
+      "action": "report",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "compliancedsc-catalog-14-14-022",
+      "handler": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Services.TemplateService22",
+      "strategy": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Strategies.TemplateStrategy22",
+      "action": "diff",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "compliancedsc-catalog-14-14-023",
+      "handler": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Services.ControlService23",
+      "strategy": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Strategies.ControlStrategy23",
+      "action": "baseline",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "compliancedsc-catalog-14-14-024",
+      "handler": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Services.PolicyService24",
+      "strategy": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Strategies.PolicyStrategy24",
+      "action": "audit",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "compliancedsc-catalog-14-14-025",
+      "handler": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Services.BaselineService25",
+      "strategy": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Strategies.BaselineStrategy25",
+      "action": "enforce",
+      "priority": 5,
+      "enabled": false
+    },
+    {
+      "id": "compliancedsc-catalog-14-14-026",
+      "handler": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Services.ConfigurationService26",
+      "strategy": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Strategies.ConfigurationStrategy26",
+      "action": "remediate",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "compliancedsc-catalog-14-14-027",
+      "handler": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Services.DriftService27",
+      "strategy": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Strategies.DriftStrategy27",
+      "action": "snapshot",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "compliancedsc-catalog-14-14-028",
+      "handler": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Services.ResourceService28",
+      "strategy": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Strategies.ResourceStrategy28",
+      "action": "evaluate",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "compliancedsc-catalog-14-14-029",
+      "handler": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Services.AuditService29",
+      "strategy": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Strategies.AuditStrategy29",
+      "action": "report",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "compliancedsc-catalog-14-14-030",
+      "handler": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Services.StateService30",
+      "strategy": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Strategies.StateStrategy30",
+      "action": "diff",
+      "priority": 3,
+      "enabled": false
+    },
+    {
+      "id": "compliancedsc-catalog-14-14-031",
+      "handler": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Services.EvidenceService31",
+      "strategy": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Strategies.EvidenceStrategy31",
+      "action": "baseline",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "compliancedsc-catalog-14-14-032",
+      "handler": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Services.ReportService32",
+      "strategy": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Strategies.ReportStrategy32",
+      "action": "audit",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "compliancedsc-catalog-14-14-033",
+      "handler": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Services.RemediationService33",
+      "strategy": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Strategies.RemediationStrategy33",
+      "action": "enforce",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "compliancedsc-catalog-14-14-034",
+      "handler": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Services.TemplateService34",
+      "strategy": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Strategies.TemplateStrategy34",
+      "action": "remediate",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "compliancedsc-catalog-14-14-035",
+      "handler": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Services.ControlService35",
+      "strategy": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Strategies.ControlStrategy35",
+      "action": "snapshot",
+      "priority": 1,
+      "enabled": false
+    },
+    {
+      "id": "compliancedsc-catalog-14-14-036",
+      "handler": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Services.PolicyService36",
+      "strategy": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Strategies.PolicyStrategy36",
+      "action": "evaluate",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "compliancedsc-catalog-14-14-037",
+      "handler": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Services.BaselineService37",
+      "strategy": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Strategies.BaselineStrategy37",
+      "action": "report",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "compliancedsc-catalog-14-14-038",
+      "handler": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Services.ConfigurationService38",
+      "strategy": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Strategies.ConfigurationStrategy38",
+      "action": "diff",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "compliancedsc-catalog-14-14-039",
+      "handler": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Services.DriftService39",
+      "strategy": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Strategies.DriftStrategy39",
+      "action": "baseline",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "compliancedsc-catalog-14-14-040",
+      "handler": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Services.ResourceService40",
+      "strategy": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Strategies.ResourceStrategy40",
+      "action": "audit",
+      "priority": 6,
+      "enabled": false
+    },
+    {
+      "id": "compliancedsc-catalog-14-14-041",
+      "handler": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Services.AuditService41",
+      "strategy": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Strategies.AuditStrategy41",
+      "action": "enforce",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "compliancedsc-catalog-14-14-042",
+      "handler": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Services.StateService42",
+      "strategy": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Strategies.StateStrategy42",
+      "action": "remediate",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "compliancedsc-catalog-14-14-043",
+      "handler": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Services.EvidenceService43",
+      "strategy": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Strategies.EvidenceStrategy43",
+      "action": "snapshot",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "compliancedsc-catalog-14-14-044",
+      "handler": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Services.ReportService44",
+      "strategy": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Strategies.ReportStrategy44",
+      "action": "evaluate",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "compliancedsc-catalog-14-14-045",
+      "handler": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Services.RemediationService45",
+      "strategy": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Strategies.RemediationStrategy45",
+      "action": "report",
+      "priority": 4,
+      "enabled": false
+    },
+    {
+      "id": "compliancedsc-catalog-14-14-046",
+      "handler": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Services.TemplateService46",
+      "strategy": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Strategies.TemplateStrategy46",
+      "action": "diff",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "compliancedsc-catalog-14-14-047",
+      "handler": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Services.ControlService47",
+      "strategy": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Strategies.ControlStrategy47",
+      "action": "baseline",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "compliancedsc-catalog-14-14-048",
+      "handler": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Services.PolicyService48",
+      "strategy": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Strategies.PolicyStrategy48",
+      "action": "audit",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "compliancedsc-catalog-14-14-049",
+      "handler": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Services.BaselineService49",
+      "strategy": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Strategies.BaselineStrategy49",
+      "action": "enforce",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "compliancedsc-catalog-14-14-050",
+      "handler": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Services.ConfigurationService50",
+      "strategy": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Strategies.ConfigurationStrategy50",
+      "action": "remediate",
+      "priority": 2,
+      "enabled": false
+    },
+    {
+      "id": "compliancedsc-catalog-14-14-051",
+      "handler": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Services.DriftService51",
+      "strategy": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Strategies.DriftStrategy51",
+      "action": "snapshot",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "compliancedsc-catalog-14-14-052",
+      "handler": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Services.ResourceService52",
+      "strategy": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Strategies.ResourceStrategy52",
+      "action": "evaluate",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "compliancedsc-catalog-14-14-053",
+      "handler": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Services.AuditService53",
+      "strategy": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Strategies.AuditStrategy53",
+      "action": "report",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "compliancedsc-catalog-14-14-054",
+      "handler": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Services.StateService54",
+      "strategy": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Strategies.StateStrategy54",
+      "action": "diff",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "compliancedsc-catalog-14-14-055",
+      "handler": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Services.EvidenceService55",
+      "strategy": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Strategies.EvidenceStrategy55",
+      "action": "baseline",
+      "priority": 7,
+      "enabled": false
+    },
+    {
+      "id": "compliancedsc-catalog-14-14-056",
+      "handler": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Services.ReportService56",
+      "strategy": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Strategies.ReportStrategy56",
+      "action": "audit",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "compliancedsc-catalog-14-14-057",
+      "handler": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Services.RemediationService57",
+      "strategy": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Strategies.RemediationStrategy57",
+      "action": "enforce",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "compliancedsc-catalog-14-14-058",
+      "handler": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Services.TemplateService58",
+      "strategy": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Strategies.TemplateStrategy58",
+      "action": "remediate",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "compliancedsc-catalog-14-14-059",
+      "handler": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Services.ControlService59",
+      "strategy": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Strategies.ControlStrategy59",
+      "action": "snapshot",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "compliancedsc-catalog-14-14-060",
+      "handler": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Services.PolicyService60",
+      "strategy": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Strategies.PolicyStrategy60",
+      "action": "evaluate",
+      "priority": 5,
+      "enabled": false
+    },
+    {
+      "id": "compliancedsc-catalog-14-14-061",
+      "handler": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Services.BaselineService61",
+      "strategy": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Strategies.BaselineStrategy61",
+      "action": "report",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "compliancedsc-catalog-14-14-062",
+      "handler": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Services.ConfigurationService62",
+      "strategy": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Strategies.ConfigurationStrategy62",
+      "action": "diff",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "compliancedsc-catalog-14-14-063",
+      "handler": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Services.DriftService63",
+      "strategy": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Strategies.DriftStrategy63",
+      "action": "baseline",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "compliancedsc-catalog-14-14-064",
+      "handler": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Services.ResourceService64",
+      "strategy": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Strategies.ResourceStrategy64",
+      "action": "audit",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "compliancedsc-catalog-14-14-065",
+      "handler": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Services.AuditService65",
+      "strategy": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Strategies.AuditStrategy65",
+      "action": "enforce",
+      "priority": 3,
+      "enabled": false
+    },
+    {
+      "id": "compliancedsc-catalog-14-14-066",
+      "handler": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Services.StateService66",
+      "strategy": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Strategies.StateStrategy66",
+      "action": "remediate",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "compliancedsc-catalog-14-14-067",
+      "handler": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Services.EvidenceService67",
+      "strategy": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Strategies.EvidenceStrategy67",
+      "action": "snapshot",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "compliancedsc-catalog-14-14-068",
+      "handler": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Services.ReportService68",
+      "strategy": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Strategies.ReportStrategy68",
+      "action": "evaluate",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "compliancedsc-catalog-14-14-069",
+      "handler": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Services.RemediationService69",
+      "strategy": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Strategies.RemediationStrategy69",
+      "action": "report",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "compliancedsc-catalog-14-14-070",
+      "handler": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Services.TemplateService70",
+      "strategy": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Strategies.TemplateStrategy70",
+      "action": "diff",
+      "priority": 1,
+      "enabled": false
+    },
+    {
+      "id": "compliancedsc-catalog-14-14-071",
+      "handler": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Services.ControlService71",
+      "strategy": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Strategies.ControlStrategy71",
+      "action": "baseline",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "compliancedsc-catalog-14-14-072",
+      "handler": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Services.PolicyService72",
+      "strategy": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Strategies.PolicyStrategy72",
+      "action": "audit",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "compliancedsc-catalog-14-14-073",
+      "handler": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Services.BaselineService73",
+      "strategy": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Strategies.BaselineStrategy73",
+      "action": "enforce",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "compliancedsc-catalog-14-14-074",
+      "handler": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Services.ConfigurationService74",
+      "strategy": "SyntheticScale.ComplianceDSC.CompliancedscCatalog14.Strategies.ConfigurationStrategy74",
+      "action": "remediate",
+      "priority": 5,
+      "enabled": true
+    }
+  ]
+}

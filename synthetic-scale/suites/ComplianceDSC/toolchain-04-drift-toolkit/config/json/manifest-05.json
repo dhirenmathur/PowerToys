@@ -1,0 +1,189 @@
+{
+  "packId": "toolchain-04-drift-toolkit",
+  "rules": [
+    {
+      "id": "toolchain-04-drift-toolkit-05-000",
+      "handler": "SyntheticScale.ComplianceDSC.Toolchain04DriftToolkit.Services.DriftService00",
+      "strategy": "SyntheticScale.ComplianceDSC.Toolchain04DriftToolkit.Strategies.DriftStrategy00",
+      "action": "snapshot",
+      "priority": 1,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-04-drift-toolkit-05-001",
+      "handler": "SyntheticScale.ComplianceDSC.Toolchain04DriftToolkit.Services.ResourceService01",
+      "strategy": "SyntheticScale.ComplianceDSC.Toolchain04DriftToolkit.Strategies.ResourceStrategy01",
+      "action": "evaluate",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-04-drift-toolkit-05-002",
+      "handler": "SyntheticScale.ComplianceDSC.Toolchain04DriftToolkit.Services.AuditService02",
+      "strategy": "SyntheticScale.ComplianceDSC.Toolchain04DriftToolkit.Strategies.AuditStrategy02",
+      "action": "report",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-04-drift-toolkit-05-003",
+      "handler": "SyntheticScale.ComplianceDSC.Toolchain04DriftToolkit.Services.StateService03",
+      "strategy": "SyntheticScale.ComplianceDSC.Toolchain04DriftToolkit.Strategies.StateStrategy03",
+      "action": "diff",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-04-drift-toolkit-05-004",
+      "handler": "SyntheticScale.ComplianceDSC.Toolchain04DriftToolkit.Services.EvidenceService04",
+      "strategy": "SyntheticScale.ComplianceDSC.Toolchain04DriftToolkit.Strategies.EvidenceStrategy04",
+      "action": "baseline",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-04-drift-toolkit-05-005",
+      "handler": "SyntheticScale.ComplianceDSC.Toolchain04DriftToolkit.Services.ReportService05",
+      "strategy": "SyntheticScale.ComplianceDSC.Toolchain04DriftToolkit.Strategies.ReportStrategy05",
+      "action": "audit",
+      "priority": 6,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-04-drift-toolkit-05-006",
+      "handler": "SyntheticScale.ComplianceDSC.Toolchain04DriftToolkit.Services.DriftService06",
+      "strategy": "SyntheticScale.ComplianceDSC.Toolchain04DriftToolkit.Strategies.DriftStrategy06",
+      "action": "snapshot",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-04-drift-toolkit-05-007",
+      "handler": "SyntheticScale.ComplianceDSC.Toolchain04DriftToolkit.Services.ResourceService07",
+      "strategy": "SyntheticScale.ComplianceDSC.Toolchain04DriftToolkit.Strategies.ResourceStrategy07",
+      "action": "evaluate",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-04-drift-toolkit-05-008",
+      "handler": "SyntheticScale.ComplianceDSC.Toolchain04DriftToolkit.Services.AuditService08",
+      "strategy": "SyntheticScale.ComplianceDSC.Toolchain04DriftToolkit.Strategies.AuditStrategy08",
+      "action": "report",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-04-drift-toolkit-05-009",
+      "handler": "SyntheticScale.ComplianceDSC.Toolchain04DriftToolkit.Services.StateService09",
+      "strategy": "SyntheticScale.ComplianceDSC.Toolchain04DriftToolkit.Strategies.StateStrategy09",
+      "action": "diff",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-04-drift-toolkit-05-010",
+      "handler": "SyntheticScale.ComplianceDSC.Toolchain04DriftToolkit.Services.EvidenceService10",
+      "strategy": "SyntheticScale.ComplianceDSC.Toolchain04DriftToolkit.Strategies.EvidenceStrategy10",
+      "action": "baseline",
+      "priority": 4,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-04-drift-toolkit-05-011",
+      "handler": "SyntheticScale.ComplianceDSC.Toolchain04DriftToolkit.Services.ReportService11",
+      "strategy": "SyntheticScale.ComplianceDSC.Toolchain04DriftToolkit.Strategies.ReportStrategy11",
+      "action": "audit",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-04-drift-toolkit-05-012",
+      "handler": "SyntheticScale.ComplianceDSC.Toolchain04DriftToolkit.Services.DriftService12",
+      "strategy": "SyntheticScale.ComplianceDSC.Toolchain04DriftToolkit.Strategies.DriftStrategy12",
+      "action": "snapshot",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-04-drift-toolkit-05-013",
+      "handler": "SyntheticScale.ComplianceDSC.Toolchain04DriftToolkit.Services.ResourceService13",
+      "strategy": "SyntheticScale.ComplianceDSC.Toolchain04DriftToolkit.Strategies.ResourceStrategy13",
+      "action": "evaluate",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-04-drift-toolkit-05-014",
+      "handler": "SyntheticScale.ComplianceDSC.Toolchain04DriftToolkit.Services.AuditService14",
+      "strategy": "SyntheticScale.ComplianceDSC.Toolchain04DriftToolkit.Strategies.AuditStrategy14",
+      "action": "report",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-04-drift-toolkit-05-015",
+      "handler": "SyntheticScale.ComplianceDSC.Toolchain04DriftToolkit.Services.StateService15",
+      "strategy": "SyntheticScale.ComplianceDSC.Toolchain04DriftToolkit.Strategies.StateStrategy15",
+      "action": "diff",
+      "priority": 2,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-04-drift-toolkit-05-016",
+      "handler": "SyntheticScale.ComplianceDSC.Toolchain04DriftToolkit.Services.EvidenceService16",
+      "strategy": "SyntheticScale.ComplianceDSC.Toolchain04DriftToolkit.Strategies.EvidenceStrategy16",
+      "action": "baseline",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-04-drift-toolkit-05-017",
+      "handler": "SyntheticScale.ComplianceDSC.Toolchain04DriftToolkit.Services.ReportService17",
+      "strategy": "SyntheticScale.ComplianceDSC.Toolchain04DriftToolkit.Strategies.ReportStrategy17",
+      "action": "audit",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-04-drift-toolkit-05-018",
+      "handler": "SyntheticScale.ComplianceDSC.Toolchain04DriftToolkit.Services.DriftService18",
+      "strategy": "SyntheticScale.ComplianceDSC.Toolchain04DriftToolkit.Strategies.DriftStrategy18",
+      "action": "snapshot",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-04-drift-toolkit-05-019",
+      "handler": "SyntheticScale.ComplianceDSC.Toolchain04DriftToolkit.Services.ResourceService19",
+      "strategy": "SyntheticScale.ComplianceDSC.Toolchain04DriftToolkit.Strategies.ResourceStrategy19",
+      "action": "evaluate",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-04-drift-toolkit-05-020",
+      "handler": "SyntheticScale.ComplianceDSC.Toolchain04DriftToolkit.Services.AuditService20",
+      "strategy": "SyntheticScale.ComplianceDSC.Toolchain04DriftToolkit.Strategies.AuditStrategy20",
+      "action": "report",
+      "priority": 7,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-04-drift-toolkit-05-021",
+      "handler": "SyntheticScale.ComplianceDSC.Toolchain04DriftToolkit.Services.StateService21",
+      "strategy": "SyntheticScale.ComplianceDSC.Toolchain04DriftToolkit.Strategies.StateStrategy21",
+      "action": "diff",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-04-drift-toolkit-05-022",
+      "handler": "SyntheticScale.ComplianceDSC.Toolchain04DriftToolkit.Services.EvidenceService22",
+      "strategy": "SyntheticScale.ComplianceDSC.Toolchain04DriftToolkit.Strategies.EvidenceStrategy22",
+      "action": "baseline",
+      "priority": 2,
+      "enabled": true
+    }
+  ]
+}

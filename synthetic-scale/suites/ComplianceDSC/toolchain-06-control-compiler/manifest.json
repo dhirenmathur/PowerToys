@@ -1,0 +1,119 @@
+{
+  "contract": "PackManifest",
+  "schemaVersion": "1.0",
+  "suite": "ComplianceDSC",
+  "packId": "toolchain-06-control-compiler",
+  "displayName": "Toolchain 06 Control Compiler",
+  "description": "Toolchain 06 Control Compiler handles policy baselines, DSC resources, configuration drift, and compliance reporting flows centered on audit, state, evidence.",
+  "archetype": "ToolchainPack",
+  "integrationMode": "isolated",
+  "sizeBudget": {
+    "targetFiles": 320,
+    "targetLines": 150000
+  },
+  "domainNouns": [
+    "Audit",
+    "State",
+    "Evidence",
+    "Report",
+    "Remediation",
+    "Template"
+  ],
+  "behaviors": [
+    "report",
+    "diff",
+    "baseline",
+    "audit",
+    "enforce",
+    "remediate"
+  ],
+  "inheritanceTree": {
+    "csharp": [
+      "PackAgentBase<TContext, TResult>",
+      "ExecutionCoordinatorBase",
+      "PipelineStrategyBase<TState>"
+    ],
+    "native": [
+      "pack_runtime_state",
+      "pack_provider_vtable",
+      "pack_module_adapter"
+    ]
+  },
+  "settings": [
+    {
+      "name": "auditPolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how audit data is processed during report flows."
+    },
+    {
+      "name": "statePolicy",
+      "type": "int",
+      "default": 13,
+      "description": "Controls how state data is processed during diff flows."
+    },
+    {
+      "name": "evidencePolicy",
+      "type": "string",
+      "default": "evidence",
+      "description": "Controls how evidence data is processed during baseline flows."
+    },
+    {
+      "name": "reportPolicy",
+      "type": "enum",
+      "default": "ReportMode",
+      "description": "Controls how report data is processed during audit flows."
+    },
+    {
+      "name": "remediationPolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how remediation data is processed during enforce flows."
+    },
+    {
+      "name": "templatePolicy",
+      "type": "int",
+      "default": 17,
+      "description": "Controls how template data is processed during remediate flows."
+    }
+  ],
+  "resources": [
+    "AuditResource",
+    "StateResource",
+    "EvidenceResource",
+    "ReportResource",
+    "RemediationResource",
+    "TemplateResource"
+  ],
+  "dependencies": [
+    "compliancedsc.shared.contracts",
+    "compliancedsc.shared.telemetry",
+    "toolchain-05-evidence-audit"
+  ],
+  "tests": [
+    "Validate audit reconciliation under report flows",
+    "Validate state reconciliation under diff flows",
+    "Validate evidence reconciliation under baseline flows",
+    "Validate report reconciliation under audit flows"
+  ],
+  "schemas": [
+    "AuditSchema",
+    "StateSchema",
+    "EvidenceSchema",
+    "ReportSchema"
+  ],
+  "generatedArtifacts": {
+    "expectedFiles": 320,
+    "targetLines": 150000,
+    "templateRef": "templates/ToolchainPack.template.json",
+    "graphStressors": [
+      "duplicate-type-names",
+      "partial-classes",
+      "generic-repositories",
+      "xaml-code-behind",
+      "com-style-idl",
+      "schema-to-code-links",
+      "test-production-mirror"
+    ]
+  }
+}

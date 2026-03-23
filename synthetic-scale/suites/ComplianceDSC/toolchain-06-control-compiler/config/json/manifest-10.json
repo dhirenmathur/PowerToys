@@ -1,0 +1,189 @@
+{
+  "packId": "toolchain-06-control-compiler",
+  "rules": [
+    {
+      "id": "toolchain-06-control-compiler-10-000",
+      "handler": "SyntheticScale.ComplianceDSC.Toolchain06ControlCompiler.Services.AuditService00",
+      "strategy": "SyntheticScale.ComplianceDSC.Toolchain06ControlCompiler.Strategies.AuditStrategy00",
+      "action": "report",
+      "priority": 1,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-06-control-compiler-10-001",
+      "handler": "SyntheticScale.ComplianceDSC.Toolchain06ControlCompiler.Services.StateService01",
+      "strategy": "SyntheticScale.ComplianceDSC.Toolchain06ControlCompiler.Strategies.StateStrategy01",
+      "action": "diff",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-06-control-compiler-10-002",
+      "handler": "SyntheticScale.ComplianceDSC.Toolchain06ControlCompiler.Services.EvidenceService02",
+      "strategy": "SyntheticScale.ComplianceDSC.Toolchain06ControlCompiler.Strategies.EvidenceStrategy02",
+      "action": "baseline",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-06-control-compiler-10-003",
+      "handler": "SyntheticScale.ComplianceDSC.Toolchain06ControlCompiler.Services.ReportService03",
+      "strategy": "SyntheticScale.ComplianceDSC.Toolchain06ControlCompiler.Strategies.ReportStrategy03",
+      "action": "audit",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-06-control-compiler-10-004",
+      "handler": "SyntheticScale.ComplianceDSC.Toolchain06ControlCompiler.Services.RemediationService04",
+      "strategy": "SyntheticScale.ComplianceDSC.Toolchain06ControlCompiler.Strategies.RemediationStrategy04",
+      "action": "enforce",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-06-control-compiler-10-005",
+      "handler": "SyntheticScale.ComplianceDSC.Toolchain06ControlCompiler.Services.TemplateService05",
+      "strategy": "SyntheticScale.ComplianceDSC.Toolchain06ControlCompiler.Strategies.TemplateStrategy05",
+      "action": "remediate",
+      "priority": 6,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-06-control-compiler-10-006",
+      "handler": "SyntheticScale.ComplianceDSC.Toolchain06ControlCompiler.Services.AuditService06",
+      "strategy": "SyntheticScale.ComplianceDSC.Toolchain06ControlCompiler.Strategies.AuditStrategy06",
+      "action": "report",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-06-control-compiler-10-007",
+      "handler": "SyntheticScale.ComplianceDSC.Toolchain06ControlCompiler.Services.StateService07",
+      "strategy": "SyntheticScale.ComplianceDSC.Toolchain06ControlCompiler.Strategies.StateStrategy07",
+      "action": "diff",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-06-control-compiler-10-008",
+      "handler": "SyntheticScale.ComplianceDSC.Toolchain06ControlCompiler.Services.EvidenceService08",
+      "strategy": "SyntheticScale.ComplianceDSC.Toolchain06ControlCompiler.Strategies.EvidenceStrategy08",
+      "action": "baseline",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-06-control-compiler-10-009",
+      "handler": "SyntheticScale.ComplianceDSC.Toolchain06ControlCompiler.Services.ReportService09",
+      "strategy": "SyntheticScale.ComplianceDSC.Toolchain06ControlCompiler.Strategies.ReportStrategy09",
+      "action": "audit",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-06-control-compiler-10-010",
+      "handler": "SyntheticScale.ComplianceDSC.Toolchain06ControlCompiler.Services.RemediationService10",
+      "strategy": "SyntheticScale.ComplianceDSC.Toolchain06ControlCompiler.Strategies.RemediationStrategy10",
+      "action": "enforce",
+      "priority": 4,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-06-control-compiler-10-011",
+      "handler": "SyntheticScale.ComplianceDSC.Toolchain06ControlCompiler.Services.TemplateService11",
+      "strategy": "SyntheticScale.ComplianceDSC.Toolchain06ControlCompiler.Strategies.TemplateStrategy11",
+      "action": "remediate",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-06-control-compiler-10-012",
+      "handler": "SyntheticScale.ComplianceDSC.Toolchain06ControlCompiler.Services.AuditService12",
+      "strategy": "SyntheticScale.ComplianceDSC.Toolchain06ControlCompiler.Strategies.AuditStrategy12",
+      "action": "report",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-06-control-compiler-10-013",
+      "handler": "SyntheticScale.ComplianceDSC.Toolchain06ControlCompiler.Services.StateService13",
+      "strategy": "SyntheticScale.ComplianceDSC.Toolchain06ControlCompiler.Strategies.StateStrategy13",
+      "action": "diff",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-06-control-compiler-10-014",
+      "handler": "SyntheticScale.ComplianceDSC.Toolchain06ControlCompiler.Services.EvidenceService14",
+      "strategy": "SyntheticScale.ComplianceDSC.Toolchain06ControlCompiler.Strategies.EvidenceStrategy14",
+      "action": "baseline",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-06-control-compiler-10-015",
+      "handler": "SyntheticScale.ComplianceDSC.Toolchain06ControlCompiler.Services.ReportService15",
+      "strategy": "SyntheticScale.ComplianceDSC.Toolchain06ControlCompiler.Strategies.ReportStrategy15",
+      "action": "audit",
+      "priority": 2,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-06-control-compiler-10-016",
+      "handler": "SyntheticScale.ComplianceDSC.Toolchain06ControlCompiler.Services.RemediationService16",
+      "strategy": "SyntheticScale.ComplianceDSC.Toolchain06ControlCompiler.Strategies.RemediationStrategy16",
+      "action": "enforce",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-06-control-compiler-10-017",
+      "handler": "SyntheticScale.ComplianceDSC.Toolchain06ControlCompiler.Services.TemplateService17",
+      "strategy": "SyntheticScale.ComplianceDSC.Toolchain06ControlCompiler.Strategies.TemplateStrategy17",
+      "action": "remediate",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-06-control-compiler-10-018",
+      "handler": "SyntheticScale.ComplianceDSC.Toolchain06ControlCompiler.Services.AuditService18",
+      "strategy": "SyntheticScale.ComplianceDSC.Toolchain06ControlCompiler.Strategies.AuditStrategy18",
+      "action": "report",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-06-control-compiler-10-019",
+      "handler": "SyntheticScale.ComplianceDSC.Toolchain06ControlCompiler.Services.StateService19",
+      "strategy": "SyntheticScale.ComplianceDSC.Toolchain06ControlCompiler.Strategies.StateStrategy19",
+      "action": "diff",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-06-control-compiler-10-020",
+      "handler": "SyntheticScale.ComplianceDSC.Toolchain06ControlCompiler.Services.EvidenceService20",
+      "strategy": "SyntheticScale.ComplianceDSC.Toolchain06ControlCompiler.Strategies.EvidenceStrategy20",
+      "action": "baseline",
+      "priority": 7,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-06-control-compiler-10-021",
+      "handler": "SyntheticScale.ComplianceDSC.Toolchain06ControlCompiler.Services.ReportService21",
+      "strategy": "SyntheticScale.ComplianceDSC.Toolchain06ControlCompiler.Strategies.ReportStrategy21",
+      "action": "audit",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-06-control-compiler-10-022",
+      "handler": "SyntheticScale.ComplianceDSC.Toolchain06ControlCompiler.Services.RemediationService22",
+      "strategy": "SyntheticScale.ComplianceDSC.Toolchain06ControlCompiler.Strategies.RemediationStrategy22",
+      "action": "enforce",
+      "priority": 2,
+      "enabled": true
+    }
+  ]
+}

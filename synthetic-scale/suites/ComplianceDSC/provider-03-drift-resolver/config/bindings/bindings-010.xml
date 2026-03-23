@@ -1,0 +1,761 @@
+<catalog name="provider-03-drift-resolver-bindings-010" namespace="SyntheticScale.ComplianceDSC.Provider03DriftResolver">
+  <entry id="0000" noun="configuration" verb="remediate">
+    <handler type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Services.ConfigurationService00" />
+    <validator type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Strategies.ConfigurationStrategy00" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Telemetry.ConfigurationSignal00" />
+    <resource key="Configuration.Resource.00" culture="en-US" />
+    <steps>
+      <step order="1" action="remediate" />
+      <step order="2" action="validate-configuration" />
+      <step order="3" action="commit-configuration" />
+    </steps>
+  </entry>
+  <entry id="0001" noun="drift" verb="snapshot">
+    <handler type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Services.DriftService01" />
+    <validator type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Strategies.DriftStrategy01" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Telemetry.DriftSignal01" />
+    <resource key="Drift.Resource.01" culture="en-US" />
+    <steps>
+      <step order="1" action="snapshot" />
+      <step order="2" action="validate-drift" />
+      <step order="3" action="commit-drift" />
+    </steps>
+  </entry>
+  <entry id="0002" noun="resource" verb="evaluate">
+    <handler type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Services.ResourceService02" />
+    <validator type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Strategies.ResourceStrategy02" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Telemetry.ResourceSignal02" />
+    <resource key="Resource.Resource.02" culture="en-US" />
+    <steps>
+      <step order="1" action="evaluate" />
+      <step order="2" action="validate-resource" />
+      <step order="3" action="commit-resource" />
+    </steps>
+  </entry>
+  <entry id="0003" noun="audit" verb="report">
+    <handler type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Services.AuditService03" />
+    <validator type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Strategies.AuditStrategy03" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Telemetry.AuditSignal03" />
+    <resource key="Audit.Resource.03" culture="en-US" />
+    <steps>
+      <step order="1" action="report" />
+      <step order="2" action="validate-audit" />
+      <step order="3" action="commit-audit" />
+    </steps>
+  </entry>
+  <entry id="0004" noun="state" verb="diff">
+    <handler type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Services.StateService04" />
+    <validator type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Strategies.StateStrategy04" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Telemetry.StateSignal04" />
+    <resource key="State.Resource.04" culture="en-US" />
+    <steps>
+      <step order="1" action="diff" />
+      <step order="2" action="validate-state" />
+      <step order="3" action="commit-state" />
+    </steps>
+  </entry>
+  <entry id="0005" noun="evidence" verb="baseline">
+    <handler type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Services.EvidenceService05" />
+    <validator type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Strategies.EvidenceStrategy05" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Telemetry.EvidenceSignal05" />
+    <resource key="Evidence.Resource.05" culture="en-US" />
+    <steps>
+      <step order="1" action="baseline" />
+      <step order="2" action="validate-evidence" />
+      <step order="3" action="commit-evidence" />
+    </steps>
+  </entry>
+  <entry id="0006" noun="configuration" verb="remediate">
+    <handler type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Services.ConfigurationService06" />
+    <validator type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Strategies.ConfigurationStrategy06" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Telemetry.ConfigurationSignal06" />
+    <resource key="Configuration.Resource.06" culture="en-US" />
+    <steps>
+      <step order="1" action="remediate" />
+      <step order="2" action="validate-configuration" />
+      <step order="3" action="commit-configuration" />
+    </steps>
+  </entry>
+  <entry id="0007" noun="drift" verb="snapshot">
+    <handler type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Services.DriftService07" />
+    <validator type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Strategies.DriftStrategy07" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Telemetry.DriftSignal07" />
+    <resource key="Drift.Resource.07" culture="en-US" />
+    <steps>
+      <step order="1" action="snapshot" />
+      <step order="2" action="validate-drift" />
+      <step order="3" action="commit-drift" />
+    </steps>
+  </entry>
+  <entry id="0008" noun="resource" verb="evaluate">
+    <handler type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Services.ResourceService08" />
+    <validator type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Strategies.ResourceStrategy08" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Telemetry.ResourceSignal08" />
+    <resource key="Resource.Resource.08" culture="en-US" />
+    <steps>
+      <step order="1" action="evaluate" />
+      <step order="2" action="validate-resource" />
+      <step order="3" action="commit-resource" />
+    </steps>
+  </entry>
+  <entry id="0009" noun="audit" verb="report">
+    <handler type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Services.AuditService09" />
+    <validator type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Strategies.AuditStrategy09" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Telemetry.AuditSignal09" />
+    <resource key="Audit.Resource.09" culture="en-US" />
+    <steps>
+      <step order="1" action="report" />
+      <step order="2" action="validate-audit" />
+      <step order="3" action="commit-audit" />
+    </steps>
+  </entry>
+  <entry id="0010" noun="state" verb="diff">
+    <handler type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Services.StateService10" />
+    <validator type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Strategies.StateStrategy10" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Telemetry.StateSignal10" />
+    <resource key="State.Resource.10" culture="en-US" />
+    <steps>
+      <step order="1" action="diff" />
+      <step order="2" action="validate-state" />
+      <step order="3" action="commit-state" />
+    </steps>
+  </entry>
+  <entry id="0011" noun="evidence" verb="baseline">
+    <handler type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Services.EvidenceService11" />
+    <validator type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Strategies.EvidenceStrategy11" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Telemetry.EvidenceSignal11" />
+    <resource key="Evidence.Resource.11" culture="en-US" />
+    <steps>
+      <step order="1" action="baseline" />
+      <step order="2" action="validate-evidence" />
+      <step order="3" action="commit-evidence" />
+    </steps>
+  </entry>
+  <entry id="0012" noun="configuration" verb="remediate">
+    <handler type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Services.ConfigurationService12" />
+    <validator type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Strategies.ConfigurationStrategy12" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Telemetry.ConfigurationSignal12" />
+    <resource key="Configuration.Resource.12" culture="en-US" />
+    <steps>
+      <step order="1" action="remediate" />
+      <step order="2" action="validate-configuration" />
+      <step order="3" action="commit-configuration" />
+    </steps>
+  </entry>
+  <entry id="0013" noun="drift" verb="snapshot">
+    <handler type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Services.DriftService13" />
+    <validator type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Strategies.DriftStrategy13" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Telemetry.DriftSignal13" />
+    <resource key="Drift.Resource.13" culture="en-US" />
+    <steps>
+      <step order="1" action="snapshot" />
+      <step order="2" action="validate-drift" />
+      <step order="3" action="commit-drift" />
+    </steps>
+  </entry>
+  <entry id="0014" noun="resource" verb="evaluate">
+    <handler type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Services.ResourceService14" />
+    <validator type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Strategies.ResourceStrategy14" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Telemetry.ResourceSignal14" />
+    <resource key="Resource.Resource.14" culture="en-US" />
+    <steps>
+      <step order="1" action="evaluate" />
+      <step order="2" action="validate-resource" />
+      <step order="3" action="commit-resource" />
+    </steps>
+  </entry>
+  <entry id="0015" noun="audit" verb="report">
+    <handler type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Services.AuditService15" />
+    <validator type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Strategies.AuditStrategy15" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Telemetry.AuditSignal15" />
+    <resource key="Audit.Resource.15" culture="en-US" />
+    <steps>
+      <step order="1" action="report" />
+      <step order="2" action="validate-audit" />
+      <step order="3" action="commit-audit" />
+    </steps>
+  </entry>
+  <entry id="0016" noun="state" verb="diff">
+    <handler type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Services.StateService16" />
+    <validator type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Strategies.StateStrategy16" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Telemetry.StateSignal16" />
+    <resource key="State.Resource.16" culture="en-US" />
+    <steps>
+      <step order="1" action="diff" />
+      <step order="2" action="validate-state" />
+      <step order="3" action="commit-state" />
+    </steps>
+  </entry>
+  <entry id="0017" noun="evidence" verb="baseline">
+    <handler type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Services.EvidenceService17" />
+    <validator type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Strategies.EvidenceStrategy17" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Telemetry.EvidenceSignal17" />
+    <resource key="Evidence.Resource.17" culture="en-US" />
+    <steps>
+      <step order="1" action="baseline" />
+      <step order="2" action="validate-evidence" />
+      <step order="3" action="commit-evidence" />
+    </steps>
+  </entry>
+  <entry id="0018" noun="configuration" verb="remediate">
+    <handler type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Services.ConfigurationService18" />
+    <validator type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Strategies.ConfigurationStrategy18" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Telemetry.ConfigurationSignal18" />
+    <resource key="Configuration.Resource.18" culture="en-US" />
+    <steps>
+      <step order="1" action="remediate" />
+      <step order="2" action="validate-configuration" />
+      <step order="3" action="commit-configuration" />
+    </steps>
+  </entry>
+  <entry id="0019" noun="drift" verb="snapshot">
+    <handler type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Services.DriftService19" />
+    <validator type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Strategies.DriftStrategy19" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Telemetry.DriftSignal19" />
+    <resource key="Drift.Resource.19" culture="en-US" />
+    <steps>
+      <step order="1" action="snapshot" />
+      <step order="2" action="validate-drift" />
+      <step order="3" action="commit-drift" />
+    </steps>
+  </entry>
+  <entry id="0020" noun="resource" verb="evaluate">
+    <handler type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Services.ResourceService20" />
+    <validator type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Strategies.ResourceStrategy20" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Telemetry.ResourceSignal20" />
+    <resource key="Resource.Resource.20" culture="en-US" />
+    <steps>
+      <step order="1" action="evaluate" />
+      <step order="2" action="validate-resource" />
+      <step order="3" action="commit-resource" />
+    </steps>
+  </entry>
+  <entry id="0021" noun="audit" verb="report">
+    <handler type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Services.AuditService21" />
+    <validator type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Strategies.AuditStrategy21" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Telemetry.AuditSignal21" />
+    <resource key="Audit.Resource.21" culture="en-US" />
+    <steps>
+      <step order="1" action="report" />
+      <step order="2" action="validate-audit" />
+      <step order="3" action="commit-audit" />
+    </steps>
+  </entry>
+  <entry id="0022" noun="state" verb="diff">
+    <handler type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Services.StateService22" />
+    <validator type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Strategies.StateStrategy22" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Telemetry.StateSignal22" />
+    <resource key="State.Resource.22" culture="en-US" />
+    <steps>
+      <step order="1" action="diff" />
+      <step order="2" action="validate-state" />
+      <step order="3" action="commit-state" />
+    </steps>
+  </entry>
+  <entry id="0023" noun="evidence" verb="baseline">
+    <handler type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Services.EvidenceService23" />
+    <validator type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Strategies.EvidenceStrategy23" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Telemetry.EvidenceSignal23" />
+    <resource key="Evidence.Resource.23" culture="en-US" />
+    <steps>
+      <step order="1" action="baseline" />
+      <step order="2" action="validate-evidence" />
+      <step order="3" action="commit-evidence" />
+    </steps>
+  </entry>
+  <entry id="0024" noun="configuration" verb="remediate">
+    <handler type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Services.ConfigurationService24" />
+    <validator type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Strategies.ConfigurationStrategy24" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Telemetry.ConfigurationSignal24" />
+    <resource key="Configuration.Resource.24" culture="en-US" />
+    <steps>
+      <step order="1" action="remediate" />
+      <step order="2" action="validate-configuration" />
+      <step order="3" action="commit-configuration" />
+    </steps>
+  </entry>
+  <entry id="0025" noun="drift" verb="snapshot">
+    <handler type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Services.DriftService25" />
+    <validator type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Strategies.DriftStrategy25" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Telemetry.DriftSignal25" />
+    <resource key="Drift.Resource.25" culture="en-US" />
+    <steps>
+      <step order="1" action="snapshot" />
+      <step order="2" action="validate-drift" />
+      <step order="3" action="commit-drift" />
+    </steps>
+  </entry>
+  <entry id="0026" noun="resource" verb="evaluate">
+    <handler type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Services.ResourceService26" />
+    <validator type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Strategies.ResourceStrategy26" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Telemetry.ResourceSignal26" />
+    <resource key="Resource.Resource.26" culture="en-US" />
+    <steps>
+      <step order="1" action="evaluate" />
+      <step order="2" action="validate-resource" />
+      <step order="3" action="commit-resource" />
+    </steps>
+  </entry>
+  <entry id="0027" noun="audit" verb="report">
+    <handler type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Services.AuditService27" />
+    <validator type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Strategies.AuditStrategy27" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Telemetry.AuditSignal27" />
+    <resource key="Audit.Resource.27" culture="en-US" />
+    <steps>
+      <step order="1" action="report" />
+      <step order="2" action="validate-audit" />
+      <step order="3" action="commit-audit" />
+    </steps>
+  </entry>
+  <entry id="0028" noun="state" verb="diff">
+    <handler type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Services.StateService28" />
+    <validator type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Strategies.StateStrategy28" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Telemetry.StateSignal28" />
+    <resource key="State.Resource.28" culture="en-US" />
+    <steps>
+      <step order="1" action="diff" />
+      <step order="2" action="validate-state" />
+      <step order="3" action="commit-state" />
+    </steps>
+  </entry>
+  <entry id="0029" noun="evidence" verb="baseline">
+    <handler type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Services.EvidenceService29" />
+    <validator type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Strategies.EvidenceStrategy29" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Telemetry.EvidenceSignal29" />
+    <resource key="Evidence.Resource.29" culture="en-US" />
+    <steps>
+      <step order="1" action="baseline" />
+      <step order="2" action="validate-evidence" />
+      <step order="3" action="commit-evidence" />
+    </steps>
+  </entry>
+  <entry id="0030" noun="configuration" verb="remediate">
+    <handler type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Services.ConfigurationService30" />
+    <validator type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Strategies.ConfigurationStrategy30" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Telemetry.ConfigurationSignal30" />
+    <resource key="Configuration.Resource.30" culture="en-US" />
+    <steps>
+      <step order="1" action="remediate" />
+      <step order="2" action="validate-configuration" />
+      <step order="3" action="commit-configuration" />
+    </steps>
+  </entry>
+  <entry id="0031" noun="drift" verb="snapshot">
+    <handler type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Services.DriftService31" />
+    <validator type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Strategies.DriftStrategy31" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Telemetry.DriftSignal31" />
+    <resource key="Drift.Resource.31" culture="en-US" />
+    <steps>
+      <step order="1" action="snapshot" />
+      <step order="2" action="validate-drift" />
+      <step order="3" action="commit-drift" />
+    </steps>
+  </entry>
+  <entry id="0032" noun="resource" verb="evaluate">
+    <handler type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Services.ResourceService32" />
+    <validator type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Strategies.ResourceStrategy32" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Telemetry.ResourceSignal32" />
+    <resource key="Resource.Resource.32" culture="en-US" />
+    <steps>
+      <step order="1" action="evaluate" />
+      <step order="2" action="validate-resource" />
+      <step order="3" action="commit-resource" />
+    </steps>
+  </entry>
+  <entry id="0033" noun="audit" verb="report">
+    <handler type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Services.AuditService33" />
+    <validator type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Strategies.AuditStrategy33" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Telemetry.AuditSignal33" />
+    <resource key="Audit.Resource.33" culture="en-US" />
+    <steps>
+      <step order="1" action="report" />
+      <step order="2" action="validate-audit" />
+      <step order="3" action="commit-audit" />
+    </steps>
+  </entry>
+  <entry id="0034" noun="state" verb="diff">
+    <handler type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Services.StateService34" />
+    <validator type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Strategies.StateStrategy34" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Telemetry.StateSignal34" />
+    <resource key="State.Resource.34" culture="en-US" />
+    <steps>
+      <step order="1" action="diff" />
+      <step order="2" action="validate-state" />
+      <step order="3" action="commit-state" />
+    </steps>
+  </entry>
+  <entry id="0035" noun="evidence" verb="baseline">
+    <handler type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Services.EvidenceService35" />
+    <validator type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Strategies.EvidenceStrategy35" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Telemetry.EvidenceSignal35" />
+    <resource key="Evidence.Resource.35" culture="en-US" />
+    <steps>
+      <step order="1" action="baseline" />
+      <step order="2" action="validate-evidence" />
+      <step order="3" action="commit-evidence" />
+    </steps>
+  </entry>
+  <entry id="0036" noun="configuration" verb="remediate">
+    <handler type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Services.ConfigurationService36" />
+    <validator type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Strategies.ConfigurationStrategy36" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Telemetry.ConfigurationSignal36" />
+    <resource key="Configuration.Resource.36" culture="en-US" />
+    <steps>
+      <step order="1" action="remediate" />
+      <step order="2" action="validate-configuration" />
+      <step order="3" action="commit-configuration" />
+    </steps>
+  </entry>
+  <entry id="0037" noun="drift" verb="snapshot">
+    <handler type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Services.DriftService37" />
+    <validator type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Strategies.DriftStrategy37" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Telemetry.DriftSignal37" />
+    <resource key="Drift.Resource.37" culture="en-US" />
+    <steps>
+      <step order="1" action="snapshot" />
+      <step order="2" action="validate-drift" />
+      <step order="3" action="commit-drift" />
+    </steps>
+  </entry>
+  <entry id="0038" noun="resource" verb="evaluate">
+    <handler type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Services.ResourceService38" />
+    <validator type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Strategies.ResourceStrategy38" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Telemetry.ResourceSignal38" />
+    <resource key="Resource.Resource.38" culture="en-US" />
+    <steps>
+      <step order="1" action="evaluate" />
+      <step order="2" action="validate-resource" />
+      <step order="3" action="commit-resource" />
+    </steps>
+  </entry>
+  <entry id="0039" noun="audit" verb="report">
+    <handler type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Services.AuditService39" />
+    <validator type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Strategies.AuditStrategy39" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Telemetry.AuditSignal39" />
+    <resource key="Audit.Resource.39" culture="en-US" />
+    <steps>
+      <step order="1" action="report" />
+      <step order="2" action="validate-audit" />
+      <step order="3" action="commit-audit" />
+    </steps>
+  </entry>
+  <entry id="0040" noun="state" verb="diff">
+    <handler type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Services.StateService40" />
+    <validator type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Strategies.StateStrategy40" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Telemetry.StateSignal40" />
+    <resource key="State.Resource.40" culture="en-US" />
+    <steps>
+      <step order="1" action="diff" />
+      <step order="2" action="validate-state" />
+      <step order="3" action="commit-state" />
+    </steps>
+  </entry>
+  <entry id="0041" noun="evidence" verb="baseline">
+    <handler type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Services.EvidenceService41" />
+    <validator type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Strategies.EvidenceStrategy41" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Telemetry.EvidenceSignal41" />
+    <resource key="Evidence.Resource.41" culture="en-US" />
+    <steps>
+      <step order="1" action="baseline" />
+      <step order="2" action="validate-evidence" />
+      <step order="3" action="commit-evidence" />
+    </steps>
+  </entry>
+  <entry id="0042" noun="configuration" verb="remediate">
+    <handler type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Services.ConfigurationService42" />
+    <validator type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Strategies.ConfigurationStrategy42" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Telemetry.ConfigurationSignal42" />
+    <resource key="Configuration.Resource.42" culture="en-US" />
+    <steps>
+      <step order="1" action="remediate" />
+      <step order="2" action="validate-configuration" />
+      <step order="3" action="commit-configuration" />
+    </steps>
+  </entry>
+  <entry id="0043" noun="drift" verb="snapshot">
+    <handler type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Services.DriftService43" />
+    <validator type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Strategies.DriftStrategy43" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Telemetry.DriftSignal43" />
+    <resource key="Drift.Resource.43" culture="en-US" />
+    <steps>
+      <step order="1" action="snapshot" />
+      <step order="2" action="validate-drift" />
+      <step order="3" action="commit-drift" />
+    </steps>
+  </entry>
+  <entry id="0044" noun="resource" verb="evaluate">
+    <handler type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Services.ResourceService44" />
+    <validator type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Strategies.ResourceStrategy44" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Telemetry.ResourceSignal44" />
+    <resource key="Resource.Resource.44" culture="en-US" />
+    <steps>
+      <step order="1" action="evaluate" />
+      <step order="2" action="validate-resource" />
+      <step order="3" action="commit-resource" />
+    </steps>
+  </entry>
+  <entry id="0045" noun="audit" verb="report">
+    <handler type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Services.AuditService45" />
+    <validator type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Strategies.AuditStrategy45" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Telemetry.AuditSignal45" />
+    <resource key="Audit.Resource.45" culture="en-US" />
+    <steps>
+      <step order="1" action="report" />
+      <step order="2" action="validate-audit" />
+      <step order="3" action="commit-audit" />
+    </steps>
+  </entry>
+  <entry id="0046" noun="state" verb="diff">
+    <handler type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Services.StateService46" />
+    <validator type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Strategies.StateStrategy46" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Telemetry.StateSignal46" />
+    <resource key="State.Resource.46" culture="en-US" />
+    <steps>
+      <step order="1" action="diff" />
+      <step order="2" action="validate-state" />
+      <step order="3" action="commit-state" />
+    </steps>
+  </entry>
+  <entry id="0047" noun="evidence" verb="baseline">
+    <handler type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Services.EvidenceService47" />
+    <validator type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Strategies.EvidenceStrategy47" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Telemetry.EvidenceSignal47" />
+    <resource key="Evidence.Resource.47" culture="en-US" />
+    <steps>
+      <step order="1" action="baseline" />
+      <step order="2" action="validate-evidence" />
+      <step order="3" action="commit-evidence" />
+    </steps>
+  </entry>
+  <entry id="0048" noun="configuration" verb="remediate">
+    <handler type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Services.ConfigurationService48" />
+    <validator type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Strategies.ConfigurationStrategy48" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Telemetry.ConfigurationSignal48" />
+    <resource key="Configuration.Resource.48" culture="en-US" />
+    <steps>
+      <step order="1" action="remediate" />
+      <step order="2" action="validate-configuration" />
+      <step order="3" action="commit-configuration" />
+    </steps>
+  </entry>
+  <entry id="0049" noun="drift" verb="snapshot">
+    <handler type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Services.DriftService49" />
+    <validator type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Strategies.DriftStrategy49" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Telemetry.DriftSignal49" />
+    <resource key="Drift.Resource.49" culture="en-US" />
+    <steps>
+      <step order="1" action="snapshot" />
+      <step order="2" action="validate-drift" />
+      <step order="3" action="commit-drift" />
+    </steps>
+  </entry>
+  <entry id="0050" noun="resource" verb="evaluate">
+    <handler type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Services.ResourceService50" />
+    <validator type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Strategies.ResourceStrategy50" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Telemetry.ResourceSignal50" />
+    <resource key="Resource.Resource.50" culture="en-US" />
+    <steps>
+      <step order="1" action="evaluate" />
+      <step order="2" action="validate-resource" />
+      <step order="3" action="commit-resource" />
+    </steps>
+  </entry>
+  <entry id="0051" noun="audit" verb="report">
+    <handler type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Services.AuditService51" />
+    <validator type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Strategies.AuditStrategy51" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Telemetry.AuditSignal51" />
+    <resource key="Audit.Resource.51" culture="en-US" />
+    <steps>
+      <step order="1" action="report" />
+      <step order="2" action="validate-audit" />
+      <step order="3" action="commit-audit" />
+    </steps>
+  </entry>
+  <entry id="0052" noun="state" verb="diff">
+    <handler type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Services.StateService52" />
+    <validator type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Strategies.StateStrategy52" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Telemetry.StateSignal52" />
+    <resource key="State.Resource.52" culture="en-US" />
+    <steps>
+      <step order="1" action="diff" />
+      <step order="2" action="validate-state" />
+      <step order="3" action="commit-state" />
+    </steps>
+  </entry>
+  <entry id="0053" noun="evidence" verb="baseline">
+    <handler type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Services.EvidenceService53" />
+    <validator type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Strategies.EvidenceStrategy53" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Telemetry.EvidenceSignal53" />
+    <resource key="Evidence.Resource.53" culture="en-US" />
+    <steps>
+      <step order="1" action="baseline" />
+      <step order="2" action="validate-evidence" />
+      <step order="3" action="commit-evidence" />
+    </steps>
+  </entry>
+  <entry id="0054" noun="configuration" verb="remediate">
+    <handler type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Services.ConfigurationService54" />
+    <validator type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Strategies.ConfigurationStrategy54" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Telemetry.ConfigurationSignal54" />
+    <resource key="Configuration.Resource.54" culture="en-US" />
+    <steps>
+      <step order="1" action="remediate" />
+      <step order="2" action="validate-configuration" />
+      <step order="3" action="commit-configuration" />
+    </steps>
+  </entry>
+  <entry id="0055" noun="drift" verb="snapshot">
+    <handler type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Services.DriftService55" />
+    <validator type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Strategies.DriftStrategy55" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Telemetry.DriftSignal55" />
+    <resource key="Drift.Resource.55" culture="en-US" />
+    <steps>
+      <step order="1" action="snapshot" />
+      <step order="2" action="validate-drift" />
+      <step order="3" action="commit-drift" />
+    </steps>
+  </entry>
+  <entry id="0056" noun="resource" verb="evaluate">
+    <handler type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Services.ResourceService56" />
+    <validator type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Strategies.ResourceStrategy56" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Telemetry.ResourceSignal56" />
+    <resource key="Resource.Resource.56" culture="en-US" />
+    <steps>
+      <step order="1" action="evaluate" />
+      <step order="2" action="validate-resource" />
+      <step order="3" action="commit-resource" />
+    </steps>
+  </entry>
+  <entry id="0057" noun="audit" verb="report">
+    <handler type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Services.AuditService57" />
+    <validator type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Strategies.AuditStrategy57" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Telemetry.AuditSignal57" />
+    <resource key="Audit.Resource.57" culture="en-US" />
+    <steps>
+      <step order="1" action="report" />
+      <step order="2" action="validate-audit" />
+      <step order="3" action="commit-audit" />
+    </steps>
+  </entry>
+  <entry id="0058" noun="state" verb="diff">
+    <handler type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Services.StateService58" />
+    <validator type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Strategies.StateStrategy58" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Telemetry.StateSignal58" />
+    <resource key="State.Resource.58" culture="en-US" />
+    <steps>
+      <step order="1" action="diff" />
+      <step order="2" action="validate-state" />
+      <step order="3" action="commit-state" />
+    </steps>
+  </entry>
+  <entry id="0059" noun="evidence" verb="baseline">
+    <handler type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Services.EvidenceService59" />
+    <validator type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Strategies.EvidenceStrategy59" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Telemetry.EvidenceSignal59" />
+    <resource key="Evidence.Resource.59" culture="en-US" />
+    <steps>
+      <step order="1" action="baseline" />
+      <step order="2" action="validate-evidence" />
+      <step order="3" action="commit-evidence" />
+    </steps>
+  </entry>
+  <entry id="0060" noun="configuration" verb="remediate">
+    <handler type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Services.ConfigurationService60" />
+    <validator type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Strategies.ConfigurationStrategy60" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Telemetry.ConfigurationSignal60" />
+    <resource key="Configuration.Resource.60" culture="en-US" />
+    <steps>
+      <step order="1" action="remediate" />
+      <step order="2" action="validate-configuration" />
+      <step order="3" action="commit-configuration" />
+    </steps>
+  </entry>
+  <entry id="0061" noun="drift" verb="snapshot">
+    <handler type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Services.DriftService61" />
+    <validator type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Strategies.DriftStrategy61" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Telemetry.DriftSignal61" />
+    <resource key="Drift.Resource.61" culture="en-US" />
+    <steps>
+      <step order="1" action="snapshot" />
+      <step order="2" action="validate-drift" />
+      <step order="3" action="commit-drift" />
+    </steps>
+  </entry>
+  <entry id="0062" noun="resource" verb="evaluate">
+    <handler type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Services.ResourceService62" />
+    <validator type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Strategies.ResourceStrategy62" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Telemetry.ResourceSignal62" />
+    <resource key="Resource.Resource.62" culture="en-US" />
+    <steps>
+      <step order="1" action="evaluate" />
+      <step order="2" action="validate-resource" />
+      <step order="3" action="commit-resource" />
+    </steps>
+  </entry>
+  <entry id="0063" noun="audit" verb="report">
+    <handler type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Services.AuditService63" />
+    <validator type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Strategies.AuditStrategy63" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Telemetry.AuditSignal63" />
+    <resource key="Audit.Resource.63" culture="en-US" />
+    <steps>
+      <step order="1" action="report" />
+      <step order="2" action="validate-audit" />
+      <step order="3" action="commit-audit" />
+    </steps>
+  </entry>
+  <entry id="0064" noun="state" verb="diff">
+    <handler type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Services.StateService64" />
+    <validator type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Strategies.StateStrategy64" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Telemetry.StateSignal64" />
+    <resource key="State.Resource.64" culture="en-US" />
+    <steps>
+      <step order="1" action="diff" />
+      <step order="2" action="validate-state" />
+      <step order="3" action="commit-state" />
+    </steps>
+  </entry>
+  <entry id="0065" noun="evidence" verb="baseline">
+    <handler type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Services.EvidenceService65" />
+    <validator type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Strategies.EvidenceStrategy65" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Telemetry.EvidenceSignal65" />
+    <resource key="Evidence.Resource.65" culture="en-US" />
+    <steps>
+      <step order="1" action="baseline" />
+      <step order="2" action="validate-evidence" />
+      <step order="3" action="commit-evidence" />
+    </steps>
+  </entry>
+  <entry id="0066" noun="configuration" verb="remediate">
+    <handler type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Services.ConfigurationService66" />
+    <validator type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Strategies.ConfigurationStrategy66" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Telemetry.ConfigurationSignal66" />
+    <resource key="Configuration.Resource.66" culture="en-US" />
+    <steps>
+      <step order="1" action="remediate" />
+      <step order="2" action="validate-configuration" />
+      <step order="3" action="commit-configuration" />
+    </steps>
+  </entry>
+  <entry id="0067" noun="drift" verb="snapshot">
+    <handler type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Services.DriftService67" />
+    <validator type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Strategies.DriftStrategy67" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Telemetry.DriftSignal67" />
+    <resource key="Drift.Resource.67" culture="en-US" />
+    <steps>
+      <step order="1" action="snapshot" />
+      <step order="2" action="validate-drift" />
+      <step order="3" action="commit-drift" />
+    </steps>
+  </entry>
+  <entry id="0068" noun="resource" verb="evaluate">
+    <handler type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Services.ResourceService68" />
+    <validator type="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Strategies.ResourceStrategy68" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Provider03DriftResolver.Telemetry.ResourceSignal68" />
+    <resource key="Resource.Resource.68" culture="en-US" />
+    <steps>
+      <step order="1" action="evaluate" />
+      <step order="2" action="validate-resource" />
+      <step order="3" action="commit-resource" />
+    </steps>
+  </entry>
+</catalog>

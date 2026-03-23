@@ -1,0 +1,88 @@
+CREATE TABLE IF NOT EXISTS pack_interactive_01_policy_studio_00 (
+    id INTEGER PRIMARY KEY,
+    pack_id TEXT NOT NULL,
+    noun TEXT NOT NULL,
+    verb TEXT NOT NULL,
+    weight INTEGER NOT NULL
+);
+
+INSERT INTO pack_interactive_01_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-policy-studio', 'policy', 'audit', 1);
+INSERT INTO pack_interactive_01_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-policy-studio', 'baseline', 'enforce', 2);
+INSERT INTO pack_interactive_01_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-policy-studio', 'configuration', 'remediate', 3);
+INSERT INTO pack_interactive_01_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-policy-studio', 'drift', 'snapshot', 4);
+INSERT INTO pack_interactive_01_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-policy-studio', 'resource', 'evaluate', 5);
+INSERT INTO pack_interactive_01_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-policy-studio', 'audit', 'report', 6);
+INSERT INTO pack_interactive_01_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-policy-studio', 'policy', 'audit', 7);
+INSERT INTO pack_interactive_01_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-policy-studio', 'baseline', 'enforce', 8);
+INSERT INTO pack_interactive_01_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-policy-studio', 'configuration', 'remediate', 9);
+INSERT INTO pack_interactive_01_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-policy-studio', 'drift', 'snapshot', 10);
+INSERT INTO pack_interactive_01_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-policy-studio', 'resource', 'evaluate', 11);
+INSERT INTO pack_interactive_01_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-policy-studio', 'audit', 'report', 12);
+INSERT INTO pack_interactive_01_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-policy-studio', 'policy', 'audit', 13);
+INSERT INTO pack_interactive_01_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-policy-studio', 'baseline', 'enforce', 14);
+INSERT INTO pack_interactive_01_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-policy-studio', 'configuration', 'remediate', 15);
+INSERT INTO pack_interactive_01_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-policy-studio', 'drift', 'snapshot', 16);
+INSERT INTO pack_interactive_01_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-policy-studio', 'resource', 'evaluate', 17);
+INSERT INTO pack_interactive_01_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-policy-studio', 'audit', 'report', 1);
+INSERT INTO pack_interactive_01_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-policy-studio', 'policy', 'audit', 2);
+INSERT INTO pack_interactive_01_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-policy-studio', 'baseline', 'enforce', 3);
+INSERT INTO pack_interactive_01_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-policy-studio', 'configuration', 'remediate', 4);
+INSERT INTO pack_interactive_01_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-policy-studio', 'drift', 'snapshot', 5);
+INSERT INTO pack_interactive_01_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-policy-studio', 'resource', 'evaluate', 6);
+INSERT INTO pack_interactive_01_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-policy-studio', 'audit', 'report', 7);
+INSERT INTO pack_interactive_01_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-policy-studio', 'policy', 'audit', 8);
+INSERT INTO pack_interactive_01_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-policy-studio', 'baseline', 'enforce', 9);
+INSERT INTO pack_interactive_01_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-policy-studio', 'configuration', 'remediate', 10);
+INSERT INTO pack_interactive_01_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-policy-studio', 'drift', 'snapshot', 11);
+INSERT INTO pack_interactive_01_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-policy-studio', 'resource', 'evaluate', 12);
+INSERT INTO pack_interactive_01_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-policy-studio', 'audit', 'report', 13);
+INSERT INTO pack_interactive_01_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-policy-studio', 'policy', 'audit', 14);
+INSERT INTO pack_interactive_01_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-policy-studio', 'baseline', 'enforce', 15);
+INSERT INTO pack_interactive_01_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-policy-studio', 'configuration', 'remediate', 16);
+INSERT INTO pack_interactive_01_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-policy-studio', 'drift', 'snapshot', 17);
+INSERT INTO pack_interactive_01_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-policy-studio', 'resource', 'evaluate', 1);
+INSERT INTO pack_interactive_01_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-policy-studio', 'audit', 'report', 2);
+INSERT INTO pack_interactive_01_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-policy-studio', 'policy', 'audit', 3);
+INSERT INTO pack_interactive_01_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-policy-studio', 'baseline', 'enforce', 4);
+INSERT INTO pack_interactive_01_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-policy-studio', 'configuration', 'remediate', 5);
+INSERT INTO pack_interactive_01_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-policy-studio', 'drift', 'snapshot', 6);
+INSERT INTO pack_interactive_01_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-policy-studio', 'resource', 'evaluate', 7);
+INSERT INTO pack_interactive_01_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-policy-studio', 'audit', 'report', 8);
+INSERT INTO pack_interactive_01_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-policy-studio', 'policy', 'audit', 9);
+INSERT INTO pack_interactive_01_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-policy-studio', 'baseline', 'enforce', 10);
+INSERT INTO pack_interactive_01_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-policy-studio', 'configuration', 'remediate', 11);
+INSERT INTO pack_interactive_01_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-policy-studio', 'drift', 'snapshot', 12);
+INSERT INTO pack_interactive_01_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-policy-studio', 'resource', 'evaluate', 13);
+INSERT INTO pack_interactive_01_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-policy-studio', 'audit', 'report', 14);
+INSERT INTO pack_interactive_01_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-policy-studio', 'policy', 'audit', 15);
+INSERT INTO pack_interactive_01_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-policy-studio', 'baseline', 'enforce', 16);
+INSERT INTO pack_interactive_01_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-policy-studio', 'configuration', 'remediate', 17);
+INSERT INTO pack_interactive_01_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-policy-studio', 'drift', 'snapshot', 1);
+INSERT INTO pack_interactive_01_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-policy-studio', 'resource', 'evaluate', 2);
+INSERT INTO pack_interactive_01_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-policy-studio', 'audit', 'report', 3);
+INSERT INTO pack_interactive_01_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-policy-studio', 'policy', 'audit', 4);
+INSERT INTO pack_interactive_01_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-policy-studio', 'baseline', 'enforce', 5);
+INSERT INTO pack_interactive_01_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-policy-studio', 'configuration', 'remediate', 6);
+INSERT INTO pack_interactive_01_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-policy-studio', 'drift', 'snapshot', 7);
+INSERT INTO pack_interactive_01_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-policy-studio', 'resource', 'evaluate', 8);
+INSERT INTO pack_interactive_01_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-policy-studio', 'audit', 'report', 9);
+INSERT INTO pack_interactive_01_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-policy-studio', 'policy', 'audit', 10);
+INSERT INTO pack_interactive_01_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-policy-studio', 'baseline', 'enforce', 11);
+INSERT INTO pack_interactive_01_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-policy-studio', 'configuration', 'remediate', 12);
+INSERT INTO pack_interactive_01_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-policy-studio', 'drift', 'snapshot', 13);
+INSERT INTO pack_interactive_01_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-policy-studio', 'resource', 'evaluate', 14);
+INSERT INTO pack_interactive_01_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-policy-studio', 'audit', 'report', 15);
+INSERT INTO pack_interactive_01_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-policy-studio', 'policy', 'audit', 16);
+INSERT INTO pack_interactive_01_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-policy-studio', 'baseline', 'enforce', 17);
+INSERT INTO pack_interactive_01_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-policy-studio', 'configuration', 'remediate', 1);
+INSERT INTO pack_interactive_01_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-policy-studio', 'drift', 'snapshot', 2);
+INSERT INTO pack_interactive_01_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-policy-studio', 'resource', 'evaluate', 3);
+INSERT INTO pack_interactive_01_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-policy-studio', 'audit', 'report', 4);
+INSERT INTO pack_interactive_01_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-policy-studio', 'policy', 'audit', 5);
+INSERT INTO pack_interactive_01_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-policy-studio', 'baseline', 'enforce', 6);
+INSERT INTO pack_interactive_01_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-policy-studio', 'configuration', 'remediate', 7);
+INSERT INTO pack_interactive_01_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-policy-studio', 'drift', 'snapshot', 8);
+INSERT INTO pack_interactive_01_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-policy-studio', 'resource', 'evaluate', 9);
+INSERT INTO pack_interactive_01_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-policy-studio', 'audit', 'report', 10);
+INSERT INTO pack_interactive_01_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-policy-studio', 'policy', 'audit', 11);
+INSERT INTO pack_interactive_01_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-policy-studio', 'baseline', 'enforce', 12);

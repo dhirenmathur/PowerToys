@@ -1,0 +1,88 @@
+CREATE TABLE IF NOT EXISTS pack_interactive_04_drift_dashboard_00 (
+    id INTEGER PRIMARY KEY,
+    pack_id TEXT NOT NULL,
+    noun TEXT NOT NULL,
+    verb TEXT NOT NULL,
+    weight INTEGER NOT NULL
+);
+
+INSERT INTO pack_interactive_04_drift_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-drift-dashboard', 'drift', 'snapshot', 1);
+INSERT INTO pack_interactive_04_drift_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-drift-dashboard', 'resource', 'evaluate', 2);
+INSERT INTO pack_interactive_04_drift_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-drift-dashboard', 'audit', 'report', 3);
+INSERT INTO pack_interactive_04_drift_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-drift-dashboard', 'state', 'diff', 4);
+INSERT INTO pack_interactive_04_drift_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-drift-dashboard', 'evidence', 'baseline', 5);
+INSERT INTO pack_interactive_04_drift_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-drift-dashboard', 'report', 'audit', 6);
+INSERT INTO pack_interactive_04_drift_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-drift-dashboard', 'drift', 'snapshot', 7);
+INSERT INTO pack_interactive_04_drift_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-drift-dashboard', 'resource', 'evaluate', 8);
+INSERT INTO pack_interactive_04_drift_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-drift-dashboard', 'audit', 'report', 9);
+INSERT INTO pack_interactive_04_drift_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-drift-dashboard', 'state', 'diff', 10);
+INSERT INTO pack_interactive_04_drift_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-drift-dashboard', 'evidence', 'baseline', 11);
+INSERT INTO pack_interactive_04_drift_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-drift-dashboard', 'report', 'audit', 12);
+INSERT INTO pack_interactive_04_drift_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-drift-dashboard', 'drift', 'snapshot', 13);
+INSERT INTO pack_interactive_04_drift_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-drift-dashboard', 'resource', 'evaluate', 14);
+INSERT INTO pack_interactive_04_drift_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-drift-dashboard', 'audit', 'report', 15);
+INSERT INTO pack_interactive_04_drift_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-drift-dashboard', 'state', 'diff', 16);
+INSERT INTO pack_interactive_04_drift_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-drift-dashboard', 'evidence', 'baseline', 17);
+INSERT INTO pack_interactive_04_drift_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-drift-dashboard', 'report', 'audit', 1);
+INSERT INTO pack_interactive_04_drift_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-drift-dashboard', 'drift', 'snapshot', 2);
+INSERT INTO pack_interactive_04_drift_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-drift-dashboard', 'resource', 'evaluate', 3);
+INSERT INTO pack_interactive_04_drift_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-drift-dashboard', 'audit', 'report', 4);
+INSERT INTO pack_interactive_04_drift_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-drift-dashboard', 'state', 'diff', 5);
+INSERT INTO pack_interactive_04_drift_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-drift-dashboard', 'evidence', 'baseline', 6);
+INSERT INTO pack_interactive_04_drift_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-drift-dashboard', 'report', 'audit', 7);
+INSERT INTO pack_interactive_04_drift_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-drift-dashboard', 'drift', 'snapshot', 8);
+INSERT INTO pack_interactive_04_drift_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-drift-dashboard', 'resource', 'evaluate', 9);
+INSERT INTO pack_interactive_04_drift_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-drift-dashboard', 'audit', 'report', 10);
+INSERT INTO pack_interactive_04_drift_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-drift-dashboard', 'state', 'diff', 11);
+INSERT INTO pack_interactive_04_drift_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-drift-dashboard', 'evidence', 'baseline', 12);
+INSERT INTO pack_interactive_04_drift_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-drift-dashboard', 'report', 'audit', 13);
+INSERT INTO pack_interactive_04_drift_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-drift-dashboard', 'drift', 'snapshot', 14);
+INSERT INTO pack_interactive_04_drift_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-drift-dashboard', 'resource', 'evaluate', 15);
+INSERT INTO pack_interactive_04_drift_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-drift-dashboard', 'audit', 'report', 16);
+INSERT INTO pack_interactive_04_drift_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-drift-dashboard', 'state', 'diff', 17);
+INSERT INTO pack_interactive_04_drift_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-drift-dashboard', 'evidence', 'baseline', 1);
+INSERT INTO pack_interactive_04_drift_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-drift-dashboard', 'report', 'audit', 2);
+INSERT INTO pack_interactive_04_drift_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-drift-dashboard', 'drift', 'snapshot', 3);
+INSERT INTO pack_interactive_04_drift_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-drift-dashboard', 'resource', 'evaluate', 4);
+INSERT INTO pack_interactive_04_drift_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-drift-dashboard', 'audit', 'report', 5);
+INSERT INTO pack_interactive_04_drift_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-drift-dashboard', 'state', 'diff', 6);
+INSERT INTO pack_interactive_04_drift_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-drift-dashboard', 'evidence', 'baseline', 7);
+INSERT INTO pack_interactive_04_drift_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-drift-dashboard', 'report', 'audit', 8);
+INSERT INTO pack_interactive_04_drift_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-drift-dashboard', 'drift', 'snapshot', 9);
+INSERT INTO pack_interactive_04_drift_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-drift-dashboard', 'resource', 'evaluate', 10);
+INSERT INTO pack_interactive_04_drift_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-drift-dashboard', 'audit', 'report', 11);
+INSERT INTO pack_interactive_04_drift_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-drift-dashboard', 'state', 'diff', 12);
+INSERT INTO pack_interactive_04_drift_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-drift-dashboard', 'evidence', 'baseline', 13);
+INSERT INTO pack_interactive_04_drift_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-drift-dashboard', 'report', 'audit', 14);
+INSERT INTO pack_interactive_04_drift_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-drift-dashboard', 'drift', 'snapshot', 15);
+INSERT INTO pack_interactive_04_drift_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-drift-dashboard', 'resource', 'evaluate', 16);
+INSERT INTO pack_interactive_04_drift_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-drift-dashboard', 'audit', 'report', 17);
+INSERT INTO pack_interactive_04_drift_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-drift-dashboard', 'state', 'diff', 1);
+INSERT INTO pack_interactive_04_drift_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-drift-dashboard', 'evidence', 'baseline', 2);
+INSERT INTO pack_interactive_04_drift_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-drift-dashboard', 'report', 'audit', 3);
+INSERT INTO pack_interactive_04_drift_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-drift-dashboard', 'drift', 'snapshot', 4);
+INSERT INTO pack_interactive_04_drift_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-drift-dashboard', 'resource', 'evaluate', 5);
+INSERT INTO pack_interactive_04_drift_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-drift-dashboard', 'audit', 'report', 6);
+INSERT INTO pack_interactive_04_drift_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-drift-dashboard', 'state', 'diff', 7);
+INSERT INTO pack_interactive_04_drift_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-drift-dashboard', 'evidence', 'baseline', 8);
+INSERT INTO pack_interactive_04_drift_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-drift-dashboard', 'report', 'audit', 9);
+INSERT INTO pack_interactive_04_drift_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-drift-dashboard', 'drift', 'snapshot', 10);
+INSERT INTO pack_interactive_04_drift_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-drift-dashboard', 'resource', 'evaluate', 11);
+INSERT INTO pack_interactive_04_drift_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-drift-dashboard', 'audit', 'report', 12);
+INSERT INTO pack_interactive_04_drift_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-drift-dashboard', 'state', 'diff', 13);
+INSERT INTO pack_interactive_04_drift_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-drift-dashboard', 'evidence', 'baseline', 14);
+INSERT INTO pack_interactive_04_drift_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-drift-dashboard', 'report', 'audit', 15);
+INSERT INTO pack_interactive_04_drift_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-drift-dashboard', 'drift', 'snapshot', 16);
+INSERT INTO pack_interactive_04_drift_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-drift-dashboard', 'resource', 'evaluate', 17);
+INSERT INTO pack_interactive_04_drift_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-drift-dashboard', 'audit', 'report', 1);
+INSERT INTO pack_interactive_04_drift_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-drift-dashboard', 'state', 'diff', 2);
+INSERT INTO pack_interactive_04_drift_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-drift-dashboard', 'evidence', 'baseline', 3);
+INSERT INTO pack_interactive_04_drift_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-drift-dashboard', 'report', 'audit', 4);
+INSERT INTO pack_interactive_04_drift_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-drift-dashboard', 'drift', 'snapshot', 5);
+INSERT INTO pack_interactive_04_drift_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-drift-dashboard', 'resource', 'evaluate', 6);
+INSERT INTO pack_interactive_04_drift_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-drift-dashboard', 'audit', 'report', 7);
+INSERT INTO pack_interactive_04_drift_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-drift-dashboard', 'state', 'diff', 8);
+INSERT INTO pack_interactive_04_drift_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-drift-dashboard', 'evidence', 'baseline', 9);
+INSERT INTO pack_interactive_04_drift_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-drift-dashboard', 'report', 'audit', 10);
+INSERT INTO pack_interactive_04_drift_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-drift-dashboard', 'drift', 'snapshot', 11);
+INSERT INTO pack_interactive_04_drift_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-drift-dashboard', 'resource', 'evaluate', 12);

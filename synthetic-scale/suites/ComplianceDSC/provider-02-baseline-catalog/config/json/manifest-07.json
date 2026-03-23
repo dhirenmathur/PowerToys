@@ -1,0 +1,157 @@
+{
+  "packId": "provider-02-baseline-catalog",
+  "rules": [
+    {
+      "id": "provider-02-baseline-catalog-07-000",
+      "handler": "SyntheticScale.ComplianceDSC.Provider02BaselineCatalog.Services.BaselineService00",
+      "strategy": "SyntheticScale.ComplianceDSC.Provider02BaselineCatalog.Strategies.BaselineStrategy00",
+      "action": "enforce",
+      "priority": 1,
+      "enabled": false
+    },
+    {
+      "id": "provider-02-baseline-catalog-07-001",
+      "handler": "SyntheticScale.ComplianceDSC.Provider02BaselineCatalog.Services.ConfigurationService01",
+      "strategy": "SyntheticScale.ComplianceDSC.Provider02BaselineCatalog.Strategies.ConfigurationStrategy01",
+      "action": "remediate",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "provider-02-baseline-catalog-07-002",
+      "handler": "SyntheticScale.ComplianceDSC.Provider02BaselineCatalog.Services.DriftService02",
+      "strategy": "SyntheticScale.ComplianceDSC.Provider02BaselineCatalog.Strategies.DriftStrategy02",
+      "action": "snapshot",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "provider-02-baseline-catalog-07-003",
+      "handler": "SyntheticScale.ComplianceDSC.Provider02BaselineCatalog.Services.ResourceService03",
+      "strategy": "SyntheticScale.ComplianceDSC.Provider02BaselineCatalog.Strategies.ResourceStrategy03",
+      "action": "evaluate",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "provider-02-baseline-catalog-07-004",
+      "handler": "SyntheticScale.ComplianceDSC.Provider02BaselineCatalog.Services.AuditService04",
+      "strategy": "SyntheticScale.ComplianceDSC.Provider02BaselineCatalog.Strategies.AuditStrategy04",
+      "action": "report",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "provider-02-baseline-catalog-07-005",
+      "handler": "SyntheticScale.ComplianceDSC.Provider02BaselineCatalog.Services.StateService05",
+      "strategy": "SyntheticScale.ComplianceDSC.Provider02BaselineCatalog.Strategies.StateStrategy05",
+      "action": "diff",
+      "priority": 6,
+      "enabled": false
+    },
+    {
+      "id": "provider-02-baseline-catalog-07-006",
+      "handler": "SyntheticScale.ComplianceDSC.Provider02BaselineCatalog.Services.BaselineService06",
+      "strategy": "SyntheticScale.ComplianceDSC.Provider02BaselineCatalog.Strategies.BaselineStrategy06",
+      "action": "enforce",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "provider-02-baseline-catalog-07-007",
+      "handler": "SyntheticScale.ComplianceDSC.Provider02BaselineCatalog.Services.ConfigurationService07",
+      "strategy": "SyntheticScale.ComplianceDSC.Provider02BaselineCatalog.Strategies.ConfigurationStrategy07",
+      "action": "remediate",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "provider-02-baseline-catalog-07-008",
+      "handler": "SyntheticScale.ComplianceDSC.Provider02BaselineCatalog.Services.DriftService08",
+      "strategy": "SyntheticScale.ComplianceDSC.Provider02BaselineCatalog.Strategies.DriftStrategy08",
+      "action": "snapshot",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "provider-02-baseline-catalog-07-009",
+      "handler": "SyntheticScale.ComplianceDSC.Provider02BaselineCatalog.Services.ResourceService09",
+      "strategy": "SyntheticScale.ComplianceDSC.Provider02BaselineCatalog.Strategies.ResourceStrategy09",
+      "action": "evaluate",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "provider-02-baseline-catalog-07-010",
+      "handler": "SyntheticScale.ComplianceDSC.Provider02BaselineCatalog.Services.AuditService10",
+      "strategy": "SyntheticScale.ComplianceDSC.Provider02BaselineCatalog.Strategies.AuditStrategy10",
+      "action": "report",
+      "priority": 4,
+      "enabled": false
+    },
+    {
+      "id": "provider-02-baseline-catalog-07-011",
+      "handler": "SyntheticScale.ComplianceDSC.Provider02BaselineCatalog.Services.StateService11",
+      "strategy": "SyntheticScale.ComplianceDSC.Provider02BaselineCatalog.Strategies.StateStrategy11",
+      "action": "diff",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "provider-02-baseline-catalog-07-012",
+      "handler": "SyntheticScale.ComplianceDSC.Provider02BaselineCatalog.Services.BaselineService12",
+      "strategy": "SyntheticScale.ComplianceDSC.Provider02BaselineCatalog.Strategies.BaselineStrategy12",
+      "action": "enforce",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "provider-02-baseline-catalog-07-013",
+      "handler": "SyntheticScale.ComplianceDSC.Provider02BaselineCatalog.Services.ConfigurationService13",
+      "strategy": "SyntheticScale.ComplianceDSC.Provider02BaselineCatalog.Strategies.ConfigurationStrategy13",
+      "action": "remediate",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "provider-02-baseline-catalog-07-014",
+      "handler": "SyntheticScale.ComplianceDSC.Provider02BaselineCatalog.Services.DriftService14",
+      "strategy": "SyntheticScale.ComplianceDSC.Provider02BaselineCatalog.Strategies.DriftStrategy14",
+      "action": "snapshot",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "provider-02-baseline-catalog-07-015",
+      "handler": "SyntheticScale.ComplianceDSC.Provider02BaselineCatalog.Services.ResourceService15",
+      "strategy": "SyntheticScale.ComplianceDSC.Provider02BaselineCatalog.Strategies.ResourceStrategy15",
+      "action": "evaluate",
+      "priority": 2,
+      "enabled": false
+    },
+    {
+      "id": "provider-02-baseline-catalog-07-016",
+      "handler": "SyntheticScale.ComplianceDSC.Provider02BaselineCatalog.Services.AuditService16",
+      "strategy": "SyntheticScale.ComplianceDSC.Provider02BaselineCatalog.Strategies.AuditStrategy16",
+      "action": "report",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "provider-02-baseline-catalog-07-017",
+      "handler": "SyntheticScale.ComplianceDSC.Provider02BaselineCatalog.Services.StateService17",
+      "strategy": "SyntheticScale.ComplianceDSC.Provider02BaselineCatalog.Strategies.StateStrategy17",
+      "action": "diff",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "provider-02-baseline-catalog-07-018",
+      "handler": "SyntheticScale.ComplianceDSC.Provider02BaselineCatalog.Services.BaselineService18",
+      "strategy": "SyntheticScale.ComplianceDSC.Provider02BaselineCatalog.Strategies.BaselineStrategy18",
+      "action": "enforce",
+      "priority": 5,
+      "enabled": true
+    }
+  ]
+}

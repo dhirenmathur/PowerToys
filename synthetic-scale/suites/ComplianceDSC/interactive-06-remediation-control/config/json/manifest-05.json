@@ -1,0 +1,117 @@
+{
+  "packId": "interactive-06-remediation-control",
+  "rules": [
+    {
+      "id": "interactive-06-remediation-control-05-000",
+      "handler": "SyntheticScale.ComplianceDSC.Interactive06RemediationControl.Services.AuditService00",
+      "strategy": "SyntheticScale.ComplianceDSC.Interactive06RemediationControl.Strategies.AuditStrategy00",
+      "action": "report",
+      "priority": 1,
+      "enabled": false
+    },
+    {
+      "id": "interactive-06-remediation-control-05-001",
+      "handler": "SyntheticScale.ComplianceDSC.Interactive06RemediationControl.Services.StateService01",
+      "strategy": "SyntheticScale.ComplianceDSC.Interactive06RemediationControl.Strategies.StateStrategy01",
+      "action": "diff",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "interactive-06-remediation-control-05-002",
+      "handler": "SyntheticScale.ComplianceDSC.Interactive06RemediationControl.Services.EvidenceService02",
+      "strategy": "SyntheticScale.ComplianceDSC.Interactive06RemediationControl.Strategies.EvidenceStrategy02",
+      "action": "baseline",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "interactive-06-remediation-control-05-003",
+      "handler": "SyntheticScale.ComplianceDSC.Interactive06RemediationControl.Services.ReportService03",
+      "strategy": "SyntheticScale.ComplianceDSC.Interactive06RemediationControl.Strategies.ReportStrategy03",
+      "action": "audit",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "interactive-06-remediation-control-05-004",
+      "handler": "SyntheticScale.ComplianceDSC.Interactive06RemediationControl.Services.RemediationService04",
+      "strategy": "SyntheticScale.ComplianceDSC.Interactive06RemediationControl.Strategies.RemediationStrategy04",
+      "action": "enforce",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "interactive-06-remediation-control-05-005",
+      "handler": "SyntheticScale.ComplianceDSC.Interactive06RemediationControl.Services.TemplateService05",
+      "strategy": "SyntheticScale.ComplianceDSC.Interactive06RemediationControl.Strategies.TemplateStrategy05",
+      "action": "remediate",
+      "priority": 6,
+      "enabled": false
+    },
+    {
+      "id": "interactive-06-remediation-control-05-006",
+      "handler": "SyntheticScale.ComplianceDSC.Interactive06RemediationControl.Services.AuditService06",
+      "strategy": "SyntheticScale.ComplianceDSC.Interactive06RemediationControl.Strategies.AuditStrategy06",
+      "action": "report",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "interactive-06-remediation-control-05-007",
+      "handler": "SyntheticScale.ComplianceDSC.Interactive06RemediationControl.Services.StateService07",
+      "strategy": "SyntheticScale.ComplianceDSC.Interactive06RemediationControl.Strategies.StateStrategy07",
+      "action": "diff",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "interactive-06-remediation-control-05-008",
+      "handler": "SyntheticScale.ComplianceDSC.Interactive06RemediationControl.Services.EvidenceService08",
+      "strategy": "SyntheticScale.ComplianceDSC.Interactive06RemediationControl.Strategies.EvidenceStrategy08",
+      "action": "baseline",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "interactive-06-remediation-control-05-009",
+      "handler": "SyntheticScale.ComplianceDSC.Interactive06RemediationControl.Services.ReportService09",
+      "strategy": "SyntheticScale.ComplianceDSC.Interactive06RemediationControl.Strategies.ReportStrategy09",
+      "action": "audit",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "interactive-06-remediation-control-05-010",
+      "handler": "SyntheticScale.ComplianceDSC.Interactive06RemediationControl.Services.RemediationService10",
+      "strategy": "SyntheticScale.ComplianceDSC.Interactive06RemediationControl.Strategies.RemediationStrategy10",
+      "action": "enforce",
+      "priority": 4,
+      "enabled": false
+    },
+    {
+      "id": "interactive-06-remediation-control-05-011",
+      "handler": "SyntheticScale.ComplianceDSC.Interactive06RemediationControl.Services.TemplateService11",
+      "strategy": "SyntheticScale.ComplianceDSC.Interactive06RemediationControl.Strategies.TemplateStrategy11",
+      "action": "remediate",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "interactive-06-remediation-control-05-012",
+      "handler": "SyntheticScale.ComplianceDSC.Interactive06RemediationControl.Services.AuditService12",
+      "strategy": "SyntheticScale.ComplianceDSC.Interactive06RemediationControl.Strategies.AuditStrategy12",
+      "action": "report",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "interactive-06-remediation-control-05-013",
+      "handler": "SyntheticScale.ComplianceDSC.Interactive06RemediationControl.Services.StateService13",
+      "strategy": "SyntheticScale.ComplianceDSC.Interactive06RemediationControl.Strategies.StateStrategy13",
+      "action": "diff",
+      "priority": 7,
+      "enabled": true
+    }
+  ]
+}

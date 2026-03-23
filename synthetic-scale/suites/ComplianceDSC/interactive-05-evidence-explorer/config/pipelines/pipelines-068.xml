@@ -1,0 +1,739 @@
+<catalog name="interactive-05-evidence-explorer-pipelines-068" namespace="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer">
+  <entry id="0000" noun="resource" verb="evaluate">
+    <handler type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Services.ResourceService00" />
+    <validator type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Strategies.ResourceStrategy00" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Telemetry.ResourceSignal00" />
+    <resource key="Resource.Resource.00" culture="en-US" />
+    <steps>
+      <step order="1" action="evaluate" />
+      <step order="2" action="validate-resource" />
+      <step order="3" action="commit-resource" />
+    </steps>
+  </entry>
+  <entry id="0001" noun="audit" verb="report">
+    <handler type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Services.AuditService01" />
+    <validator type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Strategies.AuditStrategy01" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Telemetry.AuditSignal01" />
+    <resource key="Audit.Resource.01" culture="en-US" />
+    <steps>
+      <step order="1" action="report" />
+      <step order="2" action="validate-audit" />
+      <step order="3" action="commit-audit" />
+    </steps>
+  </entry>
+  <entry id="0002" noun="state" verb="diff">
+    <handler type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Services.StateService02" />
+    <validator type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Strategies.StateStrategy02" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Telemetry.StateSignal02" />
+    <resource key="State.Resource.02" culture="en-US" />
+    <steps>
+      <step order="1" action="diff" />
+      <step order="2" action="validate-state" />
+      <step order="3" action="commit-state" />
+    </steps>
+  </entry>
+  <entry id="0003" noun="evidence" verb="baseline">
+    <handler type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Services.EvidenceService03" />
+    <validator type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Strategies.EvidenceStrategy03" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Telemetry.EvidenceSignal03" />
+    <resource key="Evidence.Resource.03" culture="en-US" />
+    <steps>
+      <step order="1" action="baseline" />
+      <step order="2" action="validate-evidence" />
+      <step order="3" action="commit-evidence" />
+    </steps>
+  </entry>
+  <entry id="0004" noun="report" verb="audit">
+    <handler type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Services.ReportService04" />
+    <validator type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Strategies.ReportStrategy04" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Telemetry.ReportSignal04" />
+    <resource key="Report.Resource.04" culture="en-US" />
+    <steps>
+      <step order="1" action="audit" />
+      <step order="2" action="validate-report" />
+      <step order="3" action="commit-report" />
+    </steps>
+  </entry>
+  <entry id="0005" noun="remediation" verb="enforce">
+    <handler type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Services.RemediationService05" />
+    <validator type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Strategies.RemediationStrategy05" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Telemetry.RemediationSignal05" />
+    <resource key="Remediation.Resource.05" culture="en-US" />
+    <steps>
+      <step order="1" action="enforce" />
+      <step order="2" action="validate-remediation" />
+      <step order="3" action="commit-remediation" />
+    </steps>
+  </entry>
+  <entry id="0006" noun="resource" verb="evaluate">
+    <handler type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Services.ResourceService06" />
+    <validator type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Strategies.ResourceStrategy06" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Telemetry.ResourceSignal06" />
+    <resource key="Resource.Resource.06" culture="en-US" />
+    <steps>
+      <step order="1" action="evaluate" />
+      <step order="2" action="validate-resource" />
+      <step order="3" action="commit-resource" />
+    </steps>
+  </entry>
+  <entry id="0007" noun="audit" verb="report">
+    <handler type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Services.AuditService07" />
+    <validator type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Strategies.AuditStrategy07" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Telemetry.AuditSignal07" />
+    <resource key="Audit.Resource.07" culture="en-US" />
+    <steps>
+      <step order="1" action="report" />
+      <step order="2" action="validate-audit" />
+      <step order="3" action="commit-audit" />
+    </steps>
+  </entry>
+  <entry id="0008" noun="state" verb="diff">
+    <handler type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Services.StateService08" />
+    <validator type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Strategies.StateStrategy08" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Telemetry.StateSignal08" />
+    <resource key="State.Resource.08" culture="en-US" />
+    <steps>
+      <step order="1" action="diff" />
+      <step order="2" action="validate-state" />
+      <step order="3" action="commit-state" />
+    </steps>
+  </entry>
+  <entry id="0009" noun="evidence" verb="baseline">
+    <handler type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Services.EvidenceService09" />
+    <validator type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Strategies.EvidenceStrategy09" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Telemetry.EvidenceSignal09" />
+    <resource key="Evidence.Resource.09" culture="en-US" />
+    <steps>
+      <step order="1" action="baseline" />
+      <step order="2" action="validate-evidence" />
+      <step order="3" action="commit-evidence" />
+    </steps>
+  </entry>
+  <entry id="0010" noun="report" verb="audit">
+    <handler type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Services.ReportService10" />
+    <validator type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Strategies.ReportStrategy10" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Telemetry.ReportSignal10" />
+    <resource key="Report.Resource.10" culture="en-US" />
+    <steps>
+      <step order="1" action="audit" />
+      <step order="2" action="validate-report" />
+      <step order="3" action="commit-report" />
+    </steps>
+  </entry>
+  <entry id="0011" noun="remediation" verb="enforce">
+    <handler type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Services.RemediationService11" />
+    <validator type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Strategies.RemediationStrategy11" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Telemetry.RemediationSignal11" />
+    <resource key="Remediation.Resource.11" culture="en-US" />
+    <steps>
+      <step order="1" action="enforce" />
+      <step order="2" action="validate-remediation" />
+      <step order="3" action="commit-remediation" />
+    </steps>
+  </entry>
+  <entry id="0012" noun="resource" verb="evaluate">
+    <handler type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Services.ResourceService12" />
+    <validator type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Strategies.ResourceStrategy12" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Telemetry.ResourceSignal12" />
+    <resource key="Resource.Resource.12" culture="en-US" />
+    <steps>
+      <step order="1" action="evaluate" />
+      <step order="2" action="validate-resource" />
+      <step order="3" action="commit-resource" />
+    </steps>
+  </entry>
+  <entry id="0013" noun="audit" verb="report">
+    <handler type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Services.AuditService13" />
+    <validator type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Strategies.AuditStrategy13" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Telemetry.AuditSignal13" />
+    <resource key="Audit.Resource.13" culture="en-US" />
+    <steps>
+      <step order="1" action="report" />
+      <step order="2" action="validate-audit" />
+      <step order="3" action="commit-audit" />
+    </steps>
+  </entry>
+  <entry id="0014" noun="state" verb="diff">
+    <handler type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Services.StateService14" />
+    <validator type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Strategies.StateStrategy14" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Telemetry.StateSignal14" />
+    <resource key="State.Resource.14" culture="en-US" />
+    <steps>
+      <step order="1" action="diff" />
+      <step order="2" action="validate-state" />
+      <step order="3" action="commit-state" />
+    </steps>
+  </entry>
+  <entry id="0015" noun="evidence" verb="baseline">
+    <handler type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Services.EvidenceService15" />
+    <validator type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Strategies.EvidenceStrategy15" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Telemetry.EvidenceSignal15" />
+    <resource key="Evidence.Resource.15" culture="en-US" />
+    <steps>
+      <step order="1" action="baseline" />
+      <step order="2" action="validate-evidence" />
+      <step order="3" action="commit-evidence" />
+    </steps>
+  </entry>
+  <entry id="0016" noun="report" verb="audit">
+    <handler type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Services.ReportService16" />
+    <validator type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Strategies.ReportStrategy16" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Telemetry.ReportSignal16" />
+    <resource key="Report.Resource.16" culture="en-US" />
+    <steps>
+      <step order="1" action="audit" />
+      <step order="2" action="validate-report" />
+      <step order="3" action="commit-report" />
+    </steps>
+  </entry>
+  <entry id="0017" noun="remediation" verb="enforce">
+    <handler type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Services.RemediationService17" />
+    <validator type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Strategies.RemediationStrategy17" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Telemetry.RemediationSignal17" />
+    <resource key="Remediation.Resource.17" culture="en-US" />
+    <steps>
+      <step order="1" action="enforce" />
+      <step order="2" action="validate-remediation" />
+      <step order="3" action="commit-remediation" />
+    </steps>
+  </entry>
+  <entry id="0018" noun="resource" verb="evaluate">
+    <handler type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Services.ResourceService18" />
+    <validator type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Strategies.ResourceStrategy18" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Telemetry.ResourceSignal18" />
+    <resource key="Resource.Resource.18" culture="en-US" />
+    <steps>
+      <step order="1" action="evaluate" />
+      <step order="2" action="validate-resource" />
+      <step order="3" action="commit-resource" />
+    </steps>
+  </entry>
+  <entry id="0019" noun="audit" verb="report">
+    <handler type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Services.AuditService19" />
+    <validator type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Strategies.AuditStrategy19" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Telemetry.AuditSignal19" />
+    <resource key="Audit.Resource.19" culture="en-US" />
+    <steps>
+      <step order="1" action="report" />
+      <step order="2" action="validate-audit" />
+      <step order="3" action="commit-audit" />
+    </steps>
+  </entry>
+  <entry id="0020" noun="state" verb="diff">
+    <handler type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Services.StateService20" />
+    <validator type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Strategies.StateStrategy20" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Telemetry.StateSignal20" />
+    <resource key="State.Resource.20" culture="en-US" />
+    <steps>
+      <step order="1" action="diff" />
+      <step order="2" action="validate-state" />
+      <step order="3" action="commit-state" />
+    </steps>
+  </entry>
+  <entry id="0021" noun="evidence" verb="baseline">
+    <handler type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Services.EvidenceService21" />
+    <validator type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Strategies.EvidenceStrategy21" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Telemetry.EvidenceSignal21" />
+    <resource key="Evidence.Resource.21" culture="en-US" />
+    <steps>
+      <step order="1" action="baseline" />
+      <step order="2" action="validate-evidence" />
+      <step order="3" action="commit-evidence" />
+    </steps>
+  </entry>
+  <entry id="0022" noun="report" verb="audit">
+    <handler type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Services.ReportService22" />
+    <validator type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Strategies.ReportStrategy22" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Telemetry.ReportSignal22" />
+    <resource key="Report.Resource.22" culture="en-US" />
+    <steps>
+      <step order="1" action="audit" />
+      <step order="2" action="validate-report" />
+      <step order="3" action="commit-report" />
+    </steps>
+  </entry>
+  <entry id="0023" noun="remediation" verb="enforce">
+    <handler type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Services.RemediationService23" />
+    <validator type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Strategies.RemediationStrategy23" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Telemetry.RemediationSignal23" />
+    <resource key="Remediation.Resource.23" culture="en-US" />
+    <steps>
+      <step order="1" action="enforce" />
+      <step order="2" action="validate-remediation" />
+      <step order="3" action="commit-remediation" />
+    </steps>
+  </entry>
+  <entry id="0024" noun="resource" verb="evaluate">
+    <handler type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Services.ResourceService24" />
+    <validator type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Strategies.ResourceStrategy24" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Telemetry.ResourceSignal24" />
+    <resource key="Resource.Resource.24" culture="en-US" />
+    <steps>
+      <step order="1" action="evaluate" />
+      <step order="2" action="validate-resource" />
+      <step order="3" action="commit-resource" />
+    </steps>
+  </entry>
+  <entry id="0025" noun="audit" verb="report">
+    <handler type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Services.AuditService25" />
+    <validator type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Strategies.AuditStrategy25" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Telemetry.AuditSignal25" />
+    <resource key="Audit.Resource.25" culture="en-US" />
+    <steps>
+      <step order="1" action="report" />
+      <step order="2" action="validate-audit" />
+      <step order="3" action="commit-audit" />
+    </steps>
+  </entry>
+  <entry id="0026" noun="state" verb="diff">
+    <handler type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Services.StateService26" />
+    <validator type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Strategies.StateStrategy26" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Telemetry.StateSignal26" />
+    <resource key="State.Resource.26" culture="en-US" />
+    <steps>
+      <step order="1" action="diff" />
+      <step order="2" action="validate-state" />
+      <step order="3" action="commit-state" />
+    </steps>
+  </entry>
+  <entry id="0027" noun="evidence" verb="baseline">
+    <handler type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Services.EvidenceService27" />
+    <validator type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Strategies.EvidenceStrategy27" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Telemetry.EvidenceSignal27" />
+    <resource key="Evidence.Resource.27" culture="en-US" />
+    <steps>
+      <step order="1" action="baseline" />
+      <step order="2" action="validate-evidence" />
+      <step order="3" action="commit-evidence" />
+    </steps>
+  </entry>
+  <entry id="0028" noun="report" verb="audit">
+    <handler type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Services.ReportService28" />
+    <validator type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Strategies.ReportStrategy28" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Telemetry.ReportSignal28" />
+    <resource key="Report.Resource.28" culture="en-US" />
+    <steps>
+      <step order="1" action="audit" />
+      <step order="2" action="validate-report" />
+      <step order="3" action="commit-report" />
+    </steps>
+  </entry>
+  <entry id="0029" noun="remediation" verb="enforce">
+    <handler type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Services.RemediationService29" />
+    <validator type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Strategies.RemediationStrategy29" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Telemetry.RemediationSignal29" />
+    <resource key="Remediation.Resource.29" culture="en-US" />
+    <steps>
+      <step order="1" action="enforce" />
+      <step order="2" action="validate-remediation" />
+      <step order="3" action="commit-remediation" />
+    </steps>
+  </entry>
+  <entry id="0030" noun="resource" verb="evaluate">
+    <handler type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Services.ResourceService30" />
+    <validator type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Strategies.ResourceStrategy30" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Telemetry.ResourceSignal30" />
+    <resource key="Resource.Resource.30" culture="en-US" />
+    <steps>
+      <step order="1" action="evaluate" />
+      <step order="2" action="validate-resource" />
+      <step order="3" action="commit-resource" />
+    </steps>
+  </entry>
+  <entry id="0031" noun="audit" verb="report">
+    <handler type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Services.AuditService31" />
+    <validator type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Strategies.AuditStrategy31" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Telemetry.AuditSignal31" />
+    <resource key="Audit.Resource.31" culture="en-US" />
+    <steps>
+      <step order="1" action="report" />
+      <step order="2" action="validate-audit" />
+      <step order="3" action="commit-audit" />
+    </steps>
+  </entry>
+  <entry id="0032" noun="state" verb="diff">
+    <handler type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Services.StateService32" />
+    <validator type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Strategies.StateStrategy32" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Telemetry.StateSignal32" />
+    <resource key="State.Resource.32" culture="en-US" />
+    <steps>
+      <step order="1" action="diff" />
+      <step order="2" action="validate-state" />
+      <step order="3" action="commit-state" />
+    </steps>
+  </entry>
+  <entry id="0033" noun="evidence" verb="baseline">
+    <handler type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Services.EvidenceService33" />
+    <validator type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Strategies.EvidenceStrategy33" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Telemetry.EvidenceSignal33" />
+    <resource key="Evidence.Resource.33" culture="en-US" />
+    <steps>
+      <step order="1" action="baseline" />
+      <step order="2" action="validate-evidence" />
+      <step order="3" action="commit-evidence" />
+    </steps>
+  </entry>
+  <entry id="0034" noun="report" verb="audit">
+    <handler type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Services.ReportService34" />
+    <validator type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Strategies.ReportStrategy34" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Telemetry.ReportSignal34" />
+    <resource key="Report.Resource.34" culture="en-US" />
+    <steps>
+      <step order="1" action="audit" />
+      <step order="2" action="validate-report" />
+      <step order="3" action="commit-report" />
+    </steps>
+  </entry>
+  <entry id="0035" noun="remediation" verb="enforce">
+    <handler type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Services.RemediationService35" />
+    <validator type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Strategies.RemediationStrategy35" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Telemetry.RemediationSignal35" />
+    <resource key="Remediation.Resource.35" culture="en-US" />
+    <steps>
+      <step order="1" action="enforce" />
+      <step order="2" action="validate-remediation" />
+      <step order="3" action="commit-remediation" />
+    </steps>
+  </entry>
+  <entry id="0036" noun="resource" verb="evaluate">
+    <handler type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Services.ResourceService36" />
+    <validator type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Strategies.ResourceStrategy36" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Telemetry.ResourceSignal36" />
+    <resource key="Resource.Resource.36" culture="en-US" />
+    <steps>
+      <step order="1" action="evaluate" />
+      <step order="2" action="validate-resource" />
+      <step order="3" action="commit-resource" />
+    </steps>
+  </entry>
+  <entry id="0037" noun="audit" verb="report">
+    <handler type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Services.AuditService37" />
+    <validator type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Strategies.AuditStrategy37" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Telemetry.AuditSignal37" />
+    <resource key="Audit.Resource.37" culture="en-US" />
+    <steps>
+      <step order="1" action="report" />
+      <step order="2" action="validate-audit" />
+      <step order="3" action="commit-audit" />
+    </steps>
+  </entry>
+  <entry id="0038" noun="state" verb="diff">
+    <handler type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Services.StateService38" />
+    <validator type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Strategies.StateStrategy38" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Telemetry.StateSignal38" />
+    <resource key="State.Resource.38" culture="en-US" />
+    <steps>
+      <step order="1" action="diff" />
+      <step order="2" action="validate-state" />
+      <step order="3" action="commit-state" />
+    </steps>
+  </entry>
+  <entry id="0039" noun="evidence" verb="baseline">
+    <handler type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Services.EvidenceService39" />
+    <validator type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Strategies.EvidenceStrategy39" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Telemetry.EvidenceSignal39" />
+    <resource key="Evidence.Resource.39" culture="en-US" />
+    <steps>
+      <step order="1" action="baseline" />
+      <step order="2" action="validate-evidence" />
+      <step order="3" action="commit-evidence" />
+    </steps>
+  </entry>
+  <entry id="0040" noun="report" verb="audit">
+    <handler type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Services.ReportService40" />
+    <validator type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Strategies.ReportStrategy40" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Telemetry.ReportSignal40" />
+    <resource key="Report.Resource.40" culture="en-US" />
+    <steps>
+      <step order="1" action="audit" />
+      <step order="2" action="validate-report" />
+      <step order="3" action="commit-report" />
+    </steps>
+  </entry>
+  <entry id="0041" noun="remediation" verb="enforce">
+    <handler type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Services.RemediationService41" />
+    <validator type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Strategies.RemediationStrategy41" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Telemetry.RemediationSignal41" />
+    <resource key="Remediation.Resource.41" culture="en-US" />
+    <steps>
+      <step order="1" action="enforce" />
+      <step order="2" action="validate-remediation" />
+      <step order="3" action="commit-remediation" />
+    </steps>
+  </entry>
+  <entry id="0042" noun="resource" verb="evaluate">
+    <handler type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Services.ResourceService42" />
+    <validator type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Strategies.ResourceStrategy42" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Telemetry.ResourceSignal42" />
+    <resource key="Resource.Resource.42" culture="en-US" />
+    <steps>
+      <step order="1" action="evaluate" />
+      <step order="2" action="validate-resource" />
+      <step order="3" action="commit-resource" />
+    </steps>
+  </entry>
+  <entry id="0043" noun="audit" verb="report">
+    <handler type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Services.AuditService43" />
+    <validator type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Strategies.AuditStrategy43" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Telemetry.AuditSignal43" />
+    <resource key="Audit.Resource.43" culture="en-US" />
+    <steps>
+      <step order="1" action="report" />
+      <step order="2" action="validate-audit" />
+      <step order="3" action="commit-audit" />
+    </steps>
+  </entry>
+  <entry id="0044" noun="state" verb="diff">
+    <handler type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Services.StateService44" />
+    <validator type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Strategies.StateStrategy44" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Telemetry.StateSignal44" />
+    <resource key="State.Resource.44" culture="en-US" />
+    <steps>
+      <step order="1" action="diff" />
+      <step order="2" action="validate-state" />
+      <step order="3" action="commit-state" />
+    </steps>
+  </entry>
+  <entry id="0045" noun="evidence" verb="baseline">
+    <handler type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Services.EvidenceService45" />
+    <validator type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Strategies.EvidenceStrategy45" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Telemetry.EvidenceSignal45" />
+    <resource key="Evidence.Resource.45" culture="en-US" />
+    <steps>
+      <step order="1" action="baseline" />
+      <step order="2" action="validate-evidence" />
+      <step order="3" action="commit-evidence" />
+    </steps>
+  </entry>
+  <entry id="0046" noun="report" verb="audit">
+    <handler type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Services.ReportService46" />
+    <validator type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Strategies.ReportStrategy46" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Telemetry.ReportSignal46" />
+    <resource key="Report.Resource.46" culture="en-US" />
+    <steps>
+      <step order="1" action="audit" />
+      <step order="2" action="validate-report" />
+      <step order="3" action="commit-report" />
+    </steps>
+  </entry>
+  <entry id="0047" noun="remediation" verb="enforce">
+    <handler type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Services.RemediationService47" />
+    <validator type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Strategies.RemediationStrategy47" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Telemetry.RemediationSignal47" />
+    <resource key="Remediation.Resource.47" culture="en-US" />
+    <steps>
+      <step order="1" action="enforce" />
+      <step order="2" action="validate-remediation" />
+      <step order="3" action="commit-remediation" />
+    </steps>
+  </entry>
+  <entry id="0048" noun="resource" verb="evaluate">
+    <handler type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Services.ResourceService48" />
+    <validator type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Strategies.ResourceStrategy48" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Telemetry.ResourceSignal48" />
+    <resource key="Resource.Resource.48" culture="en-US" />
+    <steps>
+      <step order="1" action="evaluate" />
+      <step order="2" action="validate-resource" />
+      <step order="3" action="commit-resource" />
+    </steps>
+  </entry>
+  <entry id="0049" noun="audit" verb="report">
+    <handler type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Services.AuditService49" />
+    <validator type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Strategies.AuditStrategy49" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Telemetry.AuditSignal49" />
+    <resource key="Audit.Resource.49" culture="en-US" />
+    <steps>
+      <step order="1" action="report" />
+      <step order="2" action="validate-audit" />
+      <step order="3" action="commit-audit" />
+    </steps>
+  </entry>
+  <entry id="0050" noun="state" verb="diff">
+    <handler type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Services.StateService50" />
+    <validator type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Strategies.StateStrategy50" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Telemetry.StateSignal50" />
+    <resource key="State.Resource.50" culture="en-US" />
+    <steps>
+      <step order="1" action="diff" />
+      <step order="2" action="validate-state" />
+      <step order="3" action="commit-state" />
+    </steps>
+  </entry>
+  <entry id="0051" noun="evidence" verb="baseline">
+    <handler type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Services.EvidenceService51" />
+    <validator type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Strategies.EvidenceStrategy51" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Telemetry.EvidenceSignal51" />
+    <resource key="Evidence.Resource.51" culture="en-US" />
+    <steps>
+      <step order="1" action="baseline" />
+      <step order="2" action="validate-evidence" />
+      <step order="3" action="commit-evidence" />
+    </steps>
+  </entry>
+  <entry id="0052" noun="report" verb="audit">
+    <handler type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Services.ReportService52" />
+    <validator type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Strategies.ReportStrategy52" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Telemetry.ReportSignal52" />
+    <resource key="Report.Resource.52" culture="en-US" />
+    <steps>
+      <step order="1" action="audit" />
+      <step order="2" action="validate-report" />
+      <step order="3" action="commit-report" />
+    </steps>
+  </entry>
+  <entry id="0053" noun="remediation" verb="enforce">
+    <handler type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Services.RemediationService53" />
+    <validator type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Strategies.RemediationStrategy53" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Telemetry.RemediationSignal53" />
+    <resource key="Remediation.Resource.53" culture="en-US" />
+    <steps>
+      <step order="1" action="enforce" />
+      <step order="2" action="validate-remediation" />
+      <step order="3" action="commit-remediation" />
+    </steps>
+  </entry>
+  <entry id="0054" noun="resource" verb="evaluate">
+    <handler type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Services.ResourceService54" />
+    <validator type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Strategies.ResourceStrategy54" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Telemetry.ResourceSignal54" />
+    <resource key="Resource.Resource.54" culture="en-US" />
+    <steps>
+      <step order="1" action="evaluate" />
+      <step order="2" action="validate-resource" />
+      <step order="3" action="commit-resource" />
+    </steps>
+  </entry>
+  <entry id="0055" noun="audit" verb="report">
+    <handler type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Services.AuditService55" />
+    <validator type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Strategies.AuditStrategy55" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Telemetry.AuditSignal55" />
+    <resource key="Audit.Resource.55" culture="en-US" />
+    <steps>
+      <step order="1" action="report" />
+      <step order="2" action="validate-audit" />
+      <step order="3" action="commit-audit" />
+    </steps>
+  </entry>
+  <entry id="0056" noun="state" verb="diff">
+    <handler type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Services.StateService56" />
+    <validator type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Strategies.StateStrategy56" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Telemetry.StateSignal56" />
+    <resource key="State.Resource.56" culture="en-US" />
+    <steps>
+      <step order="1" action="diff" />
+      <step order="2" action="validate-state" />
+      <step order="3" action="commit-state" />
+    </steps>
+  </entry>
+  <entry id="0057" noun="evidence" verb="baseline">
+    <handler type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Services.EvidenceService57" />
+    <validator type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Strategies.EvidenceStrategy57" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Telemetry.EvidenceSignal57" />
+    <resource key="Evidence.Resource.57" culture="en-US" />
+    <steps>
+      <step order="1" action="baseline" />
+      <step order="2" action="validate-evidence" />
+      <step order="3" action="commit-evidence" />
+    </steps>
+  </entry>
+  <entry id="0058" noun="report" verb="audit">
+    <handler type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Services.ReportService58" />
+    <validator type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Strategies.ReportStrategy58" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Telemetry.ReportSignal58" />
+    <resource key="Report.Resource.58" culture="en-US" />
+    <steps>
+      <step order="1" action="audit" />
+      <step order="2" action="validate-report" />
+      <step order="3" action="commit-report" />
+    </steps>
+  </entry>
+  <entry id="0059" noun="remediation" verb="enforce">
+    <handler type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Services.RemediationService59" />
+    <validator type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Strategies.RemediationStrategy59" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Telemetry.RemediationSignal59" />
+    <resource key="Remediation.Resource.59" culture="en-US" />
+    <steps>
+      <step order="1" action="enforce" />
+      <step order="2" action="validate-remediation" />
+      <step order="3" action="commit-remediation" />
+    </steps>
+  </entry>
+  <entry id="0060" noun="resource" verb="evaluate">
+    <handler type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Services.ResourceService60" />
+    <validator type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Strategies.ResourceStrategy60" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Telemetry.ResourceSignal60" />
+    <resource key="Resource.Resource.60" culture="en-US" />
+    <steps>
+      <step order="1" action="evaluate" />
+      <step order="2" action="validate-resource" />
+      <step order="3" action="commit-resource" />
+    </steps>
+  </entry>
+  <entry id="0061" noun="audit" verb="report">
+    <handler type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Services.AuditService61" />
+    <validator type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Strategies.AuditStrategy61" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Telemetry.AuditSignal61" />
+    <resource key="Audit.Resource.61" culture="en-US" />
+    <steps>
+      <step order="1" action="report" />
+      <step order="2" action="validate-audit" />
+      <step order="3" action="commit-audit" />
+    </steps>
+  </entry>
+  <entry id="0062" noun="state" verb="diff">
+    <handler type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Services.StateService62" />
+    <validator type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Strategies.StateStrategy62" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Telemetry.StateSignal62" />
+    <resource key="State.Resource.62" culture="en-US" />
+    <steps>
+      <step order="1" action="diff" />
+      <step order="2" action="validate-state" />
+      <step order="3" action="commit-state" />
+    </steps>
+  </entry>
+  <entry id="0063" noun="evidence" verb="baseline">
+    <handler type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Services.EvidenceService63" />
+    <validator type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Strategies.EvidenceStrategy63" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Telemetry.EvidenceSignal63" />
+    <resource key="Evidence.Resource.63" culture="en-US" />
+    <steps>
+      <step order="1" action="baseline" />
+      <step order="2" action="validate-evidence" />
+      <step order="3" action="commit-evidence" />
+    </steps>
+  </entry>
+  <entry id="0064" noun="report" verb="audit">
+    <handler type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Services.ReportService64" />
+    <validator type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Strategies.ReportStrategy64" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Telemetry.ReportSignal64" />
+    <resource key="Report.Resource.64" culture="en-US" />
+    <steps>
+      <step order="1" action="audit" />
+      <step order="2" action="validate-report" />
+      <step order="3" action="commit-report" />
+    </steps>
+  </entry>
+  <entry id="0065" noun="remediation" verb="enforce">
+    <handler type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Services.RemediationService65" />
+    <validator type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Strategies.RemediationStrategy65" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Telemetry.RemediationSignal65" />
+    <resource key="Remediation.Resource.65" culture="en-US" />
+    <steps>
+      <step order="1" action="enforce" />
+      <step order="2" action="validate-remediation" />
+      <step order="3" action="commit-remediation" />
+    </steps>
+  </entry>
+  <entry id="0066" noun="resource" verb="evaluate">
+    <handler type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Services.ResourceService66" />
+    <validator type="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Strategies.ResourceStrategy66" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Interactive05EvidenceExplorer.Telemetry.ResourceSignal66" />
+    <resource key="Resource.Resource.66" culture="en-US" />
+    <steps>
+      <step order="1" action="evaluate" />
+      <step order="2" action="validate-resource" />
+      <step order="3" action="commit-resource" />
+    </steps>
+  </entry>
+</catalog>

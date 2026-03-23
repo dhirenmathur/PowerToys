@@ -1,0 +1,189 @@
+{
+  "packId": "toolchain-01-policy-baseline-forge",
+  "rules": [
+    {
+      "id": "toolchain-01-policy-baseline-forge-05-000",
+      "handler": "SyntheticScale.ComplianceDSC.Toolchain01PolicyBaselineForge.Services.PolicyService00",
+      "strategy": "SyntheticScale.ComplianceDSC.Toolchain01PolicyBaselineForge.Strategies.PolicyStrategy00",
+      "action": "audit",
+      "priority": 1,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-01-policy-baseline-forge-05-001",
+      "handler": "SyntheticScale.ComplianceDSC.Toolchain01PolicyBaselineForge.Services.BaselineService01",
+      "strategy": "SyntheticScale.ComplianceDSC.Toolchain01PolicyBaselineForge.Strategies.BaselineStrategy01",
+      "action": "enforce",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-01-policy-baseline-forge-05-002",
+      "handler": "SyntheticScale.ComplianceDSC.Toolchain01PolicyBaselineForge.Services.ConfigurationService02",
+      "strategy": "SyntheticScale.ComplianceDSC.Toolchain01PolicyBaselineForge.Strategies.ConfigurationStrategy02",
+      "action": "remediate",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-01-policy-baseline-forge-05-003",
+      "handler": "SyntheticScale.ComplianceDSC.Toolchain01PolicyBaselineForge.Services.DriftService03",
+      "strategy": "SyntheticScale.ComplianceDSC.Toolchain01PolicyBaselineForge.Strategies.DriftStrategy03",
+      "action": "snapshot",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-01-policy-baseline-forge-05-004",
+      "handler": "SyntheticScale.ComplianceDSC.Toolchain01PolicyBaselineForge.Services.ResourceService04",
+      "strategy": "SyntheticScale.ComplianceDSC.Toolchain01PolicyBaselineForge.Strategies.ResourceStrategy04",
+      "action": "evaluate",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-01-policy-baseline-forge-05-005",
+      "handler": "SyntheticScale.ComplianceDSC.Toolchain01PolicyBaselineForge.Services.AuditService05",
+      "strategy": "SyntheticScale.ComplianceDSC.Toolchain01PolicyBaselineForge.Strategies.AuditStrategy05",
+      "action": "report",
+      "priority": 6,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-01-policy-baseline-forge-05-006",
+      "handler": "SyntheticScale.ComplianceDSC.Toolchain01PolicyBaselineForge.Services.PolicyService06",
+      "strategy": "SyntheticScale.ComplianceDSC.Toolchain01PolicyBaselineForge.Strategies.PolicyStrategy06",
+      "action": "audit",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-01-policy-baseline-forge-05-007",
+      "handler": "SyntheticScale.ComplianceDSC.Toolchain01PolicyBaselineForge.Services.BaselineService07",
+      "strategy": "SyntheticScale.ComplianceDSC.Toolchain01PolicyBaselineForge.Strategies.BaselineStrategy07",
+      "action": "enforce",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-01-policy-baseline-forge-05-008",
+      "handler": "SyntheticScale.ComplianceDSC.Toolchain01PolicyBaselineForge.Services.ConfigurationService08",
+      "strategy": "SyntheticScale.ComplianceDSC.Toolchain01PolicyBaselineForge.Strategies.ConfigurationStrategy08",
+      "action": "remediate",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-01-policy-baseline-forge-05-009",
+      "handler": "SyntheticScale.ComplianceDSC.Toolchain01PolicyBaselineForge.Services.DriftService09",
+      "strategy": "SyntheticScale.ComplianceDSC.Toolchain01PolicyBaselineForge.Strategies.DriftStrategy09",
+      "action": "snapshot",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-01-policy-baseline-forge-05-010",
+      "handler": "SyntheticScale.ComplianceDSC.Toolchain01PolicyBaselineForge.Services.ResourceService10",
+      "strategy": "SyntheticScale.ComplianceDSC.Toolchain01PolicyBaselineForge.Strategies.ResourceStrategy10",
+      "action": "evaluate",
+      "priority": 4,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-01-policy-baseline-forge-05-011",
+      "handler": "SyntheticScale.ComplianceDSC.Toolchain01PolicyBaselineForge.Services.AuditService11",
+      "strategy": "SyntheticScale.ComplianceDSC.Toolchain01PolicyBaselineForge.Strategies.AuditStrategy11",
+      "action": "report",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-01-policy-baseline-forge-05-012",
+      "handler": "SyntheticScale.ComplianceDSC.Toolchain01PolicyBaselineForge.Services.PolicyService12",
+      "strategy": "SyntheticScale.ComplianceDSC.Toolchain01PolicyBaselineForge.Strategies.PolicyStrategy12",
+      "action": "audit",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-01-policy-baseline-forge-05-013",
+      "handler": "SyntheticScale.ComplianceDSC.Toolchain01PolicyBaselineForge.Services.BaselineService13",
+      "strategy": "SyntheticScale.ComplianceDSC.Toolchain01PolicyBaselineForge.Strategies.BaselineStrategy13",
+      "action": "enforce",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-01-policy-baseline-forge-05-014",
+      "handler": "SyntheticScale.ComplianceDSC.Toolchain01PolicyBaselineForge.Services.ConfigurationService14",
+      "strategy": "SyntheticScale.ComplianceDSC.Toolchain01PolicyBaselineForge.Strategies.ConfigurationStrategy14",
+      "action": "remediate",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-01-policy-baseline-forge-05-015",
+      "handler": "SyntheticScale.ComplianceDSC.Toolchain01PolicyBaselineForge.Services.DriftService15",
+      "strategy": "SyntheticScale.ComplianceDSC.Toolchain01PolicyBaselineForge.Strategies.DriftStrategy15",
+      "action": "snapshot",
+      "priority": 2,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-01-policy-baseline-forge-05-016",
+      "handler": "SyntheticScale.ComplianceDSC.Toolchain01PolicyBaselineForge.Services.ResourceService16",
+      "strategy": "SyntheticScale.ComplianceDSC.Toolchain01PolicyBaselineForge.Strategies.ResourceStrategy16",
+      "action": "evaluate",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-01-policy-baseline-forge-05-017",
+      "handler": "SyntheticScale.ComplianceDSC.Toolchain01PolicyBaselineForge.Services.AuditService17",
+      "strategy": "SyntheticScale.ComplianceDSC.Toolchain01PolicyBaselineForge.Strategies.AuditStrategy17",
+      "action": "report",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-01-policy-baseline-forge-05-018",
+      "handler": "SyntheticScale.ComplianceDSC.Toolchain01PolicyBaselineForge.Services.PolicyService18",
+      "strategy": "SyntheticScale.ComplianceDSC.Toolchain01PolicyBaselineForge.Strategies.PolicyStrategy18",
+      "action": "audit",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-01-policy-baseline-forge-05-019",
+      "handler": "SyntheticScale.ComplianceDSC.Toolchain01PolicyBaselineForge.Services.BaselineService19",
+      "strategy": "SyntheticScale.ComplianceDSC.Toolchain01PolicyBaselineForge.Strategies.BaselineStrategy19",
+      "action": "enforce",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-01-policy-baseline-forge-05-020",
+      "handler": "SyntheticScale.ComplianceDSC.Toolchain01PolicyBaselineForge.Services.ConfigurationService20",
+      "strategy": "SyntheticScale.ComplianceDSC.Toolchain01PolicyBaselineForge.Strategies.ConfigurationStrategy20",
+      "action": "remediate",
+      "priority": 7,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-01-policy-baseline-forge-05-021",
+      "handler": "SyntheticScale.ComplianceDSC.Toolchain01PolicyBaselineForge.Services.DriftService21",
+      "strategy": "SyntheticScale.ComplianceDSC.Toolchain01PolicyBaselineForge.Strategies.DriftStrategy21",
+      "action": "snapshot",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-01-policy-baseline-forge-05-022",
+      "handler": "SyntheticScale.ComplianceDSC.Toolchain01PolicyBaselineForge.Services.ResourceService22",
+      "strategy": "SyntheticScale.ComplianceDSC.Toolchain01PolicyBaselineForge.Strategies.ResourceStrategy22",
+      "action": "evaluate",
+      "priority": 2,
+      "enabled": true
+    }
+  ]
+}

@@ -1,0 +1,783 @@
+<catalog name="connector-01-policy-extension-samples-007" namespace="SyntheticScale.ComplianceDSC.Connector01PolicyExtension">
+  <entry id="0000" noun="policy" verb="audit">
+    <handler type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Services.PolicyService00" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Strategies.PolicyStrategy00" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Telemetry.PolicySignal00" />
+    <resource key="Policy.Resource.00" culture="en-US" />
+    <steps>
+      <step order="1" action="audit" />
+      <step order="2" action="validate-policy" />
+      <step order="3" action="commit-policy" />
+    </steps>
+  </entry>
+  <entry id="0001" noun="baseline" verb="enforce">
+    <handler type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Services.BaselineService01" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Strategies.BaselineStrategy01" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Telemetry.BaselineSignal01" />
+    <resource key="Baseline.Resource.01" culture="en-US" />
+    <steps>
+      <step order="1" action="enforce" />
+      <step order="2" action="validate-baseline" />
+      <step order="3" action="commit-baseline" />
+    </steps>
+  </entry>
+  <entry id="0002" noun="configuration" verb="remediate">
+    <handler type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Services.ConfigurationService02" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Strategies.ConfigurationStrategy02" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Telemetry.ConfigurationSignal02" />
+    <resource key="Configuration.Resource.02" culture="en-US" />
+    <steps>
+      <step order="1" action="remediate" />
+      <step order="2" action="validate-configuration" />
+      <step order="3" action="commit-configuration" />
+    </steps>
+  </entry>
+  <entry id="0003" noun="drift" verb="snapshot">
+    <handler type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Services.DriftService03" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Strategies.DriftStrategy03" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Telemetry.DriftSignal03" />
+    <resource key="Drift.Resource.03" culture="en-US" />
+    <steps>
+      <step order="1" action="snapshot" />
+      <step order="2" action="validate-drift" />
+      <step order="3" action="commit-drift" />
+    </steps>
+  </entry>
+  <entry id="0004" noun="resource" verb="evaluate">
+    <handler type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Services.ResourceService04" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Strategies.ResourceStrategy04" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Telemetry.ResourceSignal04" />
+    <resource key="Resource.Resource.04" culture="en-US" />
+    <steps>
+      <step order="1" action="evaluate" />
+      <step order="2" action="validate-resource" />
+      <step order="3" action="commit-resource" />
+    </steps>
+  </entry>
+  <entry id="0005" noun="audit" verb="report">
+    <handler type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Services.AuditService05" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Strategies.AuditStrategy05" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Telemetry.AuditSignal05" />
+    <resource key="Audit.Resource.05" culture="en-US" />
+    <steps>
+      <step order="1" action="report" />
+      <step order="2" action="validate-audit" />
+      <step order="3" action="commit-audit" />
+    </steps>
+  </entry>
+  <entry id="0006" noun="policy" verb="audit">
+    <handler type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Services.PolicyService06" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Strategies.PolicyStrategy06" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Telemetry.PolicySignal06" />
+    <resource key="Policy.Resource.06" culture="en-US" />
+    <steps>
+      <step order="1" action="audit" />
+      <step order="2" action="validate-policy" />
+      <step order="3" action="commit-policy" />
+    </steps>
+  </entry>
+  <entry id="0007" noun="baseline" verb="enforce">
+    <handler type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Services.BaselineService07" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Strategies.BaselineStrategy07" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Telemetry.BaselineSignal07" />
+    <resource key="Baseline.Resource.07" culture="en-US" />
+    <steps>
+      <step order="1" action="enforce" />
+      <step order="2" action="validate-baseline" />
+      <step order="3" action="commit-baseline" />
+    </steps>
+  </entry>
+  <entry id="0008" noun="configuration" verb="remediate">
+    <handler type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Services.ConfigurationService08" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Strategies.ConfigurationStrategy08" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Telemetry.ConfigurationSignal08" />
+    <resource key="Configuration.Resource.08" culture="en-US" />
+    <steps>
+      <step order="1" action="remediate" />
+      <step order="2" action="validate-configuration" />
+      <step order="3" action="commit-configuration" />
+    </steps>
+  </entry>
+  <entry id="0009" noun="drift" verb="snapshot">
+    <handler type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Services.DriftService09" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Strategies.DriftStrategy09" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Telemetry.DriftSignal09" />
+    <resource key="Drift.Resource.09" culture="en-US" />
+    <steps>
+      <step order="1" action="snapshot" />
+      <step order="2" action="validate-drift" />
+      <step order="3" action="commit-drift" />
+    </steps>
+  </entry>
+  <entry id="0010" noun="resource" verb="evaluate">
+    <handler type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Services.ResourceService10" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Strategies.ResourceStrategy10" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Telemetry.ResourceSignal10" />
+    <resource key="Resource.Resource.10" culture="en-US" />
+    <steps>
+      <step order="1" action="evaluate" />
+      <step order="2" action="validate-resource" />
+      <step order="3" action="commit-resource" />
+    </steps>
+  </entry>
+  <entry id="0011" noun="audit" verb="report">
+    <handler type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Services.AuditService11" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Strategies.AuditStrategy11" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Telemetry.AuditSignal11" />
+    <resource key="Audit.Resource.11" culture="en-US" />
+    <steps>
+      <step order="1" action="report" />
+      <step order="2" action="validate-audit" />
+      <step order="3" action="commit-audit" />
+    </steps>
+  </entry>
+  <entry id="0012" noun="policy" verb="audit">
+    <handler type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Services.PolicyService12" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Strategies.PolicyStrategy12" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Telemetry.PolicySignal12" />
+    <resource key="Policy.Resource.12" culture="en-US" />
+    <steps>
+      <step order="1" action="audit" />
+      <step order="2" action="validate-policy" />
+      <step order="3" action="commit-policy" />
+    </steps>
+  </entry>
+  <entry id="0013" noun="baseline" verb="enforce">
+    <handler type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Services.BaselineService13" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Strategies.BaselineStrategy13" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Telemetry.BaselineSignal13" />
+    <resource key="Baseline.Resource.13" culture="en-US" />
+    <steps>
+      <step order="1" action="enforce" />
+      <step order="2" action="validate-baseline" />
+      <step order="3" action="commit-baseline" />
+    </steps>
+  </entry>
+  <entry id="0014" noun="configuration" verb="remediate">
+    <handler type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Services.ConfigurationService14" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Strategies.ConfigurationStrategy14" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Telemetry.ConfigurationSignal14" />
+    <resource key="Configuration.Resource.14" culture="en-US" />
+    <steps>
+      <step order="1" action="remediate" />
+      <step order="2" action="validate-configuration" />
+      <step order="3" action="commit-configuration" />
+    </steps>
+  </entry>
+  <entry id="0015" noun="drift" verb="snapshot">
+    <handler type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Services.DriftService15" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Strategies.DriftStrategy15" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Telemetry.DriftSignal15" />
+    <resource key="Drift.Resource.15" culture="en-US" />
+    <steps>
+      <step order="1" action="snapshot" />
+      <step order="2" action="validate-drift" />
+      <step order="3" action="commit-drift" />
+    </steps>
+  </entry>
+  <entry id="0016" noun="resource" verb="evaluate">
+    <handler type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Services.ResourceService16" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Strategies.ResourceStrategy16" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Telemetry.ResourceSignal16" />
+    <resource key="Resource.Resource.16" culture="en-US" />
+    <steps>
+      <step order="1" action="evaluate" />
+      <step order="2" action="validate-resource" />
+      <step order="3" action="commit-resource" />
+    </steps>
+  </entry>
+  <entry id="0017" noun="audit" verb="report">
+    <handler type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Services.AuditService17" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Strategies.AuditStrategy17" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Telemetry.AuditSignal17" />
+    <resource key="Audit.Resource.17" culture="en-US" />
+    <steps>
+      <step order="1" action="report" />
+      <step order="2" action="validate-audit" />
+      <step order="3" action="commit-audit" />
+    </steps>
+  </entry>
+  <entry id="0018" noun="policy" verb="audit">
+    <handler type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Services.PolicyService18" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Strategies.PolicyStrategy18" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Telemetry.PolicySignal18" />
+    <resource key="Policy.Resource.18" culture="en-US" />
+    <steps>
+      <step order="1" action="audit" />
+      <step order="2" action="validate-policy" />
+      <step order="3" action="commit-policy" />
+    </steps>
+  </entry>
+  <entry id="0019" noun="baseline" verb="enforce">
+    <handler type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Services.BaselineService19" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Strategies.BaselineStrategy19" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Telemetry.BaselineSignal19" />
+    <resource key="Baseline.Resource.19" culture="en-US" />
+    <steps>
+      <step order="1" action="enforce" />
+      <step order="2" action="validate-baseline" />
+      <step order="3" action="commit-baseline" />
+    </steps>
+  </entry>
+  <entry id="0020" noun="configuration" verb="remediate">
+    <handler type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Services.ConfigurationService20" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Strategies.ConfigurationStrategy20" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Telemetry.ConfigurationSignal20" />
+    <resource key="Configuration.Resource.20" culture="en-US" />
+    <steps>
+      <step order="1" action="remediate" />
+      <step order="2" action="validate-configuration" />
+      <step order="3" action="commit-configuration" />
+    </steps>
+  </entry>
+  <entry id="0021" noun="drift" verb="snapshot">
+    <handler type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Services.DriftService21" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Strategies.DriftStrategy21" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Telemetry.DriftSignal21" />
+    <resource key="Drift.Resource.21" culture="en-US" />
+    <steps>
+      <step order="1" action="snapshot" />
+      <step order="2" action="validate-drift" />
+      <step order="3" action="commit-drift" />
+    </steps>
+  </entry>
+  <entry id="0022" noun="resource" verb="evaluate">
+    <handler type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Services.ResourceService22" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Strategies.ResourceStrategy22" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Telemetry.ResourceSignal22" />
+    <resource key="Resource.Resource.22" culture="en-US" />
+    <steps>
+      <step order="1" action="evaluate" />
+      <step order="2" action="validate-resource" />
+      <step order="3" action="commit-resource" />
+    </steps>
+  </entry>
+  <entry id="0023" noun="audit" verb="report">
+    <handler type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Services.AuditService23" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Strategies.AuditStrategy23" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Telemetry.AuditSignal23" />
+    <resource key="Audit.Resource.23" culture="en-US" />
+    <steps>
+      <step order="1" action="report" />
+      <step order="2" action="validate-audit" />
+      <step order="3" action="commit-audit" />
+    </steps>
+  </entry>
+  <entry id="0024" noun="policy" verb="audit">
+    <handler type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Services.PolicyService24" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Strategies.PolicyStrategy24" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Telemetry.PolicySignal24" />
+    <resource key="Policy.Resource.24" culture="en-US" />
+    <steps>
+      <step order="1" action="audit" />
+      <step order="2" action="validate-policy" />
+      <step order="3" action="commit-policy" />
+    </steps>
+  </entry>
+  <entry id="0025" noun="baseline" verb="enforce">
+    <handler type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Services.BaselineService25" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Strategies.BaselineStrategy25" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Telemetry.BaselineSignal25" />
+    <resource key="Baseline.Resource.25" culture="en-US" />
+    <steps>
+      <step order="1" action="enforce" />
+      <step order="2" action="validate-baseline" />
+      <step order="3" action="commit-baseline" />
+    </steps>
+  </entry>
+  <entry id="0026" noun="configuration" verb="remediate">
+    <handler type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Services.ConfigurationService26" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Strategies.ConfigurationStrategy26" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Telemetry.ConfigurationSignal26" />
+    <resource key="Configuration.Resource.26" culture="en-US" />
+    <steps>
+      <step order="1" action="remediate" />
+      <step order="2" action="validate-configuration" />
+      <step order="3" action="commit-configuration" />
+    </steps>
+  </entry>
+  <entry id="0027" noun="drift" verb="snapshot">
+    <handler type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Services.DriftService27" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Strategies.DriftStrategy27" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Telemetry.DriftSignal27" />
+    <resource key="Drift.Resource.27" culture="en-US" />
+    <steps>
+      <step order="1" action="snapshot" />
+      <step order="2" action="validate-drift" />
+      <step order="3" action="commit-drift" />
+    </steps>
+  </entry>
+  <entry id="0028" noun="resource" verb="evaluate">
+    <handler type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Services.ResourceService28" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Strategies.ResourceStrategy28" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Telemetry.ResourceSignal28" />
+    <resource key="Resource.Resource.28" culture="en-US" />
+    <steps>
+      <step order="1" action="evaluate" />
+      <step order="2" action="validate-resource" />
+      <step order="3" action="commit-resource" />
+    </steps>
+  </entry>
+  <entry id="0029" noun="audit" verb="report">
+    <handler type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Services.AuditService29" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Strategies.AuditStrategy29" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Telemetry.AuditSignal29" />
+    <resource key="Audit.Resource.29" culture="en-US" />
+    <steps>
+      <step order="1" action="report" />
+      <step order="2" action="validate-audit" />
+      <step order="3" action="commit-audit" />
+    </steps>
+  </entry>
+  <entry id="0030" noun="policy" verb="audit">
+    <handler type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Services.PolicyService30" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Strategies.PolicyStrategy30" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Telemetry.PolicySignal30" />
+    <resource key="Policy.Resource.30" culture="en-US" />
+    <steps>
+      <step order="1" action="audit" />
+      <step order="2" action="validate-policy" />
+      <step order="3" action="commit-policy" />
+    </steps>
+  </entry>
+  <entry id="0031" noun="baseline" verb="enforce">
+    <handler type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Services.BaselineService31" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Strategies.BaselineStrategy31" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Telemetry.BaselineSignal31" />
+    <resource key="Baseline.Resource.31" culture="en-US" />
+    <steps>
+      <step order="1" action="enforce" />
+      <step order="2" action="validate-baseline" />
+      <step order="3" action="commit-baseline" />
+    </steps>
+  </entry>
+  <entry id="0032" noun="configuration" verb="remediate">
+    <handler type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Services.ConfigurationService32" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Strategies.ConfigurationStrategy32" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Telemetry.ConfigurationSignal32" />
+    <resource key="Configuration.Resource.32" culture="en-US" />
+    <steps>
+      <step order="1" action="remediate" />
+      <step order="2" action="validate-configuration" />
+      <step order="3" action="commit-configuration" />
+    </steps>
+  </entry>
+  <entry id="0033" noun="drift" verb="snapshot">
+    <handler type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Services.DriftService33" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Strategies.DriftStrategy33" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Telemetry.DriftSignal33" />
+    <resource key="Drift.Resource.33" culture="en-US" />
+    <steps>
+      <step order="1" action="snapshot" />
+      <step order="2" action="validate-drift" />
+      <step order="3" action="commit-drift" />
+    </steps>
+  </entry>
+  <entry id="0034" noun="resource" verb="evaluate">
+    <handler type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Services.ResourceService34" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Strategies.ResourceStrategy34" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Telemetry.ResourceSignal34" />
+    <resource key="Resource.Resource.34" culture="en-US" />
+    <steps>
+      <step order="1" action="evaluate" />
+      <step order="2" action="validate-resource" />
+      <step order="3" action="commit-resource" />
+    </steps>
+  </entry>
+  <entry id="0035" noun="audit" verb="report">
+    <handler type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Services.AuditService35" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Strategies.AuditStrategy35" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Telemetry.AuditSignal35" />
+    <resource key="Audit.Resource.35" culture="en-US" />
+    <steps>
+      <step order="1" action="report" />
+      <step order="2" action="validate-audit" />
+      <step order="3" action="commit-audit" />
+    </steps>
+  </entry>
+  <entry id="0036" noun="policy" verb="audit">
+    <handler type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Services.PolicyService36" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Strategies.PolicyStrategy36" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Telemetry.PolicySignal36" />
+    <resource key="Policy.Resource.36" culture="en-US" />
+    <steps>
+      <step order="1" action="audit" />
+      <step order="2" action="validate-policy" />
+      <step order="3" action="commit-policy" />
+    </steps>
+  </entry>
+  <entry id="0037" noun="baseline" verb="enforce">
+    <handler type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Services.BaselineService37" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Strategies.BaselineStrategy37" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Telemetry.BaselineSignal37" />
+    <resource key="Baseline.Resource.37" culture="en-US" />
+    <steps>
+      <step order="1" action="enforce" />
+      <step order="2" action="validate-baseline" />
+      <step order="3" action="commit-baseline" />
+    </steps>
+  </entry>
+  <entry id="0038" noun="configuration" verb="remediate">
+    <handler type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Services.ConfigurationService38" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Strategies.ConfigurationStrategy38" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Telemetry.ConfigurationSignal38" />
+    <resource key="Configuration.Resource.38" culture="en-US" />
+    <steps>
+      <step order="1" action="remediate" />
+      <step order="2" action="validate-configuration" />
+      <step order="3" action="commit-configuration" />
+    </steps>
+  </entry>
+  <entry id="0039" noun="drift" verb="snapshot">
+    <handler type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Services.DriftService39" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Strategies.DriftStrategy39" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Telemetry.DriftSignal39" />
+    <resource key="Drift.Resource.39" culture="en-US" />
+    <steps>
+      <step order="1" action="snapshot" />
+      <step order="2" action="validate-drift" />
+      <step order="3" action="commit-drift" />
+    </steps>
+  </entry>
+  <entry id="0040" noun="resource" verb="evaluate">
+    <handler type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Services.ResourceService40" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Strategies.ResourceStrategy40" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Telemetry.ResourceSignal40" />
+    <resource key="Resource.Resource.40" culture="en-US" />
+    <steps>
+      <step order="1" action="evaluate" />
+      <step order="2" action="validate-resource" />
+      <step order="3" action="commit-resource" />
+    </steps>
+  </entry>
+  <entry id="0041" noun="audit" verb="report">
+    <handler type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Services.AuditService41" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Strategies.AuditStrategy41" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Telemetry.AuditSignal41" />
+    <resource key="Audit.Resource.41" culture="en-US" />
+    <steps>
+      <step order="1" action="report" />
+      <step order="2" action="validate-audit" />
+      <step order="3" action="commit-audit" />
+    </steps>
+  </entry>
+  <entry id="0042" noun="policy" verb="audit">
+    <handler type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Services.PolicyService42" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Strategies.PolicyStrategy42" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Telemetry.PolicySignal42" />
+    <resource key="Policy.Resource.42" culture="en-US" />
+    <steps>
+      <step order="1" action="audit" />
+      <step order="2" action="validate-policy" />
+      <step order="3" action="commit-policy" />
+    </steps>
+  </entry>
+  <entry id="0043" noun="baseline" verb="enforce">
+    <handler type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Services.BaselineService43" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Strategies.BaselineStrategy43" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Telemetry.BaselineSignal43" />
+    <resource key="Baseline.Resource.43" culture="en-US" />
+    <steps>
+      <step order="1" action="enforce" />
+      <step order="2" action="validate-baseline" />
+      <step order="3" action="commit-baseline" />
+    </steps>
+  </entry>
+  <entry id="0044" noun="configuration" verb="remediate">
+    <handler type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Services.ConfigurationService44" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Strategies.ConfigurationStrategy44" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Telemetry.ConfigurationSignal44" />
+    <resource key="Configuration.Resource.44" culture="en-US" />
+    <steps>
+      <step order="1" action="remediate" />
+      <step order="2" action="validate-configuration" />
+      <step order="3" action="commit-configuration" />
+    </steps>
+  </entry>
+  <entry id="0045" noun="drift" verb="snapshot">
+    <handler type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Services.DriftService45" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Strategies.DriftStrategy45" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Telemetry.DriftSignal45" />
+    <resource key="Drift.Resource.45" culture="en-US" />
+    <steps>
+      <step order="1" action="snapshot" />
+      <step order="2" action="validate-drift" />
+      <step order="3" action="commit-drift" />
+    </steps>
+  </entry>
+  <entry id="0046" noun="resource" verb="evaluate">
+    <handler type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Services.ResourceService46" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Strategies.ResourceStrategy46" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Telemetry.ResourceSignal46" />
+    <resource key="Resource.Resource.46" culture="en-US" />
+    <steps>
+      <step order="1" action="evaluate" />
+      <step order="2" action="validate-resource" />
+      <step order="3" action="commit-resource" />
+    </steps>
+  </entry>
+  <entry id="0047" noun="audit" verb="report">
+    <handler type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Services.AuditService47" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Strategies.AuditStrategy47" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Telemetry.AuditSignal47" />
+    <resource key="Audit.Resource.47" culture="en-US" />
+    <steps>
+      <step order="1" action="report" />
+      <step order="2" action="validate-audit" />
+      <step order="3" action="commit-audit" />
+    </steps>
+  </entry>
+  <entry id="0048" noun="policy" verb="audit">
+    <handler type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Services.PolicyService48" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Strategies.PolicyStrategy48" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Telemetry.PolicySignal48" />
+    <resource key="Policy.Resource.48" culture="en-US" />
+    <steps>
+      <step order="1" action="audit" />
+      <step order="2" action="validate-policy" />
+      <step order="3" action="commit-policy" />
+    </steps>
+  </entry>
+  <entry id="0049" noun="baseline" verb="enforce">
+    <handler type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Services.BaselineService49" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Strategies.BaselineStrategy49" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Telemetry.BaselineSignal49" />
+    <resource key="Baseline.Resource.49" culture="en-US" />
+    <steps>
+      <step order="1" action="enforce" />
+      <step order="2" action="validate-baseline" />
+      <step order="3" action="commit-baseline" />
+    </steps>
+  </entry>
+  <entry id="0050" noun="configuration" verb="remediate">
+    <handler type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Services.ConfigurationService50" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Strategies.ConfigurationStrategy50" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Telemetry.ConfigurationSignal50" />
+    <resource key="Configuration.Resource.50" culture="en-US" />
+    <steps>
+      <step order="1" action="remediate" />
+      <step order="2" action="validate-configuration" />
+      <step order="3" action="commit-configuration" />
+    </steps>
+  </entry>
+  <entry id="0051" noun="drift" verb="snapshot">
+    <handler type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Services.DriftService51" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Strategies.DriftStrategy51" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Telemetry.DriftSignal51" />
+    <resource key="Drift.Resource.51" culture="en-US" />
+    <steps>
+      <step order="1" action="snapshot" />
+      <step order="2" action="validate-drift" />
+      <step order="3" action="commit-drift" />
+    </steps>
+  </entry>
+  <entry id="0052" noun="resource" verb="evaluate">
+    <handler type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Services.ResourceService52" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Strategies.ResourceStrategy52" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Telemetry.ResourceSignal52" />
+    <resource key="Resource.Resource.52" culture="en-US" />
+    <steps>
+      <step order="1" action="evaluate" />
+      <step order="2" action="validate-resource" />
+      <step order="3" action="commit-resource" />
+    </steps>
+  </entry>
+  <entry id="0053" noun="audit" verb="report">
+    <handler type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Services.AuditService53" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Strategies.AuditStrategy53" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Telemetry.AuditSignal53" />
+    <resource key="Audit.Resource.53" culture="en-US" />
+    <steps>
+      <step order="1" action="report" />
+      <step order="2" action="validate-audit" />
+      <step order="3" action="commit-audit" />
+    </steps>
+  </entry>
+  <entry id="0054" noun="policy" verb="audit">
+    <handler type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Services.PolicyService54" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Strategies.PolicyStrategy54" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Telemetry.PolicySignal54" />
+    <resource key="Policy.Resource.54" culture="en-US" />
+    <steps>
+      <step order="1" action="audit" />
+      <step order="2" action="validate-policy" />
+      <step order="3" action="commit-policy" />
+    </steps>
+  </entry>
+  <entry id="0055" noun="baseline" verb="enforce">
+    <handler type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Services.BaselineService55" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Strategies.BaselineStrategy55" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Telemetry.BaselineSignal55" />
+    <resource key="Baseline.Resource.55" culture="en-US" />
+    <steps>
+      <step order="1" action="enforce" />
+      <step order="2" action="validate-baseline" />
+      <step order="3" action="commit-baseline" />
+    </steps>
+  </entry>
+  <entry id="0056" noun="configuration" verb="remediate">
+    <handler type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Services.ConfigurationService56" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Strategies.ConfigurationStrategy56" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Telemetry.ConfigurationSignal56" />
+    <resource key="Configuration.Resource.56" culture="en-US" />
+    <steps>
+      <step order="1" action="remediate" />
+      <step order="2" action="validate-configuration" />
+      <step order="3" action="commit-configuration" />
+    </steps>
+  </entry>
+  <entry id="0057" noun="drift" verb="snapshot">
+    <handler type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Services.DriftService57" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Strategies.DriftStrategy57" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Telemetry.DriftSignal57" />
+    <resource key="Drift.Resource.57" culture="en-US" />
+    <steps>
+      <step order="1" action="snapshot" />
+      <step order="2" action="validate-drift" />
+      <step order="3" action="commit-drift" />
+    </steps>
+  </entry>
+  <entry id="0058" noun="resource" verb="evaluate">
+    <handler type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Services.ResourceService58" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Strategies.ResourceStrategy58" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Telemetry.ResourceSignal58" />
+    <resource key="Resource.Resource.58" culture="en-US" />
+    <steps>
+      <step order="1" action="evaluate" />
+      <step order="2" action="validate-resource" />
+      <step order="3" action="commit-resource" />
+    </steps>
+  </entry>
+  <entry id="0059" noun="audit" verb="report">
+    <handler type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Services.AuditService59" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Strategies.AuditStrategy59" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Telemetry.AuditSignal59" />
+    <resource key="Audit.Resource.59" culture="en-US" />
+    <steps>
+      <step order="1" action="report" />
+      <step order="2" action="validate-audit" />
+      <step order="3" action="commit-audit" />
+    </steps>
+  </entry>
+  <entry id="0060" noun="policy" verb="audit">
+    <handler type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Services.PolicyService60" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Strategies.PolicyStrategy60" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Telemetry.PolicySignal60" />
+    <resource key="Policy.Resource.60" culture="en-US" />
+    <steps>
+      <step order="1" action="audit" />
+      <step order="2" action="validate-policy" />
+      <step order="3" action="commit-policy" />
+    </steps>
+  </entry>
+  <entry id="0061" noun="baseline" verb="enforce">
+    <handler type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Services.BaselineService61" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Strategies.BaselineStrategy61" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Telemetry.BaselineSignal61" />
+    <resource key="Baseline.Resource.61" culture="en-US" />
+    <steps>
+      <step order="1" action="enforce" />
+      <step order="2" action="validate-baseline" />
+      <step order="3" action="commit-baseline" />
+    </steps>
+  </entry>
+  <entry id="0062" noun="configuration" verb="remediate">
+    <handler type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Services.ConfigurationService62" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Strategies.ConfigurationStrategy62" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Telemetry.ConfigurationSignal62" />
+    <resource key="Configuration.Resource.62" culture="en-US" />
+    <steps>
+      <step order="1" action="remediate" />
+      <step order="2" action="validate-configuration" />
+      <step order="3" action="commit-configuration" />
+    </steps>
+  </entry>
+  <entry id="0063" noun="drift" verb="snapshot">
+    <handler type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Services.DriftService63" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Strategies.DriftStrategy63" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Telemetry.DriftSignal63" />
+    <resource key="Drift.Resource.63" culture="en-US" />
+    <steps>
+      <step order="1" action="snapshot" />
+      <step order="2" action="validate-drift" />
+      <step order="3" action="commit-drift" />
+    </steps>
+  </entry>
+  <entry id="0064" noun="resource" verb="evaluate">
+    <handler type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Services.ResourceService64" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Strategies.ResourceStrategy64" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Telemetry.ResourceSignal64" />
+    <resource key="Resource.Resource.64" culture="en-US" />
+    <steps>
+      <step order="1" action="evaluate" />
+      <step order="2" action="validate-resource" />
+      <step order="3" action="commit-resource" />
+    </steps>
+  </entry>
+  <entry id="0065" noun="audit" verb="report">
+    <handler type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Services.AuditService65" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Strategies.AuditStrategy65" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Telemetry.AuditSignal65" />
+    <resource key="Audit.Resource.65" culture="en-US" />
+    <steps>
+      <step order="1" action="report" />
+      <step order="2" action="validate-audit" />
+      <step order="3" action="commit-audit" />
+    </steps>
+  </entry>
+  <entry id="0066" noun="policy" verb="audit">
+    <handler type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Services.PolicyService66" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Strategies.PolicyStrategy66" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Telemetry.PolicySignal66" />
+    <resource key="Policy.Resource.66" culture="en-US" />
+    <steps>
+      <step order="1" action="audit" />
+      <step order="2" action="validate-policy" />
+      <step order="3" action="commit-policy" />
+    </steps>
+  </entry>
+  <entry id="0067" noun="baseline" verb="enforce">
+    <handler type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Services.BaselineService67" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Strategies.BaselineStrategy67" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Telemetry.BaselineSignal67" />
+    <resource key="Baseline.Resource.67" culture="en-US" />
+    <steps>
+      <step order="1" action="enforce" />
+      <step order="2" action="validate-baseline" />
+      <step order="3" action="commit-baseline" />
+    </steps>
+  </entry>
+  <entry id="0068" noun="configuration" verb="remediate">
+    <handler type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Services.ConfigurationService68" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Strategies.ConfigurationStrategy68" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Telemetry.ConfigurationSignal68" />
+    <resource key="Configuration.Resource.68" culture="en-US" />
+    <steps>
+      <step order="1" action="remediate" />
+      <step order="2" action="validate-configuration" />
+      <step order="3" action="commit-configuration" />
+    </steps>
+  </entry>
+  <entry id="0069" noun="drift" verb="snapshot">
+    <handler type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Services.DriftService69" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Strategies.DriftStrategy69" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Telemetry.DriftSignal69" />
+    <resource key="Drift.Resource.69" culture="en-US" />
+    <steps>
+      <step order="1" action="snapshot" />
+      <step order="2" action="validate-drift" />
+      <step order="3" action="commit-drift" />
+    </steps>
+  </entry>
+  <entry id="0070" noun="resource" verb="evaluate">
+    <handler type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Services.ResourceService70" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Strategies.ResourceStrategy70" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector01PolicyExtension.Telemetry.ResourceSignal70" />
+    <resource key="Resource.Resource.70" culture="en-US" />
+    <steps>
+      <step order="1" action="evaluate" />
+      <step order="2" action="validate-resource" />
+      <step order="3" action="commit-resource" />
+    </steps>
+  </entry>
+</catalog>

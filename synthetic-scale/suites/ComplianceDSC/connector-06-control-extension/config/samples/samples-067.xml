@@ -1,0 +1,783 @@
+<catalog name="connector-06-control-extension-samples-067" namespace="SyntheticScale.ComplianceDSC.Connector06ControlExtension">
+  <entry id="0000" noun="audit" verb="report">
+    <handler type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Services.AuditService00" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Strategies.AuditStrategy00" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Telemetry.AuditSignal00" />
+    <resource key="Audit.Resource.00" culture="en-US" />
+    <steps>
+      <step order="1" action="report" />
+      <step order="2" action="validate-audit" />
+      <step order="3" action="commit-audit" />
+    </steps>
+  </entry>
+  <entry id="0001" noun="state" verb="diff">
+    <handler type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Services.StateService01" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Strategies.StateStrategy01" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Telemetry.StateSignal01" />
+    <resource key="State.Resource.01" culture="en-US" />
+    <steps>
+      <step order="1" action="diff" />
+      <step order="2" action="validate-state" />
+      <step order="3" action="commit-state" />
+    </steps>
+  </entry>
+  <entry id="0002" noun="evidence" verb="baseline">
+    <handler type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Services.EvidenceService02" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Strategies.EvidenceStrategy02" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Telemetry.EvidenceSignal02" />
+    <resource key="Evidence.Resource.02" culture="en-US" />
+    <steps>
+      <step order="1" action="baseline" />
+      <step order="2" action="validate-evidence" />
+      <step order="3" action="commit-evidence" />
+    </steps>
+  </entry>
+  <entry id="0003" noun="report" verb="audit">
+    <handler type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Services.ReportService03" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Strategies.ReportStrategy03" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Telemetry.ReportSignal03" />
+    <resource key="Report.Resource.03" culture="en-US" />
+    <steps>
+      <step order="1" action="audit" />
+      <step order="2" action="validate-report" />
+      <step order="3" action="commit-report" />
+    </steps>
+  </entry>
+  <entry id="0004" noun="remediation" verb="enforce">
+    <handler type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Services.RemediationService04" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Strategies.RemediationStrategy04" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Telemetry.RemediationSignal04" />
+    <resource key="Remediation.Resource.04" culture="en-US" />
+    <steps>
+      <step order="1" action="enforce" />
+      <step order="2" action="validate-remediation" />
+      <step order="3" action="commit-remediation" />
+    </steps>
+  </entry>
+  <entry id="0005" noun="template" verb="remediate">
+    <handler type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Services.TemplateService05" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Strategies.TemplateStrategy05" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Telemetry.TemplateSignal05" />
+    <resource key="Template.Resource.05" culture="en-US" />
+    <steps>
+      <step order="1" action="remediate" />
+      <step order="2" action="validate-template" />
+      <step order="3" action="commit-template" />
+    </steps>
+  </entry>
+  <entry id="0006" noun="audit" verb="report">
+    <handler type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Services.AuditService06" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Strategies.AuditStrategy06" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Telemetry.AuditSignal06" />
+    <resource key="Audit.Resource.06" culture="en-US" />
+    <steps>
+      <step order="1" action="report" />
+      <step order="2" action="validate-audit" />
+      <step order="3" action="commit-audit" />
+    </steps>
+  </entry>
+  <entry id="0007" noun="state" verb="diff">
+    <handler type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Services.StateService07" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Strategies.StateStrategy07" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Telemetry.StateSignal07" />
+    <resource key="State.Resource.07" culture="en-US" />
+    <steps>
+      <step order="1" action="diff" />
+      <step order="2" action="validate-state" />
+      <step order="3" action="commit-state" />
+    </steps>
+  </entry>
+  <entry id="0008" noun="evidence" verb="baseline">
+    <handler type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Services.EvidenceService08" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Strategies.EvidenceStrategy08" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Telemetry.EvidenceSignal08" />
+    <resource key="Evidence.Resource.08" culture="en-US" />
+    <steps>
+      <step order="1" action="baseline" />
+      <step order="2" action="validate-evidence" />
+      <step order="3" action="commit-evidence" />
+    </steps>
+  </entry>
+  <entry id="0009" noun="report" verb="audit">
+    <handler type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Services.ReportService09" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Strategies.ReportStrategy09" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Telemetry.ReportSignal09" />
+    <resource key="Report.Resource.09" culture="en-US" />
+    <steps>
+      <step order="1" action="audit" />
+      <step order="2" action="validate-report" />
+      <step order="3" action="commit-report" />
+    </steps>
+  </entry>
+  <entry id="0010" noun="remediation" verb="enforce">
+    <handler type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Services.RemediationService10" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Strategies.RemediationStrategy10" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Telemetry.RemediationSignal10" />
+    <resource key="Remediation.Resource.10" culture="en-US" />
+    <steps>
+      <step order="1" action="enforce" />
+      <step order="2" action="validate-remediation" />
+      <step order="3" action="commit-remediation" />
+    </steps>
+  </entry>
+  <entry id="0011" noun="template" verb="remediate">
+    <handler type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Services.TemplateService11" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Strategies.TemplateStrategy11" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Telemetry.TemplateSignal11" />
+    <resource key="Template.Resource.11" culture="en-US" />
+    <steps>
+      <step order="1" action="remediate" />
+      <step order="2" action="validate-template" />
+      <step order="3" action="commit-template" />
+    </steps>
+  </entry>
+  <entry id="0012" noun="audit" verb="report">
+    <handler type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Services.AuditService12" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Strategies.AuditStrategy12" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Telemetry.AuditSignal12" />
+    <resource key="Audit.Resource.12" culture="en-US" />
+    <steps>
+      <step order="1" action="report" />
+      <step order="2" action="validate-audit" />
+      <step order="3" action="commit-audit" />
+    </steps>
+  </entry>
+  <entry id="0013" noun="state" verb="diff">
+    <handler type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Services.StateService13" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Strategies.StateStrategy13" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Telemetry.StateSignal13" />
+    <resource key="State.Resource.13" culture="en-US" />
+    <steps>
+      <step order="1" action="diff" />
+      <step order="2" action="validate-state" />
+      <step order="3" action="commit-state" />
+    </steps>
+  </entry>
+  <entry id="0014" noun="evidence" verb="baseline">
+    <handler type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Services.EvidenceService14" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Strategies.EvidenceStrategy14" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Telemetry.EvidenceSignal14" />
+    <resource key="Evidence.Resource.14" culture="en-US" />
+    <steps>
+      <step order="1" action="baseline" />
+      <step order="2" action="validate-evidence" />
+      <step order="3" action="commit-evidence" />
+    </steps>
+  </entry>
+  <entry id="0015" noun="report" verb="audit">
+    <handler type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Services.ReportService15" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Strategies.ReportStrategy15" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Telemetry.ReportSignal15" />
+    <resource key="Report.Resource.15" culture="en-US" />
+    <steps>
+      <step order="1" action="audit" />
+      <step order="2" action="validate-report" />
+      <step order="3" action="commit-report" />
+    </steps>
+  </entry>
+  <entry id="0016" noun="remediation" verb="enforce">
+    <handler type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Services.RemediationService16" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Strategies.RemediationStrategy16" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Telemetry.RemediationSignal16" />
+    <resource key="Remediation.Resource.16" culture="en-US" />
+    <steps>
+      <step order="1" action="enforce" />
+      <step order="2" action="validate-remediation" />
+      <step order="3" action="commit-remediation" />
+    </steps>
+  </entry>
+  <entry id="0017" noun="template" verb="remediate">
+    <handler type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Services.TemplateService17" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Strategies.TemplateStrategy17" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Telemetry.TemplateSignal17" />
+    <resource key="Template.Resource.17" culture="en-US" />
+    <steps>
+      <step order="1" action="remediate" />
+      <step order="2" action="validate-template" />
+      <step order="3" action="commit-template" />
+    </steps>
+  </entry>
+  <entry id="0018" noun="audit" verb="report">
+    <handler type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Services.AuditService18" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Strategies.AuditStrategy18" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Telemetry.AuditSignal18" />
+    <resource key="Audit.Resource.18" culture="en-US" />
+    <steps>
+      <step order="1" action="report" />
+      <step order="2" action="validate-audit" />
+      <step order="3" action="commit-audit" />
+    </steps>
+  </entry>
+  <entry id="0019" noun="state" verb="diff">
+    <handler type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Services.StateService19" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Strategies.StateStrategy19" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Telemetry.StateSignal19" />
+    <resource key="State.Resource.19" culture="en-US" />
+    <steps>
+      <step order="1" action="diff" />
+      <step order="2" action="validate-state" />
+      <step order="3" action="commit-state" />
+    </steps>
+  </entry>
+  <entry id="0020" noun="evidence" verb="baseline">
+    <handler type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Services.EvidenceService20" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Strategies.EvidenceStrategy20" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Telemetry.EvidenceSignal20" />
+    <resource key="Evidence.Resource.20" culture="en-US" />
+    <steps>
+      <step order="1" action="baseline" />
+      <step order="2" action="validate-evidence" />
+      <step order="3" action="commit-evidence" />
+    </steps>
+  </entry>
+  <entry id="0021" noun="report" verb="audit">
+    <handler type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Services.ReportService21" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Strategies.ReportStrategy21" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Telemetry.ReportSignal21" />
+    <resource key="Report.Resource.21" culture="en-US" />
+    <steps>
+      <step order="1" action="audit" />
+      <step order="2" action="validate-report" />
+      <step order="3" action="commit-report" />
+    </steps>
+  </entry>
+  <entry id="0022" noun="remediation" verb="enforce">
+    <handler type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Services.RemediationService22" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Strategies.RemediationStrategy22" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Telemetry.RemediationSignal22" />
+    <resource key="Remediation.Resource.22" culture="en-US" />
+    <steps>
+      <step order="1" action="enforce" />
+      <step order="2" action="validate-remediation" />
+      <step order="3" action="commit-remediation" />
+    </steps>
+  </entry>
+  <entry id="0023" noun="template" verb="remediate">
+    <handler type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Services.TemplateService23" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Strategies.TemplateStrategy23" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Telemetry.TemplateSignal23" />
+    <resource key="Template.Resource.23" culture="en-US" />
+    <steps>
+      <step order="1" action="remediate" />
+      <step order="2" action="validate-template" />
+      <step order="3" action="commit-template" />
+    </steps>
+  </entry>
+  <entry id="0024" noun="audit" verb="report">
+    <handler type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Services.AuditService24" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Strategies.AuditStrategy24" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Telemetry.AuditSignal24" />
+    <resource key="Audit.Resource.24" culture="en-US" />
+    <steps>
+      <step order="1" action="report" />
+      <step order="2" action="validate-audit" />
+      <step order="3" action="commit-audit" />
+    </steps>
+  </entry>
+  <entry id="0025" noun="state" verb="diff">
+    <handler type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Services.StateService25" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Strategies.StateStrategy25" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Telemetry.StateSignal25" />
+    <resource key="State.Resource.25" culture="en-US" />
+    <steps>
+      <step order="1" action="diff" />
+      <step order="2" action="validate-state" />
+      <step order="3" action="commit-state" />
+    </steps>
+  </entry>
+  <entry id="0026" noun="evidence" verb="baseline">
+    <handler type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Services.EvidenceService26" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Strategies.EvidenceStrategy26" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Telemetry.EvidenceSignal26" />
+    <resource key="Evidence.Resource.26" culture="en-US" />
+    <steps>
+      <step order="1" action="baseline" />
+      <step order="2" action="validate-evidence" />
+      <step order="3" action="commit-evidence" />
+    </steps>
+  </entry>
+  <entry id="0027" noun="report" verb="audit">
+    <handler type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Services.ReportService27" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Strategies.ReportStrategy27" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Telemetry.ReportSignal27" />
+    <resource key="Report.Resource.27" culture="en-US" />
+    <steps>
+      <step order="1" action="audit" />
+      <step order="2" action="validate-report" />
+      <step order="3" action="commit-report" />
+    </steps>
+  </entry>
+  <entry id="0028" noun="remediation" verb="enforce">
+    <handler type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Services.RemediationService28" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Strategies.RemediationStrategy28" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Telemetry.RemediationSignal28" />
+    <resource key="Remediation.Resource.28" culture="en-US" />
+    <steps>
+      <step order="1" action="enforce" />
+      <step order="2" action="validate-remediation" />
+      <step order="3" action="commit-remediation" />
+    </steps>
+  </entry>
+  <entry id="0029" noun="template" verb="remediate">
+    <handler type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Services.TemplateService29" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Strategies.TemplateStrategy29" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Telemetry.TemplateSignal29" />
+    <resource key="Template.Resource.29" culture="en-US" />
+    <steps>
+      <step order="1" action="remediate" />
+      <step order="2" action="validate-template" />
+      <step order="3" action="commit-template" />
+    </steps>
+  </entry>
+  <entry id="0030" noun="audit" verb="report">
+    <handler type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Services.AuditService30" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Strategies.AuditStrategy30" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Telemetry.AuditSignal30" />
+    <resource key="Audit.Resource.30" culture="en-US" />
+    <steps>
+      <step order="1" action="report" />
+      <step order="2" action="validate-audit" />
+      <step order="3" action="commit-audit" />
+    </steps>
+  </entry>
+  <entry id="0031" noun="state" verb="diff">
+    <handler type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Services.StateService31" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Strategies.StateStrategy31" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Telemetry.StateSignal31" />
+    <resource key="State.Resource.31" culture="en-US" />
+    <steps>
+      <step order="1" action="diff" />
+      <step order="2" action="validate-state" />
+      <step order="3" action="commit-state" />
+    </steps>
+  </entry>
+  <entry id="0032" noun="evidence" verb="baseline">
+    <handler type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Services.EvidenceService32" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Strategies.EvidenceStrategy32" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Telemetry.EvidenceSignal32" />
+    <resource key="Evidence.Resource.32" culture="en-US" />
+    <steps>
+      <step order="1" action="baseline" />
+      <step order="2" action="validate-evidence" />
+      <step order="3" action="commit-evidence" />
+    </steps>
+  </entry>
+  <entry id="0033" noun="report" verb="audit">
+    <handler type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Services.ReportService33" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Strategies.ReportStrategy33" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Telemetry.ReportSignal33" />
+    <resource key="Report.Resource.33" culture="en-US" />
+    <steps>
+      <step order="1" action="audit" />
+      <step order="2" action="validate-report" />
+      <step order="3" action="commit-report" />
+    </steps>
+  </entry>
+  <entry id="0034" noun="remediation" verb="enforce">
+    <handler type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Services.RemediationService34" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Strategies.RemediationStrategy34" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Telemetry.RemediationSignal34" />
+    <resource key="Remediation.Resource.34" culture="en-US" />
+    <steps>
+      <step order="1" action="enforce" />
+      <step order="2" action="validate-remediation" />
+      <step order="3" action="commit-remediation" />
+    </steps>
+  </entry>
+  <entry id="0035" noun="template" verb="remediate">
+    <handler type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Services.TemplateService35" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Strategies.TemplateStrategy35" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Telemetry.TemplateSignal35" />
+    <resource key="Template.Resource.35" culture="en-US" />
+    <steps>
+      <step order="1" action="remediate" />
+      <step order="2" action="validate-template" />
+      <step order="3" action="commit-template" />
+    </steps>
+  </entry>
+  <entry id="0036" noun="audit" verb="report">
+    <handler type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Services.AuditService36" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Strategies.AuditStrategy36" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Telemetry.AuditSignal36" />
+    <resource key="Audit.Resource.36" culture="en-US" />
+    <steps>
+      <step order="1" action="report" />
+      <step order="2" action="validate-audit" />
+      <step order="3" action="commit-audit" />
+    </steps>
+  </entry>
+  <entry id="0037" noun="state" verb="diff">
+    <handler type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Services.StateService37" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Strategies.StateStrategy37" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Telemetry.StateSignal37" />
+    <resource key="State.Resource.37" culture="en-US" />
+    <steps>
+      <step order="1" action="diff" />
+      <step order="2" action="validate-state" />
+      <step order="3" action="commit-state" />
+    </steps>
+  </entry>
+  <entry id="0038" noun="evidence" verb="baseline">
+    <handler type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Services.EvidenceService38" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Strategies.EvidenceStrategy38" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Telemetry.EvidenceSignal38" />
+    <resource key="Evidence.Resource.38" culture="en-US" />
+    <steps>
+      <step order="1" action="baseline" />
+      <step order="2" action="validate-evidence" />
+      <step order="3" action="commit-evidence" />
+    </steps>
+  </entry>
+  <entry id="0039" noun="report" verb="audit">
+    <handler type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Services.ReportService39" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Strategies.ReportStrategy39" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Telemetry.ReportSignal39" />
+    <resource key="Report.Resource.39" culture="en-US" />
+    <steps>
+      <step order="1" action="audit" />
+      <step order="2" action="validate-report" />
+      <step order="3" action="commit-report" />
+    </steps>
+  </entry>
+  <entry id="0040" noun="remediation" verb="enforce">
+    <handler type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Services.RemediationService40" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Strategies.RemediationStrategy40" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Telemetry.RemediationSignal40" />
+    <resource key="Remediation.Resource.40" culture="en-US" />
+    <steps>
+      <step order="1" action="enforce" />
+      <step order="2" action="validate-remediation" />
+      <step order="3" action="commit-remediation" />
+    </steps>
+  </entry>
+  <entry id="0041" noun="template" verb="remediate">
+    <handler type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Services.TemplateService41" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Strategies.TemplateStrategy41" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Telemetry.TemplateSignal41" />
+    <resource key="Template.Resource.41" culture="en-US" />
+    <steps>
+      <step order="1" action="remediate" />
+      <step order="2" action="validate-template" />
+      <step order="3" action="commit-template" />
+    </steps>
+  </entry>
+  <entry id="0042" noun="audit" verb="report">
+    <handler type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Services.AuditService42" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Strategies.AuditStrategy42" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Telemetry.AuditSignal42" />
+    <resource key="Audit.Resource.42" culture="en-US" />
+    <steps>
+      <step order="1" action="report" />
+      <step order="2" action="validate-audit" />
+      <step order="3" action="commit-audit" />
+    </steps>
+  </entry>
+  <entry id="0043" noun="state" verb="diff">
+    <handler type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Services.StateService43" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Strategies.StateStrategy43" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Telemetry.StateSignal43" />
+    <resource key="State.Resource.43" culture="en-US" />
+    <steps>
+      <step order="1" action="diff" />
+      <step order="2" action="validate-state" />
+      <step order="3" action="commit-state" />
+    </steps>
+  </entry>
+  <entry id="0044" noun="evidence" verb="baseline">
+    <handler type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Services.EvidenceService44" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Strategies.EvidenceStrategy44" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Telemetry.EvidenceSignal44" />
+    <resource key="Evidence.Resource.44" culture="en-US" />
+    <steps>
+      <step order="1" action="baseline" />
+      <step order="2" action="validate-evidence" />
+      <step order="3" action="commit-evidence" />
+    </steps>
+  </entry>
+  <entry id="0045" noun="report" verb="audit">
+    <handler type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Services.ReportService45" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Strategies.ReportStrategy45" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Telemetry.ReportSignal45" />
+    <resource key="Report.Resource.45" culture="en-US" />
+    <steps>
+      <step order="1" action="audit" />
+      <step order="2" action="validate-report" />
+      <step order="3" action="commit-report" />
+    </steps>
+  </entry>
+  <entry id="0046" noun="remediation" verb="enforce">
+    <handler type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Services.RemediationService46" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Strategies.RemediationStrategy46" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Telemetry.RemediationSignal46" />
+    <resource key="Remediation.Resource.46" culture="en-US" />
+    <steps>
+      <step order="1" action="enforce" />
+      <step order="2" action="validate-remediation" />
+      <step order="3" action="commit-remediation" />
+    </steps>
+  </entry>
+  <entry id="0047" noun="template" verb="remediate">
+    <handler type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Services.TemplateService47" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Strategies.TemplateStrategy47" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Telemetry.TemplateSignal47" />
+    <resource key="Template.Resource.47" culture="en-US" />
+    <steps>
+      <step order="1" action="remediate" />
+      <step order="2" action="validate-template" />
+      <step order="3" action="commit-template" />
+    </steps>
+  </entry>
+  <entry id="0048" noun="audit" verb="report">
+    <handler type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Services.AuditService48" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Strategies.AuditStrategy48" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Telemetry.AuditSignal48" />
+    <resource key="Audit.Resource.48" culture="en-US" />
+    <steps>
+      <step order="1" action="report" />
+      <step order="2" action="validate-audit" />
+      <step order="3" action="commit-audit" />
+    </steps>
+  </entry>
+  <entry id="0049" noun="state" verb="diff">
+    <handler type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Services.StateService49" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Strategies.StateStrategy49" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Telemetry.StateSignal49" />
+    <resource key="State.Resource.49" culture="en-US" />
+    <steps>
+      <step order="1" action="diff" />
+      <step order="2" action="validate-state" />
+      <step order="3" action="commit-state" />
+    </steps>
+  </entry>
+  <entry id="0050" noun="evidence" verb="baseline">
+    <handler type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Services.EvidenceService50" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Strategies.EvidenceStrategy50" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Telemetry.EvidenceSignal50" />
+    <resource key="Evidence.Resource.50" culture="en-US" />
+    <steps>
+      <step order="1" action="baseline" />
+      <step order="2" action="validate-evidence" />
+      <step order="3" action="commit-evidence" />
+    </steps>
+  </entry>
+  <entry id="0051" noun="report" verb="audit">
+    <handler type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Services.ReportService51" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Strategies.ReportStrategy51" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Telemetry.ReportSignal51" />
+    <resource key="Report.Resource.51" culture="en-US" />
+    <steps>
+      <step order="1" action="audit" />
+      <step order="2" action="validate-report" />
+      <step order="3" action="commit-report" />
+    </steps>
+  </entry>
+  <entry id="0052" noun="remediation" verb="enforce">
+    <handler type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Services.RemediationService52" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Strategies.RemediationStrategy52" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Telemetry.RemediationSignal52" />
+    <resource key="Remediation.Resource.52" culture="en-US" />
+    <steps>
+      <step order="1" action="enforce" />
+      <step order="2" action="validate-remediation" />
+      <step order="3" action="commit-remediation" />
+    </steps>
+  </entry>
+  <entry id="0053" noun="template" verb="remediate">
+    <handler type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Services.TemplateService53" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Strategies.TemplateStrategy53" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Telemetry.TemplateSignal53" />
+    <resource key="Template.Resource.53" culture="en-US" />
+    <steps>
+      <step order="1" action="remediate" />
+      <step order="2" action="validate-template" />
+      <step order="3" action="commit-template" />
+    </steps>
+  </entry>
+  <entry id="0054" noun="audit" verb="report">
+    <handler type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Services.AuditService54" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Strategies.AuditStrategy54" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Telemetry.AuditSignal54" />
+    <resource key="Audit.Resource.54" culture="en-US" />
+    <steps>
+      <step order="1" action="report" />
+      <step order="2" action="validate-audit" />
+      <step order="3" action="commit-audit" />
+    </steps>
+  </entry>
+  <entry id="0055" noun="state" verb="diff">
+    <handler type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Services.StateService55" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Strategies.StateStrategy55" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Telemetry.StateSignal55" />
+    <resource key="State.Resource.55" culture="en-US" />
+    <steps>
+      <step order="1" action="diff" />
+      <step order="2" action="validate-state" />
+      <step order="3" action="commit-state" />
+    </steps>
+  </entry>
+  <entry id="0056" noun="evidence" verb="baseline">
+    <handler type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Services.EvidenceService56" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Strategies.EvidenceStrategy56" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Telemetry.EvidenceSignal56" />
+    <resource key="Evidence.Resource.56" culture="en-US" />
+    <steps>
+      <step order="1" action="baseline" />
+      <step order="2" action="validate-evidence" />
+      <step order="3" action="commit-evidence" />
+    </steps>
+  </entry>
+  <entry id="0057" noun="report" verb="audit">
+    <handler type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Services.ReportService57" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Strategies.ReportStrategy57" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Telemetry.ReportSignal57" />
+    <resource key="Report.Resource.57" culture="en-US" />
+    <steps>
+      <step order="1" action="audit" />
+      <step order="2" action="validate-report" />
+      <step order="3" action="commit-report" />
+    </steps>
+  </entry>
+  <entry id="0058" noun="remediation" verb="enforce">
+    <handler type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Services.RemediationService58" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Strategies.RemediationStrategy58" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Telemetry.RemediationSignal58" />
+    <resource key="Remediation.Resource.58" culture="en-US" />
+    <steps>
+      <step order="1" action="enforce" />
+      <step order="2" action="validate-remediation" />
+      <step order="3" action="commit-remediation" />
+    </steps>
+  </entry>
+  <entry id="0059" noun="template" verb="remediate">
+    <handler type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Services.TemplateService59" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Strategies.TemplateStrategy59" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Telemetry.TemplateSignal59" />
+    <resource key="Template.Resource.59" culture="en-US" />
+    <steps>
+      <step order="1" action="remediate" />
+      <step order="2" action="validate-template" />
+      <step order="3" action="commit-template" />
+    </steps>
+  </entry>
+  <entry id="0060" noun="audit" verb="report">
+    <handler type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Services.AuditService60" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Strategies.AuditStrategy60" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Telemetry.AuditSignal60" />
+    <resource key="Audit.Resource.60" culture="en-US" />
+    <steps>
+      <step order="1" action="report" />
+      <step order="2" action="validate-audit" />
+      <step order="3" action="commit-audit" />
+    </steps>
+  </entry>
+  <entry id="0061" noun="state" verb="diff">
+    <handler type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Services.StateService61" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Strategies.StateStrategy61" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Telemetry.StateSignal61" />
+    <resource key="State.Resource.61" culture="en-US" />
+    <steps>
+      <step order="1" action="diff" />
+      <step order="2" action="validate-state" />
+      <step order="3" action="commit-state" />
+    </steps>
+  </entry>
+  <entry id="0062" noun="evidence" verb="baseline">
+    <handler type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Services.EvidenceService62" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Strategies.EvidenceStrategy62" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Telemetry.EvidenceSignal62" />
+    <resource key="Evidence.Resource.62" culture="en-US" />
+    <steps>
+      <step order="1" action="baseline" />
+      <step order="2" action="validate-evidence" />
+      <step order="3" action="commit-evidence" />
+    </steps>
+  </entry>
+  <entry id="0063" noun="report" verb="audit">
+    <handler type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Services.ReportService63" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Strategies.ReportStrategy63" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Telemetry.ReportSignal63" />
+    <resource key="Report.Resource.63" culture="en-US" />
+    <steps>
+      <step order="1" action="audit" />
+      <step order="2" action="validate-report" />
+      <step order="3" action="commit-report" />
+    </steps>
+  </entry>
+  <entry id="0064" noun="remediation" verb="enforce">
+    <handler type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Services.RemediationService64" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Strategies.RemediationStrategy64" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Telemetry.RemediationSignal64" />
+    <resource key="Remediation.Resource.64" culture="en-US" />
+    <steps>
+      <step order="1" action="enforce" />
+      <step order="2" action="validate-remediation" />
+      <step order="3" action="commit-remediation" />
+    </steps>
+  </entry>
+  <entry id="0065" noun="template" verb="remediate">
+    <handler type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Services.TemplateService65" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Strategies.TemplateStrategy65" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Telemetry.TemplateSignal65" />
+    <resource key="Template.Resource.65" culture="en-US" />
+    <steps>
+      <step order="1" action="remediate" />
+      <step order="2" action="validate-template" />
+      <step order="3" action="commit-template" />
+    </steps>
+  </entry>
+  <entry id="0066" noun="audit" verb="report">
+    <handler type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Services.AuditService66" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Strategies.AuditStrategy66" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Telemetry.AuditSignal66" />
+    <resource key="Audit.Resource.66" culture="en-US" />
+    <steps>
+      <step order="1" action="report" />
+      <step order="2" action="validate-audit" />
+      <step order="3" action="commit-audit" />
+    </steps>
+  </entry>
+  <entry id="0067" noun="state" verb="diff">
+    <handler type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Services.StateService67" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Strategies.StateStrategy67" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Telemetry.StateSignal67" />
+    <resource key="State.Resource.67" culture="en-US" />
+    <steps>
+      <step order="1" action="diff" />
+      <step order="2" action="validate-state" />
+      <step order="3" action="commit-state" />
+    </steps>
+  </entry>
+  <entry id="0068" noun="evidence" verb="baseline">
+    <handler type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Services.EvidenceService68" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Strategies.EvidenceStrategy68" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Telemetry.EvidenceSignal68" />
+    <resource key="Evidence.Resource.68" culture="en-US" />
+    <steps>
+      <step order="1" action="baseline" />
+      <step order="2" action="validate-evidence" />
+      <step order="3" action="commit-evidence" />
+    </steps>
+  </entry>
+  <entry id="0069" noun="report" verb="audit">
+    <handler type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Services.ReportService69" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Strategies.ReportStrategy69" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Telemetry.ReportSignal69" />
+    <resource key="Report.Resource.69" culture="en-US" />
+    <steps>
+      <step order="1" action="audit" />
+      <step order="2" action="validate-report" />
+      <step order="3" action="commit-report" />
+    </steps>
+  </entry>
+  <entry id="0070" noun="remediation" verb="enforce">
+    <handler type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Services.RemediationService70" />
+    <validator type="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Strategies.RemediationStrategy70" />
+    <telemetry event="SyntheticScale.ComplianceDSC.Connector06ControlExtension.Telemetry.RemediationSignal70" />
+    <resource key="Remediation.Resource.70" culture="en-US" />
+    <steps>
+      <step order="1" action="enforce" />
+      <step order="2" action="validate-remediation" />
+      <step order="3" action="commit-remediation" />
+    </steps>
+  </entry>
+</catalog>
