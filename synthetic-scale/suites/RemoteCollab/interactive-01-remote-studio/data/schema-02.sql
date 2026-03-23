@@ -1,0 +1,88 @@
+CREATE TABLE IF NOT EXISTS pack_interactive_01_remote_studio_02 (
+    id INTEGER PRIMARY KEY,
+    pack_id TEXT NOT NULL,
+    noun TEXT NOT NULL,
+    verb TEXT NOT NULL,
+    weight INTEGER NOT NULL
+);
+
+INSERT INTO pack_interactive_01_remote_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-remote-studio', 'remote', 'relay', 1);
+INSERT INTO pack_interactive_01_remote_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-remote-studio', 'session', 'synchronize', 2);
+INSERT INTO pack_interactive_01_remote_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-remote-studio', 'overlay', 'broadcast', 3);
+INSERT INTO pack_interactive_01_remote_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-remote-studio', 'broker', 'broker', 4);
+INSERT INTO pack_interactive_01_remote_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-remote-studio', 'channel', 'overlay', 5);
+INSERT INTO pack_interactive_01_remote_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-remote-studio', 'state', 'capture', 6);
+INSERT INTO pack_interactive_01_remote_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-remote-studio', 'remote', 'relay', 7);
+INSERT INTO pack_interactive_01_remote_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-remote-studio', 'session', 'synchronize', 8);
+INSERT INTO pack_interactive_01_remote_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-remote-studio', 'overlay', 'broadcast', 9);
+INSERT INTO pack_interactive_01_remote_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-remote-studio', 'broker', 'broker', 10);
+INSERT INTO pack_interactive_01_remote_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-remote-studio', 'channel', 'overlay', 11);
+INSERT INTO pack_interactive_01_remote_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-remote-studio', 'state', 'capture', 12);
+INSERT INTO pack_interactive_01_remote_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-remote-studio', 'remote', 'relay', 13);
+INSERT INTO pack_interactive_01_remote_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-remote-studio', 'session', 'synchronize', 14);
+INSERT INTO pack_interactive_01_remote_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-remote-studio', 'overlay', 'broadcast', 15);
+INSERT INTO pack_interactive_01_remote_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-remote-studio', 'broker', 'broker', 16);
+INSERT INTO pack_interactive_01_remote_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-remote-studio', 'channel', 'overlay', 17);
+INSERT INTO pack_interactive_01_remote_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-remote-studio', 'state', 'capture', 1);
+INSERT INTO pack_interactive_01_remote_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-remote-studio', 'remote', 'relay', 2);
+INSERT INTO pack_interactive_01_remote_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-remote-studio', 'session', 'synchronize', 3);
+INSERT INTO pack_interactive_01_remote_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-remote-studio', 'overlay', 'broadcast', 4);
+INSERT INTO pack_interactive_01_remote_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-remote-studio', 'broker', 'broker', 5);
+INSERT INTO pack_interactive_01_remote_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-remote-studio', 'channel', 'overlay', 6);
+INSERT INTO pack_interactive_01_remote_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-remote-studio', 'state', 'capture', 7);
+INSERT INTO pack_interactive_01_remote_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-remote-studio', 'remote', 'relay', 8);
+INSERT INTO pack_interactive_01_remote_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-remote-studio', 'session', 'synchronize', 9);
+INSERT INTO pack_interactive_01_remote_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-remote-studio', 'overlay', 'broadcast', 10);
+INSERT INTO pack_interactive_01_remote_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-remote-studio', 'broker', 'broker', 11);
+INSERT INTO pack_interactive_01_remote_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-remote-studio', 'channel', 'overlay', 12);
+INSERT INTO pack_interactive_01_remote_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-remote-studio', 'state', 'capture', 13);
+INSERT INTO pack_interactive_01_remote_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-remote-studio', 'remote', 'relay', 14);
+INSERT INTO pack_interactive_01_remote_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-remote-studio', 'session', 'synchronize', 15);
+INSERT INTO pack_interactive_01_remote_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-remote-studio', 'overlay', 'broadcast', 16);
+INSERT INTO pack_interactive_01_remote_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-remote-studio', 'broker', 'broker', 17);
+INSERT INTO pack_interactive_01_remote_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-remote-studio', 'channel', 'overlay', 1);
+INSERT INTO pack_interactive_01_remote_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-remote-studio', 'state', 'capture', 2);
+INSERT INTO pack_interactive_01_remote_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-remote-studio', 'remote', 'relay', 3);
+INSERT INTO pack_interactive_01_remote_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-remote-studio', 'session', 'synchronize', 4);
+INSERT INTO pack_interactive_01_remote_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-remote-studio', 'overlay', 'broadcast', 5);
+INSERT INTO pack_interactive_01_remote_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-remote-studio', 'broker', 'broker', 6);
+INSERT INTO pack_interactive_01_remote_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-remote-studio', 'channel', 'overlay', 7);
+INSERT INTO pack_interactive_01_remote_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-remote-studio', 'state', 'capture', 8);
+INSERT INTO pack_interactive_01_remote_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-remote-studio', 'remote', 'relay', 9);
+INSERT INTO pack_interactive_01_remote_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-remote-studio', 'session', 'synchronize', 10);
+INSERT INTO pack_interactive_01_remote_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-remote-studio', 'overlay', 'broadcast', 11);
+INSERT INTO pack_interactive_01_remote_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-remote-studio', 'broker', 'broker', 12);
+INSERT INTO pack_interactive_01_remote_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-remote-studio', 'channel', 'overlay', 13);
+INSERT INTO pack_interactive_01_remote_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-remote-studio', 'state', 'capture', 14);
+INSERT INTO pack_interactive_01_remote_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-remote-studio', 'remote', 'relay', 15);
+INSERT INTO pack_interactive_01_remote_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-remote-studio', 'session', 'synchronize', 16);
+INSERT INTO pack_interactive_01_remote_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-remote-studio', 'overlay', 'broadcast', 17);
+INSERT INTO pack_interactive_01_remote_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-remote-studio', 'broker', 'broker', 1);
+INSERT INTO pack_interactive_01_remote_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-remote-studio', 'channel', 'overlay', 2);
+INSERT INTO pack_interactive_01_remote_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-remote-studio', 'state', 'capture', 3);
+INSERT INTO pack_interactive_01_remote_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-remote-studio', 'remote', 'relay', 4);
+INSERT INTO pack_interactive_01_remote_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-remote-studio', 'session', 'synchronize', 5);
+INSERT INTO pack_interactive_01_remote_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-remote-studio', 'overlay', 'broadcast', 6);
+INSERT INTO pack_interactive_01_remote_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-remote-studio', 'broker', 'broker', 7);
+INSERT INTO pack_interactive_01_remote_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-remote-studio', 'channel', 'overlay', 8);
+INSERT INTO pack_interactive_01_remote_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-remote-studio', 'state', 'capture', 9);
+INSERT INTO pack_interactive_01_remote_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-remote-studio', 'remote', 'relay', 10);
+INSERT INTO pack_interactive_01_remote_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-remote-studio', 'session', 'synchronize', 11);
+INSERT INTO pack_interactive_01_remote_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-remote-studio', 'overlay', 'broadcast', 12);
+INSERT INTO pack_interactive_01_remote_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-remote-studio', 'broker', 'broker', 13);
+INSERT INTO pack_interactive_01_remote_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-remote-studio', 'channel', 'overlay', 14);
+INSERT INTO pack_interactive_01_remote_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-remote-studio', 'state', 'capture', 15);
+INSERT INTO pack_interactive_01_remote_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-remote-studio', 'remote', 'relay', 16);
+INSERT INTO pack_interactive_01_remote_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-remote-studio', 'session', 'synchronize', 17);
+INSERT INTO pack_interactive_01_remote_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-remote-studio', 'overlay', 'broadcast', 1);
+INSERT INTO pack_interactive_01_remote_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-remote-studio', 'broker', 'broker', 2);
+INSERT INTO pack_interactive_01_remote_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-remote-studio', 'channel', 'overlay', 3);
+INSERT INTO pack_interactive_01_remote_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-remote-studio', 'state', 'capture', 4);
+INSERT INTO pack_interactive_01_remote_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-remote-studio', 'remote', 'relay', 5);
+INSERT INTO pack_interactive_01_remote_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-remote-studio', 'session', 'synchronize', 6);
+INSERT INTO pack_interactive_01_remote_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-remote-studio', 'overlay', 'broadcast', 7);
+INSERT INTO pack_interactive_01_remote_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-remote-studio', 'broker', 'broker', 8);
+INSERT INTO pack_interactive_01_remote_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-remote-studio', 'channel', 'overlay', 9);
+INSERT INTO pack_interactive_01_remote_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-remote-studio', 'state', 'capture', 10);
+INSERT INTO pack_interactive_01_remote_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-remote-studio', 'remote', 'relay', 11);
+INSERT INTO pack_interactive_01_remote_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-remote-studio', 'session', 'synchronize', 12);

@@ -1,0 +1,189 @@
+{
+  "packId": "toolchain-05-relay-audit",
+  "rules": [
+    {
+      "id": "toolchain-05-relay-audit-06-000",
+      "handler": "SyntheticScale.RemoteCollab.Toolchain05RelayAudit.Services.ChannelService00",
+      "strategy": "SyntheticScale.RemoteCollab.Toolchain05RelayAudit.Strategies.ChannelStrategy00",
+      "action": "overlay",
+      "priority": 1,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-05-relay-audit-06-001",
+      "handler": "SyntheticScale.RemoteCollab.Toolchain05RelayAudit.Services.StateService01",
+      "strategy": "SyntheticScale.RemoteCollab.Toolchain05RelayAudit.Strategies.StateStrategy01",
+      "action": "capture",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-relay-audit-06-002",
+      "handler": "SyntheticScale.RemoteCollab.Toolchain05RelayAudit.Services.MeetingService02",
+      "strategy": "SyntheticScale.RemoteCollab.Toolchain05RelayAudit.Strategies.MeetingStrategy02",
+      "action": "handoff",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-relay-audit-06-003",
+      "handler": "SyntheticScale.RemoteCollab.Toolchain05RelayAudit.Services.RelayService03",
+      "strategy": "SyntheticScale.RemoteCollab.Toolchain05RelayAudit.Strategies.RelayStrategy03",
+      "action": "merge",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-relay-audit-06-004",
+      "handler": "SyntheticScale.RemoteCollab.Toolchain05RelayAudit.Services.CursorService04",
+      "strategy": "SyntheticScale.RemoteCollab.Toolchain05RelayAudit.Strategies.CursorStrategy04",
+      "action": "relay",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-relay-audit-06-005",
+      "handler": "SyntheticScale.RemoteCollab.Toolchain05RelayAudit.Services.PresenceService05",
+      "strategy": "SyntheticScale.RemoteCollab.Toolchain05RelayAudit.Strategies.PresenceStrategy05",
+      "action": "synchronize",
+      "priority": 6,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-05-relay-audit-06-006",
+      "handler": "SyntheticScale.RemoteCollab.Toolchain05RelayAudit.Services.ChannelService06",
+      "strategy": "SyntheticScale.RemoteCollab.Toolchain05RelayAudit.Strategies.ChannelStrategy06",
+      "action": "overlay",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-relay-audit-06-007",
+      "handler": "SyntheticScale.RemoteCollab.Toolchain05RelayAudit.Services.StateService07",
+      "strategy": "SyntheticScale.RemoteCollab.Toolchain05RelayAudit.Strategies.StateStrategy07",
+      "action": "capture",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-relay-audit-06-008",
+      "handler": "SyntheticScale.RemoteCollab.Toolchain05RelayAudit.Services.MeetingService08",
+      "strategy": "SyntheticScale.RemoteCollab.Toolchain05RelayAudit.Strategies.MeetingStrategy08",
+      "action": "handoff",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-relay-audit-06-009",
+      "handler": "SyntheticScale.RemoteCollab.Toolchain05RelayAudit.Services.RelayService09",
+      "strategy": "SyntheticScale.RemoteCollab.Toolchain05RelayAudit.Strategies.RelayStrategy09",
+      "action": "merge",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-relay-audit-06-010",
+      "handler": "SyntheticScale.RemoteCollab.Toolchain05RelayAudit.Services.CursorService10",
+      "strategy": "SyntheticScale.RemoteCollab.Toolchain05RelayAudit.Strategies.CursorStrategy10",
+      "action": "relay",
+      "priority": 4,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-05-relay-audit-06-011",
+      "handler": "SyntheticScale.RemoteCollab.Toolchain05RelayAudit.Services.PresenceService11",
+      "strategy": "SyntheticScale.RemoteCollab.Toolchain05RelayAudit.Strategies.PresenceStrategy11",
+      "action": "synchronize",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-relay-audit-06-012",
+      "handler": "SyntheticScale.RemoteCollab.Toolchain05RelayAudit.Services.ChannelService12",
+      "strategy": "SyntheticScale.RemoteCollab.Toolchain05RelayAudit.Strategies.ChannelStrategy12",
+      "action": "overlay",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-relay-audit-06-013",
+      "handler": "SyntheticScale.RemoteCollab.Toolchain05RelayAudit.Services.StateService13",
+      "strategy": "SyntheticScale.RemoteCollab.Toolchain05RelayAudit.Strategies.StateStrategy13",
+      "action": "capture",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-relay-audit-06-014",
+      "handler": "SyntheticScale.RemoteCollab.Toolchain05RelayAudit.Services.MeetingService14",
+      "strategy": "SyntheticScale.RemoteCollab.Toolchain05RelayAudit.Strategies.MeetingStrategy14",
+      "action": "handoff",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-relay-audit-06-015",
+      "handler": "SyntheticScale.RemoteCollab.Toolchain05RelayAudit.Services.RelayService15",
+      "strategy": "SyntheticScale.RemoteCollab.Toolchain05RelayAudit.Strategies.RelayStrategy15",
+      "action": "merge",
+      "priority": 2,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-05-relay-audit-06-016",
+      "handler": "SyntheticScale.RemoteCollab.Toolchain05RelayAudit.Services.CursorService16",
+      "strategy": "SyntheticScale.RemoteCollab.Toolchain05RelayAudit.Strategies.CursorStrategy16",
+      "action": "relay",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-relay-audit-06-017",
+      "handler": "SyntheticScale.RemoteCollab.Toolchain05RelayAudit.Services.PresenceService17",
+      "strategy": "SyntheticScale.RemoteCollab.Toolchain05RelayAudit.Strategies.PresenceStrategy17",
+      "action": "synchronize",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-relay-audit-06-018",
+      "handler": "SyntheticScale.RemoteCollab.Toolchain05RelayAudit.Services.ChannelService18",
+      "strategy": "SyntheticScale.RemoteCollab.Toolchain05RelayAudit.Strategies.ChannelStrategy18",
+      "action": "overlay",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-relay-audit-06-019",
+      "handler": "SyntheticScale.RemoteCollab.Toolchain05RelayAudit.Services.StateService19",
+      "strategy": "SyntheticScale.RemoteCollab.Toolchain05RelayAudit.Strategies.StateStrategy19",
+      "action": "capture",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-relay-audit-06-020",
+      "handler": "SyntheticScale.RemoteCollab.Toolchain05RelayAudit.Services.MeetingService20",
+      "strategy": "SyntheticScale.RemoteCollab.Toolchain05RelayAudit.Strategies.MeetingStrategy20",
+      "action": "handoff",
+      "priority": 7,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-05-relay-audit-06-021",
+      "handler": "SyntheticScale.RemoteCollab.Toolchain05RelayAudit.Services.RelayService21",
+      "strategy": "SyntheticScale.RemoteCollab.Toolchain05RelayAudit.Strategies.RelayStrategy21",
+      "action": "merge",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-relay-audit-06-022",
+      "handler": "SyntheticScale.RemoteCollab.Toolchain05RelayAudit.Services.CursorService22",
+      "strategy": "SyntheticScale.RemoteCollab.Toolchain05RelayAudit.Strategies.CursorStrategy22",
+      "action": "relay",
+      "priority": 2,
+      "enabled": true
+    }
+  ]
+}

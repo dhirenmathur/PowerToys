@@ -1,0 +1,157 @@
+{
+  "packId": "provider-06-channel-store",
+  "rules": [
+    {
+      "id": "provider-06-channel-store-05-000",
+      "handler": "SyntheticScale.RemoteCollab.Provider06ChannelStore.Services.StateService00",
+      "strategy": "SyntheticScale.RemoteCollab.Provider06ChannelStore.Strategies.StateStrategy00",
+      "action": "capture",
+      "priority": 1,
+      "enabled": false
+    },
+    {
+      "id": "provider-06-channel-store-05-001",
+      "handler": "SyntheticScale.RemoteCollab.Provider06ChannelStore.Services.MeetingService01",
+      "strategy": "SyntheticScale.RemoteCollab.Provider06ChannelStore.Strategies.MeetingStrategy01",
+      "action": "handoff",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "provider-06-channel-store-05-002",
+      "handler": "SyntheticScale.RemoteCollab.Provider06ChannelStore.Services.RelayService02",
+      "strategy": "SyntheticScale.RemoteCollab.Provider06ChannelStore.Strategies.RelayStrategy02",
+      "action": "merge",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "provider-06-channel-store-05-003",
+      "handler": "SyntheticScale.RemoteCollab.Provider06ChannelStore.Services.CursorService03",
+      "strategy": "SyntheticScale.RemoteCollab.Provider06ChannelStore.Strategies.CursorStrategy03",
+      "action": "relay",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "provider-06-channel-store-05-004",
+      "handler": "SyntheticScale.RemoteCollab.Provider06ChannelStore.Services.PresenceService04",
+      "strategy": "SyntheticScale.RemoteCollab.Provider06ChannelStore.Strategies.PresenceStrategy04",
+      "action": "synchronize",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "provider-06-channel-store-05-005",
+      "handler": "SyntheticScale.RemoteCollab.Provider06ChannelStore.Services.DeviceService05",
+      "strategy": "SyntheticScale.RemoteCollab.Provider06ChannelStore.Strategies.DeviceStrategy05",
+      "action": "broadcast",
+      "priority": 6,
+      "enabled": false
+    },
+    {
+      "id": "provider-06-channel-store-05-006",
+      "handler": "SyntheticScale.RemoteCollab.Provider06ChannelStore.Services.StateService06",
+      "strategy": "SyntheticScale.RemoteCollab.Provider06ChannelStore.Strategies.StateStrategy06",
+      "action": "capture",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "provider-06-channel-store-05-007",
+      "handler": "SyntheticScale.RemoteCollab.Provider06ChannelStore.Services.MeetingService07",
+      "strategy": "SyntheticScale.RemoteCollab.Provider06ChannelStore.Strategies.MeetingStrategy07",
+      "action": "handoff",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "provider-06-channel-store-05-008",
+      "handler": "SyntheticScale.RemoteCollab.Provider06ChannelStore.Services.RelayService08",
+      "strategy": "SyntheticScale.RemoteCollab.Provider06ChannelStore.Strategies.RelayStrategy08",
+      "action": "merge",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "provider-06-channel-store-05-009",
+      "handler": "SyntheticScale.RemoteCollab.Provider06ChannelStore.Services.CursorService09",
+      "strategy": "SyntheticScale.RemoteCollab.Provider06ChannelStore.Strategies.CursorStrategy09",
+      "action": "relay",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "provider-06-channel-store-05-010",
+      "handler": "SyntheticScale.RemoteCollab.Provider06ChannelStore.Services.PresenceService10",
+      "strategy": "SyntheticScale.RemoteCollab.Provider06ChannelStore.Strategies.PresenceStrategy10",
+      "action": "synchronize",
+      "priority": 4,
+      "enabled": false
+    },
+    {
+      "id": "provider-06-channel-store-05-011",
+      "handler": "SyntheticScale.RemoteCollab.Provider06ChannelStore.Services.DeviceService11",
+      "strategy": "SyntheticScale.RemoteCollab.Provider06ChannelStore.Strategies.DeviceStrategy11",
+      "action": "broadcast",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "provider-06-channel-store-05-012",
+      "handler": "SyntheticScale.RemoteCollab.Provider06ChannelStore.Services.StateService12",
+      "strategy": "SyntheticScale.RemoteCollab.Provider06ChannelStore.Strategies.StateStrategy12",
+      "action": "capture",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "provider-06-channel-store-05-013",
+      "handler": "SyntheticScale.RemoteCollab.Provider06ChannelStore.Services.MeetingService13",
+      "strategy": "SyntheticScale.RemoteCollab.Provider06ChannelStore.Strategies.MeetingStrategy13",
+      "action": "handoff",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "provider-06-channel-store-05-014",
+      "handler": "SyntheticScale.RemoteCollab.Provider06ChannelStore.Services.RelayService14",
+      "strategy": "SyntheticScale.RemoteCollab.Provider06ChannelStore.Strategies.RelayStrategy14",
+      "action": "merge",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "provider-06-channel-store-05-015",
+      "handler": "SyntheticScale.RemoteCollab.Provider06ChannelStore.Services.CursorService15",
+      "strategy": "SyntheticScale.RemoteCollab.Provider06ChannelStore.Strategies.CursorStrategy15",
+      "action": "relay",
+      "priority": 2,
+      "enabled": false
+    },
+    {
+      "id": "provider-06-channel-store-05-016",
+      "handler": "SyntheticScale.RemoteCollab.Provider06ChannelStore.Services.PresenceService16",
+      "strategy": "SyntheticScale.RemoteCollab.Provider06ChannelStore.Strategies.PresenceStrategy16",
+      "action": "synchronize",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "provider-06-channel-store-05-017",
+      "handler": "SyntheticScale.RemoteCollab.Provider06ChannelStore.Services.DeviceService17",
+      "strategy": "SyntheticScale.RemoteCollab.Provider06ChannelStore.Strategies.DeviceStrategy17",
+      "action": "broadcast",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "provider-06-channel-store-05-018",
+      "handler": "SyntheticScale.RemoteCollab.Provider06ChannelStore.Services.StateService18",
+      "strategy": "SyntheticScale.RemoteCollab.Provider06ChannelStore.Strategies.StateStrategy18",
+      "action": "capture",
+      "priority": 5,
+      "enabled": true
+    }
+  ]
+}

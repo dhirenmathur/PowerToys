@@ -1,0 +1,189 @@
+{
+  "packId": "toolchain-03-overlay-migrator",
+  "rules": [
+    {
+      "id": "toolchain-03-overlay-migrator-04-000",
+      "handler": "SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Services.OverlayService00",
+      "strategy": "SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Strategies.OverlayStrategy00",
+      "action": "broadcast",
+      "priority": 1,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-03-overlay-migrator-04-001",
+      "handler": "SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Services.BrokerService01",
+      "strategy": "SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Strategies.BrokerStrategy01",
+      "action": "broker",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-03-overlay-migrator-04-002",
+      "handler": "SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Services.ChannelService02",
+      "strategy": "SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Strategies.ChannelStrategy02",
+      "action": "overlay",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-03-overlay-migrator-04-003",
+      "handler": "SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Services.StateService03",
+      "strategy": "SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Strategies.StateStrategy03",
+      "action": "capture",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-03-overlay-migrator-04-004",
+      "handler": "SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Services.MeetingService04",
+      "strategy": "SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Strategies.MeetingStrategy04",
+      "action": "handoff",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-03-overlay-migrator-04-005",
+      "handler": "SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Services.RelayService05",
+      "strategy": "SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Strategies.RelayStrategy05",
+      "action": "merge",
+      "priority": 6,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-03-overlay-migrator-04-006",
+      "handler": "SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Services.OverlayService06",
+      "strategy": "SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Strategies.OverlayStrategy06",
+      "action": "broadcast",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-03-overlay-migrator-04-007",
+      "handler": "SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Services.BrokerService07",
+      "strategy": "SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Strategies.BrokerStrategy07",
+      "action": "broker",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-03-overlay-migrator-04-008",
+      "handler": "SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Services.ChannelService08",
+      "strategy": "SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Strategies.ChannelStrategy08",
+      "action": "overlay",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-03-overlay-migrator-04-009",
+      "handler": "SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Services.StateService09",
+      "strategy": "SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Strategies.StateStrategy09",
+      "action": "capture",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-03-overlay-migrator-04-010",
+      "handler": "SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Services.MeetingService10",
+      "strategy": "SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Strategies.MeetingStrategy10",
+      "action": "handoff",
+      "priority": 4,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-03-overlay-migrator-04-011",
+      "handler": "SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Services.RelayService11",
+      "strategy": "SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Strategies.RelayStrategy11",
+      "action": "merge",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-03-overlay-migrator-04-012",
+      "handler": "SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Services.OverlayService12",
+      "strategy": "SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Strategies.OverlayStrategy12",
+      "action": "broadcast",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-03-overlay-migrator-04-013",
+      "handler": "SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Services.BrokerService13",
+      "strategy": "SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Strategies.BrokerStrategy13",
+      "action": "broker",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-03-overlay-migrator-04-014",
+      "handler": "SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Services.ChannelService14",
+      "strategy": "SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Strategies.ChannelStrategy14",
+      "action": "overlay",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-03-overlay-migrator-04-015",
+      "handler": "SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Services.StateService15",
+      "strategy": "SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Strategies.StateStrategy15",
+      "action": "capture",
+      "priority": 2,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-03-overlay-migrator-04-016",
+      "handler": "SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Services.MeetingService16",
+      "strategy": "SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Strategies.MeetingStrategy16",
+      "action": "handoff",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-03-overlay-migrator-04-017",
+      "handler": "SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Services.RelayService17",
+      "strategy": "SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Strategies.RelayStrategy17",
+      "action": "merge",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-03-overlay-migrator-04-018",
+      "handler": "SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Services.OverlayService18",
+      "strategy": "SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Strategies.OverlayStrategy18",
+      "action": "broadcast",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-03-overlay-migrator-04-019",
+      "handler": "SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Services.BrokerService19",
+      "strategy": "SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Strategies.BrokerStrategy19",
+      "action": "broker",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-03-overlay-migrator-04-020",
+      "handler": "SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Services.ChannelService20",
+      "strategy": "SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Strategies.ChannelStrategy20",
+      "action": "overlay",
+      "priority": 7,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-03-overlay-migrator-04-021",
+      "handler": "SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Services.StateService21",
+      "strategy": "SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Strategies.StateStrategy21",
+      "action": "capture",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-03-overlay-migrator-04-022",
+      "handler": "SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Services.MeetingService22",
+      "strategy": "SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Strategies.MeetingStrategy22",
+      "action": "handoff",
+      "priority": 2,
+      "enabled": true
+    }
+  ]
+}

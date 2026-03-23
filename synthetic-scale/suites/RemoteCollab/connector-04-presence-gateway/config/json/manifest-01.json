@@ -1,0 +1,205 @@
+{
+  "packId": "connector-04-presence-gateway",
+  "rules": [
+    {
+      "id": "connector-04-presence-gateway-01-000",
+      "handler": "SyntheticScale.RemoteCollab.Connector04PresenceGateway.Services.BrokerService00",
+      "strategy": "SyntheticScale.RemoteCollab.Connector04PresenceGateway.Strategies.BrokerStrategy00",
+      "action": "broker",
+      "priority": 1,
+      "enabled": false
+    },
+    {
+      "id": "connector-04-presence-gateway-01-001",
+      "handler": "SyntheticScale.RemoteCollab.Connector04PresenceGateway.Services.ChannelService01",
+      "strategy": "SyntheticScale.RemoteCollab.Connector04PresenceGateway.Strategies.ChannelStrategy01",
+      "action": "overlay",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-presence-gateway-01-002",
+      "handler": "SyntheticScale.RemoteCollab.Connector04PresenceGateway.Services.StateService02",
+      "strategy": "SyntheticScale.RemoteCollab.Connector04PresenceGateway.Strategies.StateStrategy02",
+      "action": "capture",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-presence-gateway-01-003",
+      "handler": "SyntheticScale.RemoteCollab.Connector04PresenceGateway.Services.MeetingService03",
+      "strategy": "SyntheticScale.RemoteCollab.Connector04PresenceGateway.Strategies.MeetingStrategy03",
+      "action": "handoff",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-presence-gateway-01-004",
+      "handler": "SyntheticScale.RemoteCollab.Connector04PresenceGateway.Services.RelayService04",
+      "strategy": "SyntheticScale.RemoteCollab.Connector04PresenceGateway.Strategies.RelayStrategy04",
+      "action": "merge",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-presence-gateway-01-005",
+      "handler": "SyntheticScale.RemoteCollab.Connector04PresenceGateway.Services.CursorService05",
+      "strategy": "SyntheticScale.RemoteCollab.Connector04PresenceGateway.Strategies.CursorStrategy05",
+      "action": "relay",
+      "priority": 6,
+      "enabled": false
+    },
+    {
+      "id": "connector-04-presence-gateway-01-006",
+      "handler": "SyntheticScale.RemoteCollab.Connector04PresenceGateway.Services.BrokerService06",
+      "strategy": "SyntheticScale.RemoteCollab.Connector04PresenceGateway.Strategies.BrokerStrategy06",
+      "action": "broker",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-presence-gateway-01-007",
+      "handler": "SyntheticScale.RemoteCollab.Connector04PresenceGateway.Services.ChannelService07",
+      "strategy": "SyntheticScale.RemoteCollab.Connector04PresenceGateway.Strategies.ChannelStrategy07",
+      "action": "overlay",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-presence-gateway-01-008",
+      "handler": "SyntheticScale.RemoteCollab.Connector04PresenceGateway.Services.StateService08",
+      "strategy": "SyntheticScale.RemoteCollab.Connector04PresenceGateway.Strategies.StateStrategy08",
+      "action": "capture",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-presence-gateway-01-009",
+      "handler": "SyntheticScale.RemoteCollab.Connector04PresenceGateway.Services.MeetingService09",
+      "strategy": "SyntheticScale.RemoteCollab.Connector04PresenceGateway.Strategies.MeetingStrategy09",
+      "action": "handoff",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-presence-gateway-01-010",
+      "handler": "SyntheticScale.RemoteCollab.Connector04PresenceGateway.Services.RelayService10",
+      "strategy": "SyntheticScale.RemoteCollab.Connector04PresenceGateway.Strategies.RelayStrategy10",
+      "action": "merge",
+      "priority": 4,
+      "enabled": false
+    },
+    {
+      "id": "connector-04-presence-gateway-01-011",
+      "handler": "SyntheticScale.RemoteCollab.Connector04PresenceGateway.Services.CursorService11",
+      "strategy": "SyntheticScale.RemoteCollab.Connector04PresenceGateway.Strategies.CursorStrategy11",
+      "action": "relay",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-presence-gateway-01-012",
+      "handler": "SyntheticScale.RemoteCollab.Connector04PresenceGateway.Services.BrokerService12",
+      "strategy": "SyntheticScale.RemoteCollab.Connector04PresenceGateway.Strategies.BrokerStrategy12",
+      "action": "broker",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-presence-gateway-01-013",
+      "handler": "SyntheticScale.RemoteCollab.Connector04PresenceGateway.Services.ChannelService13",
+      "strategy": "SyntheticScale.RemoteCollab.Connector04PresenceGateway.Strategies.ChannelStrategy13",
+      "action": "overlay",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-presence-gateway-01-014",
+      "handler": "SyntheticScale.RemoteCollab.Connector04PresenceGateway.Services.StateService14",
+      "strategy": "SyntheticScale.RemoteCollab.Connector04PresenceGateway.Strategies.StateStrategy14",
+      "action": "capture",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-presence-gateway-01-015",
+      "handler": "SyntheticScale.RemoteCollab.Connector04PresenceGateway.Services.MeetingService15",
+      "strategy": "SyntheticScale.RemoteCollab.Connector04PresenceGateway.Strategies.MeetingStrategy15",
+      "action": "handoff",
+      "priority": 2,
+      "enabled": false
+    },
+    {
+      "id": "connector-04-presence-gateway-01-016",
+      "handler": "SyntheticScale.RemoteCollab.Connector04PresenceGateway.Services.RelayService16",
+      "strategy": "SyntheticScale.RemoteCollab.Connector04PresenceGateway.Strategies.RelayStrategy16",
+      "action": "merge",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-presence-gateway-01-017",
+      "handler": "SyntheticScale.RemoteCollab.Connector04PresenceGateway.Services.CursorService17",
+      "strategy": "SyntheticScale.RemoteCollab.Connector04PresenceGateway.Strategies.CursorStrategy17",
+      "action": "relay",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-presence-gateway-01-018",
+      "handler": "SyntheticScale.RemoteCollab.Connector04PresenceGateway.Services.BrokerService18",
+      "strategy": "SyntheticScale.RemoteCollab.Connector04PresenceGateway.Strategies.BrokerStrategy18",
+      "action": "broker",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-presence-gateway-01-019",
+      "handler": "SyntheticScale.RemoteCollab.Connector04PresenceGateway.Services.ChannelService19",
+      "strategy": "SyntheticScale.RemoteCollab.Connector04PresenceGateway.Strategies.ChannelStrategy19",
+      "action": "overlay",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-presence-gateway-01-020",
+      "handler": "SyntheticScale.RemoteCollab.Connector04PresenceGateway.Services.StateService20",
+      "strategy": "SyntheticScale.RemoteCollab.Connector04PresenceGateway.Strategies.StateStrategy20",
+      "action": "capture",
+      "priority": 7,
+      "enabled": false
+    },
+    {
+      "id": "connector-04-presence-gateway-01-021",
+      "handler": "SyntheticScale.RemoteCollab.Connector04PresenceGateway.Services.MeetingService21",
+      "strategy": "SyntheticScale.RemoteCollab.Connector04PresenceGateway.Strategies.MeetingStrategy21",
+      "action": "handoff",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-presence-gateway-01-022",
+      "handler": "SyntheticScale.RemoteCollab.Connector04PresenceGateway.Services.RelayService22",
+      "strategy": "SyntheticScale.RemoteCollab.Connector04PresenceGateway.Strategies.RelayStrategy22",
+      "action": "merge",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-presence-gateway-01-023",
+      "handler": "SyntheticScale.RemoteCollab.Connector04PresenceGateway.Services.CursorService23",
+      "strategy": "SyntheticScale.RemoteCollab.Connector04PresenceGateway.Strategies.CursorStrategy23",
+      "action": "relay",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-presence-gateway-01-024",
+      "handler": "SyntheticScale.RemoteCollab.Connector04PresenceGateway.Services.BrokerService24",
+      "strategy": "SyntheticScale.RemoteCollab.Connector04PresenceGateway.Strategies.BrokerStrategy24",
+      "action": "broker",
+      "priority": 4,
+      "enabled": true
+    }
+  ]
+}

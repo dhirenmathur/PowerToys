@@ -1,0 +1,88 @@
+CREATE TABLE IF NOT EXISTS pack_interactive_05_signal_explorer_01 (
+    id INTEGER PRIMARY KEY,
+    pack_id TEXT NOT NULL,
+    noun TEXT NOT NULL,
+    verb TEXT NOT NULL,
+    weight INTEGER NOT NULL
+);
+
+INSERT INTO pack_interactive_05_signal_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-signal-explorer', 'channel', 'overlay', 1);
+INSERT INTO pack_interactive_05_signal_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-signal-explorer', 'state', 'capture', 2);
+INSERT INTO pack_interactive_05_signal_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-signal-explorer', 'meeting', 'handoff', 3);
+INSERT INTO pack_interactive_05_signal_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-signal-explorer', 'relay', 'merge', 4);
+INSERT INTO pack_interactive_05_signal_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-signal-explorer', 'cursor', 'relay', 5);
+INSERT INTO pack_interactive_05_signal_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-signal-explorer', 'presence', 'synchronize', 6);
+INSERT INTO pack_interactive_05_signal_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-signal-explorer', 'channel', 'overlay', 7);
+INSERT INTO pack_interactive_05_signal_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-signal-explorer', 'state', 'capture', 8);
+INSERT INTO pack_interactive_05_signal_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-signal-explorer', 'meeting', 'handoff', 9);
+INSERT INTO pack_interactive_05_signal_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-signal-explorer', 'relay', 'merge', 10);
+INSERT INTO pack_interactive_05_signal_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-signal-explorer', 'cursor', 'relay', 11);
+INSERT INTO pack_interactive_05_signal_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-signal-explorer', 'presence', 'synchronize', 12);
+INSERT INTO pack_interactive_05_signal_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-signal-explorer', 'channel', 'overlay', 13);
+INSERT INTO pack_interactive_05_signal_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-signal-explorer', 'state', 'capture', 14);
+INSERT INTO pack_interactive_05_signal_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-signal-explorer', 'meeting', 'handoff', 15);
+INSERT INTO pack_interactive_05_signal_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-signal-explorer', 'relay', 'merge', 16);
+INSERT INTO pack_interactive_05_signal_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-signal-explorer', 'cursor', 'relay', 17);
+INSERT INTO pack_interactive_05_signal_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-signal-explorer', 'presence', 'synchronize', 1);
+INSERT INTO pack_interactive_05_signal_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-signal-explorer', 'channel', 'overlay', 2);
+INSERT INTO pack_interactive_05_signal_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-signal-explorer', 'state', 'capture', 3);
+INSERT INTO pack_interactive_05_signal_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-signal-explorer', 'meeting', 'handoff', 4);
+INSERT INTO pack_interactive_05_signal_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-signal-explorer', 'relay', 'merge', 5);
+INSERT INTO pack_interactive_05_signal_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-signal-explorer', 'cursor', 'relay', 6);
+INSERT INTO pack_interactive_05_signal_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-signal-explorer', 'presence', 'synchronize', 7);
+INSERT INTO pack_interactive_05_signal_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-signal-explorer', 'channel', 'overlay', 8);
+INSERT INTO pack_interactive_05_signal_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-signal-explorer', 'state', 'capture', 9);
+INSERT INTO pack_interactive_05_signal_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-signal-explorer', 'meeting', 'handoff', 10);
+INSERT INTO pack_interactive_05_signal_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-signal-explorer', 'relay', 'merge', 11);
+INSERT INTO pack_interactive_05_signal_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-signal-explorer', 'cursor', 'relay', 12);
+INSERT INTO pack_interactive_05_signal_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-signal-explorer', 'presence', 'synchronize', 13);
+INSERT INTO pack_interactive_05_signal_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-signal-explorer', 'channel', 'overlay', 14);
+INSERT INTO pack_interactive_05_signal_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-signal-explorer', 'state', 'capture', 15);
+INSERT INTO pack_interactive_05_signal_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-signal-explorer', 'meeting', 'handoff', 16);
+INSERT INTO pack_interactive_05_signal_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-signal-explorer', 'relay', 'merge', 17);
+INSERT INTO pack_interactive_05_signal_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-signal-explorer', 'cursor', 'relay', 1);
+INSERT INTO pack_interactive_05_signal_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-signal-explorer', 'presence', 'synchronize', 2);
+INSERT INTO pack_interactive_05_signal_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-signal-explorer', 'channel', 'overlay', 3);
+INSERT INTO pack_interactive_05_signal_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-signal-explorer', 'state', 'capture', 4);
+INSERT INTO pack_interactive_05_signal_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-signal-explorer', 'meeting', 'handoff', 5);
+INSERT INTO pack_interactive_05_signal_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-signal-explorer', 'relay', 'merge', 6);
+INSERT INTO pack_interactive_05_signal_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-signal-explorer', 'cursor', 'relay', 7);
+INSERT INTO pack_interactive_05_signal_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-signal-explorer', 'presence', 'synchronize', 8);
+INSERT INTO pack_interactive_05_signal_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-signal-explorer', 'channel', 'overlay', 9);
+INSERT INTO pack_interactive_05_signal_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-signal-explorer', 'state', 'capture', 10);
+INSERT INTO pack_interactive_05_signal_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-signal-explorer', 'meeting', 'handoff', 11);
+INSERT INTO pack_interactive_05_signal_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-signal-explorer', 'relay', 'merge', 12);
+INSERT INTO pack_interactive_05_signal_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-signal-explorer', 'cursor', 'relay', 13);
+INSERT INTO pack_interactive_05_signal_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-signal-explorer', 'presence', 'synchronize', 14);
+INSERT INTO pack_interactive_05_signal_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-signal-explorer', 'channel', 'overlay', 15);
+INSERT INTO pack_interactive_05_signal_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-signal-explorer', 'state', 'capture', 16);
+INSERT INTO pack_interactive_05_signal_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-signal-explorer', 'meeting', 'handoff', 17);
+INSERT INTO pack_interactive_05_signal_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-signal-explorer', 'relay', 'merge', 1);
+INSERT INTO pack_interactive_05_signal_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-signal-explorer', 'cursor', 'relay', 2);
+INSERT INTO pack_interactive_05_signal_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-signal-explorer', 'presence', 'synchronize', 3);
+INSERT INTO pack_interactive_05_signal_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-signal-explorer', 'channel', 'overlay', 4);
+INSERT INTO pack_interactive_05_signal_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-signal-explorer', 'state', 'capture', 5);
+INSERT INTO pack_interactive_05_signal_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-signal-explorer', 'meeting', 'handoff', 6);
+INSERT INTO pack_interactive_05_signal_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-signal-explorer', 'relay', 'merge', 7);
+INSERT INTO pack_interactive_05_signal_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-signal-explorer', 'cursor', 'relay', 8);
+INSERT INTO pack_interactive_05_signal_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-signal-explorer', 'presence', 'synchronize', 9);
+INSERT INTO pack_interactive_05_signal_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-signal-explorer', 'channel', 'overlay', 10);
+INSERT INTO pack_interactive_05_signal_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-signal-explorer', 'state', 'capture', 11);
+INSERT INTO pack_interactive_05_signal_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-signal-explorer', 'meeting', 'handoff', 12);
+INSERT INTO pack_interactive_05_signal_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-signal-explorer', 'relay', 'merge', 13);
+INSERT INTO pack_interactive_05_signal_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-signal-explorer', 'cursor', 'relay', 14);
+INSERT INTO pack_interactive_05_signal_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-signal-explorer', 'presence', 'synchronize', 15);
+INSERT INTO pack_interactive_05_signal_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-signal-explorer', 'channel', 'overlay', 16);
+INSERT INTO pack_interactive_05_signal_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-signal-explorer', 'state', 'capture', 17);
+INSERT INTO pack_interactive_05_signal_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-signal-explorer', 'meeting', 'handoff', 1);
+INSERT INTO pack_interactive_05_signal_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-signal-explorer', 'relay', 'merge', 2);
+INSERT INTO pack_interactive_05_signal_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-signal-explorer', 'cursor', 'relay', 3);
+INSERT INTO pack_interactive_05_signal_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-signal-explorer', 'presence', 'synchronize', 4);
+INSERT INTO pack_interactive_05_signal_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-signal-explorer', 'channel', 'overlay', 5);
+INSERT INTO pack_interactive_05_signal_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-signal-explorer', 'state', 'capture', 6);
+INSERT INTO pack_interactive_05_signal_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-signal-explorer', 'meeting', 'handoff', 7);
+INSERT INTO pack_interactive_05_signal_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-signal-explorer', 'relay', 'merge', 8);
+INSERT INTO pack_interactive_05_signal_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-signal-explorer', 'cursor', 'relay', 9);
+INSERT INTO pack_interactive_05_signal_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-signal-explorer', 'presence', 'synchronize', 10);
+INSERT INTO pack_interactive_05_signal_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-signal-explorer', 'channel', 'overlay', 11);
+INSERT INTO pack_interactive_05_signal_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-signal-explorer', 'state', 'capture', 12);

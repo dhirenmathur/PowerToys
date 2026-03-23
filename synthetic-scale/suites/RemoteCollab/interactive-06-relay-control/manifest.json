@@ -1,0 +1,119 @@
+{
+  "contract": "PackManifest",
+  "schemaVersion": "1.0",
+  "suite": "RemoteCollab",
+  "packId": "interactive-06-relay-control",
+  "displayName": "Interactive 06 Relay Control",
+  "description": "Interactive 06 Relay Control handles session brokering, remote overlays, synchronized state, and collaboration flows flows centered on state, meeting, relay.",
+  "archetype": "InteractiveModule",
+  "integrationMode": "isolated",
+  "sizeBudget": {
+    "targetFiles": 220,
+    "targetLines": 90000
+  },
+  "domainNouns": [
+    "State",
+    "Meeting",
+    "Relay",
+    "Cursor",
+    "Presence",
+    "Device"
+  ],
+  "behaviors": [
+    "capture",
+    "handoff",
+    "merge",
+    "relay",
+    "synchronize",
+    "broadcast"
+  ],
+  "inheritanceTree": {
+    "csharp": [
+      "PackAgentBase<TContext, TResult>",
+      "ExecutionCoordinatorBase",
+      "PipelineStrategyBase<TState>"
+    ],
+    "native": [
+      "pack_runtime_state",
+      "pack_provider_vtable",
+      "pack_module_adapter"
+    ]
+  },
+  "settings": [
+    {
+      "name": "statePolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how state data is processed during capture flows."
+    },
+    {
+      "name": "meetingPolicy",
+      "type": "int",
+      "default": 13,
+      "description": "Controls how meeting data is processed during handoff flows."
+    },
+    {
+      "name": "relayPolicy",
+      "type": "string",
+      "default": "relay",
+      "description": "Controls how relay data is processed during merge flows."
+    },
+    {
+      "name": "cursorPolicy",
+      "type": "enum",
+      "default": "CursorMode",
+      "description": "Controls how cursor data is processed during relay flows."
+    },
+    {
+      "name": "presencePolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how presence data is processed during synchronize flows."
+    },
+    {
+      "name": "devicePolicy",
+      "type": "int",
+      "default": 17,
+      "description": "Controls how device data is processed during broadcast flows."
+    }
+  ],
+  "resources": [
+    "StateResource",
+    "MeetingResource",
+    "RelayResource",
+    "CursorResource",
+    "PresenceResource",
+    "DeviceResource"
+  ],
+  "dependencies": [
+    "remotecollab.shared.contracts",
+    "remotecollab.shared.telemetry",
+    "interactive-05-signal-explorer"
+  ],
+  "tests": [
+    "Validate state reconciliation under capture flows",
+    "Validate meeting reconciliation under handoff flows",
+    "Validate relay reconciliation under merge flows",
+    "Validate cursor reconciliation under relay flows"
+  ],
+  "schemas": [
+    "StateSchema",
+    "MeetingSchema",
+    "RelaySchema",
+    "CursorSchema"
+  ],
+  "generatedArtifacts": {
+    "expectedFiles": 220,
+    "targetLines": 90000,
+    "templateRef": "templates/InteractiveModule.template.json",
+    "graphStressors": [
+      "duplicate-type-names",
+      "partial-classes",
+      "generic-repositories",
+      "xaml-code-behind",
+      "com-style-idl",
+      "schema-to-code-links",
+      "test-production-mirror"
+    ]
+  }
+}

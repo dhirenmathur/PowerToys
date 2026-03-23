@@ -1,0 +1,739 @@
+<catalog name="toolchain-03-overlay-migrator-settings-036" namespace="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator">
+  <entry id="0000" noun="overlay" verb="broadcast">
+    <handler type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Services.OverlayService00" />
+    <validator type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Strategies.OverlayStrategy00" />
+    <telemetry event="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Telemetry.OverlaySignal00" />
+    <resource key="Overlay.Resource.00" culture="en-US" />
+    <steps>
+      <step order="1" action="broadcast" />
+      <step order="2" action="validate-overlay" />
+      <step order="3" action="commit-overlay" />
+    </steps>
+  </entry>
+  <entry id="0001" noun="broker" verb="broker">
+    <handler type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Services.BrokerService01" />
+    <validator type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Strategies.BrokerStrategy01" />
+    <telemetry event="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Telemetry.BrokerSignal01" />
+    <resource key="Broker.Resource.01" culture="en-US" />
+    <steps>
+      <step order="1" action="broker" />
+      <step order="2" action="validate-broker" />
+      <step order="3" action="commit-broker" />
+    </steps>
+  </entry>
+  <entry id="0002" noun="channel" verb="overlay">
+    <handler type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Services.ChannelService02" />
+    <validator type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Strategies.ChannelStrategy02" />
+    <telemetry event="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Telemetry.ChannelSignal02" />
+    <resource key="Channel.Resource.02" culture="en-US" />
+    <steps>
+      <step order="1" action="overlay" />
+      <step order="2" action="validate-channel" />
+      <step order="3" action="commit-channel" />
+    </steps>
+  </entry>
+  <entry id="0003" noun="state" verb="capture">
+    <handler type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Services.StateService03" />
+    <validator type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Strategies.StateStrategy03" />
+    <telemetry event="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Telemetry.StateSignal03" />
+    <resource key="State.Resource.03" culture="en-US" />
+    <steps>
+      <step order="1" action="capture" />
+      <step order="2" action="validate-state" />
+      <step order="3" action="commit-state" />
+    </steps>
+  </entry>
+  <entry id="0004" noun="meeting" verb="handoff">
+    <handler type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Services.MeetingService04" />
+    <validator type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Strategies.MeetingStrategy04" />
+    <telemetry event="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Telemetry.MeetingSignal04" />
+    <resource key="Meeting.Resource.04" culture="en-US" />
+    <steps>
+      <step order="1" action="handoff" />
+      <step order="2" action="validate-meeting" />
+      <step order="3" action="commit-meeting" />
+    </steps>
+  </entry>
+  <entry id="0005" noun="relay" verb="merge">
+    <handler type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Services.RelayService05" />
+    <validator type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Strategies.RelayStrategy05" />
+    <telemetry event="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Telemetry.RelaySignal05" />
+    <resource key="Relay.Resource.05" culture="en-US" />
+    <steps>
+      <step order="1" action="merge" />
+      <step order="2" action="validate-relay" />
+      <step order="3" action="commit-relay" />
+    </steps>
+  </entry>
+  <entry id="0006" noun="overlay" verb="broadcast">
+    <handler type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Services.OverlayService06" />
+    <validator type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Strategies.OverlayStrategy06" />
+    <telemetry event="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Telemetry.OverlaySignal06" />
+    <resource key="Overlay.Resource.06" culture="en-US" />
+    <steps>
+      <step order="1" action="broadcast" />
+      <step order="2" action="validate-overlay" />
+      <step order="3" action="commit-overlay" />
+    </steps>
+  </entry>
+  <entry id="0007" noun="broker" verb="broker">
+    <handler type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Services.BrokerService07" />
+    <validator type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Strategies.BrokerStrategy07" />
+    <telemetry event="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Telemetry.BrokerSignal07" />
+    <resource key="Broker.Resource.07" culture="en-US" />
+    <steps>
+      <step order="1" action="broker" />
+      <step order="2" action="validate-broker" />
+      <step order="3" action="commit-broker" />
+    </steps>
+  </entry>
+  <entry id="0008" noun="channel" verb="overlay">
+    <handler type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Services.ChannelService08" />
+    <validator type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Strategies.ChannelStrategy08" />
+    <telemetry event="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Telemetry.ChannelSignal08" />
+    <resource key="Channel.Resource.08" culture="en-US" />
+    <steps>
+      <step order="1" action="overlay" />
+      <step order="2" action="validate-channel" />
+      <step order="3" action="commit-channel" />
+    </steps>
+  </entry>
+  <entry id="0009" noun="state" verb="capture">
+    <handler type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Services.StateService09" />
+    <validator type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Strategies.StateStrategy09" />
+    <telemetry event="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Telemetry.StateSignal09" />
+    <resource key="State.Resource.09" culture="en-US" />
+    <steps>
+      <step order="1" action="capture" />
+      <step order="2" action="validate-state" />
+      <step order="3" action="commit-state" />
+    </steps>
+  </entry>
+  <entry id="0010" noun="meeting" verb="handoff">
+    <handler type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Services.MeetingService10" />
+    <validator type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Strategies.MeetingStrategy10" />
+    <telemetry event="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Telemetry.MeetingSignal10" />
+    <resource key="Meeting.Resource.10" culture="en-US" />
+    <steps>
+      <step order="1" action="handoff" />
+      <step order="2" action="validate-meeting" />
+      <step order="3" action="commit-meeting" />
+    </steps>
+  </entry>
+  <entry id="0011" noun="relay" verb="merge">
+    <handler type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Services.RelayService11" />
+    <validator type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Strategies.RelayStrategy11" />
+    <telemetry event="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Telemetry.RelaySignal11" />
+    <resource key="Relay.Resource.11" culture="en-US" />
+    <steps>
+      <step order="1" action="merge" />
+      <step order="2" action="validate-relay" />
+      <step order="3" action="commit-relay" />
+    </steps>
+  </entry>
+  <entry id="0012" noun="overlay" verb="broadcast">
+    <handler type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Services.OverlayService12" />
+    <validator type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Strategies.OverlayStrategy12" />
+    <telemetry event="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Telemetry.OverlaySignal12" />
+    <resource key="Overlay.Resource.12" culture="en-US" />
+    <steps>
+      <step order="1" action="broadcast" />
+      <step order="2" action="validate-overlay" />
+      <step order="3" action="commit-overlay" />
+    </steps>
+  </entry>
+  <entry id="0013" noun="broker" verb="broker">
+    <handler type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Services.BrokerService13" />
+    <validator type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Strategies.BrokerStrategy13" />
+    <telemetry event="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Telemetry.BrokerSignal13" />
+    <resource key="Broker.Resource.13" culture="en-US" />
+    <steps>
+      <step order="1" action="broker" />
+      <step order="2" action="validate-broker" />
+      <step order="3" action="commit-broker" />
+    </steps>
+  </entry>
+  <entry id="0014" noun="channel" verb="overlay">
+    <handler type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Services.ChannelService14" />
+    <validator type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Strategies.ChannelStrategy14" />
+    <telemetry event="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Telemetry.ChannelSignal14" />
+    <resource key="Channel.Resource.14" culture="en-US" />
+    <steps>
+      <step order="1" action="overlay" />
+      <step order="2" action="validate-channel" />
+      <step order="3" action="commit-channel" />
+    </steps>
+  </entry>
+  <entry id="0015" noun="state" verb="capture">
+    <handler type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Services.StateService15" />
+    <validator type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Strategies.StateStrategy15" />
+    <telemetry event="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Telemetry.StateSignal15" />
+    <resource key="State.Resource.15" culture="en-US" />
+    <steps>
+      <step order="1" action="capture" />
+      <step order="2" action="validate-state" />
+      <step order="3" action="commit-state" />
+    </steps>
+  </entry>
+  <entry id="0016" noun="meeting" verb="handoff">
+    <handler type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Services.MeetingService16" />
+    <validator type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Strategies.MeetingStrategy16" />
+    <telemetry event="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Telemetry.MeetingSignal16" />
+    <resource key="Meeting.Resource.16" culture="en-US" />
+    <steps>
+      <step order="1" action="handoff" />
+      <step order="2" action="validate-meeting" />
+      <step order="3" action="commit-meeting" />
+    </steps>
+  </entry>
+  <entry id="0017" noun="relay" verb="merge">
+    <handler type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Services.RelayService17" />
+    <validator type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Strategies.RelayStrategy17" />
+    <telemetry event="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Telemetry.RelaySignal17" />
+    <resource key="Relay.Resource.17" culture="en-US" />
+    <steps>
+      <step order="1" action="merge" />
+      <step order="2" action="validate-relay" />
+      <step order="3" action="commit-relay" />
+    </steps>
+  </entry>
+  <entry id="0018" noun="overlay" verb="broadcast">
+    <handler type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Services.OverlayService18" />
+    <validator type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Strategies.OverlayStrategy18" />
+    <telemetry event="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Telemetry.OverlaySignal18" />
+    <resource key="Overlay.Resource.18" culture="en-US" />
+    <steps>
+      <step order="1" action="broadcast" />
+      <step order="2" action="validate-overlay" />
+      <step order="3" action="commit-overlay" />
+    </steps>
+  </entry>
+  <entry id="0019" noun="broker" verb="broker">
+    <handler type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Services.BrokerService19" />
+    <validator type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Strategies.BrokerStrategy19" />
+    <telemetry event="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Telemetry.BrokerSignal19" />
+    <resource key="Broker.Resource.19" culture="en-US" />
+    <steps>
+      <step order="1" action="broker" />
+      <step order="2" action="validate-broker" />
+      <step order="3" action="commit-broker" />
+    </steps>
+  </entry>
+  <entry id="0020" noun="channel" verb="overlay">
+    <handler type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Services.ChannelService20" />
+    <validator type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Strategies.ChannelStrategy20" />
+    <telemetry event="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Telemetry.ChannelSignal20" />
+    <resource key="Channel.Resource.20" culture="en-US" />
+    <steps>
+      <step order="1" action="overlay" />
+      <step order="2" action="validate-channel" />
+      <step order="3" action="commit-channel" />
+    </steps>
+  </entry>
+  <entry id="0021" noun="state" verb="capture">
+    <handler type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Services.StateService21" />
+    <validator type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Strategies.StateStrategy21" />
+    <telemetry event="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Telemetry.StateSignal21" />
+    <resource key="State.Resource.21" culture="en-US" />
+    <steps>
+      <step order="1" action="capture" />
+      <step order="2" action="validate-state" />
+      <step order="3" action="commit-state" />
+    </steps>
+  </entry>
+  <entry id="0022" noun="meeting" verb="handoff">
+    <handler type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Services.MeetingService22" />
+    <validator type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Strategies.MeetingStrategy22" />
+    <telemetry event="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Telemetry.MeetingSignal22" />
+    <resource key="Meeting.Resource.22" culture="en-US" />
+    <steps>
+      <step order="1" action="handoff" />
+      <step order="2" action="validate-meeting" />
+      <step order="3" action="commit-meeting" />
+    </steps>
+  </entry>
+  <entry id="0023" noun="relay" verb="merge">
+    <handler type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Services.RelayService23" />
+    <validator type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Strategies.RelayStrategy23" />
+    <telemetry event="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Telemetry.RelaySignal23" />
+    <resource key="Relay.Resource.23" culture="en-US" />
+    <steps>
+      <step order="1" action="merge" />
+      <step order="2" action="validate-relay" />
+      <step order="3" action="commit-relay" />
+    </steps>
+  </entry>
+  <entry id="0024" noun="overlay" verb="broadcast">
+    <handler type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Services.OverlayService24" />
+    <validator type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Strategies.OverlayStrategy24" />
+    <telemetry event="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Telemetry.OverlaySignal24" />
+    <resource key="Overlay.Resource.24" culture="en-US" />
+    <steps>
+      <step order="1" action="broadcast" />
+      <step order="2" action="validate-overlay" />
+      <step order="3" action="commit-overlay" />
+    </steps>
+  </entry>
+  <entry id="0025" noun="broker" verb="broker">
+    <handler type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Services.BrokerService25" />
+    <validator type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Strategies.BrokerStrategy25" />
+    <telemetry event="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Telemetry.BrokerSignal25" />
+    <resource key="Broker.Resource.25" culture="en-US" />
+    <steps>
+      <step order="1" action="broker" />
+      <step order="2" action="validate-broker" />
+      <step order="3" action="commit-broker" />
+    </steps>
+  </entry>
+  <entry id="0026" noun="channel" verb="overlay">
+    <handler type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Services.ChannelService26" />
+    <validator type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Strategies.ChannelStrategy26" />
+    <telemetry event="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Telemetry.ChannelSignal26" />
+    <resource key="Channel.Resource.26" culture="en-US" />
+    <steps>
+      <step order="1" action="overlay" />
+      <step order="2" action="validate-channel" />
+      <step order="3" action="commit-channel" />
+    </steps>
+  </entry>
+  <entry id="0027" noun="state" verb="capture">
+    <handler type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Services.StateService27" />
+    <validator type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Strategies.StateStrategy27" />
+    <telemetry event="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Telemetry.StateSignal27" />
+    <resource key="State.Resource.27" culture="en-US" />
+    <steps>
+      <step order="1" action="capture" />
+      <step order="2" action="validate-state" />
+      <step order="3" action="commit-state" />
+    </steps>
+  </entry>
+  <entry id="0028" noun="meeting" verb="handoff">
+    <handler type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Services.MeetingService28" />
+    <validator type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Strategies.MeetingStrategy28" />
+    <telemetry event="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Telemetry.MeetingSignal28" />
+    <resource key="Meeting.Resource.28" culture="en-US" />
+    <steps>
+      <step order="1" action="handoff" />
+      <step order="2" action="validate-meeting" />
+      <step order="3" action="commit-meeting" />
+    </steps>
+  </entry>
+  <entry id="0029" noun="relay" verb="merge">
+    <handler type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Services.RelayService29" />
+    <validator type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Strategies.RelayStrategy29" />
+    <telemetry event="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Telemetry.RelaySignal29" />
+    <resource key="Relay.Resource.29" culture="en-US" />
+    <steps>
+      <step order="1" action="merge" />
+      <step order="2" action="validate-relay" />
+      <step order="3" action="commit-relay" />
+    </steps>
+  </entry>
+  <entry id="0030" noun="overlay" verb="broadcast">
+    <handler type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Services.OverlayService30" />
+    <validator type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Strategies.OverlayStrategy30" />
+    <telemetry event="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Telemetry.OverlaySignal30" />
+    <resource key="Overlay.Resource.30" culture="en-US" />
+    <steps>
+      <step order="1" action="broadcast" />
+      <step order="2" action="validate-overlay" />
+      <step order="3" action="commit-overlay" />
+    </steps>
+  </entry>
+  <entry id="0031" noun="broker" verb="broker">
+    <handler type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Services.BrokerService31" />
+    <validator type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Strategies.BrokerStrategy31" />
+    <telemetry event="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Telemetry.BrokerSignal31" />
+    <resource key="Broker.Resource.31" culture="en-US" />
+    <steps>
+      <step order="1" action="broker" />
+      <step order="2" action="validate-broker" />
+      <step order="3" action="commit-broker" />
+    </steps>
+  </entry>
+  <entry id="0032" noun="channel" verb="overlay">
+    <handler type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Services.ChannelService32" />
+    <validator type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Strategies.ChannelStrategy32" />
+    <telemetry event="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Telemetry.ChannelSignal32" />
+    <resource key="Channel.Resource.32" culture="en-US" />
+    <steps>
+      <step order="1" action="overlay" />
+      <step order="2" action="validate-channel" />
+      <step order="3" action="commit-channel" />
+    </steps>
+  </entry>
+  <entry id="0033" noun="state" verb="capture">
+    <handler type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Services.StateService33" />
+    <validator type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Strategies.StateStrategy33" />
+    <telemetry event="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Telemetry.StateSignal33" />
+    <resource key="State.Resource.33" culture="en-US" />
+    <steps>
+      <step order="1" action="capture" />
+      <step order="2" action="validate-state" />
+      <step order="3" action="commit-state" />
+    </steps>
+  </entry>
+  <entry id="0034" noun="meeting" verb="handoff">
+    <handler type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Services.MeetingService34" />
+    <validator type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Strategies.MeetingStrategy34" />
+    <telemetry event="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Telemetry.MeetingSignal34" />
+    <resource key="Meeting.Resource.34" culture="en-US" />
+    <steps>
+      <step order="1" action="handoff" />
+      <step order="2" action="validate-meeting" />
+      <step order="3" action="commit-meeting" />
+    </steps>
+  </entry>
+  <entry id="0035" noun="relay" verb="merge">
+    <handler type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Services.RelayService35" />
+    <validator type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Strategies.RelayStrategy35" />
+    <telemetry event="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Telemetry.RelaySignal35" />
+    <resource key="Relay.Resource.35" culture="en-US" />
+    <steps>
+      <step order="1" action="merge" />
+      <step order="2" action="validate-relay" />
+      <step order="3" action="commit-relay" />
+    </steps>
+  </entry>
+  <entry id="0036" noun="overlay" verb="broadcast">
+    <handler type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Services.OverlayService36" />
+    <validator type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Strategies.OverlayStrategy36" />
+    <telemetry event="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Telemetry.OverlaySignal36" />
+    <resource key="Overlay.Resource.36" culture="en-US" />
+    <steps>
+      <step order="1" action="broadcast" />
+      <step order="2" action="validate-overlay" />
+      <step order="3" action="commit-overlay" />
+    </steps>
+  </entry>
+  <entry id="0037" noun="broker" verb="broker">
+    <handler type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Services.BrokerService37" />
+    <validator type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Strategies.BrokerStrategy37" />
+    <telemetry event="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Telemetry.BrokerSignal37" />
+    <resource key="Broker.Resource.37" culture="en-US" />
+    <steps>
+      <step order="1" action="broker" />
+      <step order="2" action="validate-broker" />
+      <step order="3" action="commit-broker" />
+    </steps>
+  </entry>
+  <entry id="0038" noun="channel" verb="overlay">
+    <handler type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Services.ChannelService38" />
+    <validator type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Strategies.ChannelStrategy38" />
+    <telemetry event="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Telemetry.ChannelSignal38" />
+    <resource key="Channel.Resource.38" culture="en-US" />
+    <steps>
+      <step order="1" action="overlay" />
+      <step order="2" action="validate-channel" />
+      <step order="3" action="commit-channel" />
+    </steps>
+  </entry>
+  <entry id="0039" noun="state" verb="capture">
+    <handler type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Services.StateService39" />
+    <validator type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Strategies.StateStrategy39" />
+    <telemetry event="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Telemetry.StateSignal39" />
+    <resource key="State.Resource.39" culture="en-US" />
+    <steps>
+      <step order="1" action="capture" />
+      <step order="2" action="validate-state" />
+      <step order="3" action="commit-state" />
+    </steps>
+  </entry>
+  <entry id="0040" noun="meeting" verb="handoff">
+    <handler type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Services.MeetingService40" />
+    <validator type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Strategies.MeetingStrategy40" />
+    <telemetry event="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Telemetry.MeetingSignal40" />
+    <resource key="Meeting.Resource.40" culture="en-US" />
+    <steps>
+      <step order="1" action="handoff" />
+      <step order="2" action="validate-meeting" />
+      <step order="3" action="commit-meeting" />
+    </steps>
+  </entry>
+  <entry id="0041" noun="relay" verb="merge">
+    <handler type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Services.RelayService41" />
+    <validator type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Strategies.RelayStrategy41" />
+    <telemetry event="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Telemetry.RelaySignal41" />
+    <resource key="Relay.Resource.41" culture="en-US" />
+    <steps>
+      <step order="1" action="merge" />
+      <step order="2" action="validate-relay" />
+      <step order="3" action="commit-relay" />
+    </steps>
+  </entry>
+  <entry id="0042" noun="overlay" verb="broadcast">
+    <handler type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Services.OverlayService42" />
+    <validator type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Strategies.OverlayStrategy42" />
+    <telemetry event="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Telemetry.OverlaySignal42" />
+    <resource key="Overlay.Resource.42" culture="en-US" />
+    <steps>
+      <step order="1" action="broadcast" />
+      <step order="2" action="validate-overlay" />
+      <step order="3" action="commit-overlay" />
+    </steps>
+  </entry>
+  <entry id="0043" noun="broker" verb="broker">
+    <handler type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Services.BrokerService43" />
+    <validator type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Strategies.BrokerStrategy43" />
+    <telemetry event="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Telemetry.BrokerSignal43" />
+    <resource key="Broker.Resource.43" culture="en-US" />
+    <steps>
+      <step order="1" action="broker" />
+      <step order="2" action="validate-broker" />
+      <step order="3" action="commit-broker" />
+    </steps>
+  </entry>
+  <entry id="0044" noun="channel" verb="overlay">
+    <handler type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Services.ChannelService44" />
+    <validator type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Strategies.ChannelStrategy44" />
+    <telemetry event="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Telemetry.ChannelSignal44" />
+    <resource key="Channel.Resource.44" culture="en-US" />
+    <steps>
+      <step order="1" action="overlay" />
+      <step order="2" action="validate-channel" />
+      <step order="3" action="commit-channel" />
+    </steps>
+  </entry>
+  <entry id="0045" noun="state" verb="capture">
+    <handler type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Services.StateService45" />
+    <validator type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Strategies.StateStrategy45" />
+    <telemetry event="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Telemetry.StateSignal45" />
+    <resource key="State.Resource.45" culture="en-US" />
+    <steps>
+      <step order="1" action="capture" />
+      <step order="2" action="validate-state" />
+      <step order="3" action="commit-state" />
+    </steps>
+  </entry>
+  <entry id="0046" noun="meeting" verb="handoff">
+    <handler type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Services.MeetingService46" />
+    <validator type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Strategies.MeetingStrategy46" />
+    <telemetry event="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Telemetry.MeetingSignal46" />
+    <resource key="Meeting.Resource.46" culture="en-US" />
+    <steps>
+      <step order="1" action="handoff" />
+      <step order="2" action="validate-meeting" />
+      <step order="3" action="commit-meeting" />
+    </steps>
+  </entry>
+  <entry id="0047" noun="relay" verb="merge">
+    <handler type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Services.RelayService47" />
+    <validator type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Strategies.RelayStrategy47" />
+    <telemetry event="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Telemetry.RelaySignal47" />
+    <resource key="Relay.Resource.47" culture="en-US" />
+    <steps>
+      <step order="1" action="merge" />
+      <step order="2" action="validate-relay" />
+      <step order="3" action="commit-relay" />
+    </steps>
+  </entry>
+  <entry id="0048" noun="overlay" verb="broadcast">
+    <handler type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Services.OverlayService48" />
+    <validator type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Strategies.OverlayStrategy48" />
+    <telemetry event="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Telemetry.OverlaySignal48" />
+    <resource key="Overlay.Resource.48" culture="en-US" />
+    <steps>
+      <step order="1" action="broadcast" />
+      <step order="2" action="validate-overlay" />
+      <step order="3" action="commit-overlay" />
+    </steps>
+  </entry>
+  <entry id="0049" noun="broker" verb="broker">
+    <handler type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Services.BrokerService49" />
+    <validator type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Strategies.BrokerStrategy49" />
+    <telemetry event="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Telemetry.BrokerSignal49" />
+    <resource key="Broker.Resource.49" culture="en-US" />
+    <steps>
+      <step order="1" action="broker" />
+      <step order="2" action="validate-broker" />
+      <step order="3" action="commit-broker" />
+    </steps>
+  </entry>
+  <entry id="0050" noun="channel" verb="overlay">
+    <handler type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Services.ChannelService50" />
+    <validator type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Strategies.ChannelStrategy50" />
+    <telemetry event="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Telemetry.ChannelSignal50" />
+    <resource key="Channel.Resource.50" culture="en-US" />
+    <steps>
+      <step order="1" action="overlay" />
+      <step order="2" action="validate-channel" />
+      <step order="3" action="commit-channel" />
+    </steps>
+  </entry>
+  <entry id="0051" noun="state" verb="capture">
+    <handler type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Services.StateService51" />
+    <validator type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Strategies.StateStrategy51" />
+    <telemetry event="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Telemetry.StateSignal51" />
+    <resource key="State.Resource.51" culture="en-US" />
+    <steps>
+      <step order="1" action="capture" />
+      <step order="2" action="validate-state" />
+      <step order="3" action="commit-state" />
+    </steps>
+  </entry>
+  <entry id="0052" noun="meeting" verb="handoff">
+    <handler type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Services.MeetingService52" />
+    <validator type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Strategies.MeetingStrategy52" />
+    <telemetry event="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Telemetry.MeetingSignal52" />
+    <resource key="Meeting.Resource.52" culture="en-US" />
+    <steps>
+      <step order="1" action="handoff" />
+      <step order="2" action="validate-meeting" />
+      <step order="3" action="commit-meeting" />
+    </steps>
+  </entry>
+  <entry id="0053" noun="relay" verb="merge">
+    <handler type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Services.RelayService53" />
+    <validator type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Strategies.RelayStrategy53" />
+    <telemetry event="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Telemetry.RelaySignal53" />
+    <resource key="Relay.Resource.53" culture="en-US" />
+    <steps>
+      <step order="1" action="merge" />
+      <step order="2" action="validate-relay" />
+      <step order="3" action="commit-relay" />
+    </steps>
+  </entry>
+  <entry id="0054" noun="overlay" verb="broadcast">
+    <handler type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Services.OverlayService54" />
+    <validator type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Strategies.OverlayStrategy54" />
+    <telemetry event="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Telemetry.OverlaySignal54" />
+    <resource key="Overlay.Resource.54" culture="en-US" />
+    <steps>
+      <step order="1" action="broadcast" />
+      <step order="2" action="validate-overlay" />
+      <step order="3" action="commit-overlay" />
+    </steps>
+  </entry>
+  <entry id="0055" noun="broker" verb="broker">
+    <handler type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Services.BrokerService55" />
+    <validator type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Strategies.BrokerStrategy55" />
+    <telemetry event="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Telemetry.BrokerSignal55" />
+    <resource key="Broker.Resource.55" culture="en-US" />
+    <steps>
+      <step order="1" action="broker" />
+      <step order="2" action="validate-broker" />
+      <step order="3" action="commit-broker" />
+    </steps>
+  </entry>
+  <entry id="0056" noun="channel" verb="overlay">
+    <handler type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Services.ChannelService56" />
+    <validator type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Strategies.ChannelStrategy56" />
+    <telemetry event="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Telemetry.ChannelSignal56" />
+    <resource key="Channel.Resource.56" culture="en-US" />
+    <steps>
+      <step order="1" action="overlay" />
+      <step order="2" action="validate-channel" />
+      <step order="3" action="commit-channel" />
+    </steps>
+  </entry>
+  <entry id="0057" noun="state" verb="capture">
+    <handler type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Services.StateService57" />
+    <validator type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Strategies.StateStrategy57" />
+    <telemetry event="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Telemetry.StateSignal57" />
+    <resource key="State.Resource.57" culture="en-US" />
+    <steps>
+      <step order="1" action="capture" />
+      <step order="2" action="validate-state" />
+      <step order="3" action="commit-state" />
+    </steps>
+  </entry>
+  <entry id="0058" noun="meeting" verb="handoff">
+    <handler type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Services.MeetingService58" />
+    <validator type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Strategies.MeetingStrategy58" />
+    <telemetry event="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Telemetry.MeetingSignal58" />
+    <resource key="Meeting.Resource.58" culture="en-US" />
+    <steps>
+      <step order="1" action="handoff" />
+      <step order="2" action="validate-meeting" />
+      <step order="3" action="commit-meeting" />
+    </steps>
+  </entry>
+  <entry id="0059" noun="relay" verb="merge">
+    <handler type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Services.RelayService59" />
+    <validator type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Strategies.RelayStrategy59" />
+    <telemetry event="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Telemetry.RelaySignal59" />
+    <resource key="Relay.Resource.59" culture="en-US" />
+    <steps>
+      <step order="1" action="merge" />
+      <step order="2" action="validate-relay" />
+      <step order="3" action="commit-relay" />
+    </steps>
+  </entry>
+  <entry id="0060" noun="overlay" verb="broadcast">
+    <handler type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Services.OverlayService60" />
+    <validator type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Strategies.OverlayStrategy60" />
+    <telemetry event="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Telemetry.OverlaySignal60" />
+    <resource key="Overlay.Resource.60" culture="en-US" />
+    <steps>
+      <step order="1" action="broadcast" />
+      <step order="2" action="validate-overlay" />
+      <step order="3" action="commit-overlay" />
+    </steps>
+  </entry>
+  <entry id="0061" noun="broker" verb="broker">
+    <handler type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Services.BrokerService61" />
+    <validator type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Strategies.BrokerStrategy61" />
+    <telemetry event="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Telemetry.BrokerSignal61" />
+    <resource key="Broker.Resource.61" culture="en-US" />
+    <steps>
+      <step order="1" action="broker" />
+      <step order="2" action="validate-broker" />
+      <step order="3" action="commit-broker" />
+    </steps>
+  </entry>
+  <entry id="0062" noun="channel" verb="overlay">
+    <handler type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Services.ChannelService62" />
+    <validator type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Strategies.ChannelStrategy62" />
+    <telemetry event="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Telemetry.ChannelSignal62" />
+    <resource key="Channel.Resource.62" culture="en-US" />
+    <steps>
+      <step order="1" action="overlay" />
+      <step order="2" action="validate-channel" />
+      <step order="3" action="commit-channel" />
+    </steps>
+  </entry>
+  <entry id="0063" noun="state" verb="capture">
+    <handler type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Services.StateService63" />
+    <validator type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Strategies.StateStrategy63" />
+    <telemetry event="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Telemetry.StateSignal63" />
+    <resource key="State.Resource.63" culture="en-US" />
+    <steps>
+      <step order="1" action="capture" />
+      <step order="2" action="validate-state" />
+      <step order="3" action="commit-state" />
+    </steps>
+  </entry>
+  <entry id="0064" noun="meeting" verb="handoff">
+    <handler type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Services.MeetingService64" />
+    <validator type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Strategies.MeetingStrategy64" />
+    <telemetry event="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Telemetry.MeetingSignal64" />
+    <resource key="Meeting.Resource.64" culture="en-US" />
+    <steps>
+      <step order="1" action="handoff" />
+      <step order="2" action="validate-meeting" />
+      <step order="3" action="commit-meeting" />
+    </steps>
+  </entry>
+  <entry id="0065" noun="relay" verb="merge">
+    <handler type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Services.RelayService65" />
+    <validator type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Strategies.RelayStrategy65" />
+    <telemetry event="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Telemetry.RelaySignal65" />
+    <resource key="Relay.Resource.65" culture="en-US" />
+    <steps>
+      <step order="1" action="merge" />
+      <step order="2" action="validate-relay" />
+      <step order="3" action="commit-relay" />
+    </steps>
+  </entry>
+  <entry id="0066" noun="overlay" verb="broadcast">
+    <handler type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Services.OverlayService66" />
+    <validator type="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Strategies.OverlayStrategy66" />
+    <telemetry event="SyntheticScale.RemoteCollab.Toolchain03OverlayMigrator.Telemetry.OverlaySignal66" />
+    <resource key="Overlay.Resource.66" culture="en-US" />
+    <steps>
+      <step order="1" action="broadcast" />
+      <step order="2" action="validate-overlay" />
+      <step order="3" action="commit-overlay" />
+    </steps>
+  </entry>
+</catalog>

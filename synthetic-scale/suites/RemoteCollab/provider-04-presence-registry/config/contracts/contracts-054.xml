@@ -1,0 +1,761 @@
+<catalog name="provider-04-presence-registry-contracts-054" namespace="SyntheticScale.RemoteCollab.Provider04PresenceRegistry">
+  <entry id="0000" noun="broker" verb="broker">
+    <handler type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Services.BrokerService00" />
+    <validator type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Strategies.BrokerStrategy00" />
+    <telemetry event="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Telemetry.BrokerSignal00" />
+    <resource key="Broker.Resource.00" culture="en-US" />
+    <steps>
+      <step order="1" action="broker" />
+      <step order="2" action="validate-broker" />
+      <step order="3" action="commit-broker" />
+    </steps>
+  </entry>
+  <entry id="0001" noun="channel" verb="overlay">
+    <handler type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Services.ChannelService01" />
+    <validator type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Strategies.ChannelStrategy01" />
+    <telemetry event="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Telemetry.ChannelSignal01" />
+    <resource key="Channel.Resource.01" culture="en-US" />
+    <steps>
+      <step order="1" action="overlay" />
+      <step order="2" action="validate-channel" />
+      <step order="3" action="commit-channel" />
+    </steps>
+  </entry>
+  <entry id="0002" noun="state" verb="capture">
+    <handler type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Services.StateService02" />
+    <validator type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Strategies.StateStrategy02" />
+    <telemetry event="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Telemetry.StateSignal02" />
+    <resource key="State.Resource.02" culture="en-US" />
+    <steps>
+      <step order="1" action="capture" />
+      <step order="2" action="validate-state" />
+      <step order="3" action="commit-state" />
+    </steps>
+  </entry>
+  <entry id="0003" noun="meeting" verb="handoff">
+    <handler type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Services.MeetingService03" />
+    <validator type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Strategies.MeetingStrategy03" />
+    <telemetry event="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Telemetry.MeetingSignal03" />
+    <resource key="Meeting.Resource.03" culture="en-US" />
+    <steps>
+      <step order="1" action="handoff" />
+      <step order="2" action="validate-meeting" />
+      <step order="3" action="commit-meeting" />
+    </steps>
+  </entry>
+  <entry id="0004" noun="relay" verb="merge">
+    <handler type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Services.RelayService04" />
+    <validator type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Strategies.RelayStrategy04" />
+    <telemetry event="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Telemetry.RelaySignal04" />
+    <resource key="Relay.Resource.04" culture="en-US" />
+    <steps>
+      <step order="1" action="merge" />
+      <step order="2" action="validate-relay" />
+      <step order="3" action="commit-relay" />
+    </steps>
+  </entry>
+  <entry id="0005" noun="cursor" verb="relay">
+    <handler type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Services.CursorService05" />
+    <validator type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Strategies.CursorStrategy05" />
+    <telemetry event="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Telemetry.CursorSignal05" />
+    <resource key="Cursor.Resource.05" culture="en-US" />
+    <steps>
+      <step order="1" action="relay" />
+      <step order="2" action="validate-cursor" />
+      <step order="3" action="commit-cursor" />
+    </steps>
+  </entry>
+  <entry id="0006" noun="broker" verb="broker">
+    <handler type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Services.BrokerService06" />
+    <validator type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Strategies.BrokerStrategy06" />
+    <telemetry event="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Telemetry.BrokerSignal06" />
+    <resource key="Broker.Resource.06" culture="en-US" />
+    <steps>
+      <step order="1" action="broker" />
+      <step order="2" action="validate-broker" />
+      <step order="3" action="commit-broker" />
+    </steps>
+  </entry>
+  <entry id="0007" noun="channel" verb="overlay">
+    <handler type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Services.ChannelService07" />
+    <validator type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Strategies.ChannelStrategy07" />
+    <telemetry event="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Telemetry.ChannelSignal07" />
+    <resource key="Channel.Resource.07" culture="en-US" />
+    <steps>
+      <step order="1" action="overlay" />
+      <step order="2" action="validate-channel" />
+      <step order="3" action="commit-channel" />
+    </steps>
+  </entry>
+  <entry id="0008" noun="state" verb="capture">
+    <handler type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Services.StateService08" />
+    <validator type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Strategies.StateStrategy08" />
+    <telemetry event="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Telemetry.StateSignal08" />
+    <resource key="State.Resource.08" culture="en-US" />
+    <steps>
+      <step order="1" action="capture" />
+      <step order="2" action="validate-state" />
+      <step order="3" action="commit-state" />
+    </steps>
+  </entry>
+  <entry id="0009" noun="meeting" verb="handoff">
+    <handler type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Services.MeetingService09" />
+    <validator type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Strategies.MeetingStrategy09" />
+    <telemetry event="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Telemetry.MeetingSignal09" />
+    <resource key="Meeting.Resource.09" culture="en-US" />
+    <steps>
+      <step order="1" action="handoff" />
+      <step order="2" action="validate-meeting" />
+      <step order="3" action="commit-meeting" />
+    </steps>
+  </entry>
+  <entry id="0010" noun="relay" verb="merge">
+    <handler type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Services.RelayService10" />
+    <validator type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Strategies.RelayStrategy10" />
+    <telemetry event="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Telemetry.RelaySignal10" />
+    <resource key="Relay.Resource.10" culture="en-US" />
+    <steps>
+      <step order="1" action="merge" />
+      <step order="2" action="validate-relay" />
+      <step order="3" action="commit-relay" />
+    </steps>
+  </entry>
+  <entry id="0011" noun="cursor" verb="relay">
+    <handler type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Services.CursorService11" />
+    <validator type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Strategies.CursorStrategy11" />
+    <telemetry event="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Telemetry.CursorSignal11" />
+    <resource key="Cursor.Resource.11" culture="en-US" />
+    <steps>
+      <step order="1" action="relay" />
+      <step order="2" action="validate-cursor" />
+      <step order="3" action="commit-cursor" />
+    </steps>
+  </entry>
+  <entry id="0012" noun="broker" verb="broker">
+    <handler type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Services.BrokerService12" />
+    <validator type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Strategies.BrokerStrategy12" />
+    <telemetry event="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Telemetry.BrokerSignal12" />
+    <resource key="Broker.Resource.12" culture="en-US" />
+    <steps>
+      <step order="1" action="broker" />
+      <step order="2" action="validate-broker" />
+      <step order="3" action="commit-broker" />
+    </steps>
+  </entry>
+  <entry id="0013" noun="channel" verb="overlay">
+    <handler type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Services.ChannelService13" />
+    <validator type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Strategies.ChannelStrategy13" />
+    <telemetry event="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Telemetry.ChannelSignal13" />
+    <resource key="Channel.Resource.13" culture="en-US" />
+    <steps>
+      <step order="1" action="overlay" />
+      <step order="2" action="validate-channel" />
+      <step order="3" action="commit-channel" />
+    </steps>
+  </entry>
+  <entry id="0014" noun="state" verb="capture">
+    <handler type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Services.StateService14" />
+    <validator type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Strategies.StateStrategy14" />
+    <telemetry event="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Telemetry.StateSignal14" />
+    <resource key="State.Resource.14" culture="en-US" />
+    <steps>
+      <step order="1" action="capture" />
+      <step order="2" action="validate-state" />
+      <step order="3" action="commit-state" />
+    </steps>
+  </entry>
+  <entry id="0015" noun="meeting" verb="handoff">
+    <handler type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Services.MeetingService15" />
+    <validator type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Strategies.MeetingStrategy15" />
+    <telemetry event="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Telemetry.MeetingSignal15" />
+    <resource key="Meeting.Resource.15" culture="en-US" />
+    <steps>
+      <step order="1" action="handoff" />
+      <step order="2" action="validate-meeting" />
+      <step order="3" action="commit-meeting" />
+    </steps>
+  </entry>
+  <entry id="0016" noun="relay" verb="merge">
+    <handler type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Services.RelayService16" />
+    <validator type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Strategies.RelayStrategy16" />
+    <telemetry event="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Telemetry.RelaySignal16" />
+    <resource key="Relay.Resource.16" culture="en-US" />
+    <steps>
+      <step order="1" action="merge" />
+      <step order="2" action="validate-relay" />
+      <step order="3" action="commit-relay" />
+    </steps>
+  </entry>
+  <entry id="0017" noun="cursor" verb="relay">
+    <handler type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Services.CursorService17" />
+    <validator type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Strategies.CursorStrategy17" />
+    <telemetry event="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Telemetry.CursorSignal17" />
+    <resource key="Cursor.Resource.17" culture="en-US" />
+    <steps>
+      <step order="1" action="relay" />
+      <step order="2" action="validate-cursor" />
+      <step order="3" action="commit-cursor" />
+    </steps>
+  </entry>
+  <entry id="0018" noun="broker" verb="broker">
+    <handler type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Services.BrokerService18" />
+    <validator type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Strategies.BrokerStrategy18" />
+    <telemetry event="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Telemetry.BrokerSignal18" />
+    <resource key="Broker.Resource.18" culture="en-US" />
+    <steps>
+      <step order="1" action="broker" />
+      <step order="2" action="validate-broker" />
+      <step order="3" action="commit-broker" />
+    </steps>
+  </entry>
+  <entry id="0019" noun="channel" verb="overlay">
+    <handler type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Services.ChannelService19" />
+    <validator type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Strategies.ChannelStrategy19" />
+    <telemetry event="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Telemetry.ChannelSignal19" />
+    <resource key="Channel.Resource.19" culture="en-US" />
+    <steps>
+      <step order="1" action="overlay" />
+      <step order="2" action="validate-channel" />
+      <step order="3" action="commit-channel" />
+    </steps>
+  </entry>
+  <entry id="0020" noun="state" verb="capture">
+    <handler type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Services.StateService20" />
+    <validator type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Strategies.StateStrategy20" />
+    <telemetry event="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Telemetry.StateSignal20" />
+    <resource key="State.Resource.20" culture="en-US" />
+    <steps>
+      <step order="1" action="capture" />
+      <step order="2" action="validate-state" />
+      <step order="3" action="commit-state" />
+    </steps>
+  </entry>
+  <entry id="0021" noun="meeting" verb="handoff">
+    <handler type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Services.MeetingService21" />
+    <validator type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Strategies.MeetingStrategy21" />
+    <telemetry event="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Telemetry.MeetingSignal21" />
+    <resource key="Meeting.Resource.21" culture="en-US" />
+    <steps>
+      <step order="1" action="handoff" />
+      <step order="2" action="validate-meeting" />
+      <step order="3" action="commit-meeting" />
+    </steps>
+  </entry>
+  <entry id="0022" noun="relay" verb="merge">
+    <handler type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Services.RelayService22" />
+    <validator type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Strategies.RelayStrategy22" />
+    <telemetry event="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Telemetry.RelaySignal22" />
+    <resource key="Relay.Resource.22" culture="en-US" />
+    <steps>
+      <step order="1" action="merge" />
+      <step order="2" action="validate-relay" />
+      <step order="3" action="commit-relay" />
+    </steps>
+  </entry>
+  <entry id="0023" noun="cursor" verb="relay">
+    <handler type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Services.CursorService23" />
+    <validator type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Strategies.CursorStrategy23" />
+    <telemetry event="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Telemetry.CursorSignal23" />
+    <resource key="Cursor.Resource.23" culture="en-US" />
+    <steps>
+      <step order="1" action="relay" />
+      <step order="2" action="validate-cursor" />
+      <step order="3" action="commit-cursor" />
+    </steps>
+  </entry>
+  <entry id="0024" noun="broker" verb="broker">
+    <handler type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Services.BrokerService24" />
+    <validator type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Strategies.BrokerStrategy24" />
+    <telemetry event="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Telemetry.BrokerSignal24" />
+    <resource key="Broker.Resource.24" culture="en-US" />
+    <steps>
+      <step order="1" action="broker" />
+      <step order="2" action="validate-broker" />
+      <step order="3" action="commit-broker" />
+    </steps>
+  </entry>
+  <entry id="0025" noun="channel" verb="overlay">
+    <handler type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Services.ChannelService25" />
+    <validator type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Strategies.ChannelStrategy25" />
+    <telemetry event="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Telemetry.ChannelSignal25" />
+    <resource key="Channel.Resource.25" culture="en-US" />
+    <steps>
+      <step order="1" action="overlay" />
+      <step order="2" action="validate-channel" />
+      <step order="3" action="commit-channel" />
+    </steps>
+  </entry>
+  <entry id="0026" noun="state" verb="capture">
+    <handler type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Services.StateService26" />
+    <validator type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Strategies.StateStrategy26" />
+    <telemetry event="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Telemetry.StateSignal26" />
+    <resource key="State.Resource.26" culture="en-US" />
+    <steps>
+      <step order="1" action="capture" />
+      <step order="2" action="validate-state" />
+      <step order="3" action="commit-state" />
+    </steps>
+  </entry>
+  <entry id="0027" noun="meeting" verb="handoff">
+    <handler type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Services.MeetingService27" />
+    <validator type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Strategies.MeetingStrategy27" />
+    <telemetry event="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Telemetry.MeetingSignal27" />
+    <resource key="Meeting.Resource.27" culture="en-US" />
+    <steps>
+      <step order="1" action="handoff" />
+      <step order="2" action="validate-meeting" />
+      <step order="3" action="commit-meeting" />
+    </steps>
+  </entry>
+  <entry id="0028" noun="relay" verb="merge">
+    <handler type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Services.RelayService28" />
+    <validator type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Strategies.RelayStrategy28" />
+    <telemetry event="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Telemetry.RelaySignal28" />
+    <resource key="Relay.Resource.28" culture="en-US" />
+    <steps>
+      <step order="1" action="merge" />
+      <step order="2" action="validate-relay" />
+      <step order="3" action="commit-relay" />
+    </steps>
+  </entry>
+  <entry id="0029" noun="cursor" verb="relay">
+    <handler type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Services.CursorService29" />
+    <validator type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Strategies.CursorStrategy29" />
+    <telemetry event="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Telemetry.CursorSignal29" />
+    <resource key="Cursor.Resource.29" culture="en-US" />
+    <steps>
+      <step order="1" action="relay" />
+      <step order="2" action="validate-cursor" />
+      <step order="3" action="commit-cursor" />
+    </steps>
+  </entry>
+  <entry id="0030" noun="broker" verb="broker">
+    <handler type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Services.BrokerService30" />
+    <validator type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Strategies.BrokerStrategy30" />
+    <telemetry event="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Telemetry.BrokerSignal30" />
+    <resource key="Broker.Resource.30" culture="en-US" />
+    <steps>
+      <step order="1" action="broker" />
+      <step order="2" action="validate-broker" />
+      <step order="3" action="commit-broker" />
+    </steps>
+  </entry>
+  <entry id="0031" noun="channel" verb="overlay">
+    <handler type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Services.ChannelService31" />
+    <validator type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Strategies.ChannelStrategy31" />
+    <telemetry event="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Telemetry.ChannelSignal31" />
+    <resource key="Channel.Resource.31" culture="en-US" />
+    <steps>
+      <step order="1" action="overlay" />
+      <step order="2" action="validate-channel" />
+      <step order="3" action="commit-channel" />
+    </steps>
+  </entry>
+  <entry id="0032" noun="state" verb="capture">
+    <handler type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Services.StateService32" />
+    <validator type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Strategies.StateStrategy32" />
+    <telemetry event="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Telemetry.StateSignal32" />
+    <resource key="State.Resource.32" culture="en-US" />
+    <steps>
+      <step order="1" action="capture" />
+      <step order="2" action="validate-state" />
+      <step order="3" action="commit-state" />
+    </steps>
+  </entry>
+  <entry id="0033" noun="meeting" verb="handoff">
+    <handler type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Services.MeetingService33" />
+    <validator type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Strategies.MeetingStrategy33" />
+    <telemetry event="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Telemetry.MeetingSignal33" />
+    <resource key="Meeting.Resource.33" culture="en-US" />
+    <steps>
+      <step order="1" action="handoff" />
+      <step order="2" action="validate-meeting" />
+      <step order="3" action="commit-meeting" />
+    </steps>
+  </entry>
+  <entry id="0034" noun="relay" verb="merge">
+    <handler type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Services.RelayService34" />
+    <validator type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Strategies.RelayStrategy34" />
+    <telemetry event="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Telemetry.RelaySignal34" />
+    <resource key="Relay.Resource.34" culture="en-US" />
+    <steps>
+      <step order="1" action="merge" />
+      <step order="2" action="validate-relay" />
+      <step order="3" action="commit-relay" />
+    </steps>
+  </entry>
+  <entry id="0035" noun="cursor" verb="relay">
+    <handler type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Services.CursorService35" />
+    <validator type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Strategies.CursorStrategy35" />
+    <telemetry event="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Telemetry.CursorSignal35" />
+    <resource key="Cursor.Resource.35" culture="en-US" />
+    <steps>
+      <step order="1" action="relay" />
+      <step order="2" action="validate-cursor" />
+      <step order="3" action="commit-cursor" />
+    </steps>
+  </entry>
+  <entry id="0036" noun="broker" verb="broker">
+    <handler type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Services.BrokerService36" />
+    <validator type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Strategies.BrokerStrategy36" />
+    <telemetry event="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Telemetry.BrokerSignal36" />
+    <resource key="Broker.Resource.36" culture="en-US" />
+    <steps>
+      <step order="1" action="broker" />
+      <step order="2" action="validate-broker" />
+      <step order="3" action="commit-broker" />
+    </steps>
+  </entry>
+  <entry id="0037" noun="channel" verb="overlay">
+    <handler type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Services.ChannelService37" />
+    <validator type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Strategies.ChannelStrategy37" />
+    <telemetry event="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Telemetry.ChannelSignal37" />
+    <resource key="Channel.Resource.37" culture="en-US" />
+    <steps>
+      <step order="1" action="overlay" />
+      <step order="2" action="validate-channel" />
+      <step order="3" action="commit-channel" />
+    </steps>
+  </entry>
+  <entry id="0038" noun="state" verb="capture">
+    <handler type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Services.StateService38" />
+    <validator type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Strategies.StateStrategy38" />
+    <telemetry event="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Telemetry.StateSignal38" />
+    <resource key="State.Resource.38" culture="en-US" />
+    <steps>
+      <step order="1" action="capture" />
+      <step order="2" action="validate-state" />
+      <step order="3" action="commit-state" />
+    </steps>
+  </entry>
+  <entry id="0039" noun="meeting" verb="handoff">
+    <handler type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Services.MeetingService39" />
+    <validator type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Strategies.MeetingStrategy39" />
+    <telemetry event="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Telemetry.MeetingSignal39" />
+    <resource key="Meeting.Resource.39" culture="en-US" />
+    <steps>
+      <step order="1" action="handoff" />
+      <step order="2" action="validate-meeting" />
+      <step order="3" action="commit-meeting" />
+    </steps>
+  </entry>
+  <entry id="0040" noun="relay" verb="merge">
+    <handler type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Services.RelayService40" />
+    <validator type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Strategies.RelayStrategy40" />
+    <telemetry event="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Telemetry.RelaySignal40" />
+    <resource key="Relay.Resource.40" culture="en-US" />
+    <steps>
+      <step order="1" action="merge" />
+      <step order="2" action="validate-relay" />
+      <step order="3" action="commit-relay" />
+    </steps>
+  </entry>
+  <entry id="0041" noun="cursor" verb="relay">
+    <handler type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Services.CursorService41" />
+    <validator type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Strategies.CursorStrategy41" />
+    <telemetry event="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Telemetry.CursorSignal41" />
+    <resource key="Cursor.Resource.41" culture="en-US" />
+    <steps>
+      <step order="1" action="relay" />
+      <step order="2" action="validate-cursor" />
+      <step order="3" action="commit-cursor" />
+    </steps>
+  </entry>
+  <entry id="0042" noun="broker" verb="broker">
+    <handler type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Services.BrokerService42" />
+    <validator type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Strategies.BrokerStrategy42" />
+    <telemetry event="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Telemetry.BrokerSignal42" />
+    <resource key="Broker.Resource.42" culture="en-US" />
+    <steps>
+      <step order="1" action="broker" />
+      <step order="2" action="validate-broker" />
+      <step order="3" action="commit-broker" />
+    </steps>
+  </entry>
+  <entry id="0043" noun="channel" verb="overlay">
+    <handler type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Services.ChannelService43" />
+    <validator type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Strategies.ChannelStrategy43" />
+    <telemetry event="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Telemetry.ChannelSignal43" />
+    <resource key="Channel.Resource.43" culture="en-US" />
+    <steps>
+      <step order="1" action="overlay" />
+      <step order="2" action="validate-channel" />
+      <step order="3" action="commit-channel" />
+    </steps>
+  </entry>
+  <entry id="0044" noun="state" verb="capture">
+    <handler type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Services.StateService44" />
+    <validator type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Strategies.StateStrategy44" />
+    <telemetry event="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Telemetry.StateSignal44" />
+    <resource key="State.Resource.44" culture="en-US" />
+    <steps>
+      <step order="1" action="capture" />
+      <step order="2" action="validate-state" />
+      <step order="3" action="commit-state" />
+    </steps>
+  </entry>
+  <entry id="0045" noun="meeting" verb="handoff">
+    <handler type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Services.MeetingService45" />
+    <validator type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Strategies.MeetingStrategy45" />
+    <telemetry event="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Telemetry.MeetingSignal45" />
+    <resource key="Meeting.Resource.45" culture="en-US" />
+    <steps>
+      <step order="1" action="handoff" />
+      <step order="2" action="validate-meeting" />
+      <step order="3" action="commit-meeting" />
+    </steps>
+  </entry>
+  <entry id="0046" noun="relay" verb="merge">
+    <handler type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Services.RelayService46" />
+    <validator type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Strategies.RelayStrategy46" />
+    <telemetry event="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Telemetry.RelaySignal46" />
+    <resource key="Relay.Resource.46" culture="en-US" />
+    <steps>
+      <step order="1" action="merge" />
+      <step order="2" action="validate-relay" />
+      <step order="3" action="commit-relay" />
+    </steps>
+  </entry>
+  <entry id="0047" noun="cursor" verb="relay">
+    <handler type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Services.CursorService47" />
+    <validator type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Strategies.CursorStrategy47" />
+    <telemetry event="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Telemetry.CursorSignal47" />
+    <resource key="Cursor.Resource.47" culture="en-US" />
+    <steps>
+      <step order="1" action="relay" />
+      <step order="2" action="validate-cursor" />
+      <step order="3" action="commit-cursor" />
+    </steps>
+  </entry>
+  <entry id="0048" noun="broker" verb="broker">
+    <handler type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Services.BrokerService48" />
+    <validator type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Strategies.BrokerStrategy48" />
+    <telemetry event="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Telemetry.BrokerSignal48" />
+    <resource key="Broker.Resource.48" culture="en-US" />
+    <steps>
+      <step order="1" action="broker" />
+      <step order="2" action="validate-broker" />
+      <step order="3" action="commit-broker" />
+    </steps>
+  </entry>
+  <entry id="0049" noun="channel" verb="overlay">
+    <handler type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Services.ChannelService49" />
+    <validator type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Strategies.ChannelStrategy49" />
+    <telemetry event="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Telemetry.ChannelSignal49" />
+    <resource key="Channel.Resource.49" culture="en-US" />
+    <steps>
+      <step order="1" action="overlay" />
+      <step order="2" action="validate-channel" />
+      <step order="3" action="commit-channel" />
+    </steps>
+  </entry>
+  <entry id="0050" noun="state" verb="capture">
+    <handler type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Services.StateService50" />
+    <validator type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Strategies.StateStrategy50" />
+    <telemetry event="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Telemetry.StateSignal50" />
+    <resource key="State.Resource.50" culture="en-US" />
+    <steps>
+      <step order="1" action="capture" />
+      <step order="2" action="validate-state" />
+      <step order="3" action="commit-state" />
+    </steps>
+  </entry>
+  <entry id="0051" noun="meeting" verb="handoff">
+    <handler type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Services.MeetingService51" />
+    <validator type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Strategies.MeetingStrategy51" />
+    <telemetry event="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Telemetry.MeetingSignal51" />
+    <resource key="Meeting.Resource.51" culture="en-US" />
+    <steps>
+      <step order="1" action="handoff" />
+      <step order="2" action="validate-meeting" />
+      <step order="3" action="commit-meeting" />
+    </steps>
+  </entry>
+  <entry id="0052" noun="relay" verb="merge">
+    <handler type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Services.RelayService52" />
+    <validator type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Strategies.RelayStrategy52" />
+    <telemetry event="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Telemetry.RelaySignal52" />
+    <resource key="Relay.Resource.52" culture="en-US" />
+    <steps>
+      <step order="1" action="merge" />
+      <step order="2" action="validate-relay" />
+      <step order="3" action="commit-relay" />
+    </steps>
+  </entry>
+  <entry id="0053" noun="cursor" verb="relay">
+    <handler type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Services.CursorService53" />
+    <validator type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Strategies.CursorStrategy53" />
+    <telemetry event="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Telemetry.CursorSignal53" />
+    <resource key="Cursor.Resource.53" culture="en-US" />
+    <steps>
+      <step order="1" action="relay" />
+      <step order="2" action="validate-cursor" />
+      <step order="3" action="commit-cursor" />
+    </steps>
+  </entry>
+  <entry id="0054" noun="broker" verb="broker">
+    <handler type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Services.BrokerService54" />
+    <validator type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Strategies.BrokerStrategy54" />
+    <telemetry event="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Telemetry.BrokerSignal54" />
+    <resource key="Broker.Resource.54" culture="en-US" />
+    <steps>
+      <step order="1" action="broker" />
+      <step order="2" action="validate-broker" />
+      <step order="3" action="commit-broker" />
+    </steps>
+  </entry>
+  <entry id="0055" noun="channel" verb="overlay">
+    <handler type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Services.ChannelService55" />
+    <validator type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Strategies.ChannelStrategy55" />
+    <telemetry event="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Telemetry.ChannelSignal55" />
+    <resource key="Channel.Resource.55" culture="en-US" />
+    <steps>
+      <step order="1" action="overlay" />
+      <step order="2" action="validate-channel" />
+      <step order="3" action="commit-channel" />
+    </steps>
+  </entry>
+  <entry id="0056" noun="state" verb="capture">
+    <handler type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Services.StateService56" />
+    <validator type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Strategies.StateStrategy56" />
+    <telemetry event="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Telemetry.StateSignal56" />
+    <resource key="State.Resource.56" culture="en-US" />
+    <steps>
+      <step order="1" action="capture" />
+      <step order="2" action="validate-state" />
+      <step order="3" action="commit-state" />
+    </steps>
+  </entry>
+  <entry id="0057" noun="meeting" verb="handoff">
+    <handler type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Services.MeetingService57" />
+    <validator type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Strategies.MeetingStrategy57" />
+    <telemetry event="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Telemetry.MeetingSignal57" />
+    <resource key="Meeting.Resource.57" culture="en-US" />
+    <steps>
+      <step order="1" action="handoff" />
+      <step order="2" action="validate-meeting" />
+      <step order="3" action="commit-meeting" />
+    </steps>
+  </entry>
+  <entry id="0058" noun="relay" verb="merge">
+    <handler type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Services.RelayService58" />
+    <validator type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Strategies.RelayStrategy58" />
+    <telemetry event="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Telemetry.RelaySignal58" />
+    <resource key="Relay.Resource.58" culture="en-US" />
+    <steps>
+      <step order="1" action="merge" />
+      <step order="2" action="validate-relay" />
+      <step order="3" action="commit-relay" />
+    </steps>
+  </entry>
+  <entry id="0059" noun="cursor" verb="relay">
+    <handler type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Services.CursorService59" />
+    <validator type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Strategies.CursorStrategy59" />
+    <telemetry event="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Telemetry.CursorSignal59" />
+    <resource key="Cursor.Resource.59" culture="en-US" />
+    <steps>
+      <step order="1" action="relay" />
+      <step order="2" action="validate-cursor" />
+      <step order="3" action="commit-cursor" />
+    </steps>
+  </entry>
+  <entry id="0060" noun="broker" verb="broker">
+    <handler type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Services.BrokerService60" />
+    <validator type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Strategies.BrokerStrategy60" />
+    <telemetry event="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Telemetry.BrokerSignal60" />
+    <resource key="Broker.Resource.60" culture="en-US" />
+    <steps>
+      <step order="1" action="broker" />
+      <step order="2" action="validate-broker" />
+      <step order="3" action="commit-broker" />
+    </steps>
+  </entry>
+  <entry id="0061" noun="channel" verb="overlay">
+    <handler type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Services.ChannelService61" />
+    <validator type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Strategies.ChannelStrategy61" />
+    <telemetry event="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Telemetry.ChannelSignal61" />
+    <resource key="Channel.Resource.61" culture="en-US" />
+    <steps>
+      <step order="1" action="overlay" />
+      <step order="2" action="validate-channel" />
+      <step order="3" action="commit-channel" />
+    </steps>
+  </entry>
+  <entry id="0062" noun="state" verb="capture">
+    <handler type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Services.StateService62" />
+    <validator type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Strategies.StateStrategy62" />
+    <telemetry event="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Telemetry.StateSignal62" />
+    <resource key="State.Resource.62" culture="en-US" />
+    <steps>
+      <step order="1" action="capture" />
+      <step order="2" action="validate-state" />
+      <step order="3" action="commit-state" />
+    </steps>
+  </entry>
+  <entry id="0063" noun="meeting" verb="handoff">
+    <handler type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Services.MeetingService63" />
+    <validator type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Strategies.MeetingStrategy63" />
+    <telemetry event="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Telemetry.MeetingSignal63" />
+    <resource key="Meeting.Resource.63" culture="en-US" />
+    <steps>
+      <step order="1" action="handoff" />
+      <step order="2" action="validate-meeting" />
+      <step order="3" action="commit-meeting" />
+    </steps>
+  </entry>
+  <entry id="0064" noun="relay" verb="merge">
+    <handler type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Services.RelayService64" />
+    <validator type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Strategies.RelayStrategy64" />
+    <telemetry event="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Telemetry.RelaySignal64" />
+    <resource key="Relay.Resource.64" culture="en-US" />
+    <steps>
+      <step order="1" action="merge" />
+      <step order="2" action="validate-relay" />
+      <step order="3" action="commit-relay" />
+    </steps>
+  </entry>
+  <entry id="0065" noun="cursor" verb="relay">
+    <handler type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Services.CursorService65" />
+    <validator type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Strategies.CursorStrategy65" />
+    <telemetry event="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Telemetry.CursorSignal65" />
+    <resource key="Cursor.Resource.65" culture="en-US" />
+    <steps>
+      <step order="1" action="relay" />
+      <step order="2" action="validate-cursor" />
+      <step order="3" action="commit-cursor" />
+    </steps>
+  </entry>
+  <entry id="0066" noun="broker" verb="broker">
+    <handler type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Services.BrokerService66" />
+    <validator type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Strategies.BrokerStrategy66" />
+    <telemetry event="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Telemetry.BrokerSignal66" />
+    <resource key="Broker.Resource.66" culture="en-US" />
+    <steps>
+      <step order="1" action="broker" />
+      <step order="2" action="validate-broker" />
+      <step order="3" action="commit-broker" />
+    </steps>
+  </entry>
+  <entry id="0067" noun="channel" verb="overlay">
+    <handler type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Services.ChannelService67" />
+    <validator type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Strategies.ChannelStrategy67" />
+    <telemetry event="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Telemetry.ChannelSignal67" />
+    <resource key="Channel.Resource.67" culture="en-US" />
+    <steps>
+      <step order="1" action="overlay" />
+      <step order="2" action="validate-channel" />
+      <step order="3" action="commit-channel" />
+    </steps>
+  </entry>
+  <entry id="0068" noun="state" verb="capture">
+    <handler type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Services.StateService68" />
+    <validator type="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Strategies.StateStrategy68" />
+    <telemetry event="SyntheticScale.RemoteCollab.Provider04PresenceRegistry.Telemetry.StateSignal68" />
+    <resource key="State.Resource.68" culture="en-US" />
+    <steps>
+      <step order="1" action="capture" />
+      <step order="2" action="validate-state" />
+      <step order="3" action="commit-state" />
+    </steps>
+  </entry>
+</catalog>

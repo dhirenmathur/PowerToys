@@ -1,0 +1,157 @@
+{
+  "packId": "provider-02-session-catalog",
+  "rules": [
+    {
+      "id": "provider-02-session-catalog-07-000",
+      "handler": "SyntheticScale.RemoteCollab.Provider02SessionCatalog.Services.SessionService00",
+      "strategy": "SyntheticScale.RemoteCollab.Provider02SessionCatalog.Strategies.SessionStrategy00",
+      "action": "synchronize",
+      "priority": 1,
+      "enabled": false
+    },
+    {
+      "id": "provider-02-session-catalog-07-001",
+      "handler": "SyntheticScale.RemoteCollab.Provider02SessionCatalog.Services.OverlayService01",
+      "strategy": "SyntheticScale.RemoteCollab.Provider02SessionCatalog.Strategies.OverlayStrategy01",
+      "action": "broadcast",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "provider-02-session-catalog-07-002",
+      "handler": "SyntheticScale.RemoteCollab.Provider02SessionCatalog.Services.BrokerService02",
+      "strategy": "SyntheticScale.RemoteCollab.Provider02SessionCatalog.Strategies.BrokerStrategy02",
+      "action": "broker",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "provider-02-session-catalog-07-003",
+      "handler": "SyntheticScale.RemoteCollab.Provider02SessionCatalog.Services.ChannelService03",
+      "strategy": "SyntheticScale.RemoteCollab.Provider02SessionCatalog.Strategies.ChannelStrategy03",
+      "action": "overlay",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "provider-02-session-catalog-07-004",
+      "handler": "SyntheticScale.RemoteCollab.Provider02SessionCatalog.Services.StateService04",
+      "strategy": "SyntheticScale.RemoteCollab.Provider02SessionCatalog.Strategies.StateStrategy04",
+      "action": "capture",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "provider-02-session-catalog-07-005",
+      "handler": "SyntheticScale.RemoteCollab.Provider02SessionCatalog.Services.MeetingService05",
+      "strategy": "SyntheticScale.RemoteCollab.Provider02SessionCatalog.Strategies.MeetingStrategy05",
+      "action": "handoff",
+      "priority": 6,
+      "enabled": false
+    },
+    {
+      "id": "provider-02-session-catalog-07-006",
+      "handler": "SyntheticScale.RemoteCollab.Provider02SessionCatalog.Services.SessionService06",
+      "strategy": "SyntheticScale.RemoteCollab.Provider02SessionCatalog.Strategies.SessionStrategy06",
+      "action": "synchronize",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "provider-02-session-catalog-07-007",
+      "handler": "SyntheticScale.RemoteCollab.Provider02SessionCatalog.Services.OverlayService07",
+      "strategy": "SyntheticScale.RemoteCollab.Provider02SessionCatalog.Strategies.OverlayStrategy07",
+      "action": "broadcast",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "provider-02-session-catalog-07-008",
+      "handler": "SyntheticScale.RemoteCollab.Provider02SessionCatalog.Services.BrokerService08",
+      "strategy": "SyntheticScale.RemoteCollab.Provider02SessionCatalog.Strategies.BrokerStrategy08",
+      "action": "broker",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "provider-02-session-catalog-07-009",
+      "handler": "SyntheticScale.RemoteCollab.Provider02SessionCatalog.Services.ChannelService09",
+      "strategy": "SyntheticScale.RemoteCollab.Provider02SessionCatalog.Strategies.ChannelStrategy09",
+      "action": "overlay",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "provider-02-session-catalog-07-010",
+      "handler": "SyntheticScale.RemoteCollab.Provider02SessionCatalog.Services.StateService10",
+      "strategy": "SyntheticScale.RemoteCollab.Provider02SessionCatalog.Strategies.StateStrategy10",
+      "action": "capture",
+      "priority": 4,
+      "enabled": false
+    },
+    {
+      "id": "provider-02-session-catalog-07-011",
+      "handler": "SyntheticScale.RemoteCollab.Provider02SessionCatalog.Services.MeetingService11",
+      "strategy": "SyntheticScale.RemoteCollab.Provider02SessionCatalog.Strategies.MeetingStrategy11",
+      "action": "handoff",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "provider-02-session-catalog-07-012",
+      "handler": "SyntheticScale.RemoteCollab.Provider02SessionCatalog.Services.SessionService12",
+      "strategy": "SyntheticScale.RemoteCollab.Provider02SessionCatalog.Strategies.SessionStrategy12",
+      "action": "synchronize",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "provider-02-session-catalog-07-013",
+      "handler": "SyntheticScale.RemoteCollab.Provider02SessionCatalog.Services.OverlayService13",
+      "strategy": "SyntheticScale.RemoteCollab.Provider02SessionCatalog.Strategies.OverlayStrategy13",
+      "action": "broadcast",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "provider-02-session-catalog-07-014",
+      "handler": "SyntheticScale.RemoteCollab.Provider02SessionCatalog.Services.BrokerService14",
+      "strategy": "SyntheticScale.RemoteCollab.Provider02SessionCatalog.Strategies.BrokerStrategy14",
+      "action": "broker",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "provider-02-session-catalog-07-015",
+      "handler": "SyntheticScale.RemoteCollab.Provider02SessionCatalog.Services.ChannelService15",
+      "strategy": "SyntheticScale.RemoteCollab.Provider02SessionCatalog.Strategies.ChannelStrategy15",
+      "action": "overlay",
+      "priority": 2,
+      "enabled": false
+    },
+    {
+      "id": "provider-02-session-catalog-07-016",
+      "handler": "SyntheticScale.RemoteCollab.Provider02SessionCatalog.Services.StateService16",
+      "strategy": "SyntheticScale.RemoteCollab.Provider02SessionCatalog.Strategies.StateStrategy16",
+      "action": "capture",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "provider-02-session-catalog-07-017",
+      "handler": "SyntheticScale.RemoteCollab.Provider02SessionCatalog.Services.MeetingService17",
+      "strategy": "SyntheticScale.RemoteCollab.Provider02SessionCatalog.Strategies.MeetingStrategy17",
+      "action": "handoff",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "provider-02-session-catalog-07-018",
+      "handler": "SyntheticScale.RemoteCollab.Provider02SessionCatalog.Services.SessionService18",
+      "strategy": "SyntheticScale.RemoteCollab.Provider02SessionCatalog.Strategies.SessionStrategy18",
+      "action": "synchronize",
+      "priority": 5,
+      "enabled": true
+    }
+  ]
+}

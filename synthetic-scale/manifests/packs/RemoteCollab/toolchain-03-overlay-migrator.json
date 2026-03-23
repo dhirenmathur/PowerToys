@@ -1,0 +1,119 @@
+{
+  "contract": "PackManifest",
+  "schemaVersion": "1.0",
+  "suite": "RemoteCollab",
+  "packId": "toolchain-03-overlay-migrator",
+  "displayName": "Toolchain 03 Overlay Migrator",
+  "description": "Toolchain 03 Overlay Migrator handles session brokering, remote overlays, synchronized state, and collaboration flows flows centered on overlay, broker, channel.",
+  "archetype": "ToolchainPack",
+  "integrationMode": "isolated",
+  "sizeBudget": {
+    "targetFiles": 320,
+    "targetLines": 150000
+  },
+  "domainNouns": [
+    "Overlay",
+    "Broker",
+    "Channel",
+    "State",
+    "Meeting",
+    "Relay"
+  ],
+  "behaviors": [
+    "broadcast",
+    "broker",
+    "overlay",
+    "capture",
+    "handoff",
+    "merge"
+  ],
+  "inheritanceTree": {
+    "csharp": [
+      "PackAgentBase<TContext, TResult>",
+      "ExecutionCoordinatorBase",
+      "PipelineStrategyBase<TState>"
+    ],
+    "native": [
+      "pack_runtime_state",
+      "pack_provider_vtable",
+      "pack_module_adapter"
+    ]
+  },
+  "settings": [
+    {
+      "name": "overlayPolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how overlay data is processed during broadcast flows."
+    },
+    {
+      "name": "brokerPolicy",
+      "type": "int",
+      "default": 13,
+      "description": "Controls how broker data is processed during broker flows."
+    },
+    {
+      "name": "channelPolicy",
+      "type": "string",
+      "default": "channel",
+      "description": "Controls how channel data is processed during overlay flows."
+    },
+    {
+      "name": "statePolicy",
+      "type": "enum",
+      "default": "StateMode",
+      "description": "Controls how state data is processed during capture flows."
+    },
+    {
+      "name": "meetingPolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how meeting data is processed during handoff flows."
+    },
+    {
+      "name": "relayPolicy",
+      "type": "int",
+      "default": 17,
+      "description": "Controls how relay data is processed during merge flows."
+    }
+  ],
+  "resources": [
+    "OverlayResource",
+    "BrokerResource",
+    "ChannelResource",
+    "StateResource",
+    "MeetingResource",
+    "RelayResource"
+  ],
+  "dependencies": [
+    "remotecollab.shared.contracts",
+    "remotecollab.shared.telemetry",
+    "toolchain-02-session-assembler"
+  ],
+  "tests": [
+    "Validate overlay reconciliation under broadcast flows",
+    "Validate broker reconciliation under broker flows",
+    "Validate channel reconciliation under overlay flows",
+    "Validate state reconciliation under capture flows"
+  ],
+  "schemas": [
+    "OverlaySchema",
+    "BrokerSchema",
+    "ChannelSchema",
+    "StateSchema"
+  ],
+  "generatedArtifacts": {
+    "expectedFiles": 320,
+    "targetLines": 150000,
+    "templateRef": "templates/ToolchainPack.template.json",
+    "graphStressors": [
+      "duplicate-type-names",
+      "partial-classes",
+      "generic-repositories",
+      "xaml-code-behind",
+      "com-style-idl",
+      "schema-to-code-links",
+      "test-production-mirror"
+    ]
+  }
+}

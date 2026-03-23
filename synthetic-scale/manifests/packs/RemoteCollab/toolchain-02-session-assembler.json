@@ -1,0 +1,119 @@
+{
+  "contract": "PackManifest",
+  "schemaVersion": "1.0",
+  "suite": "RemoteCollab",
+  "packId": "toolchain-02-session-assembler",
+  "displayName": "Toolchain 02 Session Assembler",
+  "description": "Toolchain 02 Session Assembler handles session brokering, remote overlays, synchronized state, and collaboration flows flows centered on session, overlay, broker.",
+  "archetype": "ToolchainPack",
+  "integrationMode": "isolated",
+  "sizeBudget": {
+    "targetFiles": 320,
+    "targetLines": 150000
+  },
+  "domainNouns": [
+    "Session",
+    "Overlay",
+    "Broker",
+    "Channel",
+    "State",
+    "Meeting"
+  ],
+  "behaviors": [
+    "synchronize",
+    "broadcast",
+    "broker",
+    "overlay",
+    "capture",
+    "handoff"
+  ],
+  "inheritanceTree": {
+    "csharp": [
+      "PackAgentBase<TContext, TResult>",
+      "ExecutionCoordinatorBase",
+      "PipelineStrategyBase<TState>"
+    ],
+    "native": [
+      "pack_runtime_state",
+      "pack_provider_vtable",
+      "pack_module_adapter"
+    ]
+  },
+  "settings": [
+    {
+      "name": "sessionPolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how session data is processed during synchronize flows."
+    },
+    {
+      "name": "overlayPolicy",
+      "type": "int",
+      "default": 13,
+      "description": "Controls how overlay data is processed during broadcast flows."
+    },
+    {
+      "name": "brokerPolicy",
+      "type": "string",
+      "default": "broker",
+      "description": "Controls how broker data is processed during broker flows."
+    },
+    {
+      "name": "channelPolicy",
+      "type": "enum",
+      "default": "ChannelMode",
+      "description": "Controls how channel data is processed during overlay flows."
+    },
+    {
+      "name": "statePolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how state data is processed during capture flows."
+    },
+    {
+      "name": "meetingPolicy",
+      "type": "int",
+      "default": 17,
+      "description": "Controls how meeting data is processed during handoff flows."
+    }
+  ],
+  "resources": [
+    "SessionResource",
+    "OverlayResource",
+    "BrokerResource",
+    "ChannelResource",
+    "StateResource",
+    "MeetingResource"
+  ],
+  "dependencies": [
+    "remotecollab.shared.contracts",
+    "remotecollab.shared.telemetry",
+    "toolchain-01-remote-forge"
+  ],
+  "tests": [
+    "Validate session reconciliation under synchronize flows",
+    "Validate overlay reconciliation under broadcast flows",
+    "Validate broker reconciliation under broker flows",
+    "Validate channel reconciliation under overlay flows"
+  ],
+  "schemas": [
+    "SessionSchema",
+    "OverlaySchema",
+    "BrokerSchema",
+    "ChannelSchema"
+  ],
+  "generatedArtifacts": {
+    "expectedFiles": 320,
+    "targetLines": 150000,
+    "templateRef": "templates/ToolchainPack.template.json",
+    "graphStressors": [
+      "duplicate-type-names",
+      "partial-classes",
+      "generic-repositories",
+      "xaml-code-behind",
+      "com-style-idl",
+      "schema-to-code-links",
+      "test-production-mirror"
+    ]
+  }
+}

@@ -1,0 +1,88 @@
+CREATE TABLE IF NOT EXISTS pack_interactive_02_session_console_00 (
+    id INTEGER PRIMARY KEY,
+    pack_id TEXT NOT NULL,
+    noun TEXT NOT NULL,
+    verb TEXT NOT NULL,
+    weight INTEGER NOT NULL
+);
+
+INSERT INTO pack_interactive_02_session_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-console', 'session', 'synchronize', 1);
+INSERT INTO pack_interactive_02_session_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-console', 'overlay', 'broadcast', 2);
+INSERT INTO pack_interactive_02_session_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-console', 'broker', 'broker', 3);
+INSERT INTO pack_interactive_02_session_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-console', 'channel', 'overlay', 4);
+INSERT INTO pack_interactive_02_session_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-console', 'state', 'capture', 5);
+INSERT INTO pack_interactive_02_session_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-console', 'meeting', 'handoff', 6);
+INSERT INTO pack_interactive_02_session_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-console', 'session', 'synchronize', 7);
+INSERT INTO pack_interactive_02_session_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-console', 'overlay', 'broadcast', 8);
+INSERT INTO pack_interactive_02_session_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-console', 'broker', 'broker', 9);
+INSERT INTO pack_interactive_02_session_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-console', 'channel', 'overlay', 10);
+INSERT INTO pack_interactive_02_session_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-console', 'state', 'capture', 11);
+INSERT INTO pack_interactive_02_session_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-console', 'meeting', 'handoff', 12);
+INSERT INTO pack_interactive_02_session_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-console', 'session', 'synchronize', 13);
+INSERT INTO pack_interactive_02_session_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-console', 'overlay', 'broadcast', 14);
+INSERT INTO pack_interactive_02_session_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-console', 'broker', 'broker', 15);
+INSERT INTO pack_interactive_02_session_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-console', 'channel', 'overlay', 16);
+INSERT INTO pack_interactive_02_session_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-console', 'state', 'capture', 17);
+INSERT INTO pack_interactive_02_session_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-console', 'meeting', 'handoff', 1);
+INSERT INTO pack_interactive_02_session_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-console', 'session', 'synchronize', 2);
+INSERT INTO pack_interactive_02_session_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-console', 'overlay', 'broadcast', 3);
+INSERT INTO pack_interactive_02_session_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-console', 'broker', 'broker', 4);
+INSERT INTO pack_interactive_02_session_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-console', 'channel', 'overlay', 5);
+INSERT INTO pack_interactive_02_session_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-console', 'state', 'capture', 6);
+INSERT INTO pack_interactive_02_session_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-console', 'meeting', 'handoff', 7);
+INSERT INTO pack_interactive_02_session_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-console', 'session', 'synchronize', 8);
+INSERT INTO pack_interactive_02_session_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-console', 'overlay', 'broadcast', 9);
+INSERT INTO pack_interactive_02_session_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-console', 'broker', 'broker', 10);
+INSERT INTO pack_interactive_02_session_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-console', 'channel', 'overlay', 11);
+INSERT INTO pack_interactive_02_session_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-console', 'state', 'capture', 12);
+INSERT INTO pack_interactive_02_session_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-console', 'meeting', 'handoff', 13);
+INSERT INTO pack_interactive_02_session_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-console', 'session', 'synchronize', 14);
+INSERT INTO pack_interactive_02_session_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-console', 'overlay', 'broadcast', 15);
+INSERT INTO pack_interactive_02_session_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-console', 'broker', 'broker', 16);
+INSERT INTO pack_interactive_02_session_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-console', 'channel', 'overlay', 17);
+INSERT INTO pack_interactive_02_session_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-console', 'state', 'capture', 1);
+INSERT INTO pack_interactive_02_session_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-console', 'meeting', 'handoff', 2);
+INSERT INTO pack_interactive_02_session_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-console', 'session', 'synchronize', 3);
+INSERT INTO pack_interactive_02_session_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-console', 'overlay', 'broadcast', 4);
+INSERT INTO pack_interactive_02_session_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-console', 'broker', 'broker', 5);
+INSERT INTO pack_interactive_02_session_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-console', 'channel', 'overlay', 6);
+INSERT INTO pack_interactive_02_session_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-console', 'state', 'capture', 7);
+INSERT INTO pack_interactive_02_session_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-console', 'meeting', 'handoff', 8);
+INSERT INTO pack_interactive_02_session_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-console', 'session', 'synchronize', 9);
+INSERT INTO pack_interactive_02_session_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-console', 'overlay', 'broadcast', 10);
+INSERT INTO pack_interactive_02_session_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-console', 'broker', 'broker', 11);
+INSERT INTO pack_interactive_02_session_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-console', 'channel', 'overlay', 12);
+INSERT INTO pack_interactive_02_session_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-console', 'state', 'capture', 13);
+INSERT INTO pack_interactive_02_session_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-console', 'meeting', 'handoff', 14);
+INSERT INTO pack_interactive_02_session_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-console', 'session', 'synchronize', 15);
+INSERT INTO pack_interactive_02_session_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-console', 'overlay', 'broadcast', 16);
+INSERT INTO pack_interactive_02_session_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-console', 'broker', 'broker', 17);
+INSERT INTO pack_interactive_02_session_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-console', 'channel', 'overlay', 1);
+INSERT INTO pack_interactive_02_session_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-console', 'state', 'capture', 2);
+INSERT INTO pack_interactive_02_session_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-console', 'meeting', 'handoff', 3);
+INSERT INTO pack_interactive_02_session_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-console', 'session', 'synchronize', 4);
+INSERT INTO pack_interactive_02_session_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-console', 'overlay', 'broadcast', 5);
+INSERT INTO pack_interactive_02_session_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-console', 'broker', 'broker', 6);
+INSERT INTO pack_interactive_02_session_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-console', 'channel', 'overlay', 7);
+INSERT INTO pack_interactive_02_session_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-console', 'state', 'capture', 8);
+INSERT INTO pack_interactive_02_session_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-console', 'meeting', 'handoff', 9);
+INSERT INTO pack_interactive_02_session_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-console', 'session', 'synchronize', 10);
+INSERT INTO pack_interactive_02_session_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-console', 'overlay', 'broadcast', 11);
+INSERT INTO pack_interactive_02_session_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-console', 'broker', 'broker', 12);
+INSERT INTO pack_interactive_02_session_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-console', 'channel', 'overlay', 13);
+INSERT INTO pack_interactive_02_session_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-console', 'state', 'capture', 14);
+INSERT INTO pack_interactive_02_session_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-console', 'meeting', 'handoff', 15);
+INSERT INTO pack_interactive_02_session_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-console', 'session', 'synchronize', 16);
+INSERT INTO pack_interactive_02_session_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-console', 'overlay', 'broadcast', 17);
+INSERT INTO pack_interactive_02_session_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-console', 'broker', 'broker', 1);
+INSERT INTO pack_interactive_02_session_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-console', 'channel', 'overlay', 2);
+INSERT INTO pack_interactive_02_session_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-console', 'state', 'capture', 3);
+INSERT INTO pack_interactive_02_session_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-console', 'meeting', 'handoff', 4);
+INSERT INTO pack_interactive_02_session_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-console', 'session', 'synchronize', 5);
+INSERT INTO pack_interactive_02_session_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-console', 'overlay', 'broadcast', 6);
+INSERT INTO pack_interactive_02_session_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-console', 'broker', 'broker', 7);
+INSERT INTO pack_interactive_02_session_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-console', 'channel', 'overlay', 8);
+INSERT INTO pack_interactive_02_session_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-console', 'state', 'capture', 9);
+INSERT INTO pack_interactive_02_session_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-console', 'meeting', 'handoff', 10);
+INSERT INTO pack_interactive_02_session_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-console', 'session', 'synchronize', 11);
+INSERT INTO pack_interactive_02_session_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-session-console', 'overlay', 'broadcast', 12);

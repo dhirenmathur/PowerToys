@@ -1,0 +1,118 @@
+{
+  "contract": "PackManifest",
+  "schemaVersion": "1.0",
+  "suite": "RemoteCollab",
+  "packId": "toolchain-01-remote-forge",
+  "displayName": "Toolchain 01 Remote Forge",
+  "description": "Toolchain 01 Remote Forge handles session brokering, remote overlays, synchronized state, and collaboration flows flows centered on remote, session, overlay.",
+  "archetype": "ToolchainPack",
+  "integrationMode": "isolated",
+  "sizeBudget": {
+    "targetFiles": 320,
+    "targetLines": 150000
+  },
+  "domainNouns": [
+    "Remote",
+    "Session",
+    "Overlay",
+    "Broker",
+    "Channel",
+    "State"
+  ],
+  "behaviors": [
+    "relay",
+    "synchronize",
+    "broadcast",
+    "broker",
+    "overlay",
+    "capture"
+  ],
+  "inheritanceTree": {
+    "csharp": [
+      "PackAgentBase<TContext, TResult>",
+      "ExecutionCoordinatorBase",
+      "PipelineStrategyBase<TState>"
+    ],
+    "native": [
+      "pack_runtime_state",
+      "pack_provider_vtable",
+      "pack_module_adapter"
+    ]
+  },
+  "settings": [
+    {
+      "name": "remotePolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how remote data is processed during relay flows."
+    },
+    {
+      "name": "sessionPolicy",
+      "type": "int",
+      "default": 13,
+      "description": "Controls how session data is processed during synchronize flows."
+    },
+    {
+      "name": "overlayPolicy",
+      "type": "string",
+      "default": "overlay",
+      "description": "Controls how overlay data is processed during broadcast flows."
+    },
+    {
+      "name": "brokerPolicy",
+      "type": "enum",
+      "default": "BrokerMode",
+      "description": "Controls how broker data is processed during broker flows."
+    },
+    {
+      "name": "channelPolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how channel data is processed during overlay flows."
+    },
+    {
+      "name": "statePolicy",
+      "type": "int",
+      "default": 17,
+      "description": "Controls how state data is processed during capture flows."
+    }
+  ],
+  "resources": [
+    "RemoteResource",
+    "SessionResource",
+    "OverlayResource",
+    "BrokerResource",
+    "ChannelResource",
+    "StateResource"
+  ],
+  "dependencies": [
+    "remotecollab.shared.contracts",
+    "remotecollab.shared.telemetry"
+  ],
+  "tests": [
+    "Validate remote reconciliation under relay flows",
+    "Validate session reconciliation under synchronize flows",
+    "Validate overlay reconciliation under broadcast flows",
+    "Validate broker reconciliation under broker flows"
+  ],
+  "schemas": [
+    "RemoteSchema",
+    "SessionSchema",
+    "OverlaySchema",
+    "BrokerSchema"
+  ],
+  "generatedArtifacts": {
+    "expectedFiles": 320,
+    "targetLines": 150000,
+    "templateRef": "templates/ToolchainPack.template.json",
+    "graphStressors": [
+      "duplicate-type-names",
+      "partial-classes",
+      "generic-repositories",
+      "xaml-code-behind",
+      "com-style-idl",
+      "schema-to-code-links",
+      "test-production-mirror"
+    ]
+  }
+}

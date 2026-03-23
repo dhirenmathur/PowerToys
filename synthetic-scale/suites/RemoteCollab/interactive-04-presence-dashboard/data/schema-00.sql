@@ -1,0 +1,88 @@
+CREATE TABLE IF NOT EXISTS pack_interactive_04_presence_dashboard_00 (
+    id INTEGER PRIMARY KEY,
+    pack_id TEXT NOT NULL,
+    noun TEXT NOT NULL,
+    verb TEXT NOT NULL,
+    weight INTEGER NOT NULL
+);
+
+INSERT INTO pack_interactive_04_presence_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-presence-dashboard', 'broker', 'broker', 1);
+INSERT INTO pack_interactive_04_presence_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-presence-dashboard', 'channel', 'overlay', 2);
+INSERT INTO pack_interactive_04_presence_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-presence-dashboard', 'state', 'capture', 3);
+INSERT INTO pack_interactive_04_presence_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-presence-dashboard', 'meeting', 'handoff', 4);
+INSERT INTO pack_interactive_04_presence_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-presence-dashboard', 'relay', 'merge', 5);
+INSERT INTO pack_interactive_04_presence_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-presence-dashboard', 'cursor', 'relay', 6);
+INSERT INTO pack_interactive_04_presence_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-presence-dashboard', 'broker', 'broker', 7);
+INSERT INTO pack_interactive_04_presence_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-presence-dashboard', 'channel', 'overlay', 8);
+INSERT INTO pack_interactive_04_presence_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-presence-dashboard', 'state', 'capture', 9);
+INSERT INTO pack_interactive_04_presence_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-presence-dashboard', 'meeting', 'handoff', 10);
+INSERT INTO pack_interactive_04_presence_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-presence-dashboard', 'relay', 'merge', 11);
+INSERT INTO pack_interactive_04_presence_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-presence-dashboard', 'cursor', 'relay', 12);
+INSERT INTO pack_interactive_04_presence_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-presence-dashboard', 'broker', 'broker', 13);
+INSERT INTO pack_interactive_04_presence_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-presence-dashboard', 'channel', 'overlay', 14);
+INSERT INTO pack_interactive_04_presence_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-presence-dashboard', 'state', 'capture', 15);
+INSERT INTO pack_interactive_04_presence_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-presence-dashboard', 'meeting', 'handoff', 16);
+INSERT INTO pack_interactive_04_presence_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-presence-dashboard', 'relay', 'merge', 17);
+INSERT INTO pack_interactive_04_presence_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-presence-dashboard', 'cursor', 'relay', 1);
+INSERT INTO pack_interactive_04_presence_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-presence-dashboard', 'broker', 'broker', 2);
+INSERT INTO pack_interactive_04_presence_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-presence-dashboard', 'channel', 'overlay', 3);
+INSERT INTO pack_interactive_04_presence_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-presence-dashboard', 'state', 'capture', 4);
+INSERT INTO pack_interactive_04_presence_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-presence-dashboard', 'meeting', 'handoff', 5);
+INSERT INTO pack_interactive_04_presence_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-presence-dashboard', 'relay', 'merge', 6);
+INSERT INTO pack_interactive_04_presence_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-presence-dashboard', 'cursor', 'relay', 7);
+INSERT INTO pack_interactive_04_presence_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-presence-dashboard', 'broker', 'broker', 8);
+INSERT INTO pack_interactive_04_presence_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-presence-dashboard', 'channel', 'overlay', 9);
+INSERT INTO pack_interactive_04_presence_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-presence-dashboard', 'state', 'capture', 10);
+INSERT INTO pack_interactive_04_presence_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-presence-dashboard', 'meeting', 'handoff', 11);
+INSERT INTO pack_interactive_04_presence_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-presence-dashboard', 'relay', 'merge', 12);
+INSERT INTO pack_interactive_04_presence_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-presence-dashboard', 'cursor', 'relay', 13);
+INSERT INTO pack_interactive_04_presence_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-presence-dashboard', 'broker', 'broker', 14);
+INSERT INTO pack_interactive_04_presence_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-presence-dashboard', 'channel', 'overlay', 15);
+INSERT INTO pack_interactive_04_presence_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-presence-dashboard', 'state', 'capture', 16);
+INSERT INTO pack_interactive_04_presence_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-presence-dashboard', 'meeting', 'handoff', 17);
+INSERT INTO pack_interactive_04_presence_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-presence-dashboard', 'relay', 'merge', 1);
+INSERT INTO pack_interactive_04_presence_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-presence-dashboard', 'cursor', 'relay', 2);
+INSERT INTO pack_interactive_04_presence_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-presence-dashboard', 'broker', 'broker', 3);
+INSERT INTO pack_interactive_04_presence_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-presence-dashboard', 'channel', 'overlay', 4);
+INSERT INTO pack_interactive_04_presence_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-presence-dashboard', 'state', 'capture', 5);
+INSERT INTO pack_interactive_04_presence_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-presence-dashboard', 'meeting', 'handoff', 6);
+INSERT INTO pack_interactive_04_presence_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-presence-dashboard', 'relay', 'merge', 7);
+INSERT INTO pack_interactive_04_presence_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-presence-dashboard', 'cursor', 'relay', 8);
+INSERT INTO pack_interactive_04_presence_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-presence-dashboard', 'broker', 'broker', 9);
+INSERT INTO pack_interactive_04_presence_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-presence-dashboard', 'channel', 'overlay', 10);
+INSERT INTO pack_interactive_04_presence_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-presence-dashboard', 'state', 'capture', 11);
+INSERT INTO pack_interactive_04_presence_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-presence-dashboard', 'meeting', 'handoff', 12);
+INSERT INTO pack_interactive_04_presence_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-presence-dashboard', 'relay', 'merge', 13);
+INSERT INTO pack_interactive_04_presence_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-presence-dashboard', 'cursor', 'relay', 14);
+INSERT INTO pack_interactive_04_presence_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-presence-dashboard', 'broker', 'broker', 15);
+INSERT INTO pack_interactive_04_presence_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-presence-dashboard', 'channel', 'overlay', 16);
+INSERT INTO pack_interactive_04_presence_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-presence-dashboard', 'state', 'capture', 17);
+INSERT INTO pack_interactive_04_presence_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-presence-dashboard', 'meeting', 'handoff', 1);
+INSERT INTO pack_interactive_04_presence_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-presence-dashboard', 'relay', 'merge', 2);
+INSERT INTO pack_interactive_04_presence_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-presence-dashboard', 'cursor', 'relay', 3);
+INSERT INTO pack_interactive_04_presence_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-presence-dashboard', 'broker', 'broker', 4);
+INSERT INTO pack_interactive_04_presence_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-presence-dashboard', 'channel', 'overlay', 5);
+INSERT INTO pack_interactive_04_presence_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-presence-dashboard', 'state', 'capture', 6);
+INSERT INTO pack_interactive_04_presence_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-presence-dashboard', 'meeting', 'handoff', 7);
+INSERT INTO pack_interactive_04_presence_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-presence-dashboard', 'relay', 'merge', 8);
+INSERT INTO pack_interactive_04_presence_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-presence-dashboard', 'cursor', 'relay', 9);
+INSERT INTO pack_interactive_04_presence_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-presence-dashboard', 'broker', 'broker', 10);
+INSERT INTO pack_interactive_04_presence_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-presence-dashboard', 'channel', 'overlay', 11);
+INSERT INTO pack_interactive_04_presence_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-presence-dashboard', 'state', 'capture', 12);
+INSERT INTO pack_interactive_04_presence_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-presence-dashboard', 'meeting', 'handoff', 13);
+INSERT INTO pack_interactive_04_presence_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-presence-dashboard', 'relay', 'merge', 14);
+INSERT INTO pack_interactive_04_presence_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-presence-dashboard', 'cursor', 'relay', 15);
+INSERT INTO pack_interactive_04_presence_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-presence-dashboard', 'broker', 'broker', 16);
+INSERT INTO pack_interactive_04_presence_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-presence-dashboard', 'channel', 'overlay', 17);
+INSERT INTO pack_interactive_04_presence_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-presence-dashboard', 'state', 'capture', 1);
+INSERT INTO pack_interactive_04_presence_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-presence-dashboard', 'meeting', 'handoff', 2);
+INSERT INTO pack_interactive_04_presence_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-presence-dashboard', 'relay', 'merge', 3);
+INSERT INTO pack_interactive_04_presence_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-presence-dashboard', 'cursor', 'relay', 4);
+INSERT INTO pack_interactive_04_presence_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-presence-dashboard', 'broker', 'broker', 5);
+INSERT INTO pack_interactive_04_presence_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-presence-dashboard', 'channel', 'overlay', 6);
+INSERT INTO pack_interactive_04_presence_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-presence-dashboard', 'state', 'capture', 7);
+INSERT INTO pack_interactive_04_presence_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-presence-dashboard', 'meeting', 'handoff', 8);
+INSERT INTO pack_interactive_04_presence_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-presence-dashboard', 'relay', 'merge', 9);
+INSERT INTO pack_interactive_04_presence_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-presence-dashboard', 'cursor', 'relay', 10);
+INSERT INTO pack_interactive_04_presence_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-presence-dashboard', 'broker', 'broker', 11);
+INSERT INTO pack_interactive_04_presence_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-presence-dashboard', 'channel', 'overlay', 12);

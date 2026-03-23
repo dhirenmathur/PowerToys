@@ -1,0 +1,117 @@
+{
+  "packId": "interactive-06-relay-control",
+  "rules": [
+    {
+      "id": "interactive-06-relay-control-07-000",
+      "handler": "SyntheticScale.RemoteCollab.Interactive06RelayControl.Services.StateService00",
+      "strategy": "SyntheticScale.RemoteCollab.Interactive06RelayControl.Strategies.StateStrategy00",
+      "action": "capture",
+      "priority": 1,
+      "enabled": false
+    },
+    {
+      "id": "interactive-06-relay-control-07-001",
+      "handler": "SyntheticScale.RemoteCollab.Interactive06RelayControl.Services.MeetingService01",
+      "strategy": "SyntheticScale.RemoteCollab.Interactive06RelayControl.Strategies.MeetingStrategy01",
+      "action": "handoff",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "interactive-06-relay-control-07-002",
+      "handler": "SyntheticScale.RemoteCollab.Interactive06RelayControl.Services.RelayService02",
+      "strategy": "SyntheticScale.RemoteCollab.Interactive06RelayControl.Strategies.RelayStrategy02",
+      "action": "merge",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "interactive-06-relay-control-07-003",
+      "handler": "SyntheticScale.RemoteCollab.Interactive06RelayControl.Services.CursorService03",
+      "strategy": "SyntheticScale.RemoteCollab.Interactive06RelayControl.Strategies.CursorStrategy03",
+      "action": "relay",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "interactive-06-relay-control-07-004",
+      "handler": "SyntheticScale.RemoteCollab.Interactive06RelayControl.Services.PresenceService04",
+      "strategy": "SyntheticScale.RemoteCollab.Interactive06RelayControl.Strategies.PresenceStrategy04",
+      "action": "synchronize",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "interactive-06-relay-control-07-005",
+      "handler": "SyntheticScale.RemoteCollab.Interactive06RelayControl.Services.DeviceService05",
+      "strategy": "SyntheticScale.RemoteCollab.Interactive06RelayControl.Strategies.DeviceStrategy05",
+      "action": "broadcast",
+      "priority": 6,
+      "enabled": false
+    },
+    {
+      "id": "interactive-06-relay-control-07-006",
+      "handler": "SyntheticScale.RemoteCollab.Interactive06RelayControl.Services.StateService06",
+      "strategy": "SyntheticScale.RemoteCollab.Interactive06RelayControl.Strategies.StateStrategy06",
+      "action": "capture",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "interactive-06-relay-control-07-007",
+      "handler": "SyntheticScale.RemoteCollab.Interactive06RelayControl.Services.MeetingService07",
+      "strategy": "SyntheticScale.RemoteCollab.Interactive06RelayControl.Strategies.MeetingStrategy07",
+      "action": "handoff",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "interactive-06-relay-control-07-008",
+      "handler": "SyntheticScale.RemoteCollab.Interactive06RelayControl.Services.RelayService08",
+      "strategy": "SyntheticScale.RemoteCollab.Interactive06RelayControl.Strategies.RelayStrategy08",
+      "action": "merge",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "interactive-06-relay-control-07-009",
+      "handler": "SyntheticScale.RemoteCollab.Interactive06RelayControl.Services.CursorService09",
+      "strategy": "SyntheticScale.RemoteCollab.Interactive06RelayControl.Strategies.CursorStrategy09",
+      "action": "relay",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "interactive-06-relay-control-07-010",
+      "handler": "SyntheticScale.RemoteCollab.Interactive06RelayControl.Services.PresenceService10",
+      "strategy": "SyntheticScale.RemoteCollab.Interactive06RelayControl.Strategies.PresenceStrategy10",
+      "action": "synchronize",
+      "priority": 4,
+      "enabled": false
+    },
+    {
+      "id": "interactive-06-relay-control-07-011",
+      "handler": "SyntheticScale.RemoteCollab.Interactive06RelayControl.Services.DeviceService11",
+      "strategy": "SyntheticScale.RemoteCollab.Interactive06RelayControl.Strategies.DeviceStrategy11",
+      "action": "broadcast",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "interactive-06-relay-control-07-012",
+      "handler": "SyntheticScale.RemoteCollab.Interactive06RelayControl.Services.StateService12",
+      "strategy": "SyntheticScale.RemoteCollab.Interactive06RelayControl.Strategies.StateStrategy12",
+      "action": "capture",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "interactive-06-relay-control-07-013",
+      "handler": "SyntheticScale.RemoteCollab.Interactive06RelayControl.Services.MeetingService13",
+      "strategy": "SyntheticScale.RemoteCollab.Interactive06RelayControl.Strategies.MeetingStrategy13",
+      "action": "handoff",
+      "priority": 7,
+      "enabled": true
+    }
+  ]
+}

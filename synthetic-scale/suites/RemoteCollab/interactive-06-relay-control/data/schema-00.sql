@@ -1,0 +1,88 @@
+CREATE TABLE IF NOT EXISTS pack_interactive_06_relay_control_00 (
+    id INTEGER PRIMARY KEY,
+    pack_id TEXT NOT NULL,
+    noun TEXT NOT NULL,
+    verb TEXT NOT NULL,
+    weight INTEGER NOT NULL
+);
+
+INSERT INTO pack_interactive_06_relay_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-relay-control', 'state', 'capture', 1);
+INSERT INTO pack_interactive_06_relay_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-relay-control', 'meeting', 'handoff', 2);
+INSERT INTO pack_interactive_06_relay_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-relay-control', 'relay', 'merge', 3);
+INSERT INTO pack_interactive_06_relay_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-relay-control', 'cursor', 'relay', 4);
+INSERT INTO pack_interactive_06_relay_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-relay-control', 'presence', 'synchronize', 5);
+INSERT INTO pack_interactive_06_relay_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-relay-control', 'device', 'broadcast', 6);
+INSERT INTO pack_interactive_06_relay_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-relay-control', 'state', 'capture', 7);
+INSERT INTO pack_interactive_06_relay_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-relay-control', 'meeting', 'handoff', 8);
+INSERT INTO pack_interactive_06_relay_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-relay-control', 'relay', 'merge', 9);
+INSERT INTO pack_interactive_06_relay_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-relay-control', 'cursor', 'relay', 10);
+INSERT INTO pack_interactive_06_relay_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-relay-control', 'presence', 'synchronize', 11);
+INSERT INTO pack_interactive_06_relay_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-relay-control', 'device', 'broadcast', 12);
+INSERT INTO pack_interactive_06_relay_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-relay-control', 'state', 'capture', 13);
+INSERT INTO pack_interactive_06_relay_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-relay-control', 'meeting', 'handoff', 14);
+INSERT INTO pack_interactive_06_relay_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-relay-control', 'relay', 'merge', 15);
+INSERT INTO pack_interactive_06_relay_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-relay-control', 'cursor', 'relay', 16);
+INSERT INTO pack_interactive_06_relay_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-relay-control', 'presence', 'synchronize', 17);
+INSERT INTO pack_interactive_06_relay_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-relay-control', 'device', 'broadcast', 1);
+INSERT INTO pack_interactive_06_relay_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-relay-control', 'state', 'capture', 2);
+INSERT INTO pack_interactive_06_relay_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-relay-control', 'meeting', 'handoff', 3);
+INSERT INTO pack_interactive_06_relay_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-relay-control', 'relay', 'merge', 4);
+INSERT INTO pack_interactive_06_relay_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-relay-control', 'cursor', 'relay', 5);
+INSERT INTO pack_interactive_06_relay_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-relay-control', 'presence', 'synchronize', 6);
+INSERT INTO pack_interactive_06_relay_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-relay-control', 'device', 'broadcast', 7);
+INSERT INTO pack_interactive_06_relay_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-relay-control', 'state', 'capture', 8);
+INSERT INTO pack_interactive_06_relay_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-relay-control', 'meeting', 'handoff', 9);
+INSERT INTO pack_interactive_06_relay_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-relay-control', 'relay', 'merge', 10);
+INSERT INTO pack_interactive_06_relay_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-relay-control', 'cursor', 'relay', 11);
+INSERT INTO pack_interactive_06_relay_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-relay-control', 'presence', 'synchronize', 12);
+INSERT INTO pack_interactive_06_relay_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-relay-control', 'device', 'broadcast', 13);
+INSERT INTO pack_interactive_06_relay_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-relay-control', 'state', 'capture', 14);
+INSERT INTO pack_interactive_06_relay_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-relay-control', 'meeting', 'handoff', 15);
+INSERT INTO pack_interactive_06_relay_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-relay-control', 'relay', 'merge', 16);
+INSERT INTO pack_interactive_06_relay_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-relay-control', 'cursor', 'relay', 17);
+INSERT INTO pack_interactive_06_relay_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-relay-control', 'presence', 'synchronize', 1);
+INSERT INTO pack_interactive_06_relay_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-relay-control', 'device', 'broadcast', 2);
+INSERT INTO pack_interactive_06_relay_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-relay-control', 'state', 'capture', 3);
+INSERT INTO pack_interactive_06_relay_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-relay-control', 'meeting', 'handoff', 4);
+INSERT INTO pack_interactive_06_relay_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-relay-control', 'relay', 'merge', 5);
+INSERT INTO pack_interactive_06_relay_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-relay-control', 'cursor', 'relay', 6);
+INSERT INTO pack_interactive_06_relay_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-relay-control', 'presence', 'synchronize', 7);
+INSERT INTO pack_interactive_06_relay_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-relay-control', 'device', 'broadcast', 8);
+INSERT INTO pack_interactive_06_relay_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-relay-control', 'state', 'capture', 9);
+INSERT INTO pack_interactive_06_relay_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-relay-control', 'meeting', 'handoff', 10);
+INSERT INTO pack_interactive_06_relay_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-relay-control', 'relay', 'merge', 11);
+INSERT INTO pack_interactive_06_relay_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-relay-control', 'cursor', 'relay', 12);
+INSERT INTO pack_interactive_06_relay_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-relay-control', 'presence', 'synchronize', 13);
+INSERT INTO pack_interactive_06_relay_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-relay-control', 'device', 'broadcast', 14);
+INSERT INTO pack_interactive_06_relay_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-relay-control', 'state', 'capture', 15);
+INSERT INTO pack_interactive_06_relay_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-relay-control', 'meeting', 'handoff', 16);
+INSERT INTO pack_interactive_06_relay_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-relay-control', 'relay', 'merge', 17);
+INSERT INTO pack_interactive_06_relay_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-relay-control', 'cursor', 'relay', 1);
+INSERT INTO pack_interactive_06_relay_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-relay-control', 'presence', 'synchronize', 2);
+INSERT INTO pack_interactive_06_relay_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-relay-control', 'device', 'broadcast', 3);
+INSERT INTO pack_interactive_06_relay_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-relay-control', 'state', 'capture', 4);
+INSERT INTO pack_interactive_06_relay_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-relay-control', 'meeting', 'handoff', 5);
+INSERT INTO pack_interactive_06_relay_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-relay-control', 'relay', 'merge', 6);
+INSERT INTO pack_interactive_06_relay_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-relay-control', 'cursor', 'relay', 7);
+INSERT INTO pack_interactive_06_relay_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-relay-control', 'presence', 'synchronize', 8);
+INSERT INTO pack_interactive_06_relay_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-relay-control', 'device', 'broadcast', 9);
+INSERT INTO pack_interactive_06_relay_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-relay-control', 'state', 'capture', 10);
+INSERT INTO pack_interactive_06_relay_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-relay-control', 'meeting', 'handoff', 11);
+INSERT INTO pack_interactive_06_relay_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-relay-control', 'relay', 'merge', 12);
+INSERT INTO pack_interactive_06_relay_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-relay-control', 'cursor', 'relay', 13);
+INSERT INTO pack_interactive_06_relay_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-relay-control', 'presence', 'synchronize', 14);
+INSERT INTO pack_interactive_06_relay_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-relay-control', 'device', 'broadcast', 15);
+INSERT INTO pack_interactive_06_relay_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-relay-control', 'state', 'capture', 16);
+INSERT INTO pack_interactive_06_relay_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-relay-control', 'meeting', 'handoff', 17);
+INSERT INTO pack_interactive_06_relay_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-relay-control', 'relay', 'merge', 1);
+INSERT INTO pack_interactive_06_relay_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-relay-control', 'cursor', 'relay', 2);
+INSERT INTO pack_interactive_06_relay_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-relay-control', 'presence', 'synchronize', 3);
+INSERT INTO pack_interactive_06_relay_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-relay-control', 'device', 'broadcast', 4);
+INSERT INTO pack_interactive_06_relay_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-relay-control', 'state', 'capture', 5);
+INSERT INTO pack_interactive_06_relay_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-relay-control', 'meeting', 'handoff', 6);
+INSERT INTO pack_interactive_06_relay_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-relay-control', 'relay', 'merge', 7);
+INSERT INTO pack_interactive_06_relay_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-relay-control', 'cursor', 'relay', 8);
+INSERT INTO pack_interactive_06_relay_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-relay-control', 'presence', 'synchronize', 9);
+INSERT INTO pack_interactive_06_relay_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-relay-control', 'device', 'broadcast', 10);
+INSERT INTO pack_interactive_06_relay_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-relay-control', 'state', 'capture', 11);
+INSERT INTO pack_interactive_06_relay_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-relay-control', 'meeting', 'handoff', 12);
