@@ -1,0 +1,117 @@
+{
+  "packId": "interactive-05-topology-explorer",
+  "rules": [
+    {
+      "id": "interactive-05-topology-explorer-04-000",
+      "handler": "SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Services.TopologyService00",
+      "strategy": "SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Strategies.TopologyStrategy00",
+      "action": "rebalance",
+      "priority": 1,
+      "enabled": false
+    },
+    {
+      "id": "interactive-05-topology-explorer-04-001",
+      "handler": "SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Services.ZoneService01",
+      "strategy": "SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Strategies.ZoneStrategy01",
+      "action": "route",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "interactive-05-topology-explorer-04-002",
+      "handler": "SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Services.MonitorService02",
+      "strategy": "SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Strategies.MonitorStrategy02",
+      "action": "stitch",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "interactive-05-topology-explorer-04-003",
+      "handler": "SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Services.SurfaceService03",
+      "strategy": "SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Strategies.SurfaceStrategy03",
+      "action": "project",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "interactive-05-topology-explorer-04-004",
+      "handler": "SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Services.ArrangementService04",
+      "strategy": "SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Strategies.ArrangementStrategy04",
+      "action": "arrange",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "interactive-05-topology-explorer-04-005",
+      "handler": "SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Services.AnchorService05",
+      "strategy": "SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Strategies.AnchorStrategy05",
+      "action": "focus",
+      "priority": 6,
+      "enabled": false
+    },
+    {
+      "id": "interactive-05-topology-explorer-04-006",
+      "handler": "SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Services.TopologyService06",
+      "strategy": "SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Strategies.TopologyStrategy06",
+      "action": "rebalance",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "interactive-05-topology-explorer-04-007",
+      "handler": "SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Services.ZoneService07",
+      "strategy": "SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Strategies.ZoneStrategy07",
+      "action": "route",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "interactive-05-topology-explorer-04-008",
+      "handler": "SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Services.MonitorService08",
+      "strategy": "SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Strategies.MonitorStrategy08",
+      "action": "stitch",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "interactive-05-topology-explorer-04-009",
+      "handler": "SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Services.SurfaceService09",
+      "strategy": "SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Strategies.SurfaceStrategy09",
+      "action": "project",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "interactive-05-topology-explorer-04-010",
+      "handler": "SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Services.ArrangementService10",
+      "strategy": "SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Strategies.ArrangementStrategy10",
+      "action": "arrange",
+      "priority": 4,
+      "enabled": false
+    },
+    {
+      "id": "interactive-05-topology-explorer-04-011",
+      "handler": "SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Services.AnchorService11",
+      "strategy": "SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Strategies.AnchorStrategy11",
+      "action": "focus",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "interactive-05-topology-explorer-04-012",
+      "handler": "SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Services.TopologyService12",
+      "strategy": "SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Strategies.TopologyStrategy12",
+      "action": "rebalance",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "interactive-05-topology-explorer-04-013",
+      "handler": "SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Services.ZoneService13",
+      "strategy": "SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Strategies.ZoneStrategy13",
+      "action": "route",
+      "priority": 7,
+      "enabled": true
+    }
+  ]
+}

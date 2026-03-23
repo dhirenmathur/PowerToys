@@ -1,0 +1,194 @@
+#ifndef windowdisplaypolicy_connector_06_anchor_extension_windowdisplaypolicy_connector_06_anchor_extension_runtime_state_16_h
+#define windowdisplaypolicy_connector_06_anchor_extension_windowdisplaypolicy_connector_06_anchor_extension_runtime_state_16_h
+
+#include <stdint.h>
+#include <stdbool.h>
+
+typedef struct pack_runtime_record
+{
+    const char* key;
+    int severity;
+    int revision;
+} pack_runtime_record;
+
+typedef struct zone_descriptor_00
+{
+    const char* name;
+    int capacity;
+    bool enabled;
+} zone_descriptor_00;
+
+int windowdisplaypolicy_connector_06_anchor_extension_runtime_state_16_zone_00(const char* input, int mode);
+
+typedef struct monitor_descriptor_01
+{
+    const char* name;
+    int capacity;
+    bool enabled;
+} monitor_descriptor_01;
+
+int windowdisplaypolicy_connector_06_anchor_extension_runtime_state_16_monitor_01(const char* input, int mode);
+
+typedef struct surface_descriptor_02
+{
+    const char* name;
+    int capacity;
+    bool enabled;
+} surface_descriptor_02;
+
+int windowdisplaypolicy_connector_06_anchor_extension_runtime_state_16_surface_02(const char* input, int mode);
+
+typedef struct arrangement_descriptor_03
+{
+    const char* name;
+    int capacity;
+    bool enabled;
+} arrangement_descriptor_03;
+
+int windowdisplaypolicy_connector_06_anchor_extension_runtime_state_16_arrangement_03(const char* input, int mode);
+
+typedef struct anchor_descriptor_04
+{
+    const char* name;
+    int capacity;
+    bool enabled;
+} anchor_descriptor_04;
+
+int windowdisplaypolicy_connector_06_anchor_extension_runtime_state_16_anchor_04(const char* input, int mode);
+
+typedef struct affinity_descriptor_05
+{
+    const char* name;
+    int capacity;
+    bool enabled;
+} affinity_descriptor_05;
+
+int windowdisplaypolicy_connector_06_anchor_extension_runtime_state_16_affinity_05(const char* input, int mode);
+
+typedef struct zone_descriptor_06
+{
+    const char* name;
+    int capacity;
+    bool enabled;
+} zone_descriptor_06;
+
+int windowdisplaypolicy_connector_06_anchor_extension_runtime_state_16_zone_06(const char* input, int mode);
+
+typedef struct monitor_descriptor_07
+{
+    const char* name;
+    int capacity;
+    bool enabled;
+} monitor_descriptor_07;
+
+int windowdisplaypolicy_connector_06_anchor_extension_runtime_state_16_monitor_07(const char* input, int mode);
+
+typedef struct surface_descriptor_08
+{
+    const char* name;
+    int capacity;
+    bool enabled;
+} surface_descriptor_08;
+
+int windowdisplaypolicy_connector_06_anchor_extension_runtime_state_16_surface_08(const char* input, int mode);
+
+typedef struct arrangement_descriptor_09
+{
+    const char* name;
+    int capacity;
+    bool enabled;
+} arrangement_descriptor_09;
+
+int windowdisplaypolicy_connector_06_anchor_extension_runtime_state_16_arrangement_09(const char* input, int mode);
+
+typedef struct anchor_descriptor_10
+{
+    const char* name;
+    int capacity;
+    bool enabled;
+} anchor_descriptor_10;
+
+int windowdisplaypolicy_connector_06_anchor_extension_runtime_state_16_anchor_10(const char* input, int mode);
+
+typedef struct affinity_descriptor_11
+{
+    const char* name;
+    int capacity;
+    bool enabled;
+} affinity_descriptor_11;
+
+int windowdisplaypolicy_connector_06_anchor_extension_runtime_state_16_affinity_11(const char* input, int mode);
+
+typedef struct zone_descriptor_12
+{
+    const char* name;
+    int capacity;
+    bool enabled;
+} zone_descriptor_12;
+
+int windowdisplaypolicy_connector_06_anchor_extension_runtime_state_16_zone_12(const char* input, int mode);
+
+typedef struct monitor_descriptor_13
+{
+    const char* name;
+    int capacity;
+    bool enabled;
+} monitor_descriptor_13;
+
+int windowdisplaypolicy_connector_06_anchor_extension_runtime_state_16_monitor_13(const char* input, int mode);
+
+typedef struct surface_descriptor_14
+{
+    const char* name;
+    int capacity;
+    bool enabled;
+} surface_descriptor_14;
+
+int windowdisplaypolicy_connector_06_anchor_extension_runtime_state_16_surface_14(const char* input, int mode);
+
+typedef struct arrangement_descriptor_15
+{
+    const char* name;
+    int capacity;
+    bool enabled;
+} arrangement_descriptor_15;
+
+int windowdisplaypolicy_connector_06_anchor_extension_runtime_state_16_arrangement_15(const char* input, int mode);
+
+typedef struct anchor_descriptor_16
+{
+    const char* name;
+    int capacity;
+    bool enabled;
+} anchor_descriptor_16;
+
+int windowdisplaypolicy_connector_06_anchor_extension_runtime_state_16_anchor_16(const char* input, int mode);
+
+typedef struct affinity_descriptor_17
+{
+    const char* name;
+    int capacity;
+    bool enabled;
+} affinity_descriptor_17;
+
+int windowdisplaypolicy_connector_06_anchor_extension_runtime_state_16_affinity_17(const char* input, int mode);
+
+typedef struct zone_descriptor_18
+{
+    const char* name;
+    int capacity;
+    bool enabled;
+} zone_descriptor_18;
+
+int windowdisplaypolicy_connector_06_anchor_extension_runtime_state_16_zone_18(const char* input, int mode);
+
+typedef struct monitor_descriptor_19
+{
+    const char* name;
+    int capacity;
+    bool enabled;
+} monitor_descriptor_19;
+
+int windowdisplaypolicy_connector_06_anchor_extension_runtime_state_16_monitor_19(const char* input, int mode);
+
+#endif /* windowdisplaypolicy_connector_06_anchor_extension_windowdisplaypolicy_connector_06_anchor_extension_runtime_state_16_h */

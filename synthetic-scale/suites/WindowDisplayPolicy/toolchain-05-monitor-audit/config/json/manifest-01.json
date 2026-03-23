@@ -1,0 +1,189 @@
+{
+  "packId": "toolchain-05-monitor-audit",
+  "rules": [
+    {
+      "id": "toolchain-05-monitor-audit-01-000",
+      "handler": "SyntheticScale.WindowDisplayPolicy.Toolchain05MonitorAudit.Services.TopologyService00",
+      "strategy": "SyntheticScale.WindowDisplayPolicy.Toolchain05MonitorAudit.Strategies.TopologyStrategy00",
+      "action": "rebalance",
+      "priority": 1,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-05-monitor-audit-01-001",
+      "handler": "SyntheticScale.WindowDisplayPolicy.Toolchain05MonitorAudit.Services.ZoneService01",
+      "strategy": "SyntheticScale.WindowDisplayPolicy.Toolchain05MonitorAudit.Strategies.ZoneStrategy01",
+      "action": "route",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-monitor-audit-01-002",
+      "handler": "SyntheticScale.WindowDisplayPolicy.Toolchain05MonitorAudit.Services.MonitorService02",
+      "strategy": "SyntheticScale.WindowDisplayPolicy.Toolchain05MonitorAudit.Strategies.MonitorStrategy02",
+      "action": "stitch",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-monitor-audit-01-003",
+      "handler": "SyntheticScale.WindowDisplayPolicy.Toolchain05MonitorAudit.Services.SurfaceService03",
+      "strategy": "SyntheticScale.WindowDisplayPolicy.Toolchain05MonitorAudit.Strategies.SurfaceStrategy03",
+      "action": "project",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-monitor-audit-01-004",
+      "handler": "SyntheticScale.WindowDisplayPolicy.Toolchain05MonitorAudit.Services.ArrangementService04",
+      "strategy": "SyntheticScale.WindowDisplayPolicy.Toolchain05MonitorAudit.Strategies.ArrangementStrategy04",
+      "action": "arrange",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-monitor-audit-01-005",
+      "handler": "SyntheticScale.WindowDisplayPolicy.Toolchain05MonitorAudit.Services.AnchorService05",
+      "strategy": "SyntheticScale.WindowDisplayPolicy.Toolchain05MonitorAudit.Strategies.AnchorStrategy05",
+      "action": "focus",
+      "priority": 6,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-05-monitor-audit-01-006",
+      "handler": "SyntheticScale.WindowDisplayPolicy.Toolchain05MonitorAudit.Services.TopologyService06",
+      "strategy": "SyntheticScale.WindowDisplayPolicy.Toolchain05MonitorAudit.Strategies.TopologyStrategy06",
+      "action": "rebalance",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-monitor-audit-01-007",
+      "handler": "SyntheticScale.WindowDisplayPolicy.Toolchain05MonitorAudit.Services.ZoneService07",
+      "strategy": "SyntheticScale.WindowDisplayPolicy.Toolchain05MonitorAudit.Strategies.ZoneStrategy07",
+      "action": "route",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-monitor-audit-01-008",
+      "handler": "SyntheticScale.WindowDisplayPolicy.Toolchain05MonitorAudit.Services.MonitorService08",
+      "strategy": "SyntheticScale.WindowDisplayPolicy.Toolchain05MonitorAudit.Strategies.MonitorStrategy08",
+      "action": "stitch",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-monitor-audit-01-009",
+      "handler": "SyntheticScale.WindowDisplayPolicy.Toolchain05MonitorAudit.Services.SurfaceService09",
+      "strategy": "SyntheticScale.WindowDisplayPolicy.Toolchain05MonitorAudit.Strategies.SurfaceStrategy09",
+      "action": "project",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-monitor-audit-01-010",
+      "handler": "SyntheticScale.WindowDisplayPolicy.Toolchain05MonitorAudit.Services.ArrangementService10",
+      "strategy": "SyntheticScale.WindowDisplayPolicy.Toolchain05MonitorAudit.Strategies.ArrangementStrategy10",
+      "action": "arrange",
+      "priority": 4,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-05-monitor-audit-01-011",
+      "handler": "SyntheticScale.WindowDisplayPolicy.Toolchain05MonitorAudit.Services.AnchorService11",
+      "strategy": "SyntheticScale.WindowDisplayPolicy.Toolchain05MonitorAudit.Strategies.AnchorStrategy11",
+      "action": "focus",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-monitor-audit-01-012",
+      "handler": "SyntheticScale.WindowDisplayPolicy.Toolchain05MonitorAudit.Services.TopologyService12",
+      "strategy": "SyntheticScale.WindowDisplayPolicy.Toolchain05MonitorAudit.Strategies.TopologyStrategy12",
+      "action": "rebalance",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-monitor-audit-01-013",
+      "handler": "SyntheticScale.WindowDisplayPolicy.Toolchain05MonitorAudit.Services.ZoneService13",
+      "strategy": "SyntheticScale.WindowDisplayPolicy.Toolchain05MonitorAudit.Strategies.ZoneStrategy13",
+      "action": "route",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-monitor-audit-01-014",
+      "handler": "SyntheticScale.WindowDisplayPolicy.Toolchain05MonitorAudit.Services.MonitorService14",
+      "strategy": "SyntheticScale.WindowDisplayPolicy.Toolchain05MonitorAudit.Strategies.MonitorStrategy14",
+      "action": "stitch",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-monitor-audit-01-015",
+      "handler": "SyntheticScale.WindowDisplayPolicy.Toolchain05MonitorAudit.Services.SurfaceService15",
+      "strategy": "SyntheticScale.WindowDisplayPolicy.Toolchain05MonitorAudit.Strategies.SurfaceStrategy15",
+      "action": "project",
+      "priority": 2,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-05-monitor-audit-01-016",
+      "handler": "SyntheticScale.WindowDisplayPolicy.Toolchain05MonitorAudit.Services.ArrangementService16",
+      "strategy": "SyntheticScale.WindowDisplayPolicy.Toolchain05MonitorAudit.Strategies.ArrangementStrategy16",
+      "action": "arrange",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-monitor-audit-01-017",
+      "handler": "SyntheticScale.WindowDisplayPolicy.Toolchain05MonitorAudit.Services.AnchorService17",
+      "strategy": "SyntheticScale.WindowDisplayPolicy.Toolchain05MonitorAudit.Strategies.AnchorStrategy17",
+      "action": "focus",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-monitor-audit-01-018",
+      "handler": "SyntheticScale.WindowDisplayPolicy.Toolchain05MonitorAudit.Services.TopologyService18",
+      "strategy": "SyntheticScale.WindowDisplayPolicy.Toolchain05MonitorAudit.Strategies.TopologyStrategy18",
+      "action": "rebalance",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-monitor-audit-01-019",
+      "handler": "SyntheticScale.WindowDisplayPolicy.Toolchain05MonitorAudit.Services.ZoneService19",
+      "strategy": "SyntheticScale.WindowDisplayPolicy.Toolchain05MonitorAudit.Strategies.ZoneStrategy19",
+      "action": "route",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-monitor-audit-01-020",
+      "handler": "SyntheticScale.WindowDisplayPolicy.Toolchain05MonitorAudit.Services.MonitorService20",
+      "strategy": "SyntheticScale.WindowDisplayPolicy.Toolchain05MonitorAudit.Strategies.MonitorStrategy20",
+      "action": "stitch",
+      "priority": 7,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-05-monitor-audit-01-021",
+      "handler": "SyntheticScale.WindowDisplayPolicy.Toolchain05MonitorAudit.Services.SurfaceService21",
+      "strategy": "SyntheticScale.WindowDisplayPolicy.Toolchain05MonitorAudit.Strategies.SurfaceStrategy21",
+      "action": "project",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-monitor-audit-01-022",
+      "handler": "SyntheticScale.WindowDisplayPolicy.Toolchain05MonitorAudit.Services.ArrangementService22",
+      "strategy": "SyntheticScale.WindowDisplayPolicy.Toolchain05MonitorAudit.Strategies.ArrangementStrategy22",
+      "action": "arrange",
+      "priority": 2,
+      "enabled": true
+    }
+  ]
+}

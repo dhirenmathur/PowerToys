@@ -1,0 +1,88 @@
+CREATE TABLE IF NOT EXISTS pack_interactive_04_focus_dashboard_00 (
+    id INTEGER PRIMARY KEY,
+    pack_id TEXT NOT NULL,
+    noun TEXT NOT NULL,
+    verb TEXT NOT NULL,
+    weight INTEGER NOT NULL
+);
+
+INSERT INTO pack_interactive_04_focus_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-focus-dashboard', 'policy', 'pin', 1);
+INSERT INTO pack_interactive_04_focus_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-focus-dashboard', 'topology', 'rebalance', 2);
+INSERT INTO pack_interactive_04_focus_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-focus-dashboard', 'zone', 'route', 3);
+INSERT INTO pack_interactive_04_focus_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-focus-dashboard', 'monitor', 'stitch', 4);
+INSERT INTO pack_interactive_04_focus_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-focus-dashboard', 'surface', 'project', 5);
+INSERT INTO pack_interactive_04_focus_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-focus-dashboard', 'arrangement', 'arrange', 6);
+INSERT INTO pack_interactive_04_focus_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-focus-dashboard', 'policy', 'pin', 7);
+INSERT INTO pack_interactive_04_focus_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-focus-dashboard', 'topology', 'rebalance', 8);
+INSERT INTO pack_interactive_04_focus_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-focus-dashboard', 'zone', 'route', 9);
+INSERT INTO pack_interactive_04_focus_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-focus-dashboard', 'monitor', 'stitch', 10);
+INSERT INTO pack_interactive_04_focus_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-focus-dashboard', 'surface', 'project', 11);
+INSERT INTO pack_interactive_04_focus_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-focus-dashboard', 'arrangement', 'arrange', 12);
+INSERT INTO pack_interactive_04_focus_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-focus-dashboard', 'policy', 'pin', 13);
+INSERT INTO pack_interactive_04_focus_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-focus-dashboard', 'topology', 'rebalance', 14);
+INSERT INTO pack_interactive_04_focus_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-focus-dashboard', 'zone', 'route', 15);
+INSERT INTO pack_interactive_04_focus_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-focus-dashboard', 'monitor', 'stitch', 16);
+INSERT INTO pack_interactive_04_focus_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-focus-dashboard', 'surface', 'project', 17);
+INSERT INTO pack_interactive_04_focus_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-focus-dashboard', 'arrangement', 'arrange', 1);
+INSERT INTO pack_interactive_04_focus_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-focus-dashboard', 'policy', 'pin', 2);
+INSERT INTO pack_interactive_04_focus_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-focus-dashboard', 'topology', 'rebalance', 3);
+INSERT INTO pack_interactive_04_focus_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-focus-dashboard', 'zone', 'route', 4);
+INSERT INTO pack_interactive_04_focus_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-focus-dashboard', 'monitor', 'stitch', 5);
+INSERT INTO pack_interactive_04_focus_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-focus-dashboard', 'surface', 'project', 6);
+INSERT INTO pack_interactive_04_focus_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-focus-dashboard', 'arrangement', 'arrange', 7);
+INSERT INTO pack_interactive_04_focus_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-focus-dashboard', 'policy', 'pin', 8);
+INSERT INTO pack_interactive_04_focus_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-focus-dashboard', 'topology', 'rebalance', 9);
+INSERT INTO pack_interactive_04_focus_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-focus-dashboard', 'zone', 'route', 10);
+INSERT INTO pack_interactive_04_focus_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-focus-dashboard', 'monitor', 'stitch', 11);
+INSERT INTO pack_interactive_04_focus_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-focus-dashboard', 'surface', 'project', 12);
+INSERT INTO pack_interactive_04_focus_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-focus-dashboard', 'arrangement', 'arrange', 13);
+INSERT INTO pack_interactive_04_focus_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-focus-dashboard', 'policy', 'pin', 14);
+INSERT INTO pack_interactive_04_focus_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-focus-dashboard', 'topology', 'rebalance', 15);
+INSERT INTO pack_interactive_04_focus_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-focus-dashboard', 'zone', 'route', 16);
+INSERT INTO pack_interactive_04_focus_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-focus-dashboard', 'monitor', 'stitch', 17);
+INSERT INTO pack_interactive_04_focus_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-focus-dashboard', 'surface', 'project', 1);
+INSERT INTO pack_interactive_04_focus_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-focus-dashboard', 'arrangement', 'arrange', 2);
+INSERT INTO pack_interactive_04_focus_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-focus-dashboard', 'policy', 'pin', 3);
+INSERT INTO pack_interactive_04_focus_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-focus-dashboard', 'topology', 'rebalance', 4);
+INSERT INTO pack_interactive_04_focus_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-focus-dashboard', 'zone', 'route', 5);
+INSERT INTO pack_interactive_04_focus_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-focus-dashboard', 'monitor', 'stitch', 6);
+INSERT INTO pack_interactive_04_focus_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-focus-dashboard', 'surface', 'project', 7);
+INSERT INTO pack_interactive_04_focus_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-focus-dashboard', 'arrangement', 'arrange', 8);
+INSERT INTO pack_interactive_04_focus_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-focus-dashboard', 'policy', 'pin', 9);
+INSERT INTO pack_interactive_04_focus_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-focus-dashboard', 'topology', 'rebalance', 10);
+INSERT INTO pack_interactive_04_focus_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-focus-dashboard', 'zone', 'route', 11);
+INSERT INTO pack_interactive_04_focus_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-focus-dashboard', 'monitor', 'stitch', 12);
+INSERT INTO pack_interactive_04_focus_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-focus-dashboard', 'surface', 'project', 13);
+INSERT INTO pack_interactive_04_focus_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-focus-dashboard', 'arrangement', 'arrange', 14);
+INSERT INTO pack_interactive_04_focus_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-focus-dashboard', 'policy', 'pin', 15);
+INSERT INTO pack_interactive_04_focus_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-focus-dashboard', 'topology', 'rebalance', 16);
+INSERT INTO pack_interactive_04_focus_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-focus-dashboard', 'zone', 'route', 17);
+INSERT INTO pack_interactive_04_focus_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-focus-dashboard', 'monitor', 'stitch', 1);
+INSERT INTO pack_interactive_04_focus_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-focus-dashboard', 'surface', 'project', 2);
+INSERT INTO pack_interactive_04_focus_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-focus-dashboard', 'arrangement', 'arrange', 3);
+INSERT INTO pack_interactive_04_focus_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-focus-dashboard', 'policy', 'pin', 4);
+INSERT INTO pack_interactive_04_focus_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-focus-dashboard', 'topology', 'rebalance', 5);
+INSERT INTO pack_interactive_04_focus_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-focus-dashboard', 'zone', 'route', 6);
+INSERT INTO pack_interactive_04_focus_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-focus-dashboard', 'monitor', 'stitch', 7);
+INSERT INTO pack_interactive_04_focus_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-focus-dashboard', 'surface', 'project', 8);
+INSERT INTO pack_interactive_04_focus_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-focus-dashboard', 'arrangement', 'arrange', 9);
+INSERT INTO pack_interactive_04_focus_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-focus-dashboard', 'policy', 'pin', 10);
+INSERT INTO pack_interactive_04_focus_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-focus-dashboard', 'topology', 'rebalance', 11);
+INSERT INTO pack_interactive_04_focus_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-focus-dashboard', 'zone', 'route', 12);
+INSERT INTO pack_interactive_04_focus_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-focus-dashboard', 'monitor', 'stitch', 13);
+INSERT INTO pack_interactive_04_focus_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-focus-dashboard', 'surface', 'project', 14);
+INSERT INTO pack_interactive_04_focus_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-focus-dashboard', 'arrangement', 'arrange', 15);
+INSERT INTO pack_interactive_04_focus_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-focus-dashboard', 'policy', 'pin', 16);
+INSERT INTO pack_interactive_04_focus_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-focus-dashboard', 'topology', 'rebalance', 17);
+INSERT INTO pack_interactive_04_focus_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-focus-dashboard', 'zone', 'route', 1);
+INSERT INTO pack_interactive_04_focus_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-focus-dashboard', 'monitor', 'stitch', 2);
+INSERT INTO pack_interactive_04_focus_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-focus-dashboard', 'surface', 'project', 3);
+INSERT INTO pack_interactive_04_focus_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-focus-dashboard', 'arrangement', 'arrange', 4);
+INSERT INTO pack_interactive_04_focus_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-focus-dashboard', 'policy', 'pin', 5);
+INSERT INTO pack_interactive_04_focus_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-focus-dashboard', 'topology', 'rebalance', 6);
+INSERT INTO pack_interactive_04_focus_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-focus-dashboard', 'zone', 'route', 7);
+INSERT INTO pack_interactive_04_focus_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-focus-dashboard', 'monitor', 'stitch', 8);
+INSERT INTO pack_interactive_04_focus_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-focus-dashboard', 'surface', 'project', 9);
+INSERT INTO pack_interactive_04_focus_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-focus-dashboard', 'arrangement', 'arrange', 10);
+INSERT INTO pack_interactive_04_focus_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-focus-dashboard', 'policy', 'pin', 11);
+INSERT INTO pack_interactive_04_focus_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-focus-dashboard', 'topology', 'rebalance', 12);

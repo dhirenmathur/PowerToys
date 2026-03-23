@@ -1,0 +1,119 @@
+{
+  "contract": "PackManifest",
+  "schemaVersion": "1.0",
+  "suite": "WindowDisplayPolicy",
+  "packId": "connector-05-topology-plugin",
+  "displayName": "Connector 05 Topology Plugin",
+  "description": "Connector 05 Topology Plugin handles window zoning, display policy, focus coordination, and monitor topology flows centered on topology, zone, monitor.",
+  "archetype": "ConnectorPack",
+  "integrationMode": "isolated",
+  "sizeBudget": {
+    "targetFiles": 260,
+    "targetLines": 120000
+  },
+  "domainNouns": [
+    "Topology",
+    "Zone",
+    "Monitor",
+    "Surface",
+    "Arrangement",
+    "Anchor"
+  ],
+  "behaviors": [
+    "rebalance",
+    "route",
+    "stitch",
+    "project",
+    "arrange",
+    "focus"
+  ],
+  "inheritanceTree": {
+    "csharp": [
+      "PackAgentBase<TContext, TResult>",
+      "ExecutionCoordinatorBase",
+      "PipelineStrategyBase<TState>"
+    ],
+    "native": [
+      "pack_runtime_state",
+      "pack_provider_vtable",
+      "pack_module_adapter"
+    ]
+  },
+  "settings": [
+    {
+      "name": "topologyPolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how topology data is processed during rebalance flows."
+    },
+    {
+      "name": "zonePolicy",
+      "type": "int",
+      "default": 13,
+      "description": "Controls how zone data is processed during route flows."
+    },
+    {
+      "name": "monitorPolicy",
+      "type": "string",
+      "default": "monitor",
+      "description": "Controls how monitor data is processed during stitch flows."
+    },
+    {
+      "name": "surfacePolicy",
+      "type": "enum",
+      "default": "SurfaceMode",
+      "description": "Controls how surface data is processed during project flows."
+    },
+    {
+      "name": "arrangementPolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how arrangement data is processed during arrange flows."
+    },
+    {
+      "name": "anchorPolicy",
+      "type": "int",
+      "default": 17,
+      "description": "Controls how anchor data is processed during focus flows."
+    }
+  ],
+  "resources": [
+    "TopologyResource",
+    "ZoneResource",
+    "MonitorResource",
+    "SurfaceResource",
+    "ArrangementResource",
+    "AnchorResource"
+  ],
+  "dependencies": [
+    "windowdisplaypolicy.shared.contracts",
+    "windowdisplaypolicy.shared.telemetry",
+    "connector-04-focus-gateway"
+  ],
+  "tests": [
+    "Validate topology reconciliation under rebalance flows",
+    "Validate zone reconciliation under route flows",
+    "Validate monitor reconciliation under stitch flows",
+    "Validate surface reconciliation under project flows"
+  ],
+  "schemas": [
+    "TopologySchema",
+    "ZoneSchema",
+    "MonitorSchema",
+    "SurfaceSchema"
+  ],
+  "generatedArtifacts": {
+    "expectedFiles": 260,
+    "targetLines": 120000,
+    "templateRef": "templates/ConnectorPack.template.json",
+    "graphStressors": [
+      "duplicate-type-names",
+      "partial-classes",
+      "generic-repositories",
+      "xaml-code-behind",
+      "com-style-idl",
+      "schema-to-code-links",
+      "test-production-mirror"
+    ]
+  }
+}

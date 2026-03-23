@@ -1,0 +1,88 @@
+CREATE TABLE IF NOT EXISTS pack_interactive_02_display_console_01 (
+    id INTEGER PRIMARY KEY,
+    pack_id TEXT NOT NULL,
+    noun TEXT NOT NULL,
+    verb TEXT NOT NULL,
+    weight INTEGER NOT NULL
+);
+
+INSERT INTO pack_interactive_02_display_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-display-console', 'display', 'focus', 1);
+INSERT INTO pack_interactive_02_display_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-display-console', 'focus', 'zone', 2);
+INSERT INTO pack_interactive_02_display_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-display-console', 'policy', 'pin', 3);
+INSERT INTO pack_interactive_02_display_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-display-console', 'topology', 'rebalance', 4);
+INSERT INTO pack_interactive_02_display_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-display-console', 'zone', 'route', 5);
+INSERT INTO pack_interactive_02_display_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-display-console', 'monitor', 'stitch', 6);
+INSERT INTO pack_interactive_02_display_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-display-console', 'display', 'focus', 7);
+INSERT INTO pack_interactive_02_display_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-display-console', 'focus', 'zone', 8);
+INSERT INTO pack_interactive_02_display_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-display-console', 'policy', 'pin', 9);
+INSERT INTO pack_interactive_02_display_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-display-console', 'topology', 'rebalance', 10);
+INSERT INTO pack_interactive_02_display_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-display-console', 'zone', 'route', 11);
+INSERT INTO pack_interactive_02_display_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-display-console', 'monitor', 'stitch', 12);
+INSERT INTO pack_interactive_02_display_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-display-console', 'display', 'focus', 13);
+INSERT INTO pack_interactive_02_display_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-display-console', 'focus', 'zone', 14);
+INSERT INTO pack_interactive_02_display_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-display-console', 'policy', 'pin', 15);
+INSERT INTO pack_interactive_02_display_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-display-console', 'topology', 'rebalance', 16);
+INSERT INTO pack_interactive_02_display_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-display-console', 'zone', 'route', 17);
+INSERT INTO pack_interactive_02_display_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-display-console', 'monitor', 'stitch', 1);
+INSERT INTO pack_interactive_02_display_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-display-console', 'display', 'focus', 2);
+INSERT INTO pack_interactive_02_display_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-display-console', 'focus', 'zone', 3);
+INSERT INTO pack_interactive_02_display_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-display-console', 'policy', 'pin', 4);
+INSERT INTO pack_interactive_02_display_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-display-console', 'topology', 'rebalance', 5);
+INSERT INTO pack_interactive_02_display_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-display-console', 'zone', 'route', 6);
+INSERT INTO pack_interactive_02_display_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-display-console', 'monitor', 'stitch', 7);
+INSERT INTO pack_interactive_02_display_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-display-console', 'display', 'focus', 8);
+INSERT INTO pack_interactive_02_display_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-display-console', 'focus', 'zone', 9);
+INSERT INTO pack_interactive_02_display_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-display-console', 'policy', 'pin', 10);
+INSERT INTO pack_interactive_02_display_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-display-console', 'topology', 'rebalance', 11);
+INSERT INTO pack_interactive_02_display_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-display-console', 'zone', 'route', 12);
+INSERT INTO pack_interactive_02_display_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-display-console', 'monitor', 'stitch', 13);
+INSERT INTO pack_interactive_02_display_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-display-console', 'display', 'focus', 14);
+INSERT INTO pack_interactive_02_display_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-display-console', 'focus', 'zone', 15);
+INSERT INTO pack_interactive_02_display_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-display-console', 'policy', 'pin', 16);
+INSERT INTO pack_interactive_02_display_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-display-console', 'topology', 'rebalance', 17);
+INSERT INTO pack_interactive_02_display_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-display-console', 'zone', 'route', 1);
+INSERT INTO pack_interactive_02_display_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-display-console', 'monitor', 'stitch', 2);
+INSERT INTO pack_interactive_02_display_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-display-console', 'display', 'focus', 3);
+INSERT INTO pack_interactive_02_display_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-display-console', 'focus', 'zone', 4);
+INSERT INTO pack_interactive_02_display_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-display-console', 'policy', 'pin', 5);
+INSERT INTO pack_interactive_02_display_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-display-console', 'topology', 'rebalance', 6);
+INSERT INTO pack_interactive_02_display_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-display-console', 'zone', 'route', 7);
+INSERT INTO pack_interactive_02_display_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-display-console', 'monitor', 'stitch', 8);
+INSERT INTO pack_interactive_02_display_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-display-console', 'display', 'focus', 9);
+INSERT INTO pack_interactive_02_display_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-display-console', 'focus', 'zone', 10);
+INSERT INTO pack_interactive_02_display_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-display-console', 'policy', 'pin', 11);
+INSERT INTO pack_interactive_02_display_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-display-console', 'topology', 'rebalance', 12);
+INSERT INTO pack_interactive_02_display_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-display-console', 'zone', 'route', 13);
+INSERT INTO pack_interactive_02_display_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-display-console', 'monitor', 'stitch', 14);
+INSERT INTO pack_interactive_02_display_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-display-console', 'display', 'focus', 15);
+INSERT INTO pack_interactive_02_display_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-display-console', 'focus', 'zone', 16);
+INSERT INTO pack_interactive_02_display_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-display-console', 'policy', 'pin', 17);
+INSERT INTO pack_interactive_02_display_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-display-console', 'topology', 'rebalance', 1);
+INSERT INTO pack_interactive_02_display_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-display-console', 'zone', 'route', 2);
+INSERT INTO pack_interactive_02_display_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-display-console', 'monitor', 'stitch', 3);
+INSERT INTO pack_interactive_02_display_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-display-console', 'display', 'focus', 4);
+INSERT INTO pack_interactive_02_display_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-display-console', 'focus', 'zone', 5);
+INSERT INTO pack_interactive_02_display_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-display-console', 'policy', 'pin', 6);
+INSERT INTO pack_interactive_02_display_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-display-console', 'topology', 'rebalance', 7);
+INSERT INTO pack_interactive_02_display_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-display-console', 'zone', 'route', 8);
+INSERT INTO pack_interactive_02_display_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-display-console', 'monitor', 'stitch', 9);
+INSERT INTO pack_interactive_02_display_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-display-console', 'display', 'focus', 10);
+INSERT INTO pack_interactive_02_display_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-display-console', 'focus', 'zone', 11);
+INSERT INTO pack_interactive_02_display_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-display-console', 'policy', 'pin', 12);
+INSERT INTO pack_interactive_02_display_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-display-console', 'topology', 'rebalance', 13);
+INSERT INTO pack_interactive_02_display_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-display-console', 'zone', 'route', 14);
+INSERT INTO pack_interactive_02_display_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-display-console', 'monitor', 'stitch', 15);
+INSERT INTO pack_interactive_02_display_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-display-console', 'display', 'focus', 16);
+INSERT INTO pack_interactive_02_display_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-display-console', 'focus', 'zone', 17);
+INSERT INTO pack_interactive_02_display_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-display-console', 'policy', 'pin', 1);
+INSERT INTO pack_interactive_02_display_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-display-console', 'topology', 'rebalance', 2);
+INSERT INTO pack_interactive_02_display_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-display-console', 'zone', 'route', 3);
+INSERT INTO pack_interactive_02_display_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-display-console', 'monitor', 'stitch', 4);
+INSERT INTO pack_interactive_02_display_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-display-console', 'display', 'focus', 5);
+INSERT INTO pack_interactive_02_display_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-display-console', 'focus', 'zone', 6);
+INSERT INTO pack_interactive_02_display_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-display-console', 'policy', 'pin', 7);
+INSERT INTO pack_interactive_02_display_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-display-console', 'topology', 'rebalance', 8);
+INSERT INTO pack_interactive_02_display_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-display-console', 'zone', 'route', 9);
+INSERT INTO pack_interactive_02_display_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-display-console', 'monitor', 'stitch', 10);
+INSERT INTO pack_interactive_02_display_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-display-console', 'display', 'focus', 11);
+INSERT INTO pack_interactive_02_display_console_01 (pack_id, noun, verb, weight) VALUES ('interactive-02-display-console', 'focus', 'zone', 12);

@@ -1,0 +1,119 @@
+{
+  "contract": "PackManifest",
+  "schemaVersion": "1.0",
+  "suite": "WindowDisplayPolicy",
+  "packId": "connector-07-window-broker",
+  "displayName": "Connector 07 Window Broker",
+  "description": "Connector 07 Window Broker handles window zoning, display policy, focus coordination, and monitor topology flows centered on monitor, surface, arrangement.",
+  "archetype": "ConnectorPack",
+  "integrationMode": "isolated",
+  "sizeBudget": {
+    "targetFiles": 260,
+    "targetLines": 120000
+  },
+  "domainNouns": [
+    "Monitor",
+    "Surface",
+    "Arrangement",
+    "Anchor",
+    "Affinity",
+    "Viewport"
+  ],
+  "behaviors": [
+    "stitch",
+    "project",
+    "arrange",
+    "focus",
+    "zone",
+    "pin"
+  ],
+  "inheritanceTree": {
+    "csharp": [
+      "PackAgentBase<TContext, TResult>",
+      "ExecutionCoordinatorBase",
+      "PipelineStrategyBase<TState>"
+    ],
+    "native": [
+      "pack_runtime_state",
+      "pack_provider_vtable",
+      "pack_module_adapter"
+    ]
+  },
+  "settings": [
+    {
+      "name": "monitorPolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how monitor data is processed during stitch flows."
+    },
+    {
+      "name": "surfacePolicy",
+      "type": "int",
+      "default": 13,
+      "description": "Controls how surface data is processed during project flows."
+    },
+    {
+      "name": "arrangementPolicy",
+      "type": "string",
+      "default": "arrangement",
+      "description": "Controls how arrangement data is processed during arrange flows."
+    },
+    {
+      "name": "anchorPolicy",
+      "type": "enum",
+      "default": "AnchorMode",
+      "description": "Controls how anchor data is processed during focus flows."
+    },
+    {
+      "name": "affinityPolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how affinity data is processed during zone flows."
+    },
+    {
+      "name": "viewportPolicy",
+      "type": "int",
+      "default": 17,
+      "description": "Controls how viewport data is processed during pin flows."
+    }
+  ],
+  "resources": [
+    "MonitorResource",
+    "SurfaceResource",
+    "ArrangementResource",
+    "AnchorResource",
+    "AffinityResource",
+    "ViewportResource"
+  ],
+  "dependencies": [
+    "windowdisplaypolicy.shared.contracts",
+    "windowdisplaypolicy.shared.telemetry",
+    "connector-06-anchor-extension"
+  ],
+  "tests": [
+    "Validate monitor reconciliation under stitch flows",
+    "Validate surface reconciliation under project flows",
+    "Validate arrangement reconciliation under arrange flows",
+    "Validate anchor reconciliation under focus flows"
+  ],
+  "schemas": [
+    "MonitorSchema",
+    "SurfaceSchema",
+    "ArrangementSchema",
+    "AnchorSchema"
+  ],
+  "generatedArtifacts": {
+    "expectedFiles": 260,
+    "targetLines": 120000,
+    "templateRef": "templates/ConnectorPack.template.json",
+    "graphStressors": [
+      "duplicate-type-names",
+      "partial-classes",
+      "generic-repositories",
+      "xaml-code-behind",
+      "com-style-idl",
+      "schema-to-code-links",
+      "test-production-mirror"
+    ]
+  }
+}

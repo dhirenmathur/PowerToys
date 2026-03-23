@@ -1,0 +1,88 @@
+CREATE TABLE IF NOT EXISTS pack_interactive_05_topology_explorer_02 (
+    id INTEGER PRIMARY KEY,
+    pack_id TEXT NOT NULL,
+    noun TEXT NOT NULL,
+    verb TEXT NOT NULL,
+    weight INTEGER NOT NULL
+);
+
+INSERT INTO pack_interactive_05_topology_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-topology-explorer', 'topology', 'rebalance', 1);
+INSERT INTO pack_interactive_05_topology_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-topology-explorer', 'zone', 'route', 2);
+INSERT INTO pack_interactive_05_topology_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-topology-explorer', 'monitor', 'stitch', 3);
+INSERT INTO pack_interactive_05_topology_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-topology-explorer', 'surface', 'project', 4);
+INSERT INTO pack_interactive_05_topology_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-topology-explorer', 'arrangement', 'arrange', 5);
+INSERT INTO pack_interactive_05_topology_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-topology-explorer', 'anchor', 'focus', 6);
+INSERT INTO pack_interactive_05_topology_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-topology-explorer', 'topology', 'rebalance', 7);
+INSERT INTO pack_interactive_05_topology_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-topology-explorer', 'zone', 'route', 8);
+INSERT INTO pack_interactive_05_topology_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-topology-explorer', 'monitor', 'stitch', 9);
+INSERT INTO pack_interactive_05_topology_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-topology-explorer', 'surface', 'project', 10);
+INSERT INTO pack_interactive_05_topology_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-topology-explorer', 'arrangement', 'arrange', 11);
+INSERT INTO pack_interactive_05_topology_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-topology-explorer', 'anchor', 'focus', 12);
+INSERT INTO pack_interactive_05_topology_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-topology-explorer', 'topology', 'rebalance', 13);
+INSERT INTO pack_interactive_05_topology_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-topology-explorer', 'zone', 'route', 14);
+INSERT INTO pack_interactive_05_topology_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-topology-explorer', 'monitor', 'stitch', 15);
+INSERT INTO pack_interactive_05_topology_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-topology-explorer', 'surface', 'project', 16);
+INSERT INTO pack_interactive_05_topology_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-topology-explorer', 'arrangement', 'arrange', 17);
+INSERT INTO pack_interactive_05_topology_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-topology-explorer', 'anchor', 'focus', 1);
+INSERT INTO pack_interactive_05_topology_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-topology-explorer', 'topology', 'rebalance', 2);
+INSERT INTO pack_interactive_05_topology_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-topology-explorer', 'zone', 'route', 3);
+INSERT INTO pack_interactive_05_topology_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-topology-explorer', 'monitor', 'stitch', 4);
+INSERT INTO pack_interactive_05_topology_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-topology-explorer', 'surface', 'project', 5);
+INSERT INTO pack_interactive_05_topology_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-topology-explorer', 'arrangement', 'arrange', 6);
+INSERT INTO pack_interactive_05_topology_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-topology-explorer', 'anchor', 'focus', 7);
+INSERT INTO pack_interactive_05_topology_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-topology-explorer', 'topology', 'rebalance', 8);
+INSERT INTO pack_interactive_05_topology_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-topology-explorer', 'zone', 'route', 9);
+INSERT INTO pack_interactive_05_topology_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-topology-explorer', 'monitor', 'stitch', 10);
+INSERT INTO pack_interactive_05_topology_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-topology-explorer', 'surface', 'project', 11);
+INSERT INTO pack_interactive_05_topology_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-topology-explorer', 'arrangement', 'arrange', 12);
+INSERT INTO pack_interactive_05_topology_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-topology-explorer', 'anchor', 'focus', 13);
+INSERT INTO pack_interactive_05_topology_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-topology-explorer', 'topology', 'rebalance', 14);
+INSERT INTO pack_interactive_05_topology_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-topology-explorer', 'zone', 'route', 15);
+INSERT INTO pack_interactive_05_topology_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-topology-explorer', 'monitor', 'stitch', 16);
+INSERT INTO pack_interactive_05_topology_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-topology-explorer', 'surface', 'project', 17);
+INSERT INTO pack_interactive_05_topology_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-topology-explorer', 'arrangement', 'arrange', 1);
+INSERT INTO pack_interactive_05_topology_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-topology-explorer', 'anchor', 'focus', 2);
+INSERT INTO pack_interactive_05_topology_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-topology-explorer', 'topology', 'rebalance', 3);
+INSERT INTO pack_interactive_05_topology_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-topology-explorer', 'zone', 'route', 4);
+INSERT INTO pack_interactive_05_topology_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-topology-explorer', 'monitor', 'stitch', 5);
+INSERT INTO pack_interactive_05_topology_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-topology-explorer', 'surface', 'project', 6);
+INSERT INTO pack_interactive_05_topology_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-topology-explorer', 'arrangement', 'arrange', 7);
+INSERT INTO pack_interactive_05_topology_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-topology-explorer', 'anchor', 'focus', 8);
+INSERT INTO pack_interactive_05_topology_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-topology-explorer', 'topology', 'rebalance', 9);
+INSERT INTO pack_interactive_05_topology_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-topology-explorer', 'zone', 'route', 10);
+INSERT INTO pack_interactive_05_topology_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-topology-explorer', 'monitor', 'stitch', 11);
+INSERT INTO pack_interactive_05_topology_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-topology-explorer', 'surface', 'project', 12);
+INSERT INTO pack_interactive_05_topology_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-topology-explorer', 'arrangement', 'arrange', 13);
+INSERT INTO pack_interactive_05_topology_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-topology-explorer', 'anchor', 'focus', 14);
+INSERT INTO pack_interactive_05_topology_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-topology-explorer', 'topology', 'rebalance', 15);
+INSERT INTO pack_interactive_05_topology_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-topology-explorer', 'zone', 'route', 16);
+INSERT INTO pack_interactive_05_topology_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-topology-explorer', 'monitor', 'stitch', 17);
+INSERT INTO pack_interactive_05_topology_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-topology-explorer', 'surface', 'project', 1);
+INSERT INTO pack_interactive_05_topology_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-topology-explorer', 'arrangement', 'arrange', 2);
+INSERT INTO pack_interactive_05_topology_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-topology-explorer', 'anchor', 'focus', 3);
+INSERT INTO pack_interactive_05_topology_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-topology-explorer', 'topology', 'rebalance', 4);
+INSERT INTO pack_interactive_05_topology_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-topology-explorer', 'zone', 'route', 5);
+INSERT INTO pack_interactive_05_topology_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-topology-explorer', 'monitor', 'stitch', 6);
+INSERT INTO pack_interactive_05_topology_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-topology-explorer', 'surface', 'project', 7);
+INSERT INTO pack_interactive_05_topology_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-topology-explorer', 'arrangement', 'arrange', 8);
+INSERT INTO pack_interactive_05_topology_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-topology-explorer', 'anchor', 'focus', 9);
+INSERT INTO pack_interactive_05_topology_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-topology-explorer', 'topology', 'rebalance', 10);
+INSERT INTO pack_interactive_05_topology_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-topology-explorer', 'zone', 'route', 11);
+INSERT INTO pack_interactive_05_topology_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-topology-explorer', 'monitor', 'stitch', 12);
+INSERT INTO pack_interactive_05_topology_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-topology-explorer', 'surface', 'project', 13);
+INSERT INTO pack_interactive_05_topology_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-topology-explorer', 'arrangement', 'arrange', 14);
+INSERT INTO pack_interactive_05_topology_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-topology-explorer', 'anchor', 'focus', 15);
+INSERT INTO pack_interactive_05_topology_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-topology-explorer', 'topology', 'rebalance', 16);
+INSERT INTO pack_interactive_05_topology_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-topology-explorer', 'zone', 'route', 17);
+INSERT INTO pack_interactive_05_topology_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-topology-explorer', 'monitor', 'stitch', 1);
+INSERT INTO pack_interactive_05_topology_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-topology-explorer', 'surface', 'project', 2);
+INSERT INTO pack_interactive_05_topology_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-topology-explorer', 'arrangement', 'arrange', 3);
+INSERT INTO pack_interactive_05_topology_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-topology-explorer', 'anchor', 'focus', 4);
+INSERT INTO pack_interactive_05_topology_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-topology-explorer', 'topology', 'rebalance', 5);
+INSERT INTO pack_interactive_05_topology_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-topology-explorer', 'zone', 'route', 6);
+INSERT INTO pack_interactive_05_topology_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-topology-explorer', 'monitor', 'stitch', 7);
+INSERT INTO pack_interactive_05_topology_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-topology-explorer', 'surface', 'project', 8);
+INSERT INTO pack_interactive_05_topology_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-topology-explorer', 'arrangement', 'arrange', 9);
+INSERT INTO pack_interactive_05_topology_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-topology-explorer', 'anchor', 'focus', 10);
+INSERT INTO pack_interactive_05_topology_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-topology-explorer', 'topology', 'rebalance', 11);
+INSERT INTO pack_interactive_05_topology_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-topology-explorer', 'zone', 'route', 12);

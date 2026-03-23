@@ -1,0 +1,157 @@
+{
+  "packId": "provider-05-affinity-provider",
+  "rules": [
+    {
+      "id": "provider-05-affinity-provider-03-000",
+      "handler": "SyntheticScale.WindowDisplayPolicy.Provider05AffinityProvider.Services.TopologyService00",
+      "strategy": "SyntheticScale.WindowDisplayPolicy.Provider05AffinityProvider.Strategies.TopologyStrategy00",
+      "action": "rebalance",
+      "priority": 1,
+      "enabled": false
+    },
+    {
+      "id": "provider-05-affinity-provider-03-001",
+      "handler": "SyntheticScale.WindowDisplayPolicy.Provider05AffinityProvider.Services.ZoneService01",
+      "strategy": "SyntheticScale.WindowDisplayPolicy.Provider05AffinityProvider.Strategies.ZoneStrategy01",
+      "action": "route",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "provider-05-affinity-provider-03-002",
+      "handler": "SyntheticScale.WindowDisplayPolicy.Provider05AffinityProvider.Services.MonitorService02",
+      "strategy": "SyntheticScale.WindowDisplayPolicy.Provider05AffinityProvider.Strategies.MonitorStrategy02",
+      "action": "stitch",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "provider-05-affinity-provider-03-003",
+      "handler": "SyntheticScale.WindowDisplayPolicy.Provider05AffinityProvider.Services.SurfaceService03",
+      "strategy": "SyntheticScale.WindowDisplayPolicy.Provider05AffinityProvider.Strategies.SurfaceStrategy03",
+      "action": "project",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "provider-05-affinity-provider-03-004",
+      "handler": "SyntheticScale.WindowDisplayPolicy.Provider05AffinityProvider.Services.ArrangementService04",
+      "strategy": "SyntheticScale.WindowDisplayPolicy.Provider05AffinityProvider.Strategies.ArrangementStrategy04",
+      "action": "arrange",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "provider-05-affinity-provider-03-005",
+      "handler": "SyntheticScale.WindowDisplayPolicy.Provider05AffinityProvider.Services.AnchorService05",
+      "strategy": "SyntheticScale.WindowDisplayPolicy.Provider05AffinityProvider.Strategies.AnchorStrategy05",
+      "action": "focus",
+      "priority": 6,
+      "enabled": false
+    },
+    {
+      "id": "provider-05-affinity-provider-03-006",
+      "handler": "SyntheticScale.WindowDisplayPolicy.Provider05AffinityProvider.Services.TopologyService06",
+      "strategy": "SyntheticScale.WindowDisplayPolicy.Provider05AffinityProvider.Strategies.TopologyStrategy06",
+      "action": "rebalance",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "provider-05-affinity-provider-03-007",
+      "handler": "SyntheticScale.WindowDisplayPolicy.Provider05AffinityProvider.Services.ZoneService07",
+      "strategy": "SyntheticScale.WindowDisplayPolicy.Provider05AffinityProvider.Strategies.ZoneStrategy07",
+      "action": "route",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "provider-05-affinity-provider-03-008",
+      "handler": "SyntheticScale.WindowDisplayPolicy.Provider05AffinityProvider.Services.MonitorService08",
+      "strategy": "SyntheticScale.WindowDisplayPolicy.Provider05AffinityProvider.Strategies.MonitorStrategy08",
+      "action": "stitch",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "provider-05-affinity-provider-03-009",
+      "handler": "SyntheticScale.WindowDisplayPolicy.Provider05AffinityProvider.Services.SurfaceService09",
+      "strategy": "SyntheticScale.WindowDisplayPolicy.Provider05AffinityProvider.Strategies.SurfaceStrategy09",
+      "action": "project",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "provider-05-affinity-provider-03-010",
+      "handler": "SyntheticScale.WindowDisplayPolicy.Provider05AffinityProvider.Services.ArrangementService10",
+      "strategy": "SyntheticScale.WindowDisplayPolicy.Provider05AffinityProvider.Strategies.ArrangementStrategy10",
+      "action": "arrange",
+      "priority": 4,
+      "enabled": false
+    },
+    {
+      "id": "provider-05-affinity-provider-03-011",
+      "handler": "SyntheticScale.WindowDisplayPolicy.Provider05AffinityProvider.Services.AnchorService11",
+      "strategy": "SyntheticScale.WindowDisplayPolicy.Provider05AffinityProvider.Strategies.AnchorStrategy11",
+      "action": "focus",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "provider-05-affinity-provider-03-012",
+      "handler": "SyntheticScale.WindowDisplayPolicy.Provider05AffinityProvider.Services.TopologyService12",
+      "strategy": "SyntheticScale.WindowDisplayPolicy.Provider05AffinityProvider.Strategies.TopologyStrategy12",
+      "action": "rebalance",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "provider-05-affinity-provider-03-013",
+      "handler": "SyntheticScale.WindowDisplayPolicy.Provider05AffinityProvider.Services.ZoneService13",
+      "strategy": "SyntheticScale.WindowDisplayPolicy.Provider05AffinityProvider.Strategies.ZoneStrategy13",
+      "action": "route",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "provider-05-affinity-provider-03-014",
+      "handler": "SyntheticScale.WindowDisplayPolicy.Provider05AffinityProvider.Services.MonitorService14",
+      "strategy": "SyntheticScale.WindowDisplayPolicy.Provider05AffinityProvider.Strategies.MonitorStrategy14",
+      "action": "stitch",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "provider-05-affinity-provider-03-015",
+      "handler": "SyntheticScale.WindowDisplayPolicy.Provider05AffinityProvider.Services.SurfaceService15",
+      "strategy": "SyntheticScale.WindowDisplayPolicy.Provider05AffinityProvider.Strategies.SurfaceStrategy15",
+      "action": "project",
+      "priority": 2,
+      "enabled": false
+    },
+    {
+      "id": "provider-05-affinity-provider-03-016",
+      "handler": "SyntheticScale.WindowDisplayPolicy.Provider05AffinityProvider.Services.ArrangementService16",
+      "strategy": "SyntheticScale.WindowDisplayPolicy.Provider05AffinityProvider.Strategies.ArrangementStrategy16",
+      "action": "arrange",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "provider-05-affinity-provider-03-017",
+      "handler": "SyntheticScale.WindowDisplayPolicy.Provider05AffinityProvider.Services.AnchorService17",
+      "strategy": "SyntheticScale.WindowDisplayPolicy.Provider05AffinityProvider.Strategies.AnchorStrategy17",
+      "action": "focus",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "provider-05-affinity-provider-03-018",
+      "handler": "SyntheticScale.WindowDisplayPolicy.Provider05AffinityProvider.Services.TopologyService18",
+      "strategy": "SyntheticScale.WindowDisplayPolicy.Provider05AffinityProvider.Strategies.TopologyStrategy18",
+      "action": "rebalance",
+      "priority": 5,
+      "enabled": true
+    }
+  ]
+}

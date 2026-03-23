@@ -1,0 +1,119 @@
+{
+  "contract": "PackManifest",
+  "schemaVersion": "1.0",
+  "suite": "WindowDisplayPolicy",
+  "packId": "provider-02-policy-catalog",
+  "displayName": "Provider 02 Policy Catalog",
+  "description": "Provider 02 Policy Catalog handles window zoning, display policy, focus coordination, and monitor topology flows centered on display, focus, policy.",
+  "archetype": "ProviderPack",
+  "integrationMode": "isolated",
+  "sizeBudget": {
+    "targetFiles": 250,
+    "targetLines": 105000
+  },
+  "domainNouns": [
+    "Display",
+    "Focus",
+    "Policy",
+    "Topology",
+    "Zone",
+    "Monitor"
+  ],
+  "behaviors": [
+    "focus",
+    "zone",
+    "pin",
+    "rebalance",
+    "route",
+    "stitch"
+  ],
+  "inheritanceTree": {
+    "csharp": [
+      "PackAgentBase<TContext, TResult>",
+      "ExecutionCoordinatorBase",
+      "PipelineStrategyBase<TState>"
+    ],
+    "native": [
+      "pack_runtime_state",
+      "pack_provider_vtable",
+      "pack_module_adapter"
+    ]
+  },
+  "settings": [
+    {
+      "name": "displayPolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how display data is processed during focus flows."
+    },
+    {
+      "name": "focusPolicy",
+      "type": "int",
+      "default": 13,
+      "description": "Controls how focus data is processed during zone flows."
+    },
+    {
+      "name": "policyPolicy",
+      "type": "string",
+      "default": "policy",
+      "description": "Controls how policy data is processed during pin flows."
+    },
+    {
+      "name": "topologyPolicy",
+      "type": "enum",
+      "default": "TopologyMode",
+      "description": "Controls how topology data is processed during rebalance flows."
+    },
+    {
+      "name": "zonePolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how zone data is processed during route flows."
+    },
+    {
+      "name": "monitorPolicy",
+      "type": "int",
+      "default": 17,
+      "description": "Controls how monitor data is processed during stitch flows."
+    }
+  ],
+  "resources": [
+    "DisplayResource",
+    "FocusResource",
+    "PolicyResource",
+    "TopologyResource",
+    "ZoneResource",
+    "MonitorResource"
+  ],
+  "dependencies": [
+    "windowdisplaypolicy.shared.contracts",
+    "windowdisplaypolicy.shared.telemetry",
+    "provider-01-display-provider"
+  ],
+  "tests": [
+    "Validate display reconciliation under focus flows",
+    "Validate focus reconciliation under zone flows",
+    "Validate policy reconciliation under pin flows",
+    "Validate topology reconciliation under rebalance flows"
+  ],
+  "schemas": [
+    "DisplaySchema",
+    "FocusSchema",
+    "PolicySchema",
+    "TopologySchema"
+  ],
+  "generatedArtifacts": {
+    "expectedFiles": 250,
+    "targetLines": 105000,
+    "templateRef": "templates/ProviderPack.template.json",
+    "graphStressors": [
+      "duplicate-type-names",
+      "partial-classes",
+      "generic-repositories",
+      "xaml-code-behind",
+      "com-style-idl",
+      "schema-to-code-links",
+      "test-production-mirror"
+    ]
+  }
+}

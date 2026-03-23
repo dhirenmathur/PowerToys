@@ -1,0 +1,739 @@
+<catalog name="toolchain-06-affinity-compiler-workflow-110" namespace="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler">
+  <entry id="0000" noun="zone" verb="route">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Services.ZoneService00" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Strategies.ZoneStrategy00" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Telemetry.ZoneSignal00" />
+    <resource key="Zone.Resource.00" culture="en-US" />
+    <steps>
+      <step order="1" action="route" />
+      <step order="2" action="validate-zone" />
+      <step order="3" action="commit-zone" />
+    </steps>
+  </entry>
+  <entry id="0001" noun="monitor" verb="stitch">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Services.MonitorService01" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Strategies.MonitorStrategy01" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Telemetry.MonitorSignal01" />
+    <resource key="Monitor.Resource.01" culture="en-US" />
+    <steps>
+      <step order="1" action="stitch" />
+      <step order="2" action="validate-monitor" />
+      <step order="3" action="commit-monitor" />
+    </steps>
+  </entry>
+  <entry id="0002" noun="surface" verb="project">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Services.SurfaceService02" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Strategies.SurfaceStrategy02" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Telemetry.SurfaceSignal02" />
+    <resource key="Surface.Resource.02" culture="en-US" />
+    <steps>
+      <step order="1" action="project" />
+      <step order="2" action="validate-surface" />
+      <step order="3" action="commit-surface" />
+    </steps>
+  </entry>
+  <entry id="0003" noun="arrangement" verb="arrange">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Services.ArrangementService03" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Strategies.ArrangementStrategy03" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Telemetry.ArrangementSignal03" />
+    <resource key="Arrangement.Resource.03" culture="en-US" />
+    <steps>
+      <step order="1" action="arrange" />
+      <step order="2" action="validate-arrangement" />
+      <step order="3" action="commit-arrangement" />
+    </steps>
+  </entry>
+  <entry id="0004" noun="anchor" verb="focus">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Services.AnchorService04" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Strategies.AnchorStrategy04" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Telemetry.AnchorSignal04" />
+    <resource key="Anchor.Resource.04" culture="en-US" />
+    <steps>
+      <step order="1" action="focus" />
+      <step order="2" action="validate-anchor" />
+      <step order="3" action="commit-anchor" />
+    </steps>
+  </entry>
+  <entry id="0005" noun="affinity" verb="zone">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Services.AffinityService05" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Strategies.AffinityStrategy05" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Telemetry.AffinitySignal05" />
+    <resource key="Affinity.Resource.05" culture="en-US" />
+    <steps>
+      <step order="1" action="zone" />
+      <step order="2" action="validate-affinity" />
+      <step order="3" action="commit-affinity" />
+    </steps>
+  </entry>
+  <entry id="0006" noun="zone" verb="route">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Services.ZoneService06" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Strategies.ZoneStrategy06" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Telemetry.ZoneSignal06" />
+    <resource key="Zone.Resource.06" culture="en-US" />
+    <steps>
+      <step order="1" action="route" />
+      <step order="2" action="validate-zone" />
+      <step order="3" action="commit-zone" />
+    </steps>
+  </entry>
+  <entry id="0007" noun="monitor" verb="stitch">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Services.MonitorService07" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Strategies.MonitorStrategy07" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Telemetry.MonitorSignal07" />
+    <resource key="Monitor.Resource.07" culture="en-US" />
+    <steps>
+      <step order="1" action="stitch" />
+      <step order="2" action="validate-monitor" />
+      <step order="3" action="commit-monitor" />
+    </steps>
+  </entry>
+  <entry id="0008" noun="surface" verb="project">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Services.SurfaceService08" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Strategies.SurfaceStrategy08" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Telemetry.SurfaceSignal08" />
+    <resource key="Surface.Resource.08" culture="en-US" />
+    <steps>
+      <step order="1" action="project" />
+      <step order="2" action="validate-surface" />
+      <step order="3" action="commit-surface" />
+    </steps>
+  </entry>
+  <entry id="0009" noun="arrangement" verb="arrange">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Services.ArrangementService09" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Strategies.ArrangementStrategy09" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Telemetry.ArrangementSignal09" />
+    <resource key="Arrangement.Resource.09" culture="en-US" />
+    <steps>
+      <step order="1" action="arrange" />
+      <step order="2" action="validate-arrangement" />
+      <step order="3" action="commit-arrangement" />
+    </steps>
+  </entry>
+  <entry id="0010" noun="anchor" verb="focus">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Services.AnchorService10" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Strategies.AnchorStrategy10" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Telemetry.AnchorSignal10" />
+    <resource key="Anchor.Resource.10" culture="en-US" />
+    <steps>
+      <step order="1" action="focus" />
+      <step order="2" action="validate-anchor" />
+      <step order="3" action="commit-anchor" />
+    </steps>
+  </entry>
+  <entry id="0011" noun="affinity" verb="zone">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Services.AffinityService11" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Strategies.AffinityStrategy11" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Telemetry.AffinitySignal11" />
+    <resource key="Affinity.Resource.11" culture="en-US" />
+    <steps>
+      <step order="1" action="zone" />
+      <step order="2" action="validate-affinity" />
+      <step order="3" action="commit-affinity" />
+    </steps>
+  </entry>
+  <entry id="0012" noun="zone" verb="route">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Services.ZoneService12" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Strategies.ZoneStrategy12" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Telemetry.ZoneSignal12" />
+    <resource key="Zone.Resource.12" culture="en-US" />
+    <steps>
+      <step order="1" action="route" />
+      <step order="2" action="validate-zone" />
+      <step order="3" action="commit-zone" />
+    </steps>
+  </entry>
+  <entry id="0013" noun="monitor" verb="stitch">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Services.MonitorService13" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Strategies.MonitorStrategy13" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Telemetry.MonitorSignal13" />
+    <resource key="Monitor.Resource.13" culture="en-US" />
+    <steps>
+      <step order="1" action="stitch" />
+      <step order="2" action="validate-monitor" />
+      <step order="3" action="commit-monitor" />
+    </steps>
+  </entry>
+  <entry id="0014" noun="surface" verb="project">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Services.SurfaceService14" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Strategies.SurfaceStrategy14" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Telemetry.SurfaceSignal14" />
+    <resource key="Surface.Resource.14" culture="en-US" />
+    <steps>
+      <step order="1" action="project" />
+      <step order="2" action="validate-surface" />
+      <step order="3" action="commit-surface" />
+    </steps>
+  </entry>
+  <entry id="0015" noun="arrangement" verb="arrange">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Services.ArrangementService15" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Strategies.ArrangementStrategy15" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Telemetry.ArrangementSignal15" />
+    <resource key="Arrangement.Resource.15" culture="en-US" />
+    <steps>
+      <step order="1" action="arrange" />
+      <step order="2" action="validate-arrangement" />
+      <step order="3" action="commit-arrangement" />
+    </steps>
+  </entry>
+  <entry id="0016" noun="anchor" verb="focus">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Services.AnchorService16" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Strategies.AnchorStrategy16" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Telemetry.AnchorSignal16" />
+    <resource key="Anchor.Resource.16" culture="en-US" />
+    <steps>
+      <step order="1" action="focus" />
+      <step order="2" action="validate-anchor" />
+      <step order="3" action="commit-anchor" />
+    </steps>
+  </entry>
+  <entry id="0017" noun="affinity" verb="zone">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Services.AffinityService17" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Strategies.AffinityStrategy17" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Telemetry.AffinitySignal17" />
+    <resource key="Affinity.Resource.17" culture="en-US" />
+    <steps>
+      <step order="1" action="zone" />
+      <step order="2" action="validate-affinity" />
+      <step order="3" action="commit-affinity" />
+    </steps>
+  </entry>
+  <entry id="0018" noun="zone" verb="route">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Services.ZoneService18" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Strategies.ZoneStrategy18" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Telemetry.ZoneSignal18" />
+    <resource key="Zone.Resource.18" culture="en-US" />
+    <steps>
+      <step order="1" action="route" />
+      <step order="2" action="validate-zone" />
+      <step order="3" action="commit-zone" />
+    </steps>
+  </entry>
+  <entry id="0019" noun="monitor" verb="stitch">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Services.MonitorService19" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Strategies.MonitorStrategy19" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Telemetry.MonitorSignal19" />
+    <resource key="Monitor.Resource.19" culture="en-US" />
+    <steps>
+      <step order="1" action="stitch" />
+      <step order="2" action="validate-monitor" />
+      <step order="3" action="commit-monitor" />
+    </steps>
+  </entry>
+  <entry id="0020" noun="surface" verb="project">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Services.SurfaceService20" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Strategies.SurfaceStrategy20" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Telemetry.SurfaceSignal20" />
+    <resource key="Surface.Resource.20" culture="en-US" />
+    <steps>
+      <step order="1" action="project" />
+      <step order="2" action="validate-surface" />
+      <step order="3" action="commit-surface" />
+    </steps>
+  </entry>
+  <entry id="0021" noun="arrangement" verb="arrange">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Services.ArrangementService21" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Strategies.ArrangementStrategy21" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Telemetry.ArrangementSignal21" />
+    <resource key="Arrangement.Resource.21" culture="en-US" />
+    <steps>
+      <step order="1" action="arrange" />
+      <step order="2" action="validate-arrangement" />
+      <step order="3" action="commit-arrangement" />
+    </steps>
+  </entry>
+  <entry id="0022" noun="anchor" verb="focus">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Services.AnchorService22" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Strategies.AnchorStrategy22" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Telemetry.AnchorSignal22" />
+    <resource key="Anchor.Resource.22" culture="en-US" />
+    <steps>
+      <step order="1" action="focus" />
+      <step order="2" action="validate-anchor" />
+      <step order="3" action="commit-anchor" />
+    </steps>
+  </entry>
+  <entry id="0023" noun="affinity" verb="zone">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Services.AffinityService23" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Strategies.AffinityStrategy23" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Telemetry.AffinitySignal23" />
+    <resource key="Affinity.Resource.23" culture="en-US" />
+    <steps>
+      <step order="1" action="zone" />
+      <step order="2" action="validate-affinity" />
+      <step order="3" action="commit-affinity" />
+    </steps>
+  </entry>
+  <entry id="0024" noun="zone" verb="route">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Services.ZoneService24" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Strategies.ZoneStrategy24" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Telemetry.ZoneSignal24" />
+    <resource key="Zone.Resource.24" culture="en-US" />
+    <steps>
+      <step order="1" action="route" />
+      <step order="2" action="validate-zone" />
+      <step order="3" action="commit-zone" />
+    </steps>
+  </entry>
+  <entry id="0025" noun="monitor" verb="stitch">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Services.MonitorService25" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Strategies.MonitorStrategy25" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Telemetry.MonitorSignal25" />
+    <resource key="Monitor.Resource.25" culture="en-US" />
+    <steps>
+      <step order="1" action="stitch" />
+      <step order="2" action="validate-monitor" />
+      <step order="3" action="commit-monitor" />
+    </steps>
+  </entry>
+  <entry id="0026" noun="surface" verb="project">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Services.SurfaceService26" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Strategies.SurfaceStrategy26" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Telemetry.SurfaceSignal26" />
+    <resource key="Surface.Resource.26" culture="en-US" />
+    <steps>
+      <step order="1" action="project" />
+      <step order="2" action="validate-surface" />
+      <step order="3" action="commit-surface" />
+    </steps>
+  </entry>
+  <entry id="0027" noun="arrangement" verb="arrange">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Services.ArrangementService27" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Strategies.ArrangementStrategy27" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Telemetry.ArrangementSignal27" />
+    <resource key="Arrangement.Resource.27" culture="en-US" />
+    <steps>
+      <step order="1" action="arrange" />
+      <step order="2" action="validate-arrangement" />
+      <step order="3" action="commit-arrangement" />
+    </steps>
+  </entry>
+  <entry id="0028" noun="anchor" verb="focus">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Services.AnchorService28" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Strategies.AnchorStrategy28" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Telemetry.AnchorSignal28" />
+    <resource key="Anchor.Resource.28" culture="en-US" />
+    <steps>
+      <step order="1" action="focus" />
+      <step order="2" action="validate-anchor" />
+      <step order="3" action="commit-anchor" />
+    </steps>
+  </entry>
+  <entry id="0029" noun="affinity" verb="zone">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Services.AffinityService29" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Strategies.AffinityStrategy29" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Telemetry.AffinitySignal29" />
+    <resource key="Affinity.Resource.29" culture="en-US" />
+    <steps>
+      <step order="1" action="zone" />
+      <step order="2" action="validate-affinity" />
+      <step order="3" action="commit-affinity" />
+    </steps>
+  </entry>
+  <entry id="0030" noun="zone" verb="route">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Services.ZoneService30" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Strategies.ZoneStrategy30" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Telemetry.ZoneSignal30" />
+    <resource key="Zone.Resource.30" culture="en-US" />
+    <steps>
+      <step order="1" action="route" />
+      <step order="2" action="validate-zone" />
+      <step order="3" action="commit-zone" />
+    </steps>
+  </entry>
+  <entry id="0031" noun="monitor" verb="stitch">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Services.MonitorService31" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Strategies.MonitorStrategy31" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Telemetry.MonitorSignal31" />
+    <resource key="Monitor.Resource.31" culture="en-US" />
+    <steps>
+      <step order="1" action="stitch" />
+      <step order="2" action="validate-monitor" />
+      <step order="3" action="commit-monitor" />
+    </steps>
+  </entry>
+  <entry id="0032" noun="surface" verb="project">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Services.SurfaceService32" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Strategies.SurfaceStrategy32" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Telemetry.SurfaceSignal32" />
+    <resource key="Surface.Resource.32" culture="en-US" />
+    <steps>
+      <step order="1" action="project" />
+      <step order="2" action="validate-surface" />
+      <step order="3" action="commit-surface" />
+    </steps>
+  </entry>
+  <entry id="0033" noun="arrangement" verb="arrange">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Services.ArrangementService33" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Strategies.ArrangementStrategy33" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Telemetry.ArrangementSignal33" />
+    <resource key="Arrangement.Resource.33" culture="en-US" />
+    <steps>
+      <step order="1" action="arrange" />
+      <step order="2" action="validate-arrangement" />
+      <step order="3" action="commit-arrangement" />
+    </steps>
+  </entry>
+  <entry id="0034" noun="anchor" verb="focus">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Services.AnchorService34" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Strategies.AnchorStrategy34" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Telemetry.AnchorSignal34" />
+    <resource key="Anchor.Resource.34" culture="en-US" />
+    <steps>
+      <step order="1" action="focus" />
+      <step order="2" action="validate-anchor" />
+      <step order="3" action="commit-anchor" />
+    </steps>
+  </entry>
+  <entry id="0035" noun="affinity" verb="zone">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Services.AffinityService35" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Strategies.AffinityStrategy35" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Telemetry.AffinitySignal35" />
+    <resource key="Affinity.Resource.35" culture="en-US" />
+    <steps>
+      <step order="1" action="zone" />
+      <step order="2" action="validate-affinity" />
+      <step order="3" action="commit-affinity" />
+    </steps>
+  </entry>
+  <entry id="0036" noun="zone" verb="route">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Services.ZoneService36" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Strategies.ZoneStrategy36" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Telemetry.ZoneSignal36" />
+    <resource key="Zone.Resource.36" culture="en-US" />
+    <steps>
+      <step order="1" action="route" />
+      <step order="2" action="validate-zone" />
+      <step order="3" action="commit-zone" />
+    </steps>
+  </entry>
+  <entry id="0037" noun="monitor" verb="stitch">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Services.MonitorService37" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Strategies.MonitorStrategy37" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Telemetry.MonitorSignal37" />
+    <resource key="Monitor.Resource.37" culture="en-US" />
+    <steps>
+      <step order="1" action="stitch" />
+      <step order="2" action="validate-monitor" />
+      <step order="3" action="commit-monitor" />
+    </steps>
+  </entry>
+  <entry id="0038" noun="surface" verb="project">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Services.SurfaceService38" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Strategies.SurfaceStrategy38" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Telemetry.SurfaceSignal38" />
+    <resource key="Surface.Resource.38" culture="en-US" />
+    <steps>
+      <step order="1" action="project" />
+      <step order="2" action="validate-surface" />
+      <step order="3" action="commit-surface" />
+    </steps>
+  </entry>
+  <entry id="0039" noun="arrangement" verb="arrange">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Services.ArrangementService39" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Strategies.ArrangementStrategy39" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Telemetry.ArrangementSignal39" />
+    <resource key="Arrangement.Resource.39" culture="en-US" />
+    <steps>
+      <step order="1" action="arrange" />
+      <step order="2" action="validate-arrangement" />
+      <step order="3" action="commit-arrangement" />
+    </steps>
+  </entry>
+  <entry id="0040" noun="anchor" verb="focus">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Services.AnchorService40" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Strategies.AnchorStrategy40" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Telemetry.AnchorSignal40" />
+    <resource key="Anchor.Resource.40" culture="en-US" />
+    <steps>
+      <step order="1" action="focus" />
+      <step order="2" action="validate-anchor" />
+      <step order="3" action="commit-anchor" />
+    </steps>
+  </entry>
+  <entry id="0041" noun="affinity" verb="zone">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Services.AffinityService41" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Strategies.AffinityStrategy41" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Telemetry.AffinitySignal41" />
+    <resource key="Affinity.Resource.41" culture="en-US" />
+    <steps>
+      <step order="1" action="zone" />
+      <step order="2" action="validate-affinity" />
+      <step order="3" action="commit-affinity" />
+    </steps>
+  </entry>
+  <entry id="0042" noun="zone" verb="route">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Services.ZoneService42" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Strategies.ZoneStrategy42" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Telemetry.ZoneSignal42" />
+    <resource key="Zone.Resource.42" culture="en-US" />
+    <steps>
+      <step order="1" action="route" />
+      <step order="2" action="validate-zone" />
+      <step order="3" action="commit-zone" />
+    </steps>
+  </entry>
+  <entry id="0043" noun="monitor" verb="stitch">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Services.MonitorService43" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Strategies.MonitorStrategy43" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Telemetry.MonitorSignal43" />
+    <resource key="Monitor.Resource.43" culture="en-US" />
+    <steps>
+      <step order="1" action="stitch" />
+      <step order="2" action="validate-monitor" />
+      <step order="3" action="commit-monitor" />
+    </steps>
+  </entry>
+  <entry id="0044" noun="surface" verb="project">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Services.SurfaceService44" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Strategies.SurfaceStrategy44" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Telemetry.SurfaceSignal44" />
+    <resource key="Surface.Resource.44" culture="en-US" />
+    <steps>
+      <step order="1" action="project" />
+      <step order="2" action="validate-surface" />
+      <step order="3" action="commit-surface" />
+    </steps>
+  </entry>
+  <entry id="0045" noun="arrangement" verb="arrange">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Services.ArrangementService45" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Strategies.ArrangementStrategy45" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Telemetry.ArrangementSignal45" />
+    <resource key="Arrangement.Resource.45" culture="en-US" />
+    <steps>
+      <step order="1" action="arrange" />
+      <step order="2" action="validate-arrangement" />
+      <step order="3" action="commit-arrangement" />
+    </steps>
+  </entry>
+  <entry id="0046" noun="anchor" verb="focus">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Services.AnchorService46" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Strategies.AnchorStrategy46" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Telemetry.AnchorSignal46" />
+    <resource key="Anchor.Resource.46" culture="en-US" />
+    <steps>
+      <step order="1" action="focus" />
+      <step order="2" action="validate-anchor" />
+      <step order="3" action="commit-anchor" />
+    </steps>
+  </entry>
+  <entry id="0047" noun="affinity" verb="zone">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Services.AffinityService47" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Strategies.AffinityStrategy47" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Telemetry.AffinitySignal47" />
+    <resource key="Affinity.Resource.47" culture="en-US" />
+    <steps>
+      <step order="1" action="zone" />
+      <step order="2" action="validate-affinity" />
+      <step order="3" action="commit-affinity" />
+    </steps>
+  </entry>
+  <entry id="0048" noun="zone" verb="route">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Services.ZoneService48" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Strategies.ZoneStrategy48" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Telemetry.ZoneSignal48" />
+    <resource key="Zone.Resource.48" culture="en-US" />
+    <steps>
+      <step order="1" action="route" />
+      <step order="2" action="validate-zone" />
+      <step order="3" action="commit-zone" />
+    </steps>
+  </entry>
+  <entry id="0049" noun="monitor" verb="stitch">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Services.MonitorService49" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Strategies.MonitorStrategy49" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Telemetry.MonitorSignal49" />
+    <resource key="Monitor.Resource.49" culture="en-US" />
+    <steps>
+      <step order="1" action="stitch" />
+      <step order="2" action="validate-monitor" />
+      <step order="3" action="commit-monitor" />
+    </steps>
+  </entry>
+  <entry id="0050" noun="surface" verb="project">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Services.SurfaceService50" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Strategies.SurfaceStrategy50" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Telemetry.SurfaceSignal50" />
+    <resource key="Surface.Resource.50" culture="en-US" />
+    <steps>
+      <step order="1" action="project" />
+      <step order="2" action="validate-surface" />
+      <step order="3" action="commit-surface" />
+    </steps>
+  </entry>
+  <entry id="0051" noun="arrangement" verb="arrange">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Services.ArrangementService51" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Strategies.ArrangementStrategy51" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Telemetry.ArrangementSignal51" />
+    <resource key="Arrangement.Resource.51" culture="en-US" />
+    <steps>
+      <step order="1" action="arrange" />
+      <step order="2" action="validate-arrangement" />
+      <step order="3" action="commit-arrangement" />
+    </steps>
+  </entry>
+  <entry id="0052" noun="anchor" verb="focus">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Services.AnchorService52" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Strategies.AnchorStrategy52" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Telemetry.AnchorSignal52" />
+    <resource key="Anchor.Resource.52" culture="en-US" />
+    <steps>
+      <step order="1" action="focus" />
+      <step order="2" action="validate-anchor" />
+      <step order="3" action="commit-anchor" />
+    </steps>
+  </entry>
+  <entry id="0053" noun="affinity" verb="zone">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Services.AffinityService53" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Strategies.AffinityStrategy53" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Telemetry.AffinitySignal53" />
+    <resource key="Affinity.Resource.53" culture="en-US" />
+    <steps>
+      <step order="1" action="zone" />
+      <step order="2" action="validate-affinity" />
+      <step order="3" action="commit-affinity" />
+    </steps>
+  </entry>
+  <entry id="0054" noun="zone" verb="route">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Services.ZoneService54" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Strategies.ZoneStrategy54" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Telemetry.ZoneSignal54" />
+    <resource key="Zone.Resource.54" culture="en-US" />
+    <steps>
+      <step order="1" action="route" />
+      <step order="2" action="validate-zone" />
+      <step order="3" action="commit-zone" />
+    </steps>
+  </entry>
+  <entry id="0055" noun="monitor" verb="stitch">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Services.MonitorService55" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Strategies.MonitorStrategy55" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Telemetry.MonitorSignal55" />
+    <resource key="Monitor.Resource.55" culture="en-US" />
+    <steps>
+      <step order="1" action="stitch" />
+      <step order="2" action="validate-monitor" />
+      <step order="3" action="commit-monitor" />
+    </steps>
+  </entry>
+  <entry id="0056" noun="surface" verb="project">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Services.SurfaceService56" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Strategies.SurfaceStrategy56" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Telemetry.SurfaceSignal56" />
+    <resource key="Surface.Resource.56" culture="en-US" />
+    <steps>
+      <step order="1" action="project" />
+      <step order="2" action="validate-surface" />
+      <step order="3" action="commit-surface" />
+    </steps>
+  </entry>
+  <entry id="0057" noun="arrangement" verb="arrange">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Services.ArrangementService57" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Strategies.ArrangementStrategy57" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Telemetry.ArrangementSignal57" />
+    <resource key="Arrangement.Resource.57" culture="en-US" />
+    <steps>
+      <step order="1" action="arrange" />
+      <step order="2" action="validate-arrangement" />
+      <step order="3" action="commit-arrangement" />
+    </steps>
+  </entry>
+  <entry id="0058" noun="anchor" verb="focus">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Services.AnchorService58" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Strategies.AnchorStrategy58" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Telemetry.AnchorSignal58" />
+    <resource key="Anchor.Resource.58" culture="en-US" />
+    <steps>
+      <step order="1" action="focus" />
+      <step order="2" action="validate-anchor" />
+      <step order="3" action="commit-anchor" />
+    </steps>
+  </entry>
+  <entry id="0059" noun="affinity" verb="zone">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Services.AffinityService59" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Strategies.AffinityStrategy59" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Telemetry.AffinitySignal59" />
+    <resource key="Affinity.Resource.59" culture="en-US" />
+    <steps>
+      <step order="1" action="zone" />
+      <step order="2" action="validate-affinity" />
+      <step order="3" action="commit-affinity" />
+    </steps>
+  </entry>
+  <entry id="0060" noun="zone" verb="route">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Services.ZoneService60" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Strategies.ZoneStrategy60" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Telemetry.ZoneSignal60" />
+    <resource key="Zone.Resource.60" culture="en-US" />
+    <steps>
+      <step order="1" action="route" />
+      <step order="2" action="validate-zone" />
+      <step order="3" action="commit-zone" />
+    </steps>
+  </entry>
+  <entry id="0061" noun="monitor" verb="stitch">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Services.MonitorService61" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Strategies.MonitorStrategy61" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Telemetry.MonitorSignal61" />
+    <resource key="Monitor.Resource.61" culture="en-US" />
+    <steps>
+      <step order="1" action="stitch" />
+      <step order="2" action="validate-monitor" />
+      <step order="3" action="commit-monitor" />
+    </steps>
+  </entry>
+  <entry id="0062" noun="surface" verb="project">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Services.SurfaceService62" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Strategies.SurfaceStrategy62" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Telemetry.SurfaceSignal62" />
+    <resource key="Surface.Resource.62" culture="en-US" />
+    <steps>
+      <step order="1" action="project" />
+      <step order="2" action="validate-surface" />
+      <step order="3" action="commit-surface" />
+    </steps>
+  </entry>
+  <entry id="0063" noun="arrangement" verb="arrange">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Services.ArrangementService63" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Strategies.ArrangementStrategy63" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Telemetry.ArrangementSignal63" />
+    <resource key="Arrangement.Resource.63" culture="en-US" />
+    <steps>
+      <step order="1" action="arrange" />
+      <step order="2" action="validate-arrangement" />
+      <step order="3" action="commit-arrangement" />
+    </steps>
+  </entry>
+  <entry id="0064" noun="anchor" verb="focus">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Services.AnchorService64" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Strategies.AnchorStrategy64" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Telemetry.AnchorSignal64" />
+    <resource key="Anchor.Resource.64" culture="en-US" />
+    <steps>
+      <step order="1" action="focus" />
+      <step order="2" action="validate-anchor" />
+      <step order="3" action="commit-anchor" />
+    </steps>
+  </entry>
+  <entry id="0065" noun="affinity" verb="zone">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Services.AffinityService65" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Strategies.AffinityStrategy65" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Telemetry.AffinitySignal65" />
+    <resource key="Affinity.Resource.65" culture="en-US" />
+    <steps>
+      <step order="1" action="zone" />
+      <step order="2" action="validate-affinity" />
+      <step order="3" action="commit-affinity" />
+    </steps>
+  </entry>
+  <entry id="0066" noun="zone" verb="route">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Services.ZoneService66" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Strategies.ZoneStrategy66" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Toolchain06AffinityCompiler.Telemetry.ZoneSignal66" />
+    <resource key="Zone.Resource.66" culture="en-US" />
+    <steps>
+      <step order="1" action="route" />
+      <step order="2" action="validate-zone" />
+      <step order="3" action="commit-zone" />
+    </steps>
+  </entry>
+</catalog>

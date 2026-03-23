@@ -1,0 +1,739 @@
+<catalog name="interactive-05-topology-explorer-manifest-027" namespace="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer">
+  <entry id="0000" noun="topology" verb="rebalance">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Services.TopologyService00" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Strategies.TopologyStrategy00" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Telemetry.TopologySignal00" />
+    <resource key="Topology.Resource.00" culture="en-US" />
+    <steps>
+      <step order="1" action="rebalance" />
+      <step order="2" action="validate-topology" />
+      <step order="3" action="commit-topology" />
+    </steps>
+  </entry>
+  <entry id="0001" noun="zone" verb="route">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Services.ZoneService01" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Strategies.ZoneStrategy01" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Telemetry.ZoneSignal01" />
+    <resource key="Zone.Resource.01" culture="en-US" />
+    <steps>
+      <step order="1" action="route" />
+      <step order="2" action="validate-zone" />
+      <step order="3" action="commit-zone" />
+    </steps>
+  </entry>
+  <entry id="0002" noun="monitor" verb="stitch">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Services.MonitorService02" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Strategies.MonitorStrategy02" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Telemetry.MonitorSignal02" />
+    <resource key="Monitor.Resource.02" culture="en-US" />
+    <steps>
+      <step order="1" action="stitch" />
+      <step order="2" action="validate-monitor" />
+      <step order="3" action="commit-monitor" />
+    </steps>
+  </entry>
+  <entry id="0003" noun="surface" verb="project">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Services.SurfaceService03" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Strategies.SurfaceStrategy03" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Telemetry.SurfaceSignal03" />
+    <resource key="Surface.Resource.03" culture="en-US" />
+    <steps>
+      <step order="1" action="project" />
+      <step order="2" action="validate-surface" />
+      <step order="3" action="commit-surface" />
+    </steps>
+  </entry>
+  <entry id="0004" noun="arrangement" verb="arrange">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Services.ArrangementService04" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Strategies.ArrangementStrategy04" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Telemetry.ArrangementSignal04" />
+    <resource key="Arrangement.Resource.04" culture="en-US" />
+    <steps>
+      <step order="1" action="arrange" />
+      <step order="2" action="validate-arrangement" />
+      <step order="3" action="commit-arrangement" />
+    </steps>
+  </entry>
+  <entry id="0005" noun="anchor" verb="focus">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Services.AnchorService05" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Strategies.AnchorStrategy05" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Telemetry.AnchorSignal05" />
+    <resource key="Anchor.Resource.05" culture="en-US" />
+    <steps>
+      <step order="1" action="focus" />
+      <step order="2" action="validate-anchor" />
+      <step order="3" action="commit-anchor" />
+    </steps>
+  </entry>
+  <entry id="0006" noun="topology" verb="rebalance">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Services.TopologyService06" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Strategies.TopologyStrategy06" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Telemetry.TopologySignal06" />
+    <resource key="Topology.Resource.06" culture="en-US" />
+    <steps>
+      <step order="1" action="rebalance" />
+      <step order="2" action="validate-topology" />
+      <step order="3" action="commit-topology" />
+    </steps>
+  </entry>
+  <entry id="0007" noun="zone" verb="route">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Services.ZoneService07" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Strategies.ZoneStrategy07" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Telemetry.ZoneSignal07" />
+    <resource key="Zone.Resource.07" culture="en-US" />
+    <steps>
+      <step order="1" action="route" />
+      <step order="2" action="validate-zone" />
+      <step order="3" action="commit-zone" />
+    </steps>
+  </entry>
+  <entry id="0008" noun="monitor" verb="stitch">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Services.MonitorService08" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Strategies.MonitorStrategy08" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Telemetry.MonitorSignal08" />
+    <resource key="Monitor.Resource.08" culture="en-US" />
+    <steps>
+      <step order="1" action="stitch" />
+      <step order="2" action="validate-monitor" />
+      <step order="3" action="commit-monitor" />
+    </steps>
+  </entry>
+  <entry id="0009" noun="surface" verb="project">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Services.SurfaceService09" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Strategies.SurfaceStrategy09" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Telemetry.SurfaceSignal09" />
+    <resource key="Surface.Resource.09" culture="en-US" />
+    <steps>
+      <step order="1" action="project" />
+      <step order="2" action="validate-surface" />
+      <step order="3" action="commit-surface" />
+    </steps>
+  </entry>
+  <entry id="0010" noun="arrangement" verb="arrange">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Services.ArrangementService10" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Strategies.ArrangementStrategy10" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Telemetry.ArrangementSignal10" />
+    <resource key="Arrangement.Resource.10" culture="en-US" />
+    <steps>
+      <step order="1" action="arrange" />
+      <step order="2" action="validate-arrangement" />
+      <step order="3" action="commit-arrangement" />
+    </steps>
+  </entry>
+  <entry id="0011" noun="anchor" verb="focus">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Services.AnchorService11" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Strategies.AnchorStrategy11" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Telemetry.AnchorSignal11" />
+    <resource key="Anchor.Resource.11" culture="en-US" />
+    <steps>
+      <step order="1" action="focus" />
+      <step order="2" action="validate-anchor" />
+      <step order="3" action="commit-anchor" />
+    </steps>
+  </entry>
+  <entry id="0012" noun="topology" verb="rebalance">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Services.TopologyService12" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Strategies.TopologyStrategy12" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Telemetry.TopologySignal12" />
+    <resource key="Topology.Resource.12" culture="en-US" />
+    <steps>
+      <step order="1" action="rebalance" />
+      <step order="2" action="validate-topology" />
+      <step order="3" action="commit-topology" />
+    </steps>
+  </entry>
+  <entry id="0013" noun="zone" verb="route">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Services.ZoneService13" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Strategies.ZoneStrategy13" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Telemetry.ZoneSignal13" />
+    <resource key="Zone.Resource.13" culture="en-US" />
+    <steps>
+      <step order="1" action="route" />
+      <step order="2" action="validate-zone" />
+      <step order="3" action="commit-zone" />
+    </steps>
+  </entry>
+  <entry id="0014" noun="monitor" verb="stitch">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Services.MonitorService14" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Strategies.MonitorStrategy14" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Telemetry.MonitorSignal14" />
+    <resource key="Monitor.Resource.14" culture="en-US" />
+    <steps>
+      <step order="1" action="stitch" />
+      <step order="2" action="validate-monitor" />
+      <step order="3" action="commit-monitor" />
+    </steps>
+  </entry>
+  <entry id="0015" noun="surface" verb="project">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Services.SurfaceService15" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Strategies.SurfaceStrategy15" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Telemetry.SurfaceSignal15" />
+    <resource key="Surface.Resource.15" culture="en-US" />
+    <steps>
+      <step order="1" action="project" />
+      <step order="2" action="validate-surface" />
+      <step order="3" action="commit-surface" />
+    </steps>
+  </entry>
+  <entry id="0016" noun="arrangement" verb="arrange">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Services.ArrangementService16" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Strategies.ArrangementStrategy16" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Telemetry.ArrangementSignal16" />
+    <resource key="Arrangement.Resource.16" culture="en-US" />
+    <steps>
+      <step order="1" action="arrange" />
+      <step order="2" action="validate-arrangement" />
+      <step order="3" action="commit-arrangement" />
+    </steps>
+  </entry>
+  <entry id="0017" noun="anchor" verb="focus">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Services.AnchorService17" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Strategies.AnchorStrategy17" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Telemetry.AnchorSignal17" />
+    <resource key="Anchor.Resource.17" culture="en-US" />
+    <steps>
+      <step order="1" action="focus" />
+      <step order="2" action="validate-anchor" />
+      <step order="3" action="commit-anchor" />
+    </steps>
+  </entry>
+  <entry id="0018" noun="topology" verb="rebalance">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Services.TopologyService18" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Strategies.TopologyStrategy18" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Telemetry.TopologySignal18" />
+    <resource key="Topology.Resource.18" culture="en-US" />
+    <steps>
+      <step order="1" action="rebalance" />
+      <step order="2" action="validate-topology" />
+      <step order="3" action="commit-topology" />
+    </steps>
+  </entry>
+  <entry id="0019" noun="zone" verb="route">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Services.ZoneService19" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Strategies.ZoneStrategy19" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Telemetry.ZoneSignal19" />
+    <resource key="Zone.Resource.19" culture="en-US" />
+    <steps>
+      <step order="1" action="route" />
+      <step order="2" action="validate-zone" />
+      <step order="3" action="commit-zone" />
+    </steps>
+  </entry>
+  <entry id="0020" noun="monitor" verb="stitch">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Services.MonitorService20" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Strategies.MonitorStrategy20" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Telemetry.MonitorSignal20" />
+    <resource key="Monitor.Resource.20" culture="en-US" />
+    <steps>
+      <step order="1" action="stitch" />
+      <step order="2" action="validate-monitor" />
+      <step order="3" action="commit-monitor" />
+    </steps>
+  </entry>
+  <entry id="0021" noun="surface" verb="project">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Services.SurfaceService21" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Strategies.SurfaceStrategy21" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Telemetry.SurfaceSignal21" />
+    <resource key="Surface.Resource.21" culture="en-US" />
+    <steps>
+      <step order="1" action="project" />
+      <step order="2" action="validate-surface" />
+      <step order="3" action="commit-surface" />
+    </steps>
+  </entry>
+  <entry id="0022" noun="arrangement" verb="arrange">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Services.ArrangementService22" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Strategies.ArrangementStrategy22" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Telemetry.ArrangementSignal22" />
+    <resource key="Arrangement.Resource.22" culture="en-US" />
+    <steps>
+      <step order="1" action="arrange" />
+      <step order="2" action="validate-arrangement" />
+      <step order="3" action="commit-arrangement" />
+    </steps>
+  </entry>
+  <entry id="0023" noun="anchor" verb="focus">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Services.AnchorService23" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Strategies.AnchorStrategy23" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Telemetry.AnchorSignal23" />
+    <resource key="Anchor.Resource.23" culture="en-US" />
+    <steps>
+      <step order="1" action="focus" />
+      <step order="2" action="validate-anchor" />
+      <step order="3" action="commit-anchor" />
+    </steps>
+  </entry>
+  <entry id="0024" noun="topology" verb="rebalance">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Services.TopologyService24" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Strategies.TopologyStrategy24" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Telemetry.TopologySignal24" />
+    <resource key="Topology.Resource.24" culture="en-US" />
+    <steps>
+      <step order="1" action="rebalance" />
+      <step order="2" action="validate-topology" />
+      <step order="3" action="commit-topology" />
+    </steps>
+  </entry>
+  <entry id="0025" noun="zone" verb="route">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Services.ZoneService25" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Strategies.ZoneStrategy25" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Telemetry.ZoneSignal25" />
+    <resource key="Zone.Resource.25" culture="en-US" />
+    <steps>
+      <step order="1" action="route" />
+      <step order="2" action="validate-zone" />
+      <step order="3" action="commit-zone" />
+    </steps>
+  </entry>
+  <entry id="0026" noun="monitor" verb="stitch">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Services.MonitorService26" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Strategies.MonitorStrategy26" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Telemetry.MonitorSignal26" />
+    <resource key="Monitor.Resource.26" culture="en-US" />
+    <steps>
+      <step order="1" action="stitch" />
+      <step order="2" action="validate-monitor" />
+      <step order="3" action="commit-monitor" />
+    </steps>
+  </entry>
+  <entry id="0027" noun="surface" verb="project">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Services.SurfaceService27" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Strategies.SurfaceStrategy27" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Telemetry.SurfaceSignal27" />
+    <resource key="Surface.Resource.27" culture="en-US" />
+    <steps>
+      <step order="1" action="project" />
+      <step order="2" action="validate-surface" />
+      <step order="3" action="commit-surface" />
+    </steps>
+  </entry>
+  <entry id="0028" noun="arrangement" verb="arrange">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Services.ArrangementService28" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Strategies.ArrangementStrategy28" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Telemetry.ArrangementSignal28" />
+    <resource key="Arrangement.Resource.28" culture="en-US" />
+    <steps>
+      <step order="1" action="arrange" />
+      <step order="2" action="validate-arrangement" />
+      <step order="3" action="commit-arrangement" />
+    </steps>
+  </entry>
+  <entry id="0029" noun="anchor" verb="focus">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Services.AnchorService29" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Strategies.AnchorStrategy29" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Telemetry.AnchorSignal29" />
+    <resource key="Anchor.Resource.29" culture="en-US" />
+    <steps>
+      <step order="1" action="focus" />
+      <step order="2" action="validate-anchor" />
+      <step order="3" action="commit-anchor" />
+    </steps>
+  </entry>
+  <entry id="0030" noun="topology" verb="rebalance">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Services.TopologyService30" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Strategies.TopologyStrategy30" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Telemetry.TopologySignal30" />
+    <resource key="Topology.Resource.30" culture="en-US" />
+    <steps>
+      <step order="1" action="rebalance" />
+      <step order="2" action="validate-topology" />
+      <step order="3" action="commit-topology" />
+    </steps>
+  </entry>
+  <entry id="0031" noun="zone" verb="route">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Services.ZoneService31" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Strategies.ZoneStrategy31" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Telemetry.ZoneSignal31" />
+    <resource key="Zone.Resource.31" culture="en-US" />
+    <steps>
+      <step order="1" action="route" />
+      <step order="2" action="validate-zone" />
+      <step order="3" action="commit-zone" />
+    </steps>
+  </entry>
+  <entry id="0032" noun="monitor" verb="stitch">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Services.MonitorService32" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Strategies.MonitorStrategy32" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Telemetry.MonitorSignal32" />
+    <resource key="Monitor.Resource.32" culture="en-US" />
+    <steps>
+      <step order="1" action="stitch" />
+      <step order="2" action="validate-monitor" />
+      <step order="3" action="commit-monitor" />
+    </steps>
+  </entry>
+  <entry id="0033" noun="surface" verb="project">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Services.SurfaceService33" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Strategies.SurfaceStrategy33" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Telemetry.SurfaceSignal33" />
+    <resource key="Surface.Resource.33" culture="en-US" />
+    <steps>
+      <step order="1" action="project" />
+      <step order="2" action="validate-surface" />
+      <step order="3" action="commit-surface" />
+    </steps>
+  </entry>
+  <entry id="0034" noun="arrangement" verb="arrange">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Services.ArrangementService34" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Strategies.ArrangementStrategy34" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Telemetry.ArrangementSignal34" />
+    <resource key="Arrangement.Resource.34" culture="en-US" />
+    <steps>
+      <step order="1" action="arrange" />
+      <step order="2" action="validate-arrangement" />
+      <step order="3" action="commit-arrangement" />
+    </steps>
+  </entry>
+  <entry id="0035" noun="anchor" verb="focus">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Services.AnchorService35" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Strategies.AnchorStrategy35" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Telemetry.AnchorSignal35" />
+    <resource key="Anchor.Resource.35" culture="en-US" />
+    <steps>
+      <step order="1" action="focus" />
+      <step order="2" action="validate-anchor" />
+      <step order="3" action="commit-anchor" />
+    </steps>
+  </entry>
+  <entry id="0036" noun="topology" verb="rebalance">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Services.TopologyService36" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Strategies.TopologyStrategy36" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Telemetry.TopologySignal36" />
+    <resource key="Topology.Resource.36" culture="en-US" />
+    <steps>
+      <step order="1" action="rebalance" />
+      <step order="2" action="validate-topology" />
+      <step order="3" action="commit-topology" />
+    </steps>
+  </entry>
+  <entry id="0037" noun="zone" verb="route">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Services.ZoneService37" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Strategies.ZoneStrategy37" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Telemetry.ZoneSignal37" />
+    <resource key="Zone.Resource.37" culture="en-US" />
+    <steps>
+      <step order="1" action="route" />
+      <step order="2" action="validate-zone" />
+      <step order="3" action="commit-zone" />
+    </steps>
+  </entry>
+  <entry id="0038" noun="monitor" verb="stitch">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Services.MonitorService38" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Strategies.MonitorStrategy38" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Telemetry.MonitorSignal38" />
+    <resource key="Monitor.Resource.38" culture="en-US" />
+    <steps>
+      <step order="1" action="stitch" />
+      <step order="2" action="validate-monitor" />
+      <step order="3" action="commit-monitor" />
+    </steps>
+  </entry>
+  <entry id="0039" noun="surface" verb="project">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Services.SurfaceService39" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Strategies.SurfaceStrategy39" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Telemetry.SurfaceSignal39" />
+    <resource key="Surface.Resource.39" culture="en-US" />
+    <steps>
+      <step order="1" action="project" />
+      <step order="2" action="validate-surface" />
+      <step order="3" action="commit-surface" />
+    </steps>
+  </entry>
+  <entry id="0040" noun="arrangement" verb="arrange">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Services.ArrangementService40" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Strategies.ArrangementStrategy40" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Telemetry.ArrangementSignal40" />
+    <resource key="Arrangement.Resource.40" culture="en-US" />
+    <steps>
+      <step order="1" action="arrange" />
+      <step order="2" action="validate-arrangement" />
+      <step order="3" action="commit-arrangement" />
+    </steps>
+  </entry>
+  <entry id="0041" noun="anchor" verb="focus">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Services.AnchorService41" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Strategies.AnchorStrategy41" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Telemetry.AnchorSignal41" />
+    <resource key="Anchor.Resource.41" culture="en-US" />
+    <steps>
+      <step order="1" action="focus" />
+      <step order="2" action="validate-anchor" />
+      <step order="3" action="commit-anchor" />
+    </steps>
+  </entry>
+  <entry id="0042" noun="topology" verb="rebalance">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Services.TopologyService42" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Strategies.TopologyStrategy42" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Telemetry.TopologySignal42" />
+    <resource key="Topology.Resource.42" culture="en-US" />
+    <steps>
+      <step order="1" action="rebalance" />
+      <step order="2" action="validate-topology" />
+      <step order="3" action="commit-topology" />
+    </steps>
+  </entry>
+  <entry id="0043" noun="zone" verb="route">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Services.ZoneService43" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Strategies.ZoneStrategy43" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Telemetry.ZoneSignal43" />
+    <resource key="Zone.Resource.43" culture="en-US" />
+    <steps>
+      <step order="1" action="route" />
+      <step order="2" action="validate-zone" />
+      <step order="3" action="commit-zone" />
+    </steps>
+  </entry>
+  <entry id="0044" noun="monitor" verb="stitch">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Services.MonitorService44" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Strategies.MonitorStrategy44" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Telemetry.MonitorSignal44" />
+    <resource key="Monitor.Resource.44" culture="en-US" />
+    <steps>
+      <step order="1" action="stitch" />
+      <step order="2" action="validate-monitor" />
+      <step order="3" action="commit-monitor" />
+    </steps>
+  </entry>
+  <entry id="0045" noun="surface" verb="project">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Services.SurfaceService45" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Strategies.SurfaceStrategy45" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Telemetry.SurfaceSignal45" />
+    <resource key="Surface.Resource.45" culture="en-US" />
+    <steps>
+      <step order="1" action="project" />
+      <step order="2" action="validate-surface" />
+      <step order="3" action="commit-surface" />
+    </steps>
+  </entry>
+  <entry id="0046" noun="arrangement" verb="arrange">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Services.ArrangementService46" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Strategies.ArrangementStrategy46" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Telemetry.ArrangementSignal46" />
+    <resource key="Arrangement.Resource.46" culture="en-US" />
+    <steps>
+      <step order="1" action="arrange" />
+      <step order="2" action="validate-arrangement" />
+      <step order="3" action="commit-arrangement" />
+    </steps>
+  </entry>
+  <entry id="0047" noun="anchor" verb="focus">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Services.AnchorService47" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Strategies.AnchorStrategy47" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Telemetry.AnchorSignal47" />
+    <resource key="Anchor.Resource.47" culture="en-US" />
+    <steps>
+      <step order="1" action="focus" />
+      <step order="2" action="validate-anchor" />
+      <step order="3" action="commit-anchor" />
+    </steps>
+  </entry>
+  <entry id="0048" noun="topology" verb="rebalance">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Services.TopologyService48" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Strategies.TopologyStrategy48" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Telemetry.TopologySignal48" />
+    <resource key="Topology.Resource.48" culture="en-US" />
+    <steps>
+      <step order="1" action="rebalance" />
+      <step order="2" action="validate-topology" />
+      <step order="3" action="commit-topology" />
+    </steps>
+  </entry>
+  <entry id="0049" noun="zone" verb="route">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Services.ZoneService49" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Strategies.ZoneStrategy49" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Telemetry.ZoneSignal49" />
+    <resource key="Zone.Resource.49" culture="en-US" />
+    <steps>
+      <step order="1" action="route" />
+      <step order="2" action="validate-zone" />
+      <step order="3" action="commit-zone" />
+    </steps>
+  </entry>
+  <entry id="0050" noun="monitor" verb="stitch">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Services.MonitorService50" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Strategies.MonitorStrategy50" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Telemetry.MonitorSignal50" />
+    <resource key="Monitor.Resource.50" culture="en-US" />
+    <steps>
+      <step order="1" action="stitch" />
+      <step order="2" action="validate-monitor" />
+      <step order="3" action="commit-monitor" />
+    </steps>
+  </entry>
+  <entry id="0051" noun="surface" verb="project">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Services.SurfaceService51" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Strategies.SurfaceStrategy51" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Telemetry.SurfaceSignal51" />
+    <resource key="Surface.Resource.51" culture="en-US" />
+    <steps>
+      <step order="1" action="project" />
+      <step order="2" action="validate-surface" />
+      <step order="3" action="commit-surface" />
+    </steps>
+  </entry>
+  <entry id="0052" noun="arrangement" verb="arrange">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Services.ArrangementService52" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Strategies.ArrangementStrategy52" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Telemetry.ArrangementSignal52" />
+    <resource key="Arrangement.Resource.52" culture="en-US" />
+    <steps>
+      <step order="1" action="arrange" />
+      <step order="2" action="validate-arrangement" />
+      <step order="3" action="commit-arrangement" />
+    </steps>
+  </entry>
+  <entry id="0053" noun="anchor" verb="focus">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Services.AnchorService53" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Strategies.AnchorStrategy53" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Telemetry.AnchorSignal53" />
+    <resource key="Anchor.Resource.53" culture="en-US" />
+    <steps>
+      <step order="1" action="focus" />
+      <step order="2" action="validate-anchor" />
+      <step order="3" action="commit-anchor" />
+    </steps>
+  </entry>
+  <entry id="0054" noun="topology" verb="rebalance">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Services.TopologyService54" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Strategies.TopologyStrategy54" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Telemetry.TopologySignal54" />
+    <resource key="Topology.Resource.54" culture="en-US" />
+    <steps>
+      <step order="1" action="rebalance" />
+      <step order="2" action="validate-topology" />
+      <step order="3" action="commit-topology" />
+    </steps>
+  </entry>
+  <entry id="0055" noun="zone" verb="route">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Services.ZoneService55" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Strategies.ZoneStrategy55" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Telemetry.ZoneSignal55" />
+    <resource key="Zone.Resource.55" culture="en-US" />
+    <steps>
+      <step order="1" action="route" />
+      <step order="2" action="validate-zone" />
+      <step order="3" action="commit-zone" />
+    </steps>
+  </entry>
+  <entry id="0056" noun="monitor" verb="stitch">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Services.MonitorService56" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Strategies.MonitorStrategy56" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Telemetry.MonitorSignal56" />
+    <resource key="Monitor.Resource.56" culture="en-US" />
+    <steps>
+      <step order="1" action="stitch" />
+      <step order="2" action="validate-monitor" />
+      <step order="3" action="commit-monitor" />
+    </steps>
+  </entry>
+  <entry id="0057" noun="surface" verb="project">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Services.SurfaceService57" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Strategies.SurfaceStrategy57" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Telemetry.SurfaceSignal57" />
+    <resource key="Surface.Resource.57" culture="en-US" />
+    <steps>
+      <step order="1" action="project" />
+      <step order="2" action="validate-surface" />
+      <step order="3" action="commit-surface" />
+    </steps>
+  </entry>
+  <entry id="0058" noun="arrangement" verb="arrange">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Services.ArrangementService58" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Strategies.ArrangementStrategy58" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Telemetry.ArrangementSignal58" />
+    <resource key="Arrangement.Resource.58" culture="en-US" />
+    <steps>
+      <step order="1" action="arrange" />
+      <step order="2" action="validate-arrangement" />
+      <step order="3" action="commit-arrangement" />
+    </steps>
+  </entry>
+  <entry id="0059" noun="anchor" verb="focus">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Services.AnchorService59" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Strategies.AnchorStrategy59" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Telemetry.AnchorSignal59" />
+    <resource key="Anchor.Resource.59" culture="en-US" />
+    <steps>
+      <step order="1" action="focus" />
+      <step order="2" action="validate-anchor" />
+      <step order="3" action="commit-anchor" />
+    </steps>
+  </entry>
+  <entry id="0060" noun="topology" verb="rebalance">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Services.TopologyService60" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Strategies.TopologyStrategy60" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Telemetry.TopologySignal60" />
+    <resource key="Topology.Resource.60" culture="en-US" />
+    <steps>
+      <step order="1" action="rebalance" />
+      <step order="2" action="validate-topology" />
+      <step order="3" action="commit-topology" />
+    </steps>
+  </entry>
+  <entry id="0061" noun="zone" verb="route">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Services.ZoneService61" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Strategies.ZoneStrategy61" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Telemetry.ZoneSignal61" />
+    <resource key="Zone.Resource.61" culture="en-US" />
+    <steps>
+      <step order="1" action="route" />
+      <step order="2" action="validate-zone" />
+      <step order="3" action="commit-zone" />
+    </steps>
+  </entry>
+  <entry id="0062" noun="monitor" verb="stitch">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Services.MonitorService62" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Strategies.MonitorStrategy62" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Telemetry.MonitorSignal62" />
+    <resource key="Monitor.Resource.62" culture="en-US" />
+    <steps>
+      <step order="1" action="stitch" />
+      <step order="2" action="validate-monitor" />
+      <step order="3" action="commit-monitor" />
+    </steps>
+  </entry>
+  <entry id="0063" noun="surface" verb="project">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Services.SurfaceService63" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Strategies.SurfaceStrategy63" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Telemetry.SurfaceSignal63" />
+    <resource key="Surface.Resource.63" culture="en-US" />
+    <steps>
+      <step order="1" action="project" />
+      <step order="2" action="validate-surface" />
+      <step order="3" action="commit-surface" />
+    </steps>
+  </entry>
+  <entry id="0064" noun="arrangement" verb="arrange">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Services.ArrangementService64" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Strategies.ArrangementStrategy64" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Telemetry.ArrangementSignal64" />
+    <resource key="Arrangement.Resource.64" culture="en-US" />
+    <steps>
+      <step order="1" action="arrange" />
+      <step order="2" action="validate-arrangement" />
+      <step order="3" action="commit-arrangement" />
+    </steps>
+  </entry>
+  <entry id="0065" noun="anchor" verb="focus">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Services.AnchorService65" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Strategies.AnchorStrategy65" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Telemetry.AnchorSignal65" />
+    <resource key="Anchor.Resource.65" culture="en-US" />
+    <steps>
+      <step order="1" action="focus" />
+      <step order="2" action="validate-anchor" />
+      <step order="3" action="commit-anchor" />
+    </steps>
+  </entry>
+  <entry id="0066" noun="topology" verb="rebalance">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Services.TopologyService66" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Strategies.TopologyStrategy66" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Interactive05TopologyExplorer.Telemetry.TopologySignal66" />
+    <resource key="Topology.Resource.66" culture="en-US" />
+    <steps>
+      <step order="1" action="rebalance" />
+      <step order="2" action="validate-topology" />
+      <step order="3" action="commit-topology" />
+    </steps>
+  </entry>
+</catalog>

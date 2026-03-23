@@ -1,0 +1,119 @@
+{
+  "contract": "PackManifest",
+  "schemaVersion": "1.0",
+  "suite": "WindowDisplayPolicy",
+  "packId": "provider-03-topology-resolver",
+  "displayName": "Provider 03 Topology Resolver",
+  "description": "Provider 03 Topology Resolver handles window zoning, display policy, focus coordination, and monitor topology flows centered on focus, policy, topology.",
+  "archetype": "ProviderPack",
+  "integrationMode": "isolated",
+  "sizeBudget": {
+    "targetFiles": 250,
+    "targetLines": 105000
+  },
+  "domainNouns": [
+    "Focus",
+    "Policy",
+    "Topology",
+    "Zone",
+    "Monitor",
+    "Surface"
+  ],
+  "behaviors": [
+    "zone",
+    "pin",
+    "rebalance",
+    "route",
+    "stitch",
+    "project"
+  ],
+  "inheritanceTree": {
+    "csharp": [
+      "PackAgentBase<TContext, TResult>",
+      "ExecutionCoordinatorBase",
+      "PipelineStrategyBase<TState>"
+    ],
+    "native": [
+      "pack_runtime_state",
+      "pack_provider_vtable",
+      "pack_module_adapter"
+    ]
+  },
+  "settings": [
+    {
+      "name": "focusPolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how focus data is processed during zone flows."
+    },
+    {
+      "name": "policyPolicy",
+      "type": "int",
+      "default": 13,
+      "description": "Controls how policy data is processed during pin flows."
+    },
+    {
+      "name": "topologyPolicy",
+      "type": "string",
+      "default": "topology",
+      "description": "Controls how topology data is processed during rebalance flows."
+    },
+    {
+      "name": "zonePolicy",
+      "type": "enum",
+      "default": "ZoneMode",
+      "description": "Controls how zone data is processed during route flows."
+    },
+    {
+      "name": "monitorPolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how monitor data is processed during stitch flows."
+    },
+    {
+      "name": "surfacePolicy",
+      "type": "int",
+      "default": 17,
+      "description": "Controls how surface data is processed during project flows."
+    }
+  ],
+  "resources": [
+    "FocusResource",
+    "PolicyResource",
+    "TopologyResource",
+    "ZoneResource",
+    "MonitorResource",
+    "SurfaceResource"
+  ],
+  "dependencies": [
+    "windowdisplaypolicy.shared.contracts",
+    "windowdisplaypolicy.shared.telemetry",
+    "provider-02-policy-catalog"
+  ],
+  "tests": [
+    "Validate focus reconciliation under zone flows",
+    "Validate policy reconciliation under pin flows",
+    "Validate topology reconciliation under rebalance flows",
+    "Validate zone reconciliation under route flows"
+  ],
+  "schemas": [
+    "FocusSchema",
+    "PolicySchema",
+    "TopologySchema",
+    "ZoneSchema"
+  ],
+  "generatedArtifacts": {
+    "expectedFiles": 250,
+    "targetLines": 105000,
+    "templateRef": "templates/ProviderPack.template.json",
+    "graphStressors": [
+      "duplicate-type-names",
+      "partial-classes",
+      "generic-repositories",
+      "xaml-code-behind",
+      "com-style-idl",
+      "schema-to-code-links",
+      "test-production-mirror"
+    ]
+  }
+}

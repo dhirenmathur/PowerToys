@@ -1,0 +1,88 @@
+CREATE TABLE IF NOT EXISTS pack_interactive_06_anchor_workbench_00 (
+    id INTEGER PRIMARY KEY,
+    pack_id TEXT NOT NULL,
+    noun TEXT NOT NULL,
+    verb TEXT NOT NULL,
+    weight INTEGER NOT NULL
+);
+
+INSERT INTO pack_interactive_06_anchor_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-anchor-workbench', 'zone', 'route', 1);
+INSERT INTO pack_interactive_06_anchor_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-anchor-workbench', 'monitor', 'stitch', 2);
+INSERT INTO pack_interactive_06_anchor_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-anchor-workbench', 'surface', 'project', 3);
+INSERT INTO pack_interactive_06_anchor_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-anchor-workbench', 'arrangement', 'arrange', 4);
+INSERT INTO pack_interactive_06_anchor_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-anchor-workbench', 'anchor', 'focus', 5);
+INSERT INTO pack_interactive_06_anchor_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-anchor-workbench', 'affinity', 'zone', 6);
+INSERT INTO pack_interactive_06_anchor_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-anchor-workbench', 'zone', 'route', 7);
+INSERT INTO pack_interactive_06_anchor_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-anchor-workbench', 'monitor', 'stitch', 8);
+INSERT INTO pack_interactive_06_anchor_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-anchor-workbench', 'surface', 'project', 9);
+INSERT INTO pack_interactive_06_anchor_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-anchor-workbench', 'arrangement', 'arrange', 10);
+INSERT INTO pack_interactive_06_anchor_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-anchor-workbench', 'anchor', 'focus', 11);
+INSERT INTO pack_interactive_06_anchor_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-anchor-workbench', 'affinity', 'zone', 12);
+INSERT INTO pack_interactive_06_anchor_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-anchor-workbench', 'zone', 'route', 13);
+INSERT INTO pack_interactive_06_anchor_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-anchor-workbench', 'monitor', 'stitch', 14);
+INSERT INTO pack_interactive_06_anchor_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-anchor-workbench', 'surface', 'project', 15);
+INSERT INTO pack_interactive_06_anchor_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-anchor-workbench', 'arrangement', 'arrange', 16);
+INSERT INTO pack_interactive_06_anchor_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-anchor-workbench', 'anchor', 'focus', 17);
+INSERT INTO pack_interactive_06_anchor_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-anchor-workbench', 'affinity', 'zone', 1);
+INSERT INTO pack_interactive_06_anchor_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-anchor-workbench', 'zone', 'route', 2);
+INSERT INTO pack_interactive_06_anchor_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-anchor-workbench', 'monitor', 'stitch', 3);
+INSERT INTO pack_interactive_06_anchor_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-anchor-workbench', 'surface', 'project', 4);
+INSERT INTO pack_interactive_06_anchor_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-anchor-workbench', 'arrangement', 'arrange', 5);
+INSERT INTO pack_interactive_06_anchor_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-anchor-workbench', 'anchor', 'focus', 6);
+INSERT INTO pack_interactive_06_anchor_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-anchor-workbench', 'affinity', 'zone', 7);
+INSERT INTO pack_interactive_06_anchor_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-anchor-workbench', 'zone', 'route', 8);
+INSERT INTO pack_interactive_06_anchor_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-anchor-workbench', 'monitor', 'stitch', 9);
+INSERT INTO pack_interactive_06_anchor_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-anchor-workbench', 'surface', 'project', 10);
+INSERT INTO pack_interactive_06_anchor_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-anchor-workbench', 'arrangement', 'arrange', 11);
+INSERT INTO pack_interactive_06_anchor_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-anchor-workbench', 'anchor', 'focus', 12);
+INSERT INTO pack_interactive_06_anchor_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-anchor-workbench', 'affinity', 'zone', 13);
+INSERT INTO pack_interactive_06_anchor_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-anchor-workbench', 'zone', 'route', 14);
+INSERT INTO pack_interactive_06_anchor_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-anchor-workbench', 'monitor', 'stitch', 15);
+INSERT INTO pack_interactive_06_anchor_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-anchor-workbench', 'surface', 'project', 16);
+INSERT INTO pack_interactive_06_anchor_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-anchor-workbench', 'arrangement', 'arrange', 17);
+INSERT INTO pack_interactive_06_anchor_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-anchor-workbench', 'anchor', 'focus', 1);
+INSERT INTO pack_interactive_06_anchor_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-anchor-workbench', 'affinity', 'zone', 2);
+INSERT INTO pack_interactive_06_anchor_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-anchor-workbench', 'zone', 'route', 3);
+INSERT INTO pack_interactive_06_anchor_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-anchor-workbench', 'monitor', 'stitch', 4);
+INSERT INTO pack_interactive_06_anchor_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-anchor-workbench', 'surface', 'project', 5);
+INSERT INTO pack_interactive_06_anchor_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-anchor-workbench', 'arrangement', 'arrange', 6);
+INSERT INTO pack_interactive_06_anchor_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-anchor-workbench', 'anchor', 'focus', 7);
+INSERT INTO pack_interactive_06_anchor_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-anchor-workbench', 'affinity', 'zone', 8);
+INSERT INTO pack_interactive_06_anchor_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-anchor-workbench', 'zone', 'route', 9);
+INSERT INTO pack_interactive_06_anchor_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-anchor-workbench', 'monitor', 'stitch', 10);
+INSERT INTO pack_interactive_06_anchor_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-anchor-workbench', 'surface', 'project', 11);
+INSERT INTO pack_interactive_06_anchor_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-anchor-workbench', 'arrangement', 'arrange', 12);
+INSERT INTO pack_interactive_06_anchor_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-anchor-workbench', 'anchor', 'focus', 13);
+INSERT INTO pack_interactive_06_anchor_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-anchor-workbench', 'affinity', 'zone', 14);
+INSERT INTO pack_interactive_06_anchor_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-anchor-workbench', 'zone', 'route', 15);
+INSERT INTO pack_interactive_06_anchor_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-anchor-workbench', 'monitor', 'stitch', 16);
+INSERT INTO pack_interactive_06_anchor_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-anchor-workbench', 'surface', 'project', 17);
+INSERT INTO pack_interactive_06_anchor_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-anchor-workbench', 'arrangement', 'arrange', 1);
+INSERT INTO pack_interactive_06_anchor_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-anchor-workbench', 'anchor', 'focus', 2);
+INSERT INTO pack_interactive_06_anchor_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-anchor-workbench', 'affinity', 'zone', 3);
+INSERT INTO pack_interactive_06_anchor_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-anchor-workbench', 'zone', 'route', 4);
+INSERT INTO pack_interactive_06_anchor_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-anchor-workbench', 'monitor', 'stitch', 5);
+INSERT INTO pack_interactive_06_anchor_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-anchor-workbench', 'surface', 'project', 6);
+INSERT INTO pack_interactive_06_anchor_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-anchor-workbench', 'arrangement', 'arrange', 7);
+INSERT INTO pack_interactive_06_anchor_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-anchor-workbench', 'anchor', 'focus', 8);
+INSERT INTO pack_interactive_06_anchor_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-anchor-workbench', 'affinity', 'zone', 9);
+INSERT INTO pack_interactive_06_anchor_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-anchor-workbench', 'zone', 'route', 10);
+INSERT INTO pack_interactive_06_anchor_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-anchor-workbench', 'monitor', 'stitch', 11);
+INSERT INTO pack_interactive_06_anchor_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-anchor-workbench', 'surface', 'project', 12);
+INSERT INTO pack_interactive_06_anchor_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-anchor-workbench', 'arrangement', 'arrange', 13);
+INSERT INTO pack_interactive_06_anchor_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-anchor-workbench', 'anchor', 'focus', 14);
+INSERT INTO pack_interactive_06_anchor_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-anchor-workbench', 'affinity', 'zone', 15);
+INSERT INTO pack_interactive_06_anchor_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-anchor-workbench', 'zone', 'route', 16);
+INSERT INTO pack_interactive_06_anchor_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-anchor-workbench', 'monitor', 'stitch', 17);
+INSERT INTO pack_interactive_06_anchor_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-anchor-workbench', 'surface', 'project', 1);
+INSERT INTO pack_interactive_06_anchor_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-anchor-workbench', 'arrangement', 'arrange', 2);
+INSERT INTO pack_interactive_06_anchor_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-anchor-workbench', 'anchor', 'focus', 3);
+INSERT INTO pack_interactive_06_anchor_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-anchor-workbench', 'affinity', 'zone', 4);
+INSERT INTO pack_interactive_06_anchor_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-anchor-workbench', 'zone', 'route', 5);
+INSERT INTO pack_interactive_06_anchor_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-anchor-workbench', 'monitor', 'stitch', 6);
+INSERT INTO pack_interactive_06_anchor_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-anchor-workbench', 'surface', 'project', 7);
+INSERT INTO pack_interactive_06_anchor_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-anchor-workbench', 'arrangement', 'arrange', 8);
+INSERT INTO pack_interactive_06_anchor_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-anchor-workbench', 'anchor', 'focus', 9);
+INSERT INTO pack_interactive_06_anchor_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-anchor-workbench', 'affinity', 'zone', 10);
+INSERT INTO pack_interactive_06_anchor_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-anchor-workbench', 'zone', 'route', 11);
+INSERT INTO pack_interactive_06_anchor_workbench_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-anchor-workbench', 'monitor', 'stitch', 12);

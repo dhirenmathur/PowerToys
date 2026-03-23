@@ -1,0 +1,88 @@
+CREATE TABLE IF NOT EXISTS pack_interactive_01_window_policy_studio_00 (
+    id INTEGER PRIMARY KEY,
+    pack_id TEXT NOT NULL,
+    noun TEXT NOT NULL,
+    verb TEXT NOT NULL,
+    weight INTEGER NOT NULL
+);
+
+INSERT INTO pack_interactive_01_window_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-window-policy-studio', 'window', 'arrange', 1);
+INSERT INTO pack_interactive_01_window_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-window-policy-studio', 'display', 'focus', 2);
+INSERT INTO pack_interactive_01_window_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-window-policy-studio', 'focus', 'zone', 3);
+INSERT INTO pack_interactive_01_window_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-window-policy-studio', 'policy', 'pin', 4);
+INSERT INTO pack_interactive_01_window_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-window-policy-studio', 'topology', 'rebalance', 5);
+INSERT INTO pack_interactive_01_window_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-window-policy-studio', 'zone', 'route', 6);
+INSERT INTO pack_interactive_01_window_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-window-policy-studio', 'window', 'arrange', 7);
+INSERT INTO pack_interactive_01_window_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-window-policy-studio', 'display', 'focus', 8);
+INSERT INTO pack_interactive_01_window_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-window-policy-studio', 'focus', 'zone', 9);
+INSERT INTO pack_interactive_01_window_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-window-policy-studio', 'policy', 'pin', 10);
+INSERT INTO pack_interactive_01_window_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-window-policy-studio', 'topology', 'rebalance', 11);
+INSERT INTO pack_interactive_01_window_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-window-policy-studio', 'zone', 'route', 12);
+INSERT INTO pack_interactive_01_window_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-window-policy-studio', 'window', 'arrange', 13);
+INSERT INTO pack_interactive_01_window_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-window-policy-studio', 'display', 'focus', 14);
+INSERT INTO pack_interactive_01_window_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-window-policy-studio', 'focus', 'zone', 15);
+INSERT INTO pack_interactive_01_window_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-window-policy-studio', 'policy', 'pin', 16);
+INSERT INTO pack_interactive_01_window_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-window-policy-studio', 'topology', 'rebalance', 17);
+INSERT INTO pack_interactive_01_window_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-window-policy-studio', 'zone', 'route', 1);
+INSERT INTO pack_interactive_01_window_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-window-policy-studio', 'window', 'arrange', 2);
+INSERT INTO pack_interactive_01_window_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-window-policy-studio', 'display', 'focus', 3);
+INSERT INTO pack_interactive_01_window_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-window-policy-studio', 'focus', 'zone', 4);
+INSERT INTO pack_interactive_01_window_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-window-policy-studio', 'policy', 'pin', 5);
+INSERT INTO pack_interactive_01_window_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-window-policy-studio', 'topology', 'rebalance', 6);
+INSERT INTO pack_interactive_01_window_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-window-policy-studio', 'zone', 'route', 7);
+INSERT INTO pack_interactive_01_window_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-window-policy-studio', 'window', 'arrange', 8);
+INSERT INTO pack_interactive_01_window_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-window-policy-studio', 'display', 'focus', 9);
+INSERT INTO pack_interactive_01_window_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-window-policy-studio', 'focus', 'zone', 10);
+INSERT INTO pack_interactive_01_window_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-window-policy-studio', 'policy', 'pin', 11);
+INSERT INTO pack_interactive_01_window_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-window-policy-studio', 'topology', 'rebalance', 12);
+INSERT INTO pack_interactive_01_window_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-window-policy-studio', 'zone', 'route', 13);
+INSERT INTO pack_interactive_01_window_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-window-policy-studio', 'window', 'arrange', 14);
+INSERT INTO pack_interactive_01_window_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-window-policy-studio', 'display', 'focus', 15);
+INSERT INTO pack_interactive_01_window_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-window-policy-studio', 'focus', 'zone', 16);
+INSERT INTO pack_interactive_01_window_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-window-policy-studio', 'policy', 'pin', 17);
+INSERT INTO pack_interactive_01_window_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-window-policy-studio', 'topology', 'rebalance', 1);
+INSERT INTO pack_interactive_01_window_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-window-policy-studio', 'zone', 'route', 2);
+INSERT INTO pack_interactive_01_window_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-window-policy-studio', 'window', 'arrange', 3);
+INSERT INTO pack_interactive_01_window_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-window-policy-studio', 'display', 'focus', 4);
+INSERT INTO pack_interactive_01_window_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-window-policy-studio', 'focus', 'zone', 5);
+INSERT INTO pack_interactive_01_window_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-window-policy-studio', 'policy', 'pin', 6);
+INSERT INTO pack_interactive_01_window_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-window-policy-studio', 'topology', 'rebalance', 7);
+INSERT INTO pack_interactive_01_window_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-window-policy-studio', 'zone', 'route', 8);
+INSERT INTO pack_interactive_01_window_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-window-policy-studio', 'window', 'arrange', 9);
+INSERT INTO pack_interactive_01_window_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-window-policy-studio', 'display', 'focus', 10);
+INSERT INTO pack_interactive_01_window_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-window-policy-studio', 'focus', 'zone', 11);
+INSERT INTO pack_interactive_01_window_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-window-policy-studio', 'policy', 'pin', 12);
+INSERT INTO pack_interactive_01_window_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-window-policy-studio', 'topology', 'rebalance', 13);
+INSERT INTO pack_interactive_01_window_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-window-policy-studio', 'zone', 'route', 14);
+INSERT INTO pack_interactive_01_window_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-window-policy-studio', 'window', 'arrange', 15);
+INSERT INTO pack_interactive_01_window_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-window-policy-studio', 'display', 'focus', 16);
+INSERT INTO pack_interactive_01_window_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-window-policy-studio', 'focus', 'zone', 17);
+INSERT INTO pack_interactive_01_window_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-window-policy-studio', 'policy', 'pin', 1);
+INSERT INTO pack_interactive_01_window_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-window-policy-studio', 'topology', 'rebalance', 2);
+INSERT INTO pack_interactive_01_window_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-window-policy-studio', 'zone', 'route', 3);
+INSERT INTO pack_interactive_01_window_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-window-policy-studio', 'window', 'arrange', 4);
+INSERT INTO pack_interactive_01_window_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-window-policy-studio', 'display', 'focus', 5);
+INSERT INTO pack_interactive_01_window_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-window-policy-studio', 'focus', 'zone', 6);
+INSERT INTO pack_interactive_01_window_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-window-policy-studio', 'policy', 'pin', 7);
+INSERT INTO pack_interactive_01_window_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-window-policy-studio', 'topology', 'rebalance', 8);
+INSERT INTO pack_interactive_01_window_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-window-policy-studio', 'zone', 'route', 9);
+INSERT INTO pack_interactive_01_window_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-window-policy-studio', 'window', 'arrange', 10);
+INSERT INTO pack_interactive_01_window_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-window-policy-studio', 'display', 'focus', 11);
+INSERT INTO pack_interactive_01_window_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-window-policy-studio', 'focus', 'zone', 12);
+INSERT INTO pack_interactive_01_window_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-window-policy-studio', 'policy', 'pin', 13);
+INSERT INTO pack_interactive_01_window_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-window-policy-studio', 'topology', 'rebalance', 14);
+INSERT INTO pack_interactive_01_window_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-window-policy-studio', 'zone', 'route', 15);
+INSERT INTO pack_interactive_01_window_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-window-policy-studio', 'window', 'arrange', 16);
+INSERT INTO pack_interactive_01_window_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-window-policy-studio', 'display', 'focus', 17);
+INSERT INTO pack_interactive_01_window_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-window-policy-studio', 'focus', 'zone', 1);
+INSERT INTO pack_interactive_01_window_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-window-policy-studio', 'policy', 'pin', 2);
+INSERT INTO pack_interactive_01_window_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-window-policy-studio', 'topology', 'rebalance', 3);
+INSERT INTO pack_interactive_01_window_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-window-policy-studio', 'zone', 'route', 4);
+INSERT INTO pack_interactive_01_window_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-window-policy-studio', 'window', 'arrange', 5);
+INSERT INTO pack_interactive_01_window_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-window-policy-studio', 'display', 'focus', 6);
+INSERT INTO pack_interactive_01_window_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-window-policy-studio', 'focus', 'zone', 7);
+INSERT INTO pack_interactive_01_window_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-window-policy-studio', 'policy', 'pin', 8);
+INSERT INTO pack_interactive_01_window_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-window-policy-studio', 'topology', 'rebalance', 9);
+INSERT INTO pack_interactive_01_window_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-window-policy-studio', 'zone', 'route', 10);
+INSERT INTO pack_interactive_01_window_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-window-policy-studio', 'window', 'arrange', 11);
+INSERT INTO pack_interactive_01_window_policy_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-window-policy-studio', 'display', 'focus', 12);

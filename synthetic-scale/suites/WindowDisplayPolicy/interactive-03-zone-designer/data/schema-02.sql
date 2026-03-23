@@ -1,0 +1,88 @@
+CREATE TABLE IF NOT EXISTS pack_interactive_03_zone_designer_02 (
+    id INTEGER PRIMARY KEY,
+    pack_id TEXT NOT NULL,
+    noun TEXT NOT NULL,
+    verb TEXT NOT NULL,
+    weight INTEGER NOT NULL
+);
+
+INSERT INTO pack_interactive_03_zone_designer_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-zone-designer', 'focus', 'zone', 1);
+INSERT INTO pack_interactive_03_zone_designer_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-zone-designer', 'policy', 'pin', 2);
+INSERT INTO pack_interactive_03_zone_designer_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-zone-designer', 'topology', 'rebalance', 3);
+INSERT INTO pack_interactive_03_zone_designer_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-zone-designer', 'zone', 'route', 4);
+INSERT INTO pack_interactive_03_zone_designer_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-zone-designer', 'monitor', 'stitch', 5);
+INSERT INTO pack_interactive_03_zone_designer_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-zone-designer', 'surface', 'project', 6);
+INSERT INTO pack_interactive_03_zone_designer_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-zone-designer', 'focus', 'zone', 7);
+INSERT INTO pack_interactive_03_zone_designer_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-zone-designer', 'policy', 'pin', 8);
+INSERT INTO pack_interactive_03_zone_designer_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-zone-designer', 'topology', 'rebalance', 9);
+INSERT INTO pack_interactive_03_zone_designer_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-zone-designer', 'zone', 'route', 10);
+INSERT INTO pack_interactive_03_zone_designer_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-zone-designer', 'monitor', 'stitch', 11);
+INSERT INTO pack_interactive_03_zone_designer_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-zone-designer', 'surface', 'project', 12);
+INSERT INTO pack_interactive_03_zone_designer_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-zone-designer', 'focus', 'zone', 13);
+INSERT INTO pack_interactive_03_zone_designer_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-zone-designer', 'policy', 'pin', 14);
+INSERT INTO pack_interactive_03_zone_designer_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-zone-designer', 'topology', 'rebalance', 15);
+INSERT INTO pack_interactive_03_zone_designer_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-zone-designer', 'zone', 'route', 16);
+INSERT INTO pack_interactive_03_zone_designer_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-zone-designer', 'monitor', 'stitch', 17);
+INSERT INTO pack_interactive_03_zone_designer_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-zone-designer', 'surface', 'project', 1);
+INSERT INTO pack_interactive_03_zone_designer_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-zone-designer', 'focus', 'zone', 2);
+INSERT INTO pack_interactive_03_zone_designer_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-zone-designer', 'policy', 'pin', 3);
+INSERT INTO pack_interactive_03_zone_designer_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-zone-designer', 'topology', 'rebalance', 4);
+INSERT INTO pack_interactive_03_zone_designer_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-zone-designer', 'zone', 'route', 5);
+INSERT INTO pack_interactive_03_zone_designer_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-zone-designer', 'monitor', 'stitch', 6);
+INSERT INTO pack_interactive_03_zone_designer_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-zone-designer', 'surface', 'project', 7);
+INSERT INTO pack_interactive_03_zone_designer_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-zone-designer', 'focus', 'zone', 8);
+INSERT INTO pack_interactive_03_zone_designer_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-zone-designer', 'policy', 'pin', 9);
+INSERT INTO pack_interactive_03_zone_designer_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-zone-designer', 'topology', 'rebalance', 10);
+INSERT INTO pack_interactive_03_zone_designer_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-zone-designer', 'zone', 'route', 11);
+INSERT INTO pack_interactive_03_zone_designer_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-zone-designer', 'monitor', 'stitch', 12);
+INSERT INTO pack_interactive_03_zone_designer_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-zone-designer', 'surface', 'project', 13);
+INSERT INTO pack_interactive_03_zone_designer_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-zone-designer', 'focus', 'zone', 14);
+INSERT INTO pack_interactive_03_zone_designer_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-zone-designer', 'policy', 'pin', 15);
+INSERT INTO pack_interactive_03_zone_designer_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-zone-designer', 'topology', 'rebalance', 16);
+INSERT INTO pack_interactive_03_zone_designer_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-zone-designer', 'zone', 'route', 17);
+INSERT INTO pack_interactive_03_zone_designer_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-zone-designer', 'monitor', 'stitch', 1);
+INSERT INTO pack_interactive_03_zone_designer_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-zone-designer', 'surface', 'project', 2);
+INSERT INTO pack_interactive_03_zone_designer_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-zone-designer', 'focus', 'zone', 3);
+INSERT INTO pack_interactive_03_zone_designer_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-zone-designer', 'policy', 'pin', 4);
+INSERT INTO pack_interactive_03_zone_designer_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-zone-designer', 'topology', 'rebalance', 5);
+INSERT INTO pack_interactive_03_zone_designer_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-zone-designer', 'zone', 'route', 6);
+INSERT INTO pack_interactive_03_zone_designer_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-zone-designer', 'monitor', 'stitch', 7);
+INSERT INTO pack_interactive_03_zone_designer_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-zone-designer', 'surface', 'project', 8);
+INSERT INTO pack_interactive_03_zone_designer_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-zone-designer', 'focus', 'zone', 9);
+INSERT INTO pack_interactive_03_zone_designer_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-zone-designer', 'policy', 'pin', 10);
+INSERT INTO pack_interactive_03_zone_designer_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-zone-designer', 'topology', 'rebalance', 11);
+INSERT INTO pack_interactive_03_zone_designer_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-zone-designer', 'zone', 'route', 12);
+INSERT INTO pack_interactive_03_zone_designer_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-zone-designer', 'monitor', 'stitch', 13);
+INSERT INTO pack_interactive_03_zone_designer_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-zone-designer', 'surface', 'project', 14);
+INSERT INTO pack_interactive_03_zone_designer_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-zone-designer', 'focus', 'zone', 15);
+INSERT INTO pack_interactive_03_zone_designer_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-zone-designer', 'policy', 'pin', 16);
+INSERT INTO pack_interactive_03_zone_designer_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-zone-designer', 'topology', 'rebalance', 17);
+INSERT INTO pack_interactive_03_zone_designer_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-zone-designer', 'zone', 'route', 1);
+INSERT INTO pack_interactive_03_zone_designer_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-zone-designer', 'monitor', 'stitch', 2);
+INSERT INTO pack_interactive_03_zone_designer_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-zone-designer', 'surface', 'project', 3);
+INSERT INTO pack_interactive_03_zone_designer_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-zone-designer', 'focus', 'zone', 4);
+INSERT INTO pack_interactive_03_zone_designer_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-zone-designer', 'policy', 'pin', 5);
+INSERT INTO pack_interactive_03_zone_designer_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-zone-designer', 'topology', 'rebalance', 6);
+INSERT INTO pack_interactive_03_zone_designer_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-zone-designer', 'zone', 'route', 7);
+INSERT INTO pack_interactive_03_zone_designer_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-zone-designer', 'monitor', 'stitch', 8);
+INSERT INTO pack_interactive_03_zone_designer_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-zone-designer', 'surface', 'project', 9);
+INSERT INTO pack_interactive_03_zone_designer_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-zone-designer', 'focus', 'zone', 10);
+INSERT INTO pack_interactive_03_zone_designer_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-zone-designer', 'policy', 'pin', 11);
+INSERT INTO pack_interactive_03_zone_designer_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-zone-designer', 'topology', 'rebalance', 12);
+INSERT INTO pack_interactive_03_zone_designer_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-zone-designer', 'zone', 'route', 13);
+INSERT INTO pack_interactive_03_zone_designer_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-zone-designer', 'monitor', 'stitch', 14);
+INSERT INTO pack_interactive_03_zone_designer_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-zone-designer', 'surface', 'project', 15);
+INSERT INTO pack_interactive_03_zone_designer_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-zone-designer', 'focus', 'zone', 16);
+INSERT INTO pack_interactive_03_zone_designer_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-zone-designer', 'policy', 'pin', 17);
+INSERT INTO pack_interactive_03_zone_designer_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-zone-designer', 'topology', 'rebalance', 1);
+INSERT INTO pack_interactive_03_zone_designer_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-zone-designer', 'zone', 'route', 2);
+INSERT INTO pack_interactive_03_zone_designer_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-zone-designer', 'monitor', 'stitch', 3);
+INSERT INTO pack_interactive_03_zone_designer_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-zone-designer', 'surface', 'project', 4);
+INSERT INTO pack_interactive_03_zone_designer_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-zone-designer', 'focus', 'zone', 5);
+INSERT INTO pack_interactive_03_zone_designer_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-zone-designer', 'policy', 'pin', 6);
+INSERT INTO pack_interactive_03_zone_designer_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-zone-designer', 'topology', 'rebalance', 7);
+INSERT INTO pack_interactive_03_zone_designer_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-zone-designer', 'zone', 'route', 8);
+INSERT INTO pack_interactive_03_zone_designer_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-zone-designer', 'monitor', 'stitch', 9);
+INSERT INTO pack_interactive_03_zone_designer_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-zone-designer', 'surface', 'project', 10);
+INSERT INTO pack_interactive_03_zone_designer_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-zone-designer', 'focus', 'zone', 11);
+INSERT INTO pack_interactive_03_zone_designer_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-zone-designer', 'policy', 'pin', 12);

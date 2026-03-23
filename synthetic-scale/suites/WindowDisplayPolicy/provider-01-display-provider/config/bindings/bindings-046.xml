@@ -1,0 +1,761 @@
+<catalog name="provider-01-display-provider-bindings-046" namespace="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider">
+  <entry id="0000" noun="window" verb="arrange">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Services.WindowService00" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Strategies.WindowStrategy00" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Telemetry.WindowSignal00" />
+    <resource key="Window.Resource.00" culture="en-US" />
+    <steps>
+      <step order="1" action="arrange" />
+      <step order="2" action="validate-window" />
+      <step order="3" action="commit-window" />
+    </steps>
+  </entry>
+  <entry id="0001" noun="display" verb="focus">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Services.DisplayService01" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Strategies.DisplayStrategy01" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Telemetry.DisplaySignal01" />
+    <resource key="Display.Resource.01" culture="en-US" />
+    <steps>
+      <step order="1" action="focus" />
+      <step order="2" action="validate-display" />
+      <step order="3" action="commit-display" />
+    </steps>
+  </entry>
+  <entry id="0002" noun="focus" verb="zone">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Services.FocusService02" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Strategies.FocusStrategy02" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Telemetry.FocusSignal02" />
+    <resource key="Focus.Resource.02" culture="en-US" />
+    <steps>
+      <step order="1" action="zone" />
+      <step order="2" action="validate-focus" />
+      <step order="3" action="commit-focus" />
+    </steps>
+  </entry>
+  <entry id="0003" noun="policy" verb="pin">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Services.PolicyService03" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Strategies.PolicyStrategy03" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Telemetry.PolicySignal03" />
+    <resource key="Policy.Resource.03" culture="en-US" />
+    <steps>
+      <step order="1" action="pin" />
+      <step order="2" action="validate-policy" />
+      <step order="3" action="commit-policy" />
+    </steps>
+  </entry>
+  <entry id="0004" noun="topology" verb="rebalance">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Services.TopologyService04" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Strategies.TopologyStrategy04" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Telemetry.TopologySignal04" />
+    <resource key="Topology.Resource.04" culture="en-US" />
+    <steps>
+      <step order="1" action="rebalance" />
+      <step order="2" action="validate-topology" />
+      <step order="3" action="commit-topology" />
+    </steps>
+  </entry>
+  <entry id="0005" noun="zone" verb="route">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Services.ZoneService05" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Strategies.ZoneStrategy05" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Telemetry.ZoneSignal05" />
+    <resource key="Zone.Resource.05" culture="en-US" />
+    <steps>
+      <step order="1" action="route" />
+      <step order="2" action="validate-zone" />
+      <step order="3" action="commit-zone" />
+    </steps>
+  </entry>
+  <entry id="0006" noun="window" verb="arrange">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Services.WindowService06" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Strategies.WindowStrategy06" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Telemetry.WindowSignal06" />
+    <resource key="Window.Resource.06" culture="en-US" />
+    <steps>
+      <step order="1" action="arrange" />
+      <step order="2" action="validate-window" />
+      <step order="3" action="commit-window" />
+    </steps>
+  </entry>
+  <entry id="0007" noun="display" verb="focus">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Services.DisplayService07" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Strategies.DisplayStrategy07" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Telemetry.DisplaySignal07" />
+    <resource key="Display.Resource.07" culture="en-US" />
+    <steps>
+      <step order="1" action="focus" />
+      <step order="2" action="validate-display" />
+      <step order="3" action="commit-display" />
+    </steps>
+  </entry>
+  <entry id="0008" noun="focus" verb="zone">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Services.FocusService08" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Strategies.FocusStrategy08" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Telemetry.FocusSignal08" />
+    <resource key="Focus.Resource.08" culture="en-US" />
+    <steps>
+      <step order="1" action="zone" />
+      <step order="2" action="validate-focus" />
+      <step order="3" action="commit-focus" />
+    </steps>
+  </entry>
+  <entry id="0009" noun="policy" verb="pin">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Services.PolicyService09" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Strategies.PolicyStrategy09" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Telemetry.PolicySignal09" />
+    <resource key="Policy.Resource.09" culture="en-US" />
+    <steps>
+      <step order="1" action="pin" />
+      <step order="2" action="validate-policy" />
+      <step order="3" action="commit-policy" />
+    </steps>
+  </entry>
+  <entry id="0010" noun="topology" verb="rebalance">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Services.TopologyService10" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Strategies.TopologyStrategy10" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Telemetry.TopologySignal10" />
+    <resource key="Topology.Resource.10" culture="en-US" />
+    <steps>
+      <step order="1" action="rebalance" />
+      <step order="2" action="validate-topology" />
+      <step order="3" action="commit-topology" />
+    </steps>
+  </entry>
+  <entry id="0011" noun="zone" verb="route">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Services.ZoneService11" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Strategies.ZoneStrategy11" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Telemetry.ZoneSignal11" />
+    <resource key="Zone.Resource.11" culture="en-US" />
+    <steps>
+      <step order="1" action="route" />
+      <step order="2" action="validate-zone" />
+      <step order="3" action="commit-zone" />
+    </steps>
+  </entry>
+  <entry id="0012" noun="window" verb="arrange">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Services.WindowService12" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Strategies.WindowStrategy12" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Telemetry.WindowSignal12" />
+    <resource key="Window.Resource.12" culture="en-US" />
+    <steps>
+      <step order="1" action="arrange" />
+      <step order="2" action="validate-window" />
+      <step order="3" action="commit-window" />
+    </steps>
+  </entry>
+  <entry id="0013" noun="display" verb="focus">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Services.DisplayService13" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Strategies.DisplayStrategy13" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Telemetry.DisplaySignal13" />
+    <resource key="Display.Resource.13" culture="en-US" />
+    <steps>
+      <step order="1" action="focus" />
+      <step order="2" action="validate-display" />
+      <step order="3" action="commit-display" />
+    </steps>
+  </entry>
+  <entry id="0014" noun="focus" verb="zone">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Services.FocusService14" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Strategies.FocusStrategy14" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Telemetry.FocusSignal14" />
+    <resource key="Focus.Resource.14" culture="en-US" />
+    <steps>
+      <step order="1" action="zone" />
+      <step order="2" action="validate-focus" />
+      <step order="3" action="commit-focus" />
+    </steps>
+  </entry>
+  <entry id="0015" noun="policy" verb="pin">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Services.PolicyService15" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Strategies.PolicyStrategy15" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Telemetry.PolicySignal15" />
+    <resource key="Policy.Resource.15" culture="en-US" />
+    <steps>
+      <step order="1" action="pin" />
+      <step order="2" action="validate-policy" />
+      <step order="3" action="commit-policy" />
+    </steps>
+  </entry>
+  <entry id="0016" noun="topology" verb="rebalance">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Services.TopologyService16" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Strategies.TopologyStrategy16" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Telemetry.TopologySignal16" />
+    <resource key="Topology.Resource.16" culture="en-US" />
+    <steps>
+      <step order="1" action="rebalance" />
+      <step order="2" action="validate-topology" />
+      <step order="3" action="commit-topology" />
+    </steps>
+  </entry>
+  <entry id="0017" noun="zone" verb="route">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Services.ZoneService17" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Strategies.ZoneStrategy17" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Telemetry.ZoneSignal17" />
+    <resource key="Zone.Resource.17" culture="en-US" />
+    <steps>
+      <step order="1" action="route" />
+      <step order="2" action="validate-zone" />
+      <step order="3" action="commit-zone" />
+    </steps>
+  </entry>
+  <entry id="0018" noun="window" verb="arrange">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Services.WindowService18" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Strategies.WindowStrategy18" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Telemetry.WindowSignal18" />
+    <resource key="Window.Resource.18" culture="en-US" />
+    <steps>
+      <step order="1" action="arrange" />
+      <step order="2" action="validate-window" />
+      <step order="3" action="commit-window" />
+    </steps>
+  </entry>
+  <entry id="0019" noun="display" verb="focus">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Services.DisplayService19" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Strategies.DisplayStrategy19" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Telemetry.DisplaySignal19" />
+    <resource key="Display.Resource.19" culture="en-US" />
+    <steps>
+      <step order="1" action="focus" />
+      <step order="2" action="validate-display" />
+      <step order="3" action="commit-display" />
+    </steps>
+  </entry>
+  <entry id="0020" noun="focus" verb="zone">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Services.FocusService20" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Strategies.FocusStrategy20" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Telemetry.FocusSignal20" />
+    <resource key="Focus.Resource.20" culture="en-US" />
+    <steps>
+      <step order="1" action="zone" />
+      <step order="2" action="validate-focus" />
+      <step order="3" action="commit-focus" />
+    </steps>
+  </entry>
+  <entry id="0021" noun="policy" verb="pin">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Services.PolicyService21" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Strategies.PolicyStrategy21" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Telemetry.PolicySignal21" />
+    <resource key="Policy.Resource.21" culture="en-US" />
+    <steps>
+      <step order="1" action="pin" />
+      <step order="2" action="validate-policy" />
+      <step order="3" action="commit-policy" />
+    </steps>
+  </entry>
+  <entry id="0022" noun="topology" verb="rebalance">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Services.TopologyService22" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Strategies.TopologyStrategy22" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Telemetry.TopologySignal22" />
+    <resource key="Topology.Resource.22" culture="en-US" />
+    <steps>
+      <step order="1" action="rebalance" />
+      <step order="2" action="validate-topology" />
+      <step order="3" action="commit-topology" />
+    </steps>
+  </entry>
+  <entry id="0023" noun="zone" verb="route">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Services.ZoneService23" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Strategies.ZoneStrategy23" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Telemetry.ZoneSignal23" />
+    <resource key="Zone.Resource.23" culture="en-US" />
+    <steps>
+      <step order="1" action="route" />
+      <step order="2" action="validate-zone" />
+      <step order="3" action="commit-zone" />
+    </steps>
+  </entry>
+  <entry id="0024" noun="window" verb="arrange">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Services.WindowService24" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Strategies.WindowStrategy24" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Telemetry.WindowSignal24" />
+    <resource key="Window.Resource.24" culture="en-US" />
+    <steps>
+      <step order="1" action="arrange" />
+      <step order="2" action="validate-window" />
+      <step order="3" action="commit-window" />
+    </steps>
+  </entry>
+  <entry id="0025" noun="display" verb="focus">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Services.DisplayService25" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Strategies.DisplayStrategy25" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Telemetry.DisplaySignal25" />
+    <resource key="Display.Resource.25" culture="en-US" />
+    <steps>
+      <step order="1" action="focus" />
+      <step order="2" action="validate-display" />
+      <step order="3" action="commit-display" />
+    </steps>
+  </entry>
+  <entry id="0026" noun="focus" verb="zone">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Services.FocusService26" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Strategies.FocusStrategy26" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Telemetry.FocusSignal26" />
+    <resource key="Focus.Resource.26" culture="en-US" />
+    <steps>
+      <step order="1" action="zone" />
+      <step order="2" action="validate-focus" />
+      <step order="3" action="commit-focus" />
+    </steps>
+  </entry>
+  <entry id="0027" noun="policy" verb="pin">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Services.PolicyService27" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Strategies.PolicyStrategy27" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Telemetry.PolicySignal27" />
+    <resource key="Policy.Resource.27" culture="en-US" />
+    <steps>
+      <step order="1" action="pin" />
+      <step order="2" action="validate-policy" />
+      <step order="3" action="commit-policy" />
+    </steps>
+  </entry>
+  <entry id="0028" noun="topology" verb="rebalance">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Services.TopologyService28" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Strategies.TopologyStrategy28" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Telemetry.TopologySignal28" />
+    <resource key="Topology.Resource.28" culture="en-US" />
+    <steps>
+      <step order="1" action="rebalance" />
+      <step order="2" action="validate-topology" />
+      <step order="3" action="commit-topology" />
+    </steps>
+  </entry>
+  <entry id="0029" noun="zone" verb="route">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Services.ZoneService29" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Strategies.ZoneStrategy29" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Telemetry.ZoneSignal29" />
+    <resource key="Zone.Resource.29" culture="en-US" />
+    <steps>
+      <step order="1" action="route" />
+      <step order="2" action="validate-zone" />
+      <step order="3" action="commit-zone" />
+    </steps>
+  </entry>
+  <entry id="0030" noun="window" verb="arrange">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Services.WindowService30" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Strategies.WindowStrategy30" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Telemetry.WindowSignal30" />
+    <resource key="Window.Resource.30" culture="en-US" />
+    <steps>
+      <step order="1" action="arrange" />
+      <step order="2" action="validate-window" />
+      <step order="3" action="commit-window" />
+    </steps>
+  </entry>
+  <entry id="0031" noun="display" verb="focus">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Services.DisplayService31" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Strategies.DisplayStrategy31" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Telemetry.DisplaySignal31" />
+    <resource key="Display.Resource.31" culture="en-US" />
+    <steps>
+      <step order="1" action="focus" />
+      <step order="2" action="validate-display" />
+      <step order="3" action="commit-display" />
+    </steps>
+  </entry>
+  <entry id="0032" noun="focus" verb="zone">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Services.FocusService32" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Strategies.FocusStrategy32" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Telemetry.FocusSignal32" />
+    <resource key="Focus.Resource.32" culture="en-US" />
+    <steps>
+      <step order="1" action="zone" />
+      <step order="2" action="validate-focus" />
+      <step order="3" action="commit-focus" />
+    </steps>
+  </entry>
+  <entry id="0033" noun="policy" verb="pin">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Services.PolicyService33" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Strategies.PolicyStrategy33" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Telemetry.PolicySignal33" />
+    <resource key="Policy.Resource.33" culture="en-US" />
+    <steps>
+      <step order="1" action="pin" />
+      <step order="2" action="validate-policy" />
+      <step order="3" action="commit-policy" />
+    </steps>
+  </entry>
+  <entry id="0034" noun="topology" verb="rebalance">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Services.TopologyService34" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Strategies.TopologyStrategy34" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Telemetry.TopologySignal34" />
+    <resource key="Topology.Resource.34" culture="en-US" />
+    <steps>
+      <step order="1" action="rebalance" />
+      <step order="2" action="validate-topology" />
+      <step order="3" action="commit-topology" />
+    </steps>
+  </entry>
+  <entry id="0035" noun="zone" verb="route">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Services.ZoneService35" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Strategies.ZoneStrategy35" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Telemetry.ZoneSignal35" />
+    <resource key="Zone.Resource.35" culture="en-US" />
+    <steps>
+      <step order="1" action="route" />
+      <step order="2" action="validate-zone" />
+      <step order="3" action="commit-zone" />
+    </steps>
+  </entry>
+  <entry id="0036" noun="window" verb="arrange">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Services.WindowService36" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Strategies.WindowStrategy36" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Telemetry.WindowSignal36" />
+    <resource key="Window.Resource.36" culture="en-US" />
+    <steps>
+      <step order="1" action="arrange" />
+      <step order="2" action="validate-window" />
+      <step order="3" action="commit-window" />
+    </steps>
+  </entry>
+  <entry id="0037" noun="display" verb="focus">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Services.DisplayService37" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Strategies.DisplayStrategy37" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Telemetry.DisplaySignal37" />
+    <resource key="Display.Resource.37" culture="en-US" />
+    <steps>
+      <step order="1" action="focus" />
+      <step order="2" action="validate-display" />
+      <step order="3" action="commit-display" />
+    </steps>
+  </entry>
+  <entry id="0038" noun="focus" verb="zone">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Services.FocusService38" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Strategies.FocusStrategy38" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Telemetry.FocusSignal38" />
+    <resource key="Focus.Resource.38" culture="en-US" />
+    <steps>
+      <step order="1" action="zone" />
+      <step order="2" action="validate-focus" />
+      <step order="3" action="commit-focus" />
+    </steps>
+  </entry>
+  <entry id="0039" noun="policy" verb="pin">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Services.PolicyService39" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Strategies.PolicyStrategy39" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Telemetry.PolicySignal39" />
+    <resource key="Policy.Resource.39" culture="en-US" />
+    <steps>
+      <step order="1" action="pin" />
+      <step order="2" action="validate-policy" />
+      <step order="3" action="commit-policy" />
+    </steps>
+  </entry>
+  <entry id="0040" noun="topology" verb="rebalance">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Services.TopologyService40" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Strategies.TopologyStrategy40" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Telemetry.TopologySignal40" />
+    <resource key="Topology.Resource.40" culture="en-US" />
+    <steps>
+      <step order="1" action="rebalance" />
+      <step order="2" action="validate-topology" />
+      <step order="3" action="commit-topology" />
+    </steps>
+  </entry>
+  <entry id="0041" noun="zone" verb="route">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Services.ZoneService41" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Strategies.ZoneStrategy41" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Telemetry.ZoneSignal41" />
+    <resource key="Zone.Resource.41" culture="en-US" />
+    <steps>
+      <step order="1" action="route" />
+      <step order="2" action="validate-zone" />
+      <step order="3" action="commit-zone" />
+    </steps>
+  </entry>
+  <entry id="0042" noun="window" verb="arrange">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Services.WindowService42" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Strategies.WindowStrategy42" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Telemetry.WindowSignal42" />
+    <resource key="Window.Resource.42" culture="en-US" />
+    <steps>
+      <step order="1" action="arrange" />
+      <step order="2" action="validate-window" />
+      <step order="3" action="commit-window" />
+    </steps>
+  </entry>
+  <entry id="0043" noun="display" verb="focus">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Services.DisplayService43" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Strategies.DisplayStrategy43" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Telemetry.DisplaySignal43" />
+    <resource key="Display.Resource.43" culture="en-US" />
+    <steps>
+      <step order="1" action="focus" />
+      <step order="2" action="validate-display" />
+      <step order="3" action="commit-display" />
+    </steps>
+  </entry>
+  <entry id="0044" noun="focus" verb="zone">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Services.FocusService44" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Strategies.FocusStrategy44" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Telemetry.FocusSignal44" />
+    <resource key="Focus.Resource.44" culture="en-US" />
+    <steps>
+      <step order="1" action="zone" />
+      <step order="2" action="validate-focus" />
+      <step order="3" action="commit-focus" />
+    </steps>
+  </entry>
+  <entry id="0045" noun="policy" verb="pin">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Services.PolicyService45" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Strategies.PolicyStrategy45" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Telemetry.PolicySignal45" />
+    <resource key="Policy.Resource.45" culture="en-US" />
+    <steps>
+      <step order="1" action="pin" />
+      <step order="2" action="validate-policy" />
+      <step order="3" action="commit-policy" />
+    </steps>
+  </entry>
+  <entry id="0046" noun="topology" verb="rebalance">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Services.TopologyService46" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Strategies.TopologyStrategy46" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Telemetry.TopologySignal46" />
+    <resource key="Topology.Resource.46" culture="en-US" />
+    <steps>
+      <step order="1" action="rebalance" />
+      <step order="2" action="validate-topology" />
+      <step order="3" action="commit-topology" />
+    </steps>
+  </entry>
+  <entry id="0047" noun="zone" verb="route">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Services.ZoneService47" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Strategies.ZoneStrategy47" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Telemetry.ZoneSignal47" />
+    <resource key="Zone.Resource.47" culture="en-US" />
+    <steps>
+      <step order="1" action="route" />
+      <step order="2" action="validate-zone" />
+      <step order="3" action="commit-zone" />
+    </steps>
+  </entry>
+  <entry id="0048" noun="window" verb="arrange">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Services.WindowService48" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Strategies.WindowStrategy48" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Telemetry.WindowSignal48" />
+    <resource key="Window.Resource.48" culture="en-US" />
+    <steps>
+      <step order="1" action="arrange" />
+      <step order="2" action="validate-window" />
+      <step order="3" action="commit-window" />
+    </steps>
+  </entry>
+  <entry id="0049" noun="display" verb="focus">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Services.DisplayService49" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Strategies.DisplayStrategy49" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Telemetry.DisplaySignal49" />
+    <resource key="Display.Resource.49" culture="en-US" />
+    <steps>
+      <step order="1" action="focus" />
+      <step order="2" action="validate-display" />
+      <step order="3" action="commit-display" />
+    </steps>
+  </entry>
+  <entry id="0050" noun="focus" verb="zone">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Services.FocusService50" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Strategies.FocusStrategy50" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Telemetry.FocusSignal50" />
+    <resource key="Focus.Resource.50" culture="en-US" />
+    <steps>
+      <step order="1" action="zone" />
+      <step order="2" action="validate-focus" />
+      <step order="3" action="commit-focus" />
+    </steps>
+  </entry>
+  <entry id="0051" noun="policy" verb="pin">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Services.PolicyService51" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Strategies.PolicyStrategy51" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Telemetry.PolicySignal51" />
+    <resource key="Policy.Resource.51" culture="en-US" />
+    <steps>
+      <step order="1" action="pin" />
+      <step order="2" action="validate-policy" />
+      <step order="3" action="commit-policy" />
+    </steps>
+  </entry>
+  <entry id="0052" noun="topology" verb="rebalance">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Services.TopologyService52" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Strategies.TopologyStrategy52" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Telemetry.TopologySignal52" />
+    <resource key="Topology.Resource.52" culture="en-US" />
+    <steps>
+      <step order="1" action="rebalance" />
+      <step order="2" action="validate-topology" />
+      <step order="3" action="commit-topology" />
+    </steps>
+  </entry>
+  <entry id="0053" noun="zone" verb="route">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Services.ZoneService53" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Strategies.ZoneStrategy53" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Telemetry.ZoneSignal53" />
+    <resource key="Zone.Resource.53" culture="en-US" />
+    <steps>
+      <step order="1" action="route" />
+      <step order="2" action="validate-zone" />
+      <step order="3" action="commit-zone" />
+    </steps>
+  </entry>
+  <entry id="0054" noun="window" verb="arrange">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Services.WindowService54" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Strategies.WindowStrategy54" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Telemetry.WindowSignal54" />
+    <resource key="Window.Resource.54" culture="en-US" />
+    <steps>
+      <step order="1" action="arrange" />
+      <step order="2" action="validate-window" />
+      <step order="3" action="commit-window" />
+    </steps>
+  </entry>
+  <entry id="0055" noun="display" verb="focus">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Services.DisplayService55" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Strategies.DisplayStrategy55" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Telemetry.DisplaySignal55" />
+    <resource key="Display.Resource.55" culture="en-US" />
+    <steps>
+      <step order="1" action="focus" />
+      <step order="2" action="validate-display" />
+      <step order="3" action="commit-display" />
+    </steps>
+  </entry>
+  <entry id="0056" noun="focus" verb="zone">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Services.FocusService56" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Strategies.FocusStrategy56" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Telemetry.FocusSignal56" />
+    <resource key="Focus.Resource.56" culture="en-US" />
+    <steps>
+      <step order="1" action="zone" />
+      <step order="2" action="validate-focus" />
+      <step order="3" action="commit-focus" />
+    </steps>
+  </entry>
+  <entry id="0057" noun="policy" verb="pin">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Services.PolicyService57" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Strategies.PolicyStrategy57" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Telemetry.PolicySignal57" />
+    <resource key="Policy.Resource.57" culture="en-US" />
+    <steps>
+      <step order="1" action="pin" />
+      <step order="2" action="validate-policy" />
+      <step order="3" action="commit-policy" />
+    </steps>
+  </entry>
+  <entry id="0058" noun="topology" verb="rebalance">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Services.TopologyService58" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Strategies.TopologyStrategy58" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Telemetry.TopologySignal58" />
+    <resource key="Topology.Resource.58" culture="en-US" />
+    <steps>
+      <step order="1" action="rebalance" />
+      <step order="2" action="validate-topology" />
+      <step order="3" action="commit-topology" />
+    </steps>
+  </entry>
+  <entry id="0059" noun="zone" verb="route">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Services.ZoneService59" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Strategies.ZoneStrategy59" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Telemetry.ZoneSignal59" />
+    <resource key="Zone.Resource.59" culture="en-US" />
+    <steps>
+      <step order="1" action="route" />
+      <step order="2" action="validate-zone" />
+      <step order="3" action="commit-zone" />
+    </steps>
+  </entry>
+  <entry id="0060" noun="window" verb="arrange">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Services.WindowService60" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Strategies.WindowStrategy60" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Telemetry.WindowSignal60" />
+    <resource key="Window.Resource.60" culture="en-US" />
+    <steps>
+      <step order="1" action="arrange" />
+      <step order="2" action="validate-window" />
+      <step order="3" action="commit-window" />
+    </steps>
+  </entry>
+  <entry id="0061" noun="display" verb="focus">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Services.DisplayService61" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Strategies.DisplayStrategy61" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Telemetry.DisplaySignal61" />
+    <resource key="Display.Resource.61" culture="en-US" />
+    <steps>
+      <step order="1" action="focus" />
+      <step order="2" action="validate-display" />
+      <step order="3" action="commit-display" />
+    </steps>
+  </entry>
+  <entry id="0062" noun="focus" verb="zone">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Services.FocusService62" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Strategies.FocusStrategy62" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Telemetry.FocusSignal62" />
+    <resource key="Focus.Resource.62" culture="en-US" />
+    <steps>
+      <step order="1" action="zone" />
+      <step order="2" action="validate-focus" />
+      <step order="3" action="commit-focus" />
+    </steps>
+  </entry>
+  <entry id="0063" noun="policy" verb="pin">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Services.PolicyService63" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Strategies.PolicyStrategy63" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Telemetry.PolicySignal63" />
+    <resource key="Policy.Resource.63" culture="en-US" />
+    <steps>
+      <step order="1" action="pin" />
+      <step order="2" action="validate-policy" />
+      <step order="3" action="commit-policy" />
+    </steps>
+  </entry>
+  <entry id="0064" noun="topology" verb="rebalance">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Services.TopologyService64" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Strategies.TopologyStrategy64" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Telemetry.TopologySignal64" />
+    <resource key="Topology.Resource.64" culture="en-US" />
+    <steps>
+      <step order="1" action="rebalance" />
+      <step order="2" action="validate-topology" />
+      <step order="3" action="commit-topology" />
+    </steps>
+  </entry>
+  <entry id="0065" noun="zone" verb="route">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Services.ZoneService65" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Strategies.ZoneStrategy65" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Telemetry.ZoneSignal65" />
+    <resource key="Zone.Resource.65" culture="en-US" />
+    <steps>
+      <step order="1" action="route" />
+      <step order="2" action="validate-zone" />
+      <step order="3" action="commit-zone" />
+    </steps>
+  </entry>
+  <entry id="0066" noun="window" verb="arrange">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Services.WindowService66" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Strategies.WindowStrategy66" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Telemetry.WindowSignal66" />
+    <resource key="Window.Resource.66" culture="en-US" />
+    <steps>
+      <step order="1" action="arrange" />
+      <step order="2" action="validate-window" />
+      <step order="3" action="commit-window" />
+    </steps>
+  </entry>
+  <entry id="0067" noun="display" verb="focus">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Services.DisplayService67" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Strategies.DisplayStrategy67" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Telemetry.DisplaySignal67" />
+    <resource key="Display.Resource.67" culture="en-US" />
+    <steps>
+      <step order="1" action="focus" />
+      <step order="2" action="validate-display" />
+      <step order="3" action="commit-display" />
+    </steps>
+  </entry>
+  <entry id="0068" noun="focus" verb="zone">
+    <handler type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Services.FocusService68" />
+    <validator type="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Strategies.FocusStrategy68" />
+    <telemetry event="SyntheticScale.WindowDisplayPolicy.Provider01DisplayProvider.Telemetry.FocusSignal68" />
+    <resource key="Focus.Resource.68" culture="en-US" />
+    <steps>
+      <step order="1" action="zone" />
+      <step order="2" action="validate-focus" />
+      <step order="3" action="commit-focus" />
+    </steps>
+  </entry>
+</catalog>

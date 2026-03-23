@@ -1,0 +1,119 @@
+{
+  "contract": "PackManifest",
+  "schemaVersion": "1.0",
+  "suite": "WindowDisplayPolicy",
+  "packId": "toolchain-06-affinity-compiler",
+  "displayName": "Toolchain 06 Affinity Compiler",
+  "description": "Toolchain 06 Affinity Compiler handles window zoning, display policy, focus coordination, and monitor topology flows centered on zone, monitor, surface.",
+  "archetype": "ToolchainPack",
+  "integrationMode": "isolated",
+  "sizeBudget": {
+    "targetFiles": 320,
+    "targetLines": 150000
+  },
+  "domainNouns": [
+    "Zone",
+    "Monitor",
+    "Surface",
+    "Arrangement",
+    "Anchor",
+    "Affinity"
+  ],
+  "behaviors": [
+    "route",
+    "stitch",
+    "project",
+    "arrange",
+    "focus",
+    "zone"
+  ],
+  "inheritanceTree": {
+    "csharp": [
+      "PackAgentBase<TContext, TResult>",
+      "ExecutionCoordinatorBase",
+      "PipelineStrategyBase<TState>"
+    ],
+    "native": [
+      "pack_runtime_state",
+      "pack_provider_vtable",
+      "pack_module_adapter"
+    ]
+  },
+  "settings": [
+    {
+      "name": "zonePolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how zone data is processed during route flows."
+    },
+    {
+      "name": "monitorPolicy",
+      "type": "int",
+      "default": 13,
+      "description": "Controls how monitor data is processed during stitch flows."
+    },
+    {
+      "name": "surfacePolicy",
+      "type": "string",
+      "default": "surface",
+      "description": "Controls how surface data is processed during project flows."
+    },
+    {
+      "name": "arrangementPolicy",
+      "type": "enum",
+      "default": "ArrangementMode",
+      "description": "Controls how arrangement data is processed during arrange flows."
+    },
+    {
+      "name": "anchorPolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how anchor data is processed during focus flows."
+    },
+    {
+      "name": "affinityPolicy",
+      "type": "int",
+      "default": 17,
+      "description": "Controls how affinity data is processed during zone flows."
+    }
+  ],
+  "resources": [
+    "ZoneResource",
+    "MonitorResource",
+    "SurfaceResource",
+    "ArrangementResource",
+    "AnchorResource",
+    "AffinityResource"
+  ],
+  "dependencies": [
+    "windowdisplaypolicy.shared.contracts",
+    "windowdisplaypolicy.shared.telemetry",
+    "toolchain-05-monitor-audit"
+  ],
+  "tests": [
+    "Validate zone reconciliation under route flows",
+    "Validate monitor reconciliation under stitch flows",
+    "Validate surface reconciliation under project flows",
+    "Validate arrangement reconciliation under arrange flows"
+  ],
+  "schemas": [
+    "ZoneSchema",
+    "MonitorSchema",
+    "SurfaceSchema",
+    "ArrangementSchema"
+  ],
+  "generatedArtifacts": {
+    "expectedFiles": 320,
+    "targetLines": 150000,
+    "templateRef": "templates/ToolchainPack.template.json",
+    "graphStressors": [
+      "duplicate-type-names",
+      "partial-classes",
+      "generic-repositories",
+      "xaml-code-behind",
+      "com-style-idl",
+      "schema-to-code-links",
+      "test-production-mirror"
+    ]
+  }
+}

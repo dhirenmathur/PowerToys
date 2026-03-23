@@ -1,0 +1,119 @@
+{
+  "contract": "PackManifest",
+  "schemaVersion": "1.0",
+  "suite": "WindowDisplayPolicy",
+  "packId": "interactive-04-focus-dashboard",
+  "displayName": "Interactive 04 Focus Dashboard",
+  "description": "Interactive 04 Focus Dashboard handles window zoning, display policy, focus coordination, and monitor topology flows centered on policy, topology, zone.",
+  "archetype": "InteractiveModule",
+  "integrationMode": "isolated",
+  "sizeBudget": {
+    "targetFiles": 220,
+    "targetLines": 90000
+  },
+  "domainNouns": [
+    "Policy",
+    "Topology",
+    "Zone",
+    "Monitor",
+    "Surface",
+    "Arrangement"
+  ],
+  "behaviors": [
+    "pin",
+    "rebalance",
+    "route",
+    "stitch",
+    "project",
+    "arrange"
+  ],
+  "inheritanceTree": {
+    "csharp": [
+      "PackAgentBase<TContext, TResult>",
+      "ExecutionCoordinatorBase",
+      "PipelineStrategyBase<TState>"
+    ],
+    "native": [
+      "pack_runtime_state",
+      "pack_provider_vtable",
+      "pack_module_adapter"
+    ]
+  },
+  "settings": [
+    {
+      "name": "policyPolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how policy data is processed during pin flows."
+    },
+    {
+      "name": "topologyPolicy",
+      "type": "int",
+      "default": 13,
+      "description": "Controls how topology data is processed during rebalance flows."
+    },
+    {
+      "name": "zonePolicy",
+      "type": "string",
+      "default": "zone",
+      "description": "Controls how zone data is processed during route flows."
+    },
+    {
+      "name": "monitorPolicy",
+      "type": "enum",
+      "default": "MonitorMode",
+      "description": "Controls how monitor data is processed during stitch flows."
+    },
+    {
+      "name": "surfacePolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how surface data is processed during project flows."
+    },
+    {
+      "name": "arrangementPolicy",
+      "type": "int",
+      "default": 17,
+      "description": "Controls how arrangement data is processed during arrange flows."
+    }
+  ],
+  "resources": [
+    "PolicyResource",
+    "TopologyResource",
+    "ZoneResource",
+    "MonitorResource",
+    "SurfaceResource",
+    "ArrangementResource"
+  ],
+  "dependencies": [
+    "windowdisplaypolicy.shared.contracts",
+    "windowdisplaypolicy.shared.telemetry",
+    "interactive-03-zone-designer"
+  ],
+  "tests": [
+    "Validate policy reconciliation under pin flows",
+    "Validate topology reconciliation under rebalance flows",
+    "Validate zone reconciliation under route flows",
+    "Validate monitor reconciliation under stitch flows"
+  ],
+  "schemas": [
+    "PolicySchema",
+    "TopologySchema",
+    "ZoneSchema",
+    "MonitorSchema"
+  ],
+  "generatedArtifacts": {
+    "expectedFiles": 220,
+    "targetLines": 90000,
+    "templateRef": "templates/InteractiveModule.template.json",
+    "graphStressors": [
+      "duplicate-type-names",
+      "partial-classes",
+      "generic-repositories",
+      "xaml-code-behind",
+      "com-style-idl",
+      "schema-to-code-links",
+      "test-production-mirror"
+    ]
+  }
+}
