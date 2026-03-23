@@ -46,6 +46,11 @@ namespace Common.UI
             CmdPal,
             ZoomIt,
             PowerDisplay,
+            WindowPolicyStudio,
+            OrchestrationStudio,
+            PreviewProviderFabric,
+            PaletteExtension,
+            LauncherExtensionBroker,
         }
 
         private static string SettingsWindowNameToString(SettingsWindow value)
@@ -118,6 +123,16 @@ namespace Common.UI
                     return "ZoomIt";
                 case SettingsWindow.PowerDisplay:
                     return "PowerDisplay";
+                case SettingsWindow.WindowPolicyStudio:
+                    return "WindowPolicyStudio";
+                case SettingsWindow.OrchestrationStudio:
+                    return "OrchestrationStudio";
+                case SettingsWindow.PreviewProviderFabric:
+                    return "PreviewProviderFabric";
+                case SettingsWindow.PaletteExtension:
+                    return "PaletteExtension";
+                case SettingsWindow.LauncherExtensionBroker:
+                    return "LauncherExtensionBroker";
                 default:
                     {
                         return string.Empty;
