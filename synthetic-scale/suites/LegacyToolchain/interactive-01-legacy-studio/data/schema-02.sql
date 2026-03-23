@@ -1,0 +1,88 @@
+CREATE TABLE IF NOT EXISTS pack_interactive_01_legacy_studio_02 (
+    id INTEGER PRIMARY KEY,
+    pack_id TEXT NOT NULL,
+    noun TEXT NOT NULL,
+    verb TEXT NOT NULL,
+    weight INTEGER NOT NULL
+);
+
+INSERT INTO pack_interactive_01_legacy_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-legacy-studio', 'legacy', 'migrate', 1);
+INSERT INTO pack_interactive_01_legacy_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-legacy-studio', 'migration', 'bridge', 2);
+INSERT INTO pack_interactive_01_legacy_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-legacy-studio', 'compatibility', 'convert', 3);
+INSERT INTO pack_interactive_01_legacy_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-legacy-studio', 'bridge', 'replay', 4);
+INSERT INTO pack_interactive_01_legacy_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-legacy-studio', 'adapter', 'shim', 5);
+INSERT INTO pack_interactive_01_legacy_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-legacy-studio', 'script', 'stage', 6);
+INSERT INTO pack_interactive_01_legacy_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-legacy-studio', 'legacy', 'migrate', 7);
+INSERT INTO pack_interactive_01_legacy_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-legacy-studio', 'migration', 'bridge', 8);
+INSERT INTO pack_interactive_01_legacy_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-legacy-studio', 'compatibility', 'convert', 9);
+INSERT INTO pack_interactive_01_legacy_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-legacy-studio', 'bridge', 'replay', 10);
+INSERT INTO pack_interactive_01_legacy_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-legacy-studio', 'adapter', 'shim', 11);
+INSERT INTO pack_interactive_01_legacy_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-legacy-studio', 'script', 'stage', 12);
+INSERT INTO pack_interactive_01_legacy_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-legacy-studio', 'legacy', 'migrate', 13);
+INSERT INTO pack_interactive_01_legacy_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-legacy-studio', 'migration', 'bridge', 14);
+INSERT INTO pack_interactive_01_legacy_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-legacy-studio', 'compatibility', 'convert', 15);
+INSERT INTO pack_interactive_01_legacy_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-legacy-studio', 'bridge', 'replay', 16);
+INSERT INTO pack_interactive_01_legacy_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-legacy-studio', 'adapter', 'shim', 17);
+INSERT INTO pack_interactive_01_legacy_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-legacy-studio', 'script', 'stage', 1);
+INSERT INTO pack_interactive_01_legacy_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-legacy-studio', 'legacy', 'migrate', 2);
+INSERT INTO pack_interactive_01_legacy_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-legacy-studio', 'migration', 'bridge', 3);
+INSERT INTO pack_interactive_01_legacy_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-legacy-studio', 'compatibility', 'convert', 4);
+INSERT INTO pack_interactive_01_legacy_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-legacy-studio', 'bridge', 'replay', 5);
+INSERT INTO pack_interactive_01_legacy_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-legacy-studio', 'adapter', 'shim', 6);
+INSERT INTO pack_interactive_01_legacy_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-legacy-studio', 'script', 'stage', 7);
+INSERT INTO pack_interactive_01_legacy_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-legacy-studio', 'legacy', 'migrate', 8);
+INSERT INTO pack_interactive_01_legacy_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-legacy-studio', 'migration', 'bridge', 9);
+INSERT INTO pack_interactive_01_legacy_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-legacy-studio', 'compatibility', 'convert', 10);
+INSERT INTO pack_interactive_01_legacy_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-legacy-studio', 'bridge', 'replay', 11);
+INSERT INTO pack_interactive_01_legacy_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-legacy-studio', 'adapter', 'shim', 12);
+INSERT INTO pack_interactive_01_legacy_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-legacy-studio', 'script', 'stage', 13);
+INSERT INTO pack_interactive_01_legacy_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-legacy-studio', 'legacy', 'migrate', 14);
+INSERT INTO pack_interactive_01_legacy_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-legacy-studio', 'migration', 'bridge', 15);
+INSERT INTO pack_interactive_01_legacy_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-legacy-studio', 'compatibility', 'convert', 16);
+INSERT INTO pack_interactive_01_legacy_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-legacy-studio', 'bridge', 'replay', 17);
+INSERT INTO pack_interactive_01_legacy_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-legacy-studio', 'adapter', 'shim', 1);
+INSERT INTO pack_interactive_01_legacy_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-legacy-studio', 'script', 'stage', 2);
+INSERT INTO pack_interactive_01_legacy_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-legacy-studio', 'legacy', 'migrate', 3);
+INSERT INTO pack_interactive_01_legacy_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-legacy-studio', 'migration', 'bridge', 4);
+INSERT INTO pack_interactive_01_legacy_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-legacy-studio', 'compatibility', 'convert', 5);
+INSERT INTO pack_interactive_01_legacy_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-legacy-studio', 'bridge', 'replay', 6);
+INSERT INTO pack_interactive_01_legacy_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-legacy-studio', 'adapter', 'shim', 7);
+INSERT INTO pack_interactive_01_legacy_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-legacy-studio', 'script', 'stage', 8);
+INSERT INTO pack_interactive_01_legacy_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-legacy-studio', 'legacy', 'migrate', 9);
+INSERT INTO pack_interactive_01_legacy_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-legacy-studio', 'migration', 'bridge', 10);
+INSERT INTO pack_interactive_01_legacy_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-legacy-studio', 'compatibility', 'convert', 11);
+INSERT INTO pack_interactive_01_legacy_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-legacy-studio', 'bridge', 'replay', 12);
+INSERT INTO pack_interactive_01_legacy_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-legacy-studio', 'adapter', 'shim', 13);
+INSERT INTO pack_interactive_01_legacy_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-legacy-studio', 'script', 'stage', 14);
+INSERT INTO pack_interactive_01_legacy_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-legacy-studio', 'legacy', 'migrate', 15);
+INSERT INTO pack_interactive_01_legacy_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-legacy-studio', 'migration', 'bridge', 16);
+INSERT INTO pack_interactive_01_legacy_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-legacy-studio', 'compatibility', 'convert', 17);
+INSERT INTO pack_interactive_01_legacy_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-legacy-studio', 'bridge', 'replay', 1);
+INSERT INTO pack_interactive_01_legacy_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-legacy-studio', 'adapter', 'shim', 2);
+INSERT INTO pack_interactive_01_legacy_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-legacy-studio', 'script', 'stage', 3);
+INSERT INTO pack_interactive_01_legacy_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-legacy-studio', 'legacy', 'migrate', 4);
+INSERT INTO pack_interactive_01_legacy_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-legacy-studio', 'migration', 'bridge', 5);
+INSERT INTO pack_interactive_01_legacy_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-legacy-studio', 'compatibility', 'convert', 6);
+INSERT INTO pack_interactive_01_legacy_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-legacy-studio', 'bridge', 'replay', 7);
+INSERT INTO pack_interactive_01_legacy_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-legacy-studio', 'adapter', 'shim', 8);
+INSERT INTO pack_interactive_01_legacy_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-legacy-studio', 'script', 'stage', 9);
+INSERT INTO pack_interactive_01_legacy_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-legacy-studio', 'legacy', 'migrate', 10);
+INSERT INTO pack_interactive_01_legacy_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-legacy-studio', 'migration', 'bridge', 11);
+INSERT INTO pack_interactive_01_legacy_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-legacy-studio', 'compatibility', 'convert', 12);
+INSERT INTO pack_interactive_01_legacy_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-legacy-studio', 'bridge', 'replay', 13);
+INSERT INTO pack_interactive_01_legacy_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-legacy-studio', 'adapter', 'shim', 14);
+INSERT INTO pack_interactive_01_legacy_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-legacy-studio', 'script', 'stage', 15);
+INSERT INTO pack_interactive_01_legacy_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-legacy-studio', 'legacy', 'migrate', 16);
+INSERT INTO pack_interactive_01_legacy_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-legacy-studio', 'migration', 'bridge', 17);
+INSERT INTO pack_interactive_01_legacy_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-legacy-studio', 'compatibility', 'convert', 1);
+INSERT INTO pack_interactive_01_legacy_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-legacy-studio', 'bridge', 'replay', 2);
+INSERT INTO pack_interactive_01_legacy_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-legacy-studio', 'adapter', 'shim', 3);
+INSERT INTO pack_interactive_01_legacy_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-legacy-studio', 'script', 'stage', 4);
+INSERT INTO pack_interactive_01_legacy_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-legacy-studio', 'legacy', 'migrate', 5);
+INSERT INTO pack_interactive_01_legacy_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-legacy-studio', 'migration', 'bridge', 6);
+INSERT INTO pack_interactive_01_legacy_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-legacy-studio', 'compatibility', 'convert', 7);
+INSERT INTO pack_interactive_01_legacy_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-legacy-studio', 'bridge', 'replay', 8);
+INSERT INTO pack_interactive_01_legacy_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-legacy-studio', 'adapter', 'shim', 9);
+INSERT INTO pack_interactive_01_legacy_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-legacy-studio', 'script', 'stage', 10);
+INSERT INTO pack_interactive_01_legacy_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-legacy-studio', 'legacy', 'migrate', 11);
+INSERT INTO pack_interactive_01_legacy_studio_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-legacy-studio', 'migration', 'bridge', 12);

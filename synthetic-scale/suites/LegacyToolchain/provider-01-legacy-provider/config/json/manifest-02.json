@@ -1,0 +1,157 @@
+{
+  "packId": "provider-01-legacy-provider",
+  "rules": [
+    {
+      "id": "provider-01-legacy-provider-02-000",
+      "handler": "SyntheticScale.LegacyToolchain.Provider01LegacyProvider.Services.LegacyService00",
+      "strategy": "SyntheticScale.LegacyToolchain.Provider01LegacyProvider.Strategies.LegacyStrategy00",
+      "action": "migrate",
+      "priority": 1,
+      "enabled": false
+    },
+    {
+      "id": "provider-01-legacy-provider-02-001",
+      "handler": "SyntheticScale.LegacyToolchain.Provider01LegacyProvider.Services.MigrationService01",
+      "strategy": "SyntheticScale.LegacyToolchain.Provider01LegacyProvider.Strategies.MigrationStrategy01",
+      "action": "bridge",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "provider-01-legacy-provider-02-002",
+      "handler": "SyntheticScale.LegacyToolchain.Provider01LegacyProvider.Services.CompatibilityService02",
+      "strategy": "SyntheticScale.LegacyToolchain.Provider01LegacyProvider.Strategies.CompatibilityStrategy02",
+      "action": "convert",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "provider-01-legacy-provider-02-003",
+      "handler": "SyntheticScale.LegacyToolchain.Provider01LegacyProvider.Services.BridgeService03",
+      "strategy": "SyntheticScale.LegacyToolchain.Provider01LegacyProvider.Strategies.BridgeStrategy03",
+      "action": "replay",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "provider-01-legacy-provider-02-004",
+      "handler": "SyntheticScale.LegacyToolchain.Provider01LegacyProvider.Services.AdapterService04",
+      "strategy": "SyntheticScale.LegacyToolchain.Provider01LegacyProvider.Strategies.AdapterStrategy04",
+      "action": "shim",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "provider-01-legacy-provider-02-005",
+      "handler": "SyntheticScale.LegacyToolchain.Provider01LegacyProvider.Services.ScriptService05",
+      "strategy": "SyntheticScale.LegacyToolchain.Provider01LegacyProvider.Strategies.ScriptStrategy05",
+      "action": "stage",
+      "priority": 6,
+      "enabled": false
+    },
+    {
+      "id": "provider-01-legacy-provider-02-006",
+      "handler": "SyntheticScale.LegacyToolchain.Provider01LegacyProvider.Services.LegacyService06",
+      "strategy": "SyntheticScale.LegacyToolchain.Provider01LegacyProvider.Strategies.LegacyStrategy06",
+      "action": "migrate",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "provider-01-legacy-provider-02-007",
+      "handler": "SyntheticScale.LegacyToolchain.Provider01LegacyProvider.Services.MigrationService07",
+      "strategy": "SyntheticScale.LegacyToolchain.Provider01LegacyProvider.Strategies.MigrationStrategy07",
+      "action": "bridge",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "provider-01-legacy-provider-02-008",
+      "handler": "SyntheticScale.LegacyToolchain.Provider01LegacyProvider.Services.CompatibilityService08",
+      "strategy": "SyntheticScale.LegacyToolchain.Provider01LegacyProvider.Strategies.CompatibilityStrategy08",
+      "action": "convert",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "provider-01-legacy-provider-02-009",
+      "handler": "SyntheticScale.LegacyToolchain.Provider01LegacyProvider.Services.BridgeService09",
+      "strategy": "SyntheticScale.LegacyToolchain.Provider01LegacyProvider.Strategies.BridgeStrategy09",
+      "action": "replay",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "provider-01-legacy-provider-02-010",
+      "handler": "SyntheticScale.LegacyToolchain.Provider01LegacyProvider.Services.AdapterService10",
+      "strategy": "SyntheticScale.LegacyToolchain.Provider01LegacyProvider.Strategies.AdapterStrategy10",
+      "action": "shim",
+      "priority": 4,
+      "enabled": false
+    },
+    {
+      "id": "provider-01-legacy-provider-02-011",
+      "handler": "SyntheticScale.LegacyToolchain.Provider01LegacyProvider.Services.ScriptService11",
+      "strategy": "SyntheticScale.LegacyToolchain.Provider01LegacyProvider.Strategies.ScriptStrategy11",
+      "action": "stage",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "provider-01-legacy-provider-02-012",
+      "handler": "SyntheticScale.LegacyToolchain.Provider01LegacyProvider.Services.LegacyService12",
+      "strategy": "SyntheticScale.LegacyToolchain.Provider01LegacyProvider.Strategies.LegacyStrategy12",
+      "action": "migrate",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "provider-01-legacy-provider-02-013",
+      "handler": "SyntheticScale.LegacyToolchain.Provider01LegacyProvider.Services.MigrationService13",
+      "strategy": "SyntheticScale.LegacyToolchain.Provider01LegacyProvider.Strategies.MigrationStrategy13",
+      "action": "bridge",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "provider-01-legacy-provider-02-014",
+      "handler": "SyntheticScale.LegacyToolchain.Provider01LegacyProvider.Services.CompatibilityService14",
+      "strategy": "SyntheticScale.LegacyToolchain.Provider01LegacyProvider.Strategies.CompatibilityStrategy14",
+      "action": "convert",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "provider-01-legacy-provider-02-015",
+      "handler": "SyntheticScale.LegacyToolchain.Provider01LegacyProvider.Services.BridgeService15",
+      "strategy": "SyntheticScale.LegacyToolchain.Provider01LegacyProvider.Strategies.BridgeStrategy15",
+      "action": "replay",
+      "priority": 2,
+      "enabled": false
+    },
+    {
+      "id": "provider-01-legacy-provider-02-016",
+      "handler": "SyntheticScale.LegacyToolchain.Provider01LegacyProvider.Services.AdapterService16",
+      "strategy": "SyntheticScale.LegacyToolchain.Provider01LegacyProvider.Strategies.AdapterStrategy16",
+      "action": "shim",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "provider-01-legacy-provider-02-017",
+      "handler": "SyntheticScale.LegacyToolchain.Provider01LegacyProvider.Services.ScriptService17",
+      "strategy": "SyntheticScale.LegacyToolchain.Provider01LegacyProvider.Strategies.ScriptStrategy17",
+      "action": "stage",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "provider-01-legacy-provider-02-018",
+      "handler": "SyntheticScale.LegacyToolchain.Provider01LegacyProvider.Services.LegacyService18",
+      "strategy": "SyntheticScale.LegacyToolchain.Provider01LegacyProvider.Strategies.LegacyStrategy18",
+      "action": "migrate",
+      "priority": 5,
+      "enabled": true
+    }
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "packId": "provider-04-bridge-registry",
+  "rules": [
+    {
+      "id": "provider-04-bridge-registry-05-000",
+      "handler": "SyntheticScale.LegacyToolchain.Provider04BridgeRegistry.Services.BridgeService00",
+      "strategy": "SyntheticScale.LegacyToolchain.Provider04BridgeRegistry.Strategies.BridgeStrategy00",
+      "action": "replay",
+      "priority": 1,
+      "enabled": false
+    },
+    {
+      "id": "provider-04-bridge-registry-05-001",
+      "handler": "SyntheticScale.LegacyToolchain.Provider04BridgeRegistry.Services.AdapterService01",
+      "strategy": "SyntheticScale.LegacyToolchain.Provider04BridgeRegistry.Strategies.AdapterStrategy01",
+      "action": "shim",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "provider-04-bridge-registry-05-002",
+      "handler": "SyntheticScale.LegacyToolchain.Provider04BridgeRegistry.Services.ScriptService02",
+      "strategy": "SyntheticScale.LegacyToolchain.Provider04BridgeRegistry.Strategies.ScriptStrategy02",
+      "action": "stage",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "provider-04-bridge-registry-05-003",
+      "handler": "SyntheticScale.LegacyToolchain.Provider04BridgeRegistry.Services.ConverterService03",
+      "strategy": "SyntheticScale.LegacyToolchain.Provider04BridgeRegistry.Strategies.ConverterStrategy03",
+      "action": "repair",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "provider-04-bridge-registry-05-004",
+      "handler": "SyntheticScale.LegacyToolchain.Provider04BridgeRegistry.Services.ReplayService04",
+      "strategy": "SyntheticScale.LegacyToolchain.Provider04BridgeRegistry.Strategies.ReplayStrategy04",
+      "action": "normalize",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "provider-04-bridge-registry-05-005",
+      "handler": "SyntheticScale.LegacyToolchain.Provider04BridgeRegistry.Services.ArchiveService05",
+      "strategy": "SyntheticScale.LegacyToolchain.Provider04BridgeRegistry.Strategies.ArchiveStrategy05",
+      "action": "migrate",
+      "priority": 6,
+      "enabled": false
+    },
+    {
+      "id": "provider-04-bridge-registry-05-006",
+      "handler": "SyntheticScale.LegacyToolchain.Provider04BridgeRegistry.Services.BridgeService06",
+      "strategy": "SyntheticScale.LegacyToolchain.Provider04BridgeRegistry.Strategies.BridgeStrategy06",
+      "action": "replay",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "provider-04-bridge-registry-05-007",
+      "handler": "SyntheticScale.LegacyToolchain.Provider04BridgeRegistry.Services.AdapterService07",
+      "strategy": "SyntheticScale.LegacyToolchain.Provider04BridgeRegistry.Strategies.AdapterStrategy07",
+      "action": "shim",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "provider-04-bridge-registry-05-008",
+      "handler": "SyntheticScale.LegacyToolchain.Provider04BridgeRegistry.Services.ScriptService08",
+      "strategy": "SyntheticScale.LegacyToolchain.Provider04BridgeRegistry.Strategies.ScriptStrategy08",
+      "action": "stage",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "provider-04-bridge-registry-05-009",
+      "handler": "SyntheticScale.LegacyToolchain.Provider04BridgeRegistry.Services.ConverterService09",
+      "strategy": "SyntheticScale.LegacyToolchain.Provider04BridgeRegistry.Strategies.ConverterStrategy09",
+      "action": "repair",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "provider-04-bridge-registry-05-010",
+      "handler": "SyntheticScale.LegacyToolchain.Provider04BridgeRegistry.Services.ReplayService10",
+      "strategy": "SyntheticScale.LegacyToolchain.Provider04BridgeRegistry.Strategies.ReplayStrategy10",
+      "action": "normalize",
+      "priority": 4,
+      "enabled": false
+    },
+    {
+      "id": "provider-04-bridge-registry-05-011",
+      "handler": "SyntheticScale.LegacyToolchain.Provider04BridgeRegistry.Services.ArchiveService11",
+      "strategy": "SyntheticScale.LegacyToolchain.Provider04BridgeRegistry.Strategies.ArchiveStrategy11",
+      "action": "migrate",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "provider-04-bridge-registry-05-012",
+      "handler": "SyntheticScale.LegacyToolchain.Provider04BridgeRegistry.Services.BridgeService12",
+      "strategy": "SyntheticScale.LegacyToolchain.Provider04BridgeRegistry.Strategies.BridgeStrategy12",
+      "action": "replay",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "provider-04-bridge-registry-05-013",
+      "handler": "SyntheticScale.LegacyToolchain.Provider04BridgeRegistry.Services.AdapterService13",
+      "strategy": "SyntheticScale.LegacyToolchain.Provider04BridgeRegistry.Strategies.AdapterStrategy13",
+      "action": "shim",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "provider-04-bridge-registry-05-014",
+      "handler": "SyntheticScale.LegacyToolchain.Provider04BridgeRegistry.Services.ScriptService14",
+      "strategy": "SyntheticScale.LegacyToolchain.Provider04BridgeRegistry.Strategies.ScriptStrategy14",
+      "action": "stage",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "provider-04-bridge-registry-05-015",
+      "handler": "SyntheticScale.LegacyToolchain.Provider04BridgeRegistry.Services.ConverterService15",
+      "strategy": "SyntheticScale.LegacyToolchain.Provider04BridgeRegistry.Strategies.ConverterStrategy15",
+      "action": "repair",
+      "priority": 2,
+      "enabled": false
+    },
+    {
+      "id": "provider-04-bridge-registry-05-016",
+      "handler": "SyntheticScale.LegacyToolchain.Provider04BridgeRegistry.Services.ReplayService16",
+      "strategy": "SyntheticScale.LegacyToolchain.Provider04BridgeRegistry.Strategies.ReplayStrategy16",
+      "action": "normalize",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "provider-04-bridge-registry-05-017",
+      "handler": "SyntheticScale.LegacyToolchain.Provider04BridgeRegistry.Services.ArchiveService17",
+      "strategy": "SyntheticScale.LegacyToolchain.Provider04BridgeRegistry.Strategies.ArchiveStrategy17",
+      "action": "migrate",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "provider-04-bridge-registry-05-018",
+      "handler": "SyntheticScale.LegacyToolchain.Provider04BridgeRegistry.Services.BridgeService18",
+      "strategy": "SyntheticScale.LegacyToolchain.Provider04BridgeRegistry.Strategies.BridgeStrategy18",
+      "action": "replay",
+      "priority": 5,
+      "enabled": true
+    }
+  ]
+}

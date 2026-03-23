@@ -1,0 +1,205 @@
+{
+  "packId": "connector-06-shim-broker",
+  "rules": [
+    {
+      "id": "connector-06-shim-broker-02-000",
+      "handler": "SyntheticScale.LegacyToolchain.Connector06ShimBroker.Services.ScriptService00",
+      "strategy": "SyntheticScale.LegacyToolchain.Connector06ShimBroker.Strategies.ScriptStrategy00",
+      "action": "stage",
+      "priority": 1,
+      "enabled": false
+    },
+    {
+      "id": "connector-06-shim-broker-02-001",
+      "handler": "SyntheticScale.LegacyToolchain.Connector06ShimBroker.Services.ConverterService01",
+      "strategy": "SyntheticScale.LegacyToolchain.Connector06ShimBroker.Strategies.ConverterStrategy01",
+      "action": "repair",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "connector-06-shim-broker-02-002",
+      "handler": "SyntheticScale.LegacyToolchain.Connector06ShimBroker.Services.ReplayService02",
+      "strategy": "SyntheticScale.LegacyToolchain.Connector06ShimBroker.Strategies.ReplayStrategy02",
+      "action": "normalize",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "connector-06-shim-broker-02-003",
+      "handler": "SyntheticScale.LegacyToolchain.Connector06ShimBroker.Services.ArchiveService03",
+      "strategy": "SyntheticScale.LegacyToolchain.Connector06ShimBroker.Strategies.ArchiveStrategy03",
+      "action": "migrate",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "connector-06-shim-broker-02-004",
+      "handler": "SyntheticScale.LegacyToolchain.Connector06ShimBroker.Services.ManifestService04",
+      "strategy": "SyntheticScale.LegacyToolchain.Connector06ShimBroker.Strategies.ManifestStrategy04",
+      "action": "bridge",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "connector-06-shim-broker-02-005",
+      "handler": "SyntheticScale.LegacyToolchain.Connector06ShimBroker.Services.ShimService05",
+      "strategy": "SyntheticScale.LegacyToolchain.Connector06ShimBroker.Strategies.ShimStrategy05",
+      "action": "convert",
+      "priority": 6,
+      "enabled": false
+    },
+    {
+      "id": "connector-06-shim-broker-02-006",
+      "handler": "SyntheticScale.LegacyToolchain.Connector06ShimBroker.Services.ScriptService06",
+      "strategy": "SyntheticScale.LegacyToolchain.Connector06ShimBroker.Strategies.ScriptStrategy06",
+      "action": "stage",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "connector-06-shim-broker-02-007",
+      "handler": "SyntheticScale.LegacyToolchain.Connector06ShimBroker.Services.ConverterService07",
+      "strategy": "SyntheticScale.LegacyToolchain.Connector06ShimBroker.Strategies.ConverterStrategy07",
+      "action": "repair",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "connector-06-shim-broker-02-008",
+      "handler": "SyntheticScale.LegacyToolchain.Connector06ShimBroker.Services.ReplayService08",
+      "strategy": "SyntheticScale.LegacyToolchain.Connector06ShimBroker.Strategies.ReplayStrategy08",
+      "action": "normalize",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "connector-06-shim-broker-02-009",
+      "handler": "SyntheticScale.LegacyToolchain.Connector06ShimBroker.Services.ArchiveService09",
+      "strategy": "SyntheticScale.LegacyToolchain.Connector06ShimBroker.Strategies.ArchiveStrategy09",
+      "action": "migrate",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "connector-06-shim-broker-02-010",
+      "handler": "SyntheticScale.LegacyToolchain.Connector06ShimBroker.Services.ManifestService10",
+      "strategy": "SyntheticScale.LegacyToolchain.Connector06ShimBroker.Strategies.ManifestStrategy10",
+      "action": "bridge",
+      "priority": 4,
+      "enabled": false
+    },
+    {
+      "id": "connector-06-shim-broker-02-011",
+      "handler": "SyntheticScale.LegacyToolchain.Connector06ShimBroker.Services.ShimService11",
+      "strategy": "SyntheticScale.LegacyToolchain.Connector06ShimBroker.Strategies.ShimStrategy11",
+      "action": "convert",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "connector-06-shim-broker-02-012",
+      "handler": "SyntheticScale.LegacyToolchain.Connector06ShimBroker.Services.ScriptService12",
+      "strategy": "SyntheticScale.LegacyToolchain.Connector06ShimBroker.Strategies.ScriptStrategy12",
+      "action": "stage",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "connector-06-shim-broker-02-013",
+      "handler": "SyntheticScale.LegacyToolchain.Connector06ShimBroker.Services.ConverterService13",
+      "strategy": "SyntheticScale.LegacyToolchain.Connector06ShimBroker.Strategies.ConverterStrategy13",
+      "action": "repair",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "connector-06-shim-broker-02-014",
+      "handler": "SyntheticScale.LegacyToolchain.Connector06ShimBroker.Services.ReplayService14",
+      "strategy": "SyntheticScale.LegacyToolchain.Connector06ShimBroker.Strategies.ReplayStrategy14",
+      "action": "normalize",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "connector-06-shim-broker-02-015",
+      "handler": "SyntheticScale.LegacyToolchain.Connector06ShimBroker.Services.ArchiveService15",
+      "strategy": "SyntheticScale.LegacyToolchain.Connector06ShimBroker.Strategies.ArchiveStrategy15",
+      "action": "migrate",
+      "priority": 2,
+      "enabled": false
+    },
+    {
+      "id": "connector-06-shim-broker-02-016",
+      "handler": "SyntheticScale.LegacyToolchain.Connector06ShimBroker.Services.ManifestService16",
+      "strategy": "SyntheticScale.LegacyToolchain.Connector06ShimBroker.Strategies.ManifestStrategy16",
+      "action": "bridge",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "connector-06-shim-broker-02-017",
+      "handler": "SyntheticScale.LegacyToolchain.Connector06ShimBroker.Services.ShimService17",
+      "strategy": "SyntheticScale.LegacyToolchain.Connector06ShimBroker.Strategies.ShimStrategy17",
+      "action": "convert",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "connector-06-shim-broker-02-018",
+      "handler": "SyntheticScale.LegacyToolchain.Connector06ShimBroker.Services.ScriptService18",
+      "strategy": "SyntheticScale.LegacyToolchain.Connector06ShimBroker.Strategies.ScriptStrategy18",
+      "action": "stage",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "connector-06-shim-broker-02-019",
+      "handler": "SyntheticScale.LegacyToolchain.Connector06ShimBroker.Services.ConverterService19",
+      "strategy": "SyntheticScale.LegacyToolchain.Connector06ShimBroker.Strategies.ConverterStrategy19",
+      "action": "repair",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "connector-06-shim-broker-02-020",
+      "handler": "SyntheticScale.LegacyToolchain.Connector06ShimBroker.Services.ReplayService20",
+      "strategy": "SyntheticScale.LegacyToolchain.Connector06ShimBroker.Strategies.ReplayStrategy20",
+      "action": "normalize",
+      "priority": 7,
+      "enabled": false
+    },
+    {
+      "id": "connector-06-shim-broker-02-021",
+      "handler": "SyntheticScale.LegacyToolchain.Connector06ShimBroker.Services.ArchiveService21",
+      "strategy": "SyntheticScale.LegacyToolchain.Connector06ShimBroker.Strategies.ArchiveStrategy21",
+      "action": "migrate",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "connector-06-shim-broker-02-022",
+      "handler": "SyntheticScale.LegacyToolchain.Connector06ShimBroker.Services.ManifestService22",
+      "strategy": "SyntheticScale.LegacyToolchain.Connector06ShimBroker.Strategies.ManifestStrategy22",
+      "action": "bridge",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "connector-06-shim-broker-02-023",
+      "handler": "SyntheticScale.LegacyToolchain.Connector06ShimBroker.Services.ShimService23",
+      "strategy": "SyntheticScale.LegacyToolchain.Connector06ShimBroker.Strategies.ShimStrategy23",
+      "action": "convert",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "connector-06-shim-broker-02-024",
+      "handler": "SyntheticScale.LegacyToolchain.Connector06ShimBroker.Services.ScriptService24",
+      "strategy": "SyntheticScale.LegacyToolchain.Connector06ShimBroker.Strategies.ScriptStrategy24",
+      "action": "stage",
+      "priority": 4,
+      "enabled": true
+    }
+  ]
+}

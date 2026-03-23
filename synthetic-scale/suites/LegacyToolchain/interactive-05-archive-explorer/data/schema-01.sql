@@ -1,0 +1,88 @@
+CREATE TABLE IF NOT EXISTS pack_interactive_05_archive_explorer_01 (
+    id INTEGER PRIMARY KEY,
+    pack_id TEXT NOT NULL,
+    noun TEXT NOT NULL,
+    verb TEXT NOT NULL,
+    weight INTEGER NOT NULL
+);
+
+INSERT INTO pack_interactive_05_archive_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-archive-explorer', 'adapter', 'shim', 1);
+INSERT INTO pack_interactive_05_archive_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-archive-explorer', 'script', 'stage', 2);
+INSERT INTO pack_interactive_05_archive_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-archive-explorer', 'converter', 'repair', 3);
+INSERT INTO pack_interactive_05_archive_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-archive-explorer', 'replay', 'normalize', 4);
+INSERT INTO pack_interactive_05_archive_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-archive-explorer', 'archive', 'migrate', 5);
+INSERT INTO pack_interactive_05_archive_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-archive-explorer', 'manifest', 'bridge', 6);
+INSERT INTO pack_interactive_05_archive_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-archive-explorer', 'adapter', 'shim', 7);
+INSERT INTO pack_interactive_05_archive_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-archive-explorer', 'script', 'stage', 8);
+INSERT INTO pack_interactive_05_archive_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-archive-explorer', 'converter', 'repair', 9);
+INSERT INTO pack_interactive_05_archive_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-archive-explorer', 'replay', 'normalize', 10);
+INSERT INTO pack_interactive_05_archive_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-archive-explorer', 'archive', 'migrate', 11);
+INSERT INTO pack_interactive_05_archive_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-archive-explorer', 'manifest', 'bridge', 12);
+INSERT INTO pack_interactive_05_archive_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-archive-explorer', 'adapter', 'shim', 13);
+INSERT INTO pack_interactive_05_archive_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-archive-explorer', 'script', 'stage', 14);
+INSERT INTO pack_interactive_05_archive_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-archive-explorer', 'converter', 'repair', 15);
+INSERT INTO pack_interactive_05_archive_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-archive-explorer', 'replay', 'normalize', 16);
+INSERT INTO pack_interactive_05_archive_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-archive-explorer', 'archive', 'migrate', 17);
+INSERT INTO pack_interactive_05_archive_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-archive-explorer', 'manifest', 'bridge', 1);
+INSERT INTO pack_interactive_05_archive_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-archive-explorer', 'adapter', 'shim', 2);
+INSERT INTO pack_interactive_05_archive_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-archive-explorer', 'script', 'stage', 3);
+INSERT INTO pack_interactive_05_archive_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-archive-explorer', 'converter', 'repair', 4);
+INSERT INTO pack_interactive_05_archive_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-archive-explorer', 'replay', 'normalize', 5);
+INSERT INTO pack_interactive_05_archive_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-archive-explorer', 'archive', 'migrate', 6);
+INSERT INTO pack_interactive_05_archive_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-archive-explorer', 'manifest', 'bridge', 7);
+INSERT INTO pack_interactive_05_archive_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-archive-explorer', 'adapter', 'shim', 8);
+INSERT INTO pack_interactive_05_archive_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-archive-explorer', 'script', 'stage', 9);
+INSERT INTO pack_interactive_05_archive_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-archive-explorer', 'converter', 'repair', 10);
+INSERT INTO pack_interactive_05_archive_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-archive-explorer', 'replay', 'normalize', 11);
+INSERT INTO pack_interactive_05_archive_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-archive-explorer', 'archive', 'migrate', 12);
+INSERT INTO pack_interactive_05_archive_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-archive-explorer', 'manifest', 'bridge', 13);
+INSERT INTO pack_interactive_05_archive_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-archive-explorer', 'adapter', 'shim', 14);
+INSERT INTO pack_interactive_05_archive_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-archive-explorer', 'script', 'stage', 15);
+INSERT INTO pack_interactive_05_archive_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-archive-explorer', 'converter', 'repair', 16);
+INSERT INTO pack_interactive_05_archive_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-archive-explorer', 'replay', 'normalize', 17);
+INSERT INTO pack_interactive_05_archive_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-archive-explorer', 'archive', 'migrate', 1);
+INSERT INTO pack_interactive_05_archive_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-archive-explorer', 'manifest', 'bridge', 2);
+INSERT INTO pack_interactive_05_archive_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-archive-explorer', 'adapter', 'shim', 3);
+INSERT INTO pack_interactive_05_archive_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-archive-explorer', 'script', 'stage', 4);
+INSERT INTO pack_interactive_05_archive_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-archive-explorer', 'converter', 'repair', 5);
+INSERT INTO pack_interactive_05_archive_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-archive-explorer', 'replay', 'normalize', 6);
+INSERT INTO pack_interactive_05_archive_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-archive-explorer', 'archive', 'migrate', 7);
+INSERT INTO pack_interactive_05_archive_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-archive-explorer', 'manifest', 'bridge', 8);
+INSERT INTO pack_interactive_05_archive_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-archive-explorer', 'adapter', 'shim', 9);
+INSERT INTO pack_interactive_05_archive_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-archive-explorer', 'script', 'stage', 10);
+INSERT INTO pack_interactive_05_archive_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-archive-explorer', 'converter', 'repair', 11);
+INSERT INTO pack_interactive_05_archive_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-archive-explorer', 'replay', 'normalize', 12);
+INSERT INTO pack_interactive_05_archive_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-archive-explorer', 'archive', 'migrate', 13);
+INSERT INTO pack_interactive_05_archive_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-archive-explorer', 'manifest', 'bridge', 14);
+INSERT INTO pack_interactive_05_archive_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-archive-explorer', 'adapter', 'shim', 15);
+INSERT INTO pack_interactive_05_archive_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-archive-explorer', 'script', 'stage', 16);
+INSERT INTO pack_interactive_05_archive_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-archive-explorer', 'converter', 'repair', 17);
+INSERT INTO pack_interactive_05_archive_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-archive-explorer', 'replay', 'normalize', 1);
+INSERT INTO pack_interactive_05_archive_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-archive-explorer', 'archive', 'migrate', 2);
+INSERT INTO pack_interactive_05_archive_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-archive-explorer', 'manifest', 'bridge', 3);
+INSERT INTO pack_interactive_05_archive_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-archive-explorer', 'adapter', 'shim', 4);
+INSERT INTO pack_interactive_05_archive_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-archive-explorer', 'script', 'stage', 5);
+INSERT INTO pack_interactive_05_archive_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-archive-explorer', 'converter', 'repair', 6);
+INSERT INTO pack_interactive_05_archive_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-archive-explorer', 'replay', 'normalize', 7);
+INSERT INTO pack_interactive_05_archive_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-archive-explorer', 'archive', 'migrate', 8);
+INSERT INTO pack_interactive_05_archive_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-archive-explorer', 'manifest', 'bridge', 9);
+INSERT INTO pack_interactive_05_archive_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-archive-explorer', 'adapter', 'shim', 10);
+INSERT INTO pack_interactive_05_archive_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-archive-explorer', 'script', 'stage', 11);
+INSERT INTO pack_interactive_05_archive_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-archive-explorer', 'converter', 'repair', 12);
+INSERT INTO pack_interactive_05_archive_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-archive-explorer', 'replay', 'normalize', 13);
+INSERT INTO pack_interactive_05_archive_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-archive-explorer', 'archive', 'migrate', 14);
+INSERT INTO pack_interactive_05_archive_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-archive-explorer', 'manifest', 'bridge', 15);
+INSERT INTO pack_interactive_05_archive_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-archive-explorer', 'adapter', 'shim', 16);
+INSERT INTO pack_interactive_05_archive_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-archive-explorer', 'script', 'stage', 17);
+INSERT INTO pack_interactive_05_archive_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-archive-explorer', 'converter', 'repair', 1);
+INSERT INTO pack_interactive_05_archive_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-archive-explorer', 'replay', 'normalize', 2);
+INSERT INTO pack_interactive_05_archive_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-archive-explorer', 'archive', 'migrate', 3);
+INSERT INTO pack_interactive_05_archive_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-archive-explorer', 'manifest', 'bridge', 4);
+INSERT INTO pack_interactive_05_archive_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-archive-explorer', 'adapter', 'shim', 5);
+INSERT INTO pack_interactive_05_archive_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-archive-explorer', 'script', 'stage', 6);
+INSERT INTO pack_interactive_05_archive_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-archive-explorer', 'converter', 'repair', 7);
+INSERT INTO pack_interactive_05_archive_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-archive-explorer', 'replay', 'normalize', 8);
+INSERT INTO pack_interactive_05_archive_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-archive-explorer', 'archive', 'migrate', 9);
+INSERT INTO pack_interactive_05_archive_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-archive-explorer', 'manifest', 'bridge', 10);
+INSERT INTO pack_interactive_05_archive_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-archive-explorer', 'adapter', 'shim', 11);
+INSERT INTO pack_interactive_05_archive_explorer_01 (pack_id, noun, verb, weight) VALUES ('interactive-05-archive-explorer', 'script', 'stage', 12);

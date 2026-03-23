@@ -1,0 +1,605 @@
+{
+  "packId": "legacytoolchain-catalog-04",
+  "rules": [
+    {
+      "id": "legacytoolchain-catalog-04-04-000",
+      "handler": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Services.LegacyService00",
+      "strategy": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Strategies.LegacyStrategy00",
+      "action": "migrate",
+      "priority": 1,
+      "enabled": false
+    },
+    {
+      "id": "legacytoolchain-catalog-04-04-001",
+      "handler": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Services.MigrationService01",
+      "strategy": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Strategies.MigrationStrategy01",
+      "action": "bridge",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "legacytoolchain-catalog-04-04-002",
+      "handler": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Services.CompatibilityService02",
+      "strategy": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Strategies.CompatibilityStrategy02",
+      "action": "convert",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "legacytoolchain-catalog-04-04-003",
+      "handler": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Services.BridgeService03",
+      "strategy": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Strategies.BridgeStrategy03",
+      "action": "replay",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "legacytoolchain-catalog-04-04-004",
+      "handler": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Services.AdapterService04",
+      "strategy": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Strategies.AdapterStrategy04",
+      "action": "shim",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "legacytoolchain-catalog-04-04-005",
+      "handler": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Services.ScriptService05",
+      "strategy": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Strategies.ScriptStrategy05",
+      "action": "stage",
+      "priority": 6,
+      "enabled": false
+    },
+    {
+      "id": "legacytoolchain-catalog-04-04-006",
+      "handler": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Services.ConverterService06",
+      "strategy": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Strategies.ConverterStrategy06",
+      "action": "repair",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "legacytoolchain-catalog-04-04-007",
+      "handler": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Services.ReplayService07",
+      "strategy": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Strategies.ReplayStrategy07",
+      "action": "normalize",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "legacytoolchain-catalog-04-04-008",
+      "handler": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Services.ArchiveService08",
+      "strategy": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Strategies.ArchiveStrategy08",
+      "action": "migrate",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "legacytoolchain-catalog-04-04-009",
+      "handler": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Services.ManifestService09",
+      "strategy": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Strategies.ManifestStrategy09",
+      "action": "bridge",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "legacytoolchain-catalog-04-04-010",
+      "handler": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Services.ShimService10",
+      "strategy": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Strategies.ShimStrategy10",
+      "action": "convert",
+      "priority": 4,
+      "enabled": false
+    },
+    {
+      "id": "legacytoolchain-catalog-04-04-011",
+      "handler": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Services.BatchService11",
+      "strategy": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Strategies.BatchStrategy11",
+      "action": "replay",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "legacytoolchain-catalog-04-04-012",
+      "handler": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Services.LegacyService12",
+      "strategy": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Strategies.LegacyStrategy12",
+      "action": "shim",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "legacytoolchain-catalog-04-04-013",
+      "handler": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Services.MigrationService13",
+      "strategy": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Strategies.MigrationStrategy13",
+      "action": "stage",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "legacytoolchain-catalog-04-04-014",
+      "handler": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Services.CompatibilityService14",
+      "strategy": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Strategies.CompatibilityStrategy14",
+      "action": "repair",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "legacytoolchain-catalog-04-04-015",
+      "handler": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Services.BridgeService15",
+      "strategy": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Strategies.BridgeStrategy15",
+      "action": "normalize",
+      "priority": 2,
+      "enabled": false
+    },
+    {
+      "id": "legacytoolchain-catalog-04-04-016",
+      "handler": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Services.AdapterService16",
+      "strategy": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Strategies.AdapterStrategy16",
+      "action": "migrate",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "legacytoolchain-catalog-04-04-017",
+      "handler": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Services.ScriptService17",
+      "strategy": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Strategies.ScriptStrategy17",
+      "action": "bridge",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "legacytoolchain-catalog-04-04-018",
+      "handler": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Services.ConverterService18",
+      "strategy": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Strategies.ConverterStrategy18",
+      "action": "convert",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "legacytoolchain-catalog-04-04-019",
+      "handler": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Services.ReplayService19",
+      "strategy": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Strategies.ReplayStrategy19",
+      "action": "replay",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "legacytoolchain-catalog-04-04-020",
+      "handler": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Services.ArchiveService20",
+      "strategy": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Strategies.ArchiveStrategy20",
+      "action": "shim",
+      "priority": 7,
+      "enabled": false
+    },
+    {
+      "id": "legacytoolchain-catalog-04-04-021",
+      "handler": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Services.ManifestService21",
+      "strategy": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Strategies.ManifestStrategy21",
+      "action": "stage",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "legacytoolchain-catalog-04-04-022",
+      "handler": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Services.ShimService22",
+      "strategy": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Strategies.ShimStrategy22",
+      "action": "repair",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "legacytoolchain-catalog-04-04-023",
+      "handler": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Services.BatchService23",
+      "strategy": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Strategies.BatchStrategy23",
+      "action": "normalize",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "legacytoolchain-catalog-04-04-024",
+      "handler": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Services.LegacyService24",
+      "strategy": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Strategies.LegacyStrategy24",
+      "action": "migrate",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "legacytoolchain-catalog-04-04-025",
+      "handler": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Services.MigrationService25",
+      "strategy": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Strategies.MigrationStrategy25",
+      "action": "bridge",
+      "priority": 5,
+      "enabled": false
+    },
+    {
+      "id": "legacytoolchain-catalog-04-04-026",
+      "handler": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Services.CompatibilityService26",
+      "strategy": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Strategies.CompatibilityStrategy26",
+      "action": "convert",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "legacytoolchain-catalog-04-04-027",
+      "handler": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Services.BridgeService27",
+      "strategy": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Strategies.BridgeStrategy27",
+      "action": "replay",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "legacytoolchain-catalog-04-04-028",
+      "handler": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Services.AdapterService28",
+      "strategy": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Strategies.AdapterStrategy28",
+      "action": "shim",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "legacytoolchain-catalog-04-04-029",
+      "handler": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Services.ScriptService29",
+      "strategy": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Strategies.ScriptStrategy29",
+      "action": "stage",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "legacytoolchain-catalog-04-04-030",
+      "handler": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Services.ConverterService30",
+      "strategy": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Strategies.ConverterStrategy30",
+      "action": "repair",
+      "priority": 3,
+      "enabled": false
+    },
+    {
+      "id": "legacytoolchain-catalog-04-04-031",
+      "handler": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Services.ReplayService31",
+      "strategy": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Strategies.ReplayStrategy31",
+      "action": "normalize",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "legacytoolchain-catalog-04-04-032",
+      "handler": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Services.ArchiveService32",
+      "strategy": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Strategies.ArchiveStrategy32",
+      "action": "migrate",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "legacytoolchain-catalog-04-04-033",
+      "handler": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Services.ManifestService33",
+      "strategy": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Strategies.ManifestStrategy33",
+      "action": "bridge",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "legacytoolchain-catalog-04-04-034",
+      "handler": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Services.ShimService34",
+      "strategy": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Strategies.ShimStrategy34",
+      "action": "convert",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "legacytoolchain-catalog-04-04-035",
+      "handler": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Services.BatchService35",
+      "strategy": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Strategies.BatchStrategy35",
+      "action": "replay",
+      "priority": 1,
+      "enabled": false
+    },
+    {
+      "id": "legacytoolchain-catalog-04-04-036",
+      "handler": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Services.LegacyService36",
+      "strategy": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Strategies.LegacyStrategy36",
+      "action": "shim",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "legacytoolchain-catalog-04-04-037",
+      "handler": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Services.MigrationService37",
+      "strategy": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Strategies.MigrationStrategy37",
+      "action": "stage",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "legacytoolchain-catalog-04-04-038",
+      "handler": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Services.CompatibilityService38",
+      "strategy": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Strategies.CompatibilityStrategy38",
+      "action": "repair",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "legacytoolchain-catalog-04-04-039",
+      "handler": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Services.BridgeService39",
+      "strategy": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Strategies.BridgeStrategy39",
+      "action": "normalize",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "legacytoolchain-catalog-04-04-040",
+      "handler": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Services.AdapterService40",
+      "strategy": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Strategies.AdapterStrategy40",
+      "action": "migrate",
+      "priority": 6,
+      "enabled": false
+    },
+    {
+      "id": "legacytoolchain-catalog-04-04-041",
+      "handler": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Services.ScriptService41",
+      "strategy": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Strategies.ScriptStrategy41",
+      "action": "bridge",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "legacytoolchain-catalog-04-04-042",
+      "handler": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Services.ConverterService42",
+      "strategy": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Strategies.ConverterStrategy42",
+      "action": "convert",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "legacytoolchain-catalog-04-04-043",
+      "handler": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Services.ReplayService43",
+      "strategy": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Strategies.ReplayStrategy43",
+      "action": "replay",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "legacytoolchain-catalog-04-04-044",
+      "handler": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Services.ArchiveService44",
+      "strategy": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Strategies.ArchiveStrategy44",
+      "action": "shim",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "legacytoolchain-catalog-04-04-045",
+      "handler": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Services.ManifestService45",
+      "strategy": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Strategies.ManifestStrategy45",
+      "action": "stage",
+      "priority": 4,
+      "enabled": false
+    },
+    {
+      "id": "legacytoolchain-catalog-04-04-046",
+      "handler": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Services.ShimService46",
+      "strategy": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Strategies.ShimStrategy46",
+      "action": "repair",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "legacytoolchain-catalog-04-04-047",
+      "handler": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Services.BatchService47",
+      "strategy": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Strategies.BatchStrategy47",
+      "action": "normalize",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "legacytoolchain-catalog-04-04-048",
+      "handler": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Services.LegacyService48",
+      "strategy": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Strategies.LegacyStrategy48",
+      "action": "migrate",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "legacytoolchain-catalog-04-04-049",
+      "handler": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Services.MigrationService49",
+      "strategy": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Strategies.MigrationStrategy49",
+      "action": "bridge",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "legacytoolchain-catalog-04-04-050",
+      "handler": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Services.CompatibilityService50",
+      "strategy": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Strategies.CompatibilityStrategy50",
+      "action": "convert",
+      "priority": 2,
+      "enabled": false
+    },
+    {
+      "id": "legacytoolchain-catalog-04-04-051",
+      "handler": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Services.BridgeService51",
+      "strategy": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Strategies.BridgeStrategy51",
+      "action": "replay",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "legacytoolchain-catalog-04-04-052",
+      "handler": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Services.AdapterService52",
+      "strategy": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Strategies.AdapterStrategy52",
+      "action": "shim",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "legacytoolchain-catalog-04-04-053",
+      "handler": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Services.ScriptService53",
+      "strategy": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Strategies.ScriptStrategy53",
+      "action": "stage",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "legacytoolchain-catalog-04-04-054",
+      "handler": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Services.ConverterService54",
+      "strategy": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Strategies.ConverterStrategy54",
+      "action": "repair",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "legacytoolchain-catalog-04-04-055",
+      "handler": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Services.ReplayService55",
+      "strategy": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Strategies.ReplayStrategy55",
+      "action": "normalize",
+      "priority": 7,
+      "enabled": false
+    },
+    {
+      "id": "legacytoolchain-catalog-04-04-056",
+      "handler": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Services.ArchiveService56",
+      "strategy": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Strategies.ArchiveStrategy56",
+      "action": "migrate",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "legacytoolchain-catalog-04-04-057",
+      "handler": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Services.ManifestService57",
+      "strategy": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Strategies.ManifestStrategy57",
+      "action": "bridge",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "legacytoolchain-catalog-04-04-058",
+      "handler": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Services.ShimService58",
+      "strategy": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Strategies.ShimStrategy58",
+      "action": "convert",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "legacytoolchain-catalog-04-04-059",
+      "handler": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Services.BatchService59",
+      "strategy": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Strategies.BatchStrategy59",
+      "action": "replay",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "legacytoolchain-catalog-04-04-060",
+      "handler": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Services.LegacyService60",
+      "strategy": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Strategies.LegacyStrategy60",
+      "action": "shim",
+      "priority": 5,
+      "enabled": false
+    },
+    {
+      "id": "legacytoolchain-catalog-04-04-061",
+      "handler": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Services.MigrationService61",
+      "strategy": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Strategies.MigrationStrategy61",
+      "action": "stage",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "legacytoolchain-catalog-04-04-062",
+      "handler": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Services.CompatibilityService62",
+      "strategy": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Strategies.CompatibilityStrategy62",
+      "action": "repair",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "legacytoolchain-catalog-04-04-063",
+      "handler": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Services.BridgeService63",
+      "strategy": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Strategies.BridgeStrategy63",
+      "action": "normalize",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "legacytoolchain-catalog-04-04-064",
+      "handler": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Services.AdapterService64",
+      "strategy": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Strategies.AdapterStrategy64",
+      "action": "migrate",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "legacytoolchain-catalog-04-04-065",
+      "handler": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Services.ScriptService65",
+      "strategy": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Strategies.ScriptStrategy65",
+      "action": "bridge",
+      "priority": 3,
+      "enabled": false
+    },
+    {
+      "id": "legacytoolchain-catalog-04-04-066",
+      "handler": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Services.ConverterService66",
+      "strategy": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Strategies.ConverterStrategy66",
+      "action": "convert",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "legacytoolchain-catalog-04-04-067",
+      "handler": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Services.ReplayService67",
+      "strategy": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Strategies.ReplayStrategy67",
+      "action": "replay",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "legacytoolchain-catalog-04-04-068",
+      "handler": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Services.ArchiveService68",
+      "strategy": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Strategies.ArchiveStrategy68",
+      "action": "shim",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "legacytoolchain-catalog-04-04-069",
+      "handler": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Services.ManifestService69",
+      "strategy": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Strategies.ManifestStrategy69",
+      "action": "stage",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "legacytoolchain-catalog-04-04-070",
+      "handler": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Services.ShimService70",
+      "strategy": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Strategies.ShimStrategy70",
+      "action": "repair",
+      "priority": 1,
+      "enabled": false
+    },
+    {
+      "id": "legacytoolchain-catalog-04-04-071",
+      "handler": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Services.BatchService71",
+      "strategy": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Strategies.BatchStrategy71",
+      "action": "normalize",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "legacytoolchain-catalog-04-04-072",
+      "handler": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Services.LegacyService72",
+      "strategy": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Strategies.LegacyStrategy72",
+      "action": "migrate",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "legacytoolchain-catalog-04-04-073",
+      "handler": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Services.MigrationService73",
+      "strategy": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Strategies.MigrationStrategy73",
+      "action": "bridge",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "legacytoolchain-catalog-04-04-074",
+      "handler": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Services.CompatibilityService74",
+      "strategy": "SyntheticScale.LegacyToolchain.LegacytoolchainCatalog04.Strategies.CompatibilityStrategy74",
+      "action": "convert",
+      "priority": 5,
+      "enabled": true
+    }
+  ]
+}

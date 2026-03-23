@@ -1,0 +1,761 @@
+<catalog name="provider-03-compatibility-resolver-manifest-063" namespace="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver">
+  <entry id="0000" noun="compatibility" verb="convert">
+    <handler type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Services.CompatibilityService00" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Strategies.CompatibilityStrategy00" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Telemetry.CompatibilitySignal00" />
+    <resource key="Compatibility.Resource.00" culture="en-US" />
+    <steps>
+      <step order="1" action="convert" />
+      <step order="2" action="validate-compatibility" />
+      <step order="3" action="commit-compatibility" />
+    </steps>
+  </entry>
+  <entry id="0001" noun="bridge" verb="replay">
+    <handler type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Services.BridgeService01" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Strategies.BridgeStrategy01" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Telemetry.BridgeSignal01" />
+    <resource key="Bridge.Resource.01" culture="en-US" />
+    <steps>
+      <step order="1" action="replay" />
+      <step order="2" action="validate-bridge" />
+      <step order="3" action="commit-bridge" />
+    </steps>
+  </entry>
+  <entry id="0002" noun="adapter" verb="shim">
+    <handler type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Services.AdapterService02" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Strategies.AdapterStrategy02" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Telemetry.AdapterSignal02" />
+    <resource key="Adapter.Resource.02" culture="en-US" />
+    <steps>
+      <step order="1" action="shim" />
+      <step order="2" action="validate-adapter" />
+      <step order="3" action="commit-adapter" />
+    </steps>
+  </entry>
+  <entry id="0003" noun="script" verb="stage">
+    <handler type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Services.ScriptService03" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Strategies.ScriptStrategy03" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Telemetry.ScriptSignal03" />
+    <resource key="Script.Resource.03" culture="en-US" />
+    <steps>
+      <step order="1" action="stage" />
+      <step order="2" action="validate-script" />
+      <step order="3" action="commit-script" />
+    </steps>
+  </entry>
+  <entry id="0004" noun="converter" verb="repair">
+    <handler type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Services.ConverterService04" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Strategies.ConverterStrategy04" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Telemetry.ConverterSignal04" />
+    <resource key="Converter.Resource.04" culture="en-US" />
+    <steps>
+      <step order="1" action="repair" />
+      <step order="2" action="validate-converter" />
+      <step order="3" action="commit-converter" />
+    </steps>
+  </entry>
+  <entry id="0005" noun="replay" verb="normalize">
+    <handler type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Services.ReplayService05" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Strategies.ReplayStrategy05" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Telemetry.ReplaySignal05" />
+    <resource key="Replay.Resource.05" culture="en-US" />
+    <steps>
+      <step order="1" action="normalize" />
+      <step order="2" action="validate-replay" />
+      <step order="3" action="commit-replay" />
+    </steps>
+  </entry>
+  <entry id="0006" noun="compatibility" verb="convert">
+    <handler type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Services.CompatibilityService06" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Strategies.CompatibilityStrategy06" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Telemetry.CompatibilitySignal06" />
+    <resource key="Compatibility.Resource.06" culture="en-US" />
+    <steps>
+      <step order="1" action="convert" />
+      <step order="2" action="validate-compatibility" />
+      <step order="3" action="commit-compatibility" />
+    </steps>
+  </entry>
+  <entry id="0007" noun="bridge" verb="replay">
+    <handler type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Services.BridgeService07" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Strategies.BridgeStrategy07" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Telemetry.BridgeSignal07" />
+    <resource key="Bridge.Resource.07" culture="en-US" />
+    <steps>
+      <step order="1" action="replay" />
+      <step order="2" action="validate-bridge" />
+      <step order="3" action="commit-bridge" />
+    </steps>
+  </entry>
+  <entry id="0008" noun="adapter" verb="shim">
+    <handler type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Services.AdapterService08" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Strategies.AdapterStrategy08" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Telemetry.AdapterSignal08" />
+    <resource key="Adapter.Resource.08" culture="en-US" />
+    <steps>
+      <step order="1" action="shim" />
+      <step order="2" action="validate-adapter" />
+      <step order="3" action="commit-adapter" />
+    </steps>
+  </entry>
+  <entry id="0009" noun="script" verb="stage">
+    <handler type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Services.ScriptService09" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Strategies.ScriptStrategy09" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Telemetry.ScriptSignal09" />
+    <resource key="Script.Resource.09" culture="en-US" />
+    <steps>
+      <step order="1" action="stage" />
+      <step order="2" action="validate-script" />
+      <step order="3" action="commit-script" />
+    </steps>
+  </entry>
+  <entry id="0010" noun="converter" verb="repair">
+    <handler type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Services.ConverterService10" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Strategies.ConverterStrategy10" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Telemetry.ConverterSignal10" />
+    <resource key="Converter.Resource.10" culture="en-US" />
+    <steps>
+      <step order="1" action="repair" />
+      <step order="2" action="validate-converter" />
+      <step order="3" action="commit-converter" />
+    </steps>
+  </entry>
+  <entry id="0011" noun="replay" verb="normalize">
+    <handler type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Services.ReplayService11" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Strategies.ReplayStrategy11" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Telemetry.ReplaySignal11" />
+    <resource key="Replay.Resource.11" culture="en-US" />
+    <steps>
+      <step order="1" action="normalize" />
+      <step order="2" action="validate-replay" />
+      <step order="3" action="commit-replay" />
+    </steps>
+  </entry>
+  <entry id="0012" noun="compatibility" verb="convert">
+    <handler type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Services.CompatibilityService12" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Strategies.CompatibilityStrategy12" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Telemetry.CompatibilitySignal12" />
+    <resource key="Compatibility.Resource.12" culture="en-US" />
+    <steps>
+      <step order="1" action="convert" />
+      <step order="2" action="validate-compatibility" />
+      <step order="3" action="commit-compatibility" />
+    </steps>
+  </entry>
+  <entry id="0013" noun="bridge" verb="replay">
+    <handler type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Services.BridgeService13" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Strategies.BridgeStrategy13" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Telemetry.BridgeSignal13" />
+    <resource key="Bridge.Resource.13" culture="en-US" />
+    <steps>
+      <step order="1" action="replay" />
+      <step order="2" action="validate-bridge" />
+      <step order="3" action="commit-bridge" />
+    </steps>
+  </entry>
+  <entry id="0014" noun="adapter" verb="shim">
+    <handler type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Services.AdapterService14" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Strategies.AdapterStrategy14" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Telemetry.AdapterSignal14" />
+    <resource key="Adapter.Resource.14" culture="en-US" />
+    <steps>
+      <step order="1" action="shim" />
+      <step order="2" action="validate-adapter" />
+      <step order="3" action="commit-adapter" />
+    </steps>
+  </entry>
+  <entry id="0015" noun="script" verb="stage">
+    <handler type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Services.ScriptService15" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Strategies.ScriptStrategy15" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Telemetry.ScriptSignal15" />
+    <resource key="Script.Resource.15" culture="en-US" />
+    <steps>
+      <step order="1" action="stage" />
+      <step order="2" action="validate-script" />
+      <step order="3" action="commit-script" />
+    </steps>
+  </entry>
+  <entry id="0016" noun="converter" verb="repair">
+    <handler type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Services.ConverterService16" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Strategies.ConverterStrategy16" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Telemetry.ConverterSignal16" />
+    <resource key="Converter.Resource.16" culture="en-US" />
+    <steps>
+      <step order="1" action="repair" />
+      <step order="2" action="validate-converter" />
+      <step order="3" action="commit-converter" />
+    </steps>
+  </entry>
+  <entry id="0017" noun="replay" verb="normalize">
+    <handler type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Services.ReplayService17" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Strategies.ReplayStrategy17" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Telemetry.ReplaySignal17" />
+    <resource key="Replay.Resource.17" culture="en-US" />
+    <steps>
+      <step order="1" action="normalize" />
+      <step order="2" action="validate-replay" />
+      <step order="3" action="commit-replay" />
+    </steps>
+  </entry>
+  <entry id="0018" noun="compatibility" verb="convert">
+    <handler type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Services.CompatibilityService18" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Strategies.CompatibilityStrategy18" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Telemetry.CompatibilitySignal18" />
+    <resource key="Compatibility.Resource.18" culture="en-US" />
+    <steps>
+      <step order="1" action="convert" />
+      <step order="2" action="validate-compatibility" />
+      <step order="3" action="commit-compatibility" />
+    </steps>
+  </entry>
+  <entry id="0019" noun="bridge" verb="replay">
+    <handler type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Services.BridgeService19" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Strategies.BridgeStrategy19" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Telemetry.BridgeSignal19" />
+    <resource key="Bridge.Resource.19" culture="en-US" />
+    <steps>
+      <step order="1" action="replay" />
+      <step order="2" action="validate-bridge" />
+      <step order="3" action="commit-bridge" />
+    </steps>
+  </entry>
+  <entry id="0020" noun="adapter" verb="shim">
+    <handler type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Services.AdapterService20" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Strategies.AdapterStrategy20" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Telemetry.AdapterSignal20" />
+    <resource key="Adapter.Resource.20" culture="en-US" />
+    <steps>
+      <step order="1" action="shim" />
+      <step order="2" action="validate-adapter" />
+      <step order="3" action="commit-adapter" />
+    </steps>
+  </entry>
+  <entry id="0021" noun="script" verb="stage">
+    <handler type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Services.ScriptService21" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Strategies.ScriptStrategy21" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Telemetry.ScriptSignal21" />
+    <resource key="Script.Resource.21" culture="en-US" />
+    <steps>
+      <step order="1" action="stage" />
+      <step order="2" action="validate-script" />
+      <step order="3" action="commit-script" />
+    </steps>
+  </entry>
+  <entry id="0022" noun="converter" verb="repair">
+    <handler type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Services.ConverterService22" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Strategies.ConverterStrategy22" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Telemetry.ConverterSignal22" />
+    <resource key="Converter.Resource.22" culture="en-US" />
+    <steps>
+      <step order="1" action="repair" />
+      <step order="2" action="validate-converter" />
+      <step order="3" action="commit-converter" />
+    </steps>
+  </entry>
+  <entry id="0023" noun="replay" verb="normalize">
+    <handler type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Services.ReplayService23" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Strategies.ReplayStrategy23" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Telemetry.ReplaySignal23" />
+    <resource key="Replay.Resource.23" culture="en-US" />
+    <steps>
+      <step order="1" action="normalize" />
+      <step order="2" action="validate-replay" />
+      <step order="3" action="commit-replay" />
+    </steps>
+  </entry>
+  <entry id="0024" noun="compatibility" verb="convert">
+    <handler type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Services.CompatibilityService24" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Strategies.CompatibilityStrategy24" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Telemetry.CompatibilitySignal24" />
+    <resource key="Compatibility.Resource.24" culture="en-US" />
+    <steps>
+      <step order="1" action="convert" />
+      <step order="2" action="validate-compatibility" />
+      <step order="3" action="commit-compatibility" />
+    </steps>
+  </entry>
+  <entry id="0025" noun="bridge" verb="replay">
+    <handler type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Services.BridgeService25" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Strategies.BridgeStrategy25" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Telemetry.BridgeSignal25" />
+    <resource key="Bridge.Resource.25" culture="en-US" />
+    <steps>
+      <step order="1" action="replay" />
+      <step order="2" action="validate-bridge" />
+      <step order="3" action="commit-bridge" />
+    </steps>
+  </entry>
+  <entry id="0026" noun="adapter" verb="shim">
+    <handler type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Services.AdapterService26" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Strategies.AdapterStrategy26" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Telemetry.AdapterSignal26" />
+    <resource key="Adapter.Resource.26" culture="en-US" />
+    <steps>
+      <step order="1" action="shim" />
+      <step order="2" action="validate-adapter" />
+      <step order="3" action="commit-adapter" />
+    </steps>
+  </entry>
+  <entry id="0027" noun="script" verb="stage">
+    <handler type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Services.ScriptService27" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Strategies.ScriptStrategy27" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Telemetry.ScriptSignal27" />
+    <resource key="Script.Resource.27" culture="en-US" />
+    <steps>
+      <step order="1" action="stage" />
+      <step order="2" action="validate-script" />
+      <step order="3" action="commit-script" />
+    </steps>
+  </entry>
+  <entry id="0028" noun="converter" verb="repair">
+    <handler type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Services.ConverterService28" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Strategies.ConverterStrategy28" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Telemetry.ConverterSignal28" />
+    <resource key="Converter.Resource.28" culture="en-US" />
+    <steps>
+      <step order="1" action="repair" />
+      <step order="2" action="validate-converter" />
+      <step order="3" action="commit-converter" />
+    </steps>
+  </entry>
+  <entry id="0029" noun="replay" verb="normalize">
+    <handler type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Services.ReplayService29" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Strategies.ReplayStrategy29" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Telemetry.ReplaySignal29" />
+    <resource key="Replay.Resource.29" culture="en-US" />
+    <steps>
+      <step order="1" action="normalize" />
+      <step order="2" action="validate-replay" />
+      <step order="3" action="commit-replay" />
+    </steps>
+  </entry>
+  <entry id="0030" noun="compatibility" verb="convert">
+    <handler type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Services.CompatibilityService30" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Strategies.CompatibilityStrategy30" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Telemetry.CompatibilitySignal30" />
+    <resource key="Compatibility.Resource.30" culture="en-US" />
+    <steps>
+      <step order="1" action="convert" />
+      <step order="2" action="validate-compatibility" />
+      <step order="3" action="commit-compatibility" />
+    </steps>
+  </entry>
+  <entry id="0031" noun="bridge" verb="replay">
+    <handler type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Services.BridgeService31" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Strategies.BridgeStrategy31" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Telemetry.BridgeSignal31" />
+    <resource key="Bridge.Resource.31" culture="en-US" />
+    <steps>
+      <step order="1" action="replay" />
+      <step order="2" action="validate-bridge" />
+      <step order="3" action="commit-bridge" />
+    </steps>
+  </entry>
+  <entry id="0032" noun="adapter" verb="shim">
+    <handler type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Services.AdapterService32" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Strategies.AdapterStrategy32" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Telemetry.AdapterSignal32" />
+    <resource key="Adapter.Resource.32" culture="en-US" />
+    <steps>
+      <step order="1" action="shim" />
+      <step order="2" action="validate-adapter" />
+      <step order="3" action="commit-adapter" />
+    </steps>
+  </entry>
+  <entry id="0033" noun="script" verb="stage">
+    <handler type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Services.ScriptService33" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Strategies.ScriptStrategy33" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Telemetry.ScriptSignal33" />
+    <resource key="Script.Resource.33" culture="en-US" />
+    <steps>
+      <step order="1" action="stage" />
+      <step order="2" action="validate-script" />
+      <step order="3" action="commit-script" />
+    </steps>
+  </entry>
+  <entry id="0034" noun="converter" verb="repair">
+    <handler type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Services.ConverterService34" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Strategies.ConverterStrategy34" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Telemetry.ConverterSignal34" />
+    <resource key="Converter.Resource.34" culture="en-US" />
+    <steps>
+      <step order="1" action="repair" />
+      <step order="2" action="validate-converter" />
+      <step order="3" action="commit-converter" />
+    </steps>
+  </entry>
+  <entry id="0035" noun="replay" verb="normalize">
+    <handler type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Services.ReplayService35" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Strategies.ReplayStrategy35" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Telemetry.ReplaySignal35" />
+    <resource key="Replay.Resource.35" culture="en-US" />
+    <steps>
+      <step order="1" action="normalize" />
+      <step order="2" action="validate-replay" />
+      <step order="3" action="commit-replay" />
+    </steps>
+  </entry>
+  <entry id="0036" noun="compatibility" verb="convert">
+    <handler type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Services.CompatibilityService36" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Strategies.CompatibilityStrategy36" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Telemetry.CompatibilitySignal36" />
+    <resource key="Compatibility.Resource.36" culture="en-US" />
+    <steps>
+      <step order="1" action="convert" />
+      <step order="2" action="validate-compatibility" />
+      <step order="3" action="commit-compatibility" />
+    </steps>
+  </entry>
+  <entry id="0037" noun="bridge" verb="replay">
+    <handler type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Services.BridgeService37" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Strategies.BridgeStrategy37" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Telemetry.BridgeSignal37" />
+    <resource key="Bridge.Resource.37" culture="en-US" />
+    <steps>
+      <step order="1" action="replay" />
+      <step order="2" action="validate-bridge" />
+      <step order="3" action="commit-bridge" />
+    </steps>
+  </entry>
+  <entry id="0038" noun="adapter" verb="shim">
+    <handler type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Services.AdapterService38" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Strategies.AdapterStrategy38" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Telemetry.AdapterSignal38" />
+    <resource key="Adapter.Resource.38" culture="en-US" />
+    <steps>
+      <step order="1" action="shim" />
+      <step order="2" action="validate-adapter" />
+      <step order="3" action="commit-adapter" />
+    </steps>
+  </entry>
+  <entry id="0039" noun="script" verb="stage">
+    <handler type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Services.ScriptService39" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Strategies.ScriptStrategy39" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Telemetry.ScriptSignal39" />
+    <resource key="Script.Resource.39" culture="en-US" />
+    <steps>
+      <step order="1" action="stage" />
+      <step order="2" action="validate-script" />
+      <step order="3" action="commit-script" />
+    </steps>
+  </entry>
+  <entry id="0040" noun="converter" verb="repair">
+    <handler type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Services.ConverterService40" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Strategies.ConverterStrategy40" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Telemetry.ConverterSignal40" />
+    <resource key="Converter.Resource.40" culture="en-US" />
+    <steps>
+      <step order="1" action="repair" />
+      <step order="2" action="validate-converter" />
+      <step order="3" action="commit-converter" />
+    </steps>
+  </entry>
+  <entry id="0041" noun="replay" verb="normalize">
+    <handler type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Services.ReplayService41" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Strategies.ReplayStrategy41" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Telemetry.ReplaySignal41" />
+    <resource key="Replay.Resource.41" culture="en-US" />
+    <steps>
+      <step order="1" action="normalize" />
+      <step order="2" action="validate-replay" />
+      <step order="3" action="commit-replay" />
+    </steps>
+  </entry>
+  <entry id="0042" noun="compatibility" verb="convert">
+    <handler type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Services.CompatibilityService42" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Strategies.CompatibilityStrategy42" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Telemetry.CompatibilitySignal42" />
+    <resource key="Compatibility.Resource.42" culture="en-US" />
+    <steps>
+      <step order="1" action="convert" />
+      <step order="2" action="validate-compatibility" />
+      <step order="3" action="commit-compatibility" />
+    </steps>
+  </entry>
+  <entry id="0043" noun="bridge" verb="replay">
+    <handler type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Services.BridgeService43" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Strategies.BridgeStrategy43" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Telemetry.BridgeSignal43" />
+    <resource key="Bridge.Resource.43" culture="en-US" />
+    <steps>
+      <step order="1" action="replay" />
+      <step order="2" action="validate-bridge" />
+      <step order="3" action="commit-bridge" />
+    </steps>
+  </entry>
+  <entry id="0044" noun="adapter" verb="shim">
+    <handler type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Services.AdapterService44" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Strategies.AdapterStrategy44" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Telemetry.AdapterSignal44" />
+    <resource key="Adapter.Resource.44" culture="en-US" />
+    <steps>
+      <step order="1" action="shim" />
+      <step order="2" action="validate-adapter" />
+      <step order="3" action="commit-adapter" />
+    </steps>
+  </entry>
+  <entry id="0045" noun="script" verb="stage">
+    <handler type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Services.ScriptService45" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Strategies.ScriptStrategy45" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Telemetry.ScriptSignal45" />
+    <resource key="Script.Resource.45" culture="en-US" />
+    <steps>
+      <step order="1" action="stage" />
+      <step order="2" action="validate-script" />
+      <step order="3" action="commit-script" />
+    </steps>
+  </entry>
+  <entry id="0046" noun="converter" verb="repair">
+    <handler type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Services.ConverterService46" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Strategies.ConverterStrategy46" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Telemetry.ConverterSignal46" />
+    <resource key="Converter.Resource.46" culture="en-US" />
+    <steps>
+      <step order="1" action="repair" />
+      <step order="2" action="validate-converter" />
+      <step order="3" action="commit-converter" />
+    </steps>
+  </entry>
+  <entry id="0047" noun="replay" verb="normalize">
+    <handler type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Services.ReplayService47" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Strategies.ReplayStrategy47" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Telemetry.ReplaySignal47" />
+    <resource key="Replay.Resource.47" culture="en-US" />
+    <steps>
+      <step order="1" action="normalize" />
+      <step order="2" action="validate-replay" />
+      <step order="3" action="commit-replay" />
+    </steps>
+  </entry>
+  <entry id="0048" noun="compatibility" verb="convert">
+    <handler type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Services.CompatibilityService48" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Strategies.CompatibilityStrategy48" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Telemetry.CompatibilitySignal48" />
+    <resource key="Compatibility.Resource.48" culture="en-US" />
+    <steps>
+      <step order="1" action="convert" />
+      <step order="2" action="validate-compatibility" />
+      <step order="3" action="commit-compatibility" />
+    </steps>
+  </entry>
+  <entry id="0049" noun="bridge" verb="replay">
+    <handler type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Services.BridgeService49" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Strategies.BridgeStrategy49" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Telemetry.BridgeSignal49" />
+    <resource key="Bridge.Resource.49" culture="en-US" />
+    <steps>
+      <step order="1" action="replay" />
+      <step order="2" action="validate-bridge" />
+      <step order="3" action="commit-bridge" />
+    </steps>
+  </entry>
+  <entry id="0050" noun="adapter" verb="shim">
+    <handler type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Services.AdapterService50" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Strategies.AdapterStrategy50" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Telemetry.AdapterSignal50" />
+    <resource key="Adapter.Resource.50" culture="en-US" />
+    <steps>
+      <step order="1" action="shim" />
+      <step order="2" action="validate-adapter" />
+      <step order="3" action="commit-adapter" />
+    </steps>
+  </entry>
+  <entry id="0051" noun="script" verb="stage">
+    <handler type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Services.ScriptService51" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Strategies.ScriptStrategy51" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Telemetry.ScriptSignal51" />
+    <resource key="Script.Resource.51" culture="en-US" />
+    <steps>
+      <step order="1" action="stage" />
+      <step order="2" action="validate-script" />
+      <step order="3" action="commit-script" />
+    </steps>
+  </entry>
+  <entry id="0052" noun="converter" verb="repair">
+    <handler type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Services.ConverterService52" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Strategies.ConverterStrategy52" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Telemetry.ConverterSignal52" />
+    <resource key="Converter.Resource.52" culture="en-US" />
+    <steps>
+      <step order="1" action="repair" />
+      <step order="2" action="validate-converter" />
+      <step order="3" action="commit-converter" />
+    </steps>
+  </entry>
+  <entry id="0053" noun="replay" verb="normalize">
+    <handler type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Services.ReplayService53" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Strategies.ReplayStrategy53" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Telemetry.ReplaySignal53" />
+    <resource key="Replay.Resource.53" culture="en-US" />
+    <steps>
+      <step order="1" action="normalize" />
+      <step order="2" action="validate-replay" />
+      <step order="3" action="commit-replay" />
+    </steps>
+  </entry>
+  <entry id="0054" noun="compatibility" verb="convert">
+    <handler type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Services.CompatibilityService54" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Strategies.CompatibilityStrategy54" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Telemetry.CompatibilitySignal54" />
+    <resource key="Compatibility.Resource.54" culture="en-US" />
+    <steps>
+      <step order="1" action="convert" />
+      <step order="2" action="validate-compatibility" />
+      <step order="3" action="commit-compatibility" />
+    </steps>
+  </entry>
+  <entry id="0055" noun="bridge" verb="replay">
+    <handler type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Services.BridgeService55" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Strategies.BridgeStrategy55" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Telemetry.BridgeSignal55" />
+    <resource key="Bridge.Resource.55" culture="en-US" />
+    <steps>
+      <step order="1" action="replay" />
+      <step order="2" action="validate-bridge" />
+      <step order="3" action="commit-bridge" />
+    </steps>
+  </entry>
+  <entry id="0056" noun="adapter" verb="shim">
+    <handler type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Services.AdapterService56" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Strategies.AdapterStrategy56" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Telemetry.AdapterSignal56" />
+    <resource key="Adapter.Resource.56" culture="en-US" />
+    <steps>
+      <step order="1" action="shim" />
+      <step order="2" action="validate-adapter" />
+      <step order="3" action="commit-adapter" />
+    </steps>
+  </entry>
+  <entry id="0057" noun="script" verb="stage">
+    <handler type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Services.ScriptService57" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Strategies.ScriptStrategy57" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Telemetry.ScriptSignal57" />
+    <resource key="Script.Resource.57" culture="en-US" />
+    <steps>
+      <step order="1" action="stage" />
+      <step order="2" action="validate-script" />
+      <step order="3" action="commit-script" />
+    </steps>
+  </entry>
+  <entry id="0058" noun="converter" verb="repair">
+    <handler type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Services.ConverterService58" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Strategies.ConverterStrategy58" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Telemetry.ConverterSignal58" />
+    <resource key="Converter.Resource.58" culture="en-US" />
+    <steps>
+      <step order="1" action="repair" />
+      <step order="2" action="validate-converter" />
+      <step order="3" action="commit-converter" />
+    </steps>
+  </entry>
+  <entry id="0059" noun="replay" verb="normalize">
+    <handler type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Services.ReplayService59" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Strategies.ReplayStrategy59" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Telemetry.ReplaySignal59" />
+    <resource key="Replay.Resource.59" culture="en-US" />
+    <steps>
+      <step order="1" action="normalize" />
+      <step order="2" action="validate-replay" />
+      <step order="3" action="commit-replay" />
+    </steps>
+  </entry>
+  <entry id="0060" noun="compatibility" verb="convert">
+    <handler type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Services.CompatibilityService60" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Strategies.CompatibilityStrategy60" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Telemetry.CompatibilitySignal60" />
+    <resource key="Compatibility.Resource.60" culture="en-US" />
+    <steps>
+      <step order="1" action="convert" />
+      <step order="2" action="validate-compatibility" />
+      <step order="3" action="commit-compatibility" />
+    </steps>
+  </entry>
+  <entry id="0061" noun="bridge" verb="replay">
+    <handler type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Services.BridgeService61" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Strategies.BridgeStrategy61" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Telemetry.BridgeSignal61" />
+    <resource key="Bridge.Resource.61" culture="en-US" />
+    <steps>
+      <step order="1" action="replay" />
+      <step order="2" action="validate-bridge" />
+      <step order="3" action="commit-bridge" />
+    </steps>
+  </entry>
+  <entry id="0062" noun="adapter" verb="shim">
+    <handler type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Services.AdapterService62" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Strategies.AdapterStrategy62" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Telemetry.AdapterSignal62" />
+    <resource key="Adapter.Resource.62" culture="en-US" />
+    <steps>
+      <step order="1" action="shim" />
+      <step order="2" action="validate-adapter" />
+      <step order="3" action="commit-adapter" />
+    </steps>
+  </entry>
+  <entry id="0063" noun="script" verb="stage">
+    <handler type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Services.ScriptService63" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Strategies.ScriptStrategy63" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Telemetry.ScriptSignal63" />
+    <resource key="Script.Resource.63" culture="en-US" />
+    <steps>
+      <step order="1" action="stage" />
+      <step order="2" action="validate-script" />
+      <step order="3" action="commit-script" />
+    </steps>
+  </entry>
+  <entry id="0064" noun="converter" verb="repair">
+    <handler type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Services.ConverterService64" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Strategies.ConverterStrategy64" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Telemetry.ConverterSignal64" />
+    <resource key="Converter.Resource.64" culture="en-US" />
+    <steps>
+      <step order="1" action="repair" />
+      <step order="2" action="validate-converter" />
+      <step order="3" action="commit-converter" />
+    </steps>
+  </entry>
+  <entry id="0065" noun="replay" verb="normalize">
+    <handler type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Services.ReplayService65" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Strategies.ReplayStrategy65" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Telemetry.ReplaySignal65" />
+    <resource key="Replay.Resource.65" culture="en-US" />
+    <steps>
+      <step order="1" action="normalize" />
+      <step order="2" action="validate-replay" />
+      <step order="3" action="commit-replay" />
+    </steps>
+  </entry>
+  <entry id="0066" noun="compatibility" verb="convert">
+    <handler type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Services.CompatibilityService66" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Strategies.CompatibilityStrategy66" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Telemetry.CompatibilitySignal66" />
+    <resource key="Compatibility.Resource.66" culture="en-US" />
+    <steps>
+      <step order="1" action="convert" />
+      <step order="2" action="validate-compatibility" />
+      <step order="3" action="commit-compatibility" />
+    </steps>
+  </entry>
+  <entry id="0067" noun="bridge" verb="replay">
+    <handler type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Services.BridgeService67" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Strategies.BridgeStrategy67" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Telemetry.BridgeSignal67" />
+    <resource key="Bridge.Resource.67" culture="en-US" />
+    <steps>
+      <step order="1" action="replay" />
+      <step order="2" action="validate-bridge" />
+      <step order="3" action="commit-bridge" />
+    </steps>
+  </entry>
+  <entry id="0068" noun="adapter" verb="shim">
+    <handler type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Services.AdapterService68" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Strategies.AdapterStrategy68" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider03CompatibilityResolver.Telemetry.AdapterSignal68" />
+    <resource key="Adapter.Resource.68" culture="en-US" />
+    <steps>
+      <step order="1" action="shim" />
+      <step order="2" action="validate-adapter" />
+      <step order="3" action="commit-adapter" />
+    </steps>
+  </entry>
+</catalog>

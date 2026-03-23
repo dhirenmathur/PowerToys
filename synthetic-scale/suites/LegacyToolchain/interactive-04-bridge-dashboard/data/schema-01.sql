@@ -1,0 +1,88 @@
+CREATE TABLE IF NOT EXISTS pack_interactive_04_bridge_dashboard_01 (
+    id INTEGER PRIMARY KEY,
+    pack_id TEXT NOT NULL,
+    noun TEXT NOT NULL,
+    verb TEXT NOT NULL,
+    weight INTEGER NOT NULL
+);
+
+INSERT INTO pack_interactive_04_bridge_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-bridge-dashboard', 'bridge', 'replay', 1);
+INSERT INTO pack_interactive_04_bridge_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-bridge-dashboard', 'adapter', 'shim', 2);
+INSERT INTO pack_interactive_04_bridge_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-bridge-dashboard', 'script', 'stage', 3);
+INSERT INTO pack_interactive_04_bridge_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-bridge-dashboard', 'converter', 'repair', 4);
+INSERT INTO pack_interactive_04_bridge_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-bridge-dashboard', 'replay', 'normalize', 5);
+INSERT INTO pack_interactive_04_bridge_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-bridge-dashboard', 'archive', 'migrate', 6);
+INSERT INTO pack_interactive_04_bridge_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-bridge-dashboard', 'bridge', 'replay', 7);
+INSERT INTO pack_interactive_04_bridge_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-bridge-dashboard', 'adapter', 'shim', 8);
+INSERT INTO pack_interactive_04_bridge_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-bridge-dashboard', 'script', 'stage', 9);
+INSERT INTO pack_interactive_04_bridge_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-bridge-dashboard', 'converter', 'repair', 10);
+INSERT INTO pack_interactive_04_bridge_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-bridge-dashboard', 'replay', 'normalize', 11);
+INSERT INTO pack_interactive_04_bridge_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-bridge-dashboard', 'archive', 'migrate', 12);
+INSERT INTO pack_interactive_04_bridge_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-bridge-dashboard', 'bridge', 'replay', 13);
+INSERT INTO pack_interactive_04_bridge_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-bridge-dashboard', 'adapter', 'shim', 14);
+INSERT INTO pack_interactive_04_bridge_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-bridge-dashboard', 'script', 'stage', 15);
+INSERT INTO pack_interactive_04_bridge_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-bridge-dashboard', 'converter', 'repair', 16);
+INSERT INTO pack_interactive_04_bridge_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-bridge-dashboard', 'replay', 'normalize', 17);
+INSERT INTO pack_interactive_04_bridge_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-bridge-dashboard', 'archive', 'migrate', 1);
+INSERT INTO pack_interactive_04_bridge_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-bridge-dashboard', 'bridge', 'replay', 2);
+INSERT INTO pack_interactive_04_bridge_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-bridge-dashboard', 'adapter', 'shim', 3);
+INSERT INTO pack_interactive_04_bridge_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-bridge-dashboard', 'script', 'stage', 4);
+INSERT INTO pack_interactive_04_bridge_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-bridge-dashboard', 'converter', 'repair', 5);
+INSERT INTO pack_interactive_04_bridge_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-bridge-dashboard', 'replay', 'normalize', 6);
+INSERT INTO pack_interactive_04_bridge_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-bridge-dashboard', 'archive', 'migrate', 7);
+INSERT INTO pack_interactive_04_bridge_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-bridge-dashboard', 'bridge', 'replay', 8);
+INSERT INTO pack_interactive_04_bridge_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-bridge-dashboard', 'adapter', 'shim', 9);
+INSERT INTO pack_interactive_04_bridge_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-bridge-dashboard', 'script', 'stage', 10);
+INSERT INTO pack_interactive_04_bridge_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-bridge-dashboard', 'converter', 'repair', 11);
+INSERT INTO pack_interactive_04_bridge_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-bridge-dashboard', 'replay', 'normalize', 12);
+INSERT INTO pack_interactive_04_bridge_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-bridge-dashboard', 'archive', 'migrate', 13);
+INSERT INTO pack_interactive_04_bridge_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-bridge-dashboard', 'bridge', 'replay', 14);
+INSERT INTO pack_interactive_04_bridge_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-bridge-dashboard', 'adapter', 'shim', 15);
+INSERT INTO pack_interactive_04_bridge_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-bridge-dashboard', 'script', 'stage', 16);
+INSERT INTO pack_interactive_04_bridge_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-bridge-dashboard', 'converter', 'repair', 17);
+INSERT INTO pack_interactive_04_bridge_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-bridge-dashboard', 'replay', 'normalize', 1);
+INSERT INTO pack_interactive_04_bridge_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-bridge-dashboard', 'archive', 'migrate', 2);
+INSERT INTO pack_interactive_04_bridge_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-bridge-dashboard', 'bridge', 'replay', 3);
+INSERT INTO pack_interactive_04_bridge_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-bridge-dashboard', 'adapter', 'shim', 4);
+INSERT INTO pack_interactive_04_bridge_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-bridge-dashboard', 'script', 'stage', 5);
+INSERT INTO pack_interactive_04_bridge_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-bridge-dashboard', 'converter', 'repair', 6);
+INSERT INTO pack_interactive_04_bridge_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-bridge-dashboard', 'replay', 'normalize', 7);
+INSERT INTO pack_interactive_04_bridge_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-bridge-dashboard', 'archive', 'migrate', 8);
+INSERT INTO pack_interactive_04_bridge_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-bridge-dashboard', 'bridge', 'replay', 9);
+INSERT INTO pack_interactive_04_bridge_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-bridge-dashboard', 'adapter', 'shim', 10);
+INSERT INTO pack_interactive_04_bridge_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-bridge-dashboard', 'script', 'stage', 11);
+INSERT INTO pack_interactive_04_bridge_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-bridge-dashboard', 'converter', 'repair', 12);
+INSERT INTO pack_interactive_04_bridge_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-bridge-dashboard', 'replay', 'normalize', 13);
+INSERT INTO pack_interactive_04_bridge_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-bridge-dashboard', 'archive', 'migrate', 14);
+INSERT INTO pack_interactive_04_bridge_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-bridge-dashboard', 'bridge', 'replay', 15);
+INSERT INTO pack_interactive_04_bridge_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-bridge-dashboard', 'adapter', 'shim', 16);
+INSERT INTO pack_interactive_04_bridge_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-bridge-dashboard', 'script', 'stage', 17);
+INSERT INTO pack_interactive_04_bridge_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-bridge-dashboard', 'converter', 'repair', 1);
+INSERT INTO pack_interactive_04_bridge_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-bridge-dashboard', 'replay', 'normalize', 2);
+INSERT INTO pack_interactive_04_bridge_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-bridge-dashboard', 'archive', 'migrate', 3);
+INSERT INTO pack_interactive_04_bridge_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-bridge-dashboard', 'bridge', 'replay', 4);
+INSERT INTO pack_interactive_04_bridge_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-bridge-dashboard', 'adapter', 'shim', 5);
+INSERT INTO pack_interactive_04_bridge_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-bridge-dashboard', 'script', 'stage', 6);
+INSERT INTO pack_interactive_04_bridge_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-bridge-dashboard', 'converter', 'repair', 7);
+INSERT INTO pack_interactive_04_bridge_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-bridge-dashboard', 'replay', 'normalize', 8);
+INSERT INTO pack_interactive_04_bridge_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-bridge-dashboard', 'archive', 'migrate', 9);
+INSERT INTO pack_interactive_04_bridge_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-bridge-dashboard', 'bridge', 'replay', 10);
+INSERT INTO pack_interactive_04_bridge_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-bridge-dashboard', 'adapter', 'shim', 11);
+INSERT INTO pack_interactive_04_bridge_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-bridge-dashboard', 'script', 'stage', 12);
+INSERT INTO pack_interactive_04_bridge_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-bridge-dashboard', 'converter', 'repair', 13);
+INSERT INTO pack_interactive_04_bridge_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-bridge-dashboard', 'replay', 'normalize', 14);
+INSERT INTO pack_interactive_04_bridge_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-bridge-dashboard', 'archive', 'migrate', 15);
+INSERT INTO pack_interactive_04_bridge_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-bridge-dashboard', 'bridge', 'replay', 16);
+INSERT INTO pack_interactive_04_bridge_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-bridge-dashboard', 'adapter', 'shim', 17);
+INSERT INTO pack_interactive_04_bridge_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-bridge-dashboard', 'script', 'stage', 1);
+INSERT INTO pack_interactive_04_bridge_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-bridge-dashboard', 'converter', 'repair', 2);
+INSERT INTO pack_interactive_04_bridge_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-bridge-dashboard', 'replay', 'normalize', 3);
+INSERT INTO pack_interactive_04_bridge_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-bridge-dashboard', 'archive', 'migrate', 4);
+INSERT INTO pack_interactive_04_bridge_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-bridge-dashboard', 'bridge', 'replay', 5);
+INSERT INTO pack_interactive_04_bridge_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-bridge-dashboard', 'adapter', 'shim', 6);
+INSERT INTO pack_interactive_04_bridge_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-bridge-dashboard', 'script', 'stage', 7);
+INSERT INTO pack_interactive_04_bridge_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-bridge-dashboard', 'converter', 'repair', 8);
+INSERT INTO pack_interactive_04_bridge_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-bridge-dashboard', 'replay', 'normalize', 9);
+INSERT INTO pack_interactive_04_bridge_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-bridge-dashboard', 'archive', 'migrate', 10);
+INSERT INTO pack_interactive_04_bridge_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-bridge-dashboard', 'bridge', 'replay', 11);
+INSERT INTO pack_interactive_04_bridge_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-bridge-dashboard', 'adapter', 'shim', 12);

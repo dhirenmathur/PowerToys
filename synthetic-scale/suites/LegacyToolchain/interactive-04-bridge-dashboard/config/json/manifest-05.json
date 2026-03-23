@@ -1,0 +1,117 @@
+{
+  "packId": "interactive-04-bridge-dashboard",
+  "rules": [
+    {
+      "id": "interactive-04-bridge-dashboard-05-000",
+      "handler": "SyntheticScale.LegacyToolchain.Interactive04BridgeDashboard.Services.BridgeService00",
+      "strategy": "SyntheticScale.LegacyToolchain.Interactive04BridgeDashboard.Strategies.BridgeStrategy00",
+      "action": "replay",
+      "priority": 1,
+      "enabled": false
+    },
+    {
+      "id": "interactive-04-bridge-dashboard-05-001",
+      "handler": "SyntheticScale.LegacyToolchain.Interactive04BridgeDashboard.Services.AdapterService01",
+      "strategy": "SyntheticScale.LegacyToolchain.Interactive04BridgeDashboard.Strategies.AdapterStrategy01",
+      "action": "shim",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "interactive-04-bridge-dashboard-05-002",
+      "handler": "SyntheticScale.LegacyToolchain.Interactive04BridgeDashboard.Services.ScriptService02",
+      "strategy": "SyntheticScale.LegacyToolchain.Interactive04BridgeDashboard.Strategies.ScriptStrategy02",
+      "action": "stage",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "interactive-04-bridge-dashboard-05-003",
+      "handler": "SyntheticScale.LegacyToolchain.Interactive04BridgeDashboard.Services.ConverterService03",
+      "strategy": "SyntheticScale.LegacyToolchain.Interactive04BridgeDashboard.Strategies.ConverterStrategy03",
+      "action": "repair",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "interactive-04-bridge-dashboard-05-004",
+      "handler": "SyntheticScale.LegacyToolchain.Interactive04BridgeDashboard.Services.ReplayService04",
+      "strategy": "SyntheticScale.LegacyToolchain.Interactive04BridgeDashboard.Strategies.ReplayStrategy04",
+      "action": "normalize",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "interactive-04-bridge-dashboard-05-005",
+      "handler": "SyntheticScale.LegacyToolchain.Interactive04BridgeDashboard.Services.ArchiveService05",
+      "strategy": "SyntheticScale.LegacyToolchain.Interactive04BridgeDashboard.Strategies.ArchiveStrategy05",
+      "action": "migrate",
+      "priority": 6,
+      "enabled": false
+    },
+    {
+      "id": "interactive-04-bridge-dashboard-05-006",
+      "handler": "SyntheticScale.LegacyToolchain.Interactive04BridgeDashboard.Services.BridgeService06",
+      "strategy": "SyntheticScale.LegacyToolchain.Interactive04BridgeDashboard.Strategies.BridgeStrategy06",
+      "action": "replay",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "interactive-04-bridge-dashboard-05-007",
+      "handler": "SyntheticScale.LegacyToolchain.Interactive04BridgeDashboard.Services.AdapterService07",
+      "strategy": "SyntheticScale.LegacyToolchain.Interactive04BridgeDashboard.Strategies.AdapterStrategy07",
+      "action": "shim",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "interactive-04-bridge-dashboard-05-008",
+      "handler": "SyntheticScale.LegacyToolchain.Interactive04BridgeDashboard.Services.ScriptService08",
+      "strategy": "SyntheticScale.LegacyToolchain.Interactive04BridgeDashboard.Strategies.ScriptStrategy08",
+      "action": "stage",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "interactive-04-bridge-dashboard-05-009",
+      "handler": "SyntheticScale.LegacyToolchain.Interactive04BridgeDashboard.Services.ConverterService09",
+      "strategy": "SyntheticScale.LegacyToolchain.Interactive04BridgeDashboard.Strategies.ConverterStrategy09",
+      "action": "repair",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "interactive-04-bridge-dashboard-05-010",
+      "handler": "SyntheticScale.LegacyToolchain.Interactive04BridgeDashboard.Services.ReplayService10",
+      "strategy": "SyntheticScale.LegacyToolchain.Interactive04BridgeDashboard.Strategies.ReplayStrategy10",
+      "action": "normalize",
+      "priority": 4,
+      "enabled": false
+    },
+    {
+      "id": "interactive-04-bridge-dashboard-05-011",
+      "handler": "SyntheticScale.LegacyToolchain.Interactive04BridgeDashboard.Services.ArchiveService11",
+      "strategy": "SyntheticScale.LegacyToolchain.Interactive04BridgeDashboard.Strategies.ArchiveStrategy11",
+      "action": "migrate",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "interactive-04-bridge-dashboard-05-012",
+      "handler": "SyntheticScale.LegacyToolchain.Interactive04BridgeDashboard.Services.BridgeService12",
+      "strategy": "SyntheticScale.LegacyToolchain.Interactive04BridgeDashboard.Strategies.BridgeStrategy12",
+      "action": "replay",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "interactive-04-bridge-dashboard-05-013",
+      "handler": "SyntheticScale.LegacyToolchain.Interactive04BridgeDashboard.Services.AdapterService13",
+      "strategy": "SyntheticScale.LegacyToolchain.Interactive04BridgeDashboard.Strategies.AdapterStrategy13",
+      "action": "shim",
+      "priority": 7,
+      "enabled": true
+    }
+  ]
+}

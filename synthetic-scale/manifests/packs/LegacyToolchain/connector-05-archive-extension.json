@@ -1,0 +1,119 @@
+{
+  "contract": "PackManifest",
+  "schemaVersion": "1.0",
+  "suite": "LegacyToolchain",
+  "packId": "connector-05-archive-extension",
+  "displayName": "Connector 05 Archive Extension",
+  "description": "Connector 05 Archive Extension handles legacy builds, conversion tooling, migration scripts, and compatibility surfaces flows centered on adapter, script, converter.",
+  "archetype": "ConnectorPack",
+  "integrationMode": "isolated",
+  "sizeBudget": {
+    "targetFiles": 260,
+    "targetLines": 120000
+  },
+  "domainNouns": [
+    "Adapter",
+    "Script",
+    "Converter",
+    "Replay",
+    "Archive",
+    "Manifest"
+  ],
+  "behaviors": [
+    "shim",
+    "stage",
+    "repair",
+    "normalize",
+    "migrate",
+    "bridge"
+  ],
+  "inheritanceTree": {
+    "csharp": [
+      "PackAgentBase<TContext, TResult>",
+      "ExecutionCoordinatorBase",
+      "PipelineStrategyBase<TState>"
+    ],
+    "native": [
+      "pack_runtime_state",
+      "pack_provider_vtable",
+      "pack_module_adapter"
+    ]
+  },
+  "settings": [
+    {
+      "name": "adapterPolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how adapter data is processed during shim flows."
+    },
+    {
+      "name": "scriptPolicy",
+      "type": "int",
+      "default": 13,
+      "description": "Controls how script data is processed during stage flows."
+    },
+    {
+      "name": "converterPolicy",
+      "type": "string",
+      "default": "converter",
+      "description": "Controls how converter data is processed during repair flows."
+    },
+    {
+      "name": "replayPolicy",
+      "type": "enum",
+      "default": "ReplayMode",
+      "description": "Controls how replay data is processed during normalize flows."
+    },
+    {
+      "name": "archivePolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how archive data is processed during migrate flows."
+    },
+    {
+      "name": "manifestPolicy",
+      "type": "int",
+      "default": 17,
+      "description": "Controls how manifest data is processed during bridge flows."
+    }
+  ],
+  "resources": [
+    "AdapterResource",
+    "ScriptResource",
+    "ConverterResource",
+    "ReplayResource",
+    "ArchiveResource",
+    "ManifestResource"
+  ],
+  "dependencies": [
+    "legacytoolchain.shared.contracts",
+    "legacytoolchain.shared.telemetry",
+    "connector-04-compatibility-plugin"
+  ],
+  "tests": [
+    "Validate adapter reconciliation under shim flows",
+    "Validate script reconciliation under stage flows",
+    "Validate converter reconciliation under repair flows",
+    "Validate replay reconciliation under normalize flows"
+  ],
+  "schemas": [
+    "AdapterSchema",
+    "ScriptSchema",
+    "ConverterSchema",
+    "ReplaySchema"
+  ],
+  "generatedArtifacts": {
+    "expectedFiles": 260,
+    "targetLines": 120000,
+    "templateRef": "templates/ConnectorPack.template.json",
+    "graphStressors": [
+      "duplicate-type-names",
+      "partial-classes",
+      "generic-repositories",
+      "xaml-code-behind",
+      "com-style-idl",
+      "schema-to-code-links",
+      "test-production-mirror"
+    ]
+  }
+}

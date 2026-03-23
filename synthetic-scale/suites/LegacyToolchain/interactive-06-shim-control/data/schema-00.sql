@@ -1,0 +1,88 @@
+CREATE TABLE IF NOT EXISTS pack_interactive_06_shim_control_00 (
+    id INTEGER PRIMARY KEY,
+    pack_id TEXT NOT NULL,
+    noun TEXT NOT NULL,
+    verb TEXT NOT NULL,
+    weight INTEGER NOT NULL
+);
+
+INSERT INTO pack_interactive_06_shim_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-shim-control', 'script', 'stage', 1);
+INSERT INTO pack_interactive_06_shim_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-shim-control', 'converter', 'repair', 2);
+INSERT INTO pack_interactive_06_shim_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-shim-control', 'replay', 'normalize', 3);
+INSERT INTO pack_interactive_06_shim_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-shim-control', 'archive', 'migrate', 4);
+INSERT INTO pack_interactive_06_shim_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-shim-control', 'manifest', 'bridge', 5);
+INSERT INTO pack_interactive_06_shim_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-shim-control', 'shim', 'convert', 6);
+INSERT INTO pack_interactive_06_shim_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-shim-control', 'script', 'stage', 7);
+INSERT INTO pack_interactive_06_shim_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-shim-control', 'converter', 'repair', 8);
+INSERT INTO pack_interactive_06_shim_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-shim-control', 'replay', 'normalize', 9);
+INSERT INTO pack_interactive_06_shim_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-shim-control', 'archive', 'migrate', 10);
+INSERT INTO pack_interactive_06_shim_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-shim-control', 'manifest', 'bridge', 11);
+INSERT INTO pack_interactive_06_shim_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-shim-control', 'shim', 'convert', 12);
+INSERT INTO pack_interactive_06_shim_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-shim-control', 'script', 'stage', 13);
+INSERT INTO pack_interactive_06_shim_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-shim-control', 'converter', 'repair', 14);
+INSERT INTO pack_interactive_06_shim_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-shim-control', 'replay', 'normalize', 15);
+INSERT INTO pack_interactive_06_shim_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-shim-control', 'archive', 'migrate', 16);
+INSERT INTO pack_interactive_06_shim_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-shim-control', 'manifest', 'bridge', 17);
+INSERT INTO pack_interactive_06_shim_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-shim-control', 'shim', 'convert', 1);
+INSERT INTO pack_interactive_06_shim_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-shim-control', 'script', 'stage', 2);
+INSERT INTO pack_interactive_06_shim_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-shim-control', 'converter', 'repair', 3);
+INSERT INTO pack_interactive_06_shim_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-shim-control', 'replay', 'normalize', 4);
+INSERT INTO pack_interactive_06_shim_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-shim-control', 'archive', 'migrate', 5);
+INSERT INTO pack_interactive_06_shim_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-shim-control', 'manifest', 'bridge', 6);
+INSERT INTO pack_interactive_06_shim_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-shim-control', 'shim', 'convert', 7);
+INSERT INTO pack_interactive_06_shim_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-shim-control', 'script', 'stage', 8);
+INSERT INTO pack_interactive_06_shim_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-shim-control', 'converter', 'repair', 9);
+INSERT INTO pack_interactive_06_shim_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-shim-control', 'replay', 'normalize', 10);
+INSERT INTO pack_interactive_06_shim_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-shim-control', 'archive', 'migrate', 11);
+INSERT INTO pack_interactive_06_shim_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-shim-control', 'manifest', 'bridge', 12);
+INSERT INTO pack_interactive_06_shim_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-shim-control', 'shim', 'convert', 13);
+INSERT INTO pack_interactive_06_shim_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-shim-control', 'script', 'stage', 14);
+INSERT INTO pack_interactive_06_shim_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-shim-control', 'converter', 'repair', 15);
+INSERT INTO pack_interactive_06_shim_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-shim-control', 'replay', 'normalize', 16);
+INSERT INTO pack_interactive_06_shim_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-shim-control', 'archive', 'migrate', 17);
+INSERT INTO pack_interactive_06_shim_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-shim-control', 'manifest', 'bridge', 1);
+INSERT INTO pack_interactive_06_shim_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-shim-control', 'shim', 'convert', 2);
+INSERT INTO pack_interactive_06_shim_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-shim-control', 'script', 'stage', 3);
+INSERT INTO pack_interactive_06_shim_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-shim-control', 'converter', 'repair', 4);
+INSERT INTO pack_interactive_06_shim_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-shim-control', 'replay', 'normalize', 5);
+INSERT INTO pack_interactive_06_shim_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-shim-control', 'archive', 'migrate', 6);
+INSERT INTO pack_interactive_06_shim_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-shim-control', 'manifest', 'bridge', 7);
+INSERT INTO pack_interactive_06_shim_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-shim-control', 'shim', 'convert', 8);
+INSERT INTO pack_interactive_06_shim_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-shim-control', 'script', 'stage', 9);
+INSERT INTO pack_interactive_06_shim_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-shim-control', 'converter', 'repair', 10);
+INSERT INTO pack_interactive_06_shim_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-shim-control', 'replay', 'normalize', 11);
+INSERT INTO pack_interactive_06_shim_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-shim-control', 'archive', 'migrate', 12);
+INSERT INTO pack_interactive_06_shim_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-shim-control', 'manifest', 'bridge', 13);
+INSERT INTO pack_interactive_06_shim_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-shim-control', 'shim', 'convert', 14);
+INSERT INTO pack_interactive_06_shim_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-shim-control', 'script', 'stage', 15);
+INSERT INTO pack_interactive_06_shim_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-shim-control', 'converter', 'repair', 16);
+INSERT INTO pack_interactive_06_shim_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-shim-control', 'replay', 'normalize', 17);
+INSERT INTO pack_interactive_06_shim_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-shim-control', 'archive', 'migrate', 1);
+INSERT INTO pack_interactive_06_shim_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-shim-control', 'manifest', 'bridge', 2);
+INSERT INTO pack_interactive_06_shim_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-shim-control', 'shim', 'convert', 3);
+INSERT INTO pack_interactive_06_shim_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-shim-control', 'script', 'stage', 4);
+INSERT INTO pack_interactive_06_shim_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-shim-control', 'converter', 'repair', 5);
+INSERT INTO pack_interactive_06_shim_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-shim-control', 'replay', 'normalize', 6);
+INSERT INTO pack_interactive_06_shim_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-shim-control', 'archive', 'migrate', 7);
+INSERT INTO pack_interactive_06_shim_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-shim-control', 'manifest', 'bridge', 8);
+INSERT INTO pack_interactive_06_shim_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-shim-control', 'shim', 'convert', 9);
+INSERT INTO pack_interactive_06_shim_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-shim-control', 'script', 'stage', 10);
+INSERT INTO pack_interactive_06_shim_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-shim-control', 'converter', 'repair', 11);
+INSERT INTO pack_interactive_06_shim_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-shim-control', 'replay', 'normalize', 12);
+INSERT INTO pack_interactive_06_shim_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-shim-control', 'archive', 'migrate', 13);
+INSERT INTO pack_interactive_06_shim_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-shim-control', 'manifest', 'bridge', 14);
+INSERT INTO pack_interactive_06_shim_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-shim-control', 'shim', 'convert', 15);
+INSERT INTO pack_interactive_06_shim_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-shim-control', 'script', 'stage', 16);
+INSERT INTO pack_interactive_06_shim_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-shim-control', 'converter', 'repair', 17);
+INSERT INTO pack_interactive_06_shim_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-shim-control', 'replay', 'normalize', 1);
+INSERT INTO pack_interactive_06_shim_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-shim-control', 'archive', 'migrate', 2);
+INSERT INTO pack_interactive_06_shim_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-shim-control', 'manifest', 'bridge', 3);
+INSERT INTO pack_interactive_06_shim_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-shim-control', 'shim', 'convert', 4);
+INSERT INTO pack_interactive_06_shim_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-shim-control', 'script', 'stage', 5);
+INSERT INTO pack_interactive_06_shim_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-shim-control', 'converter', 'repair', 6);
+INSERT INTO pack_interactive_06_shim_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-shim-control', 'replay', 'normalize', 7);
+INSERT INTO pack_interactive_06_shim_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-shim-control', 'archive', 'migrate', 8);
+INSERT INTO pack_interactive_06_shim_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-shim-control', 'manifest', 'bridge', 9);
+INSERT INTO pack_interactive_06_shim_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-shim-control', 'shim', 'convert', 10);
+INSERT INTO pack_interactive_06_shim_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-shim-control', 'script', 'stage', 11);
+INSERT INTO pack_interactive_06_shim_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-shim-control', 'converter', 'repair', 12);

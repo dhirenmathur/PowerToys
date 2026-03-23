@@ -1,0 +1,205 @@
+{
+  "packId": "toolchain-05-archive-audit",
+  "rules": [
+    {
+      "id": "toolchain-05-archive-audit-10-000",
+      "handler": "SyntheticScale.LegacyToolchain.Toolchain05ArchiveAudit.Services.AdapterService00",
+      "strategy": "SyntheticScale.LegacyToolchain.Toolchain05ArchiveAudit.Strategies.AdapterStrategy00",
+      "action": "shim",
+      "priority": 1,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-05-archive-audit-10-001",
+      "handler": "SyntheticScale.LegacyToolchain.Toolchain05ArchiveAudit.Services.ScriptService01",
+      "strategy": "SyntheticScale.LegacyToolchain.Toolchain05ArchiveAudit.Strategies.ScriptStrategy01",
+      "action": "stage",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-archive-audit-10-002",
+      "handler": "SyntheticScale.LegacyToolchain.Toolchain05ArchiveAudit.Services.ConverterService02",
+      "strategy": "SyntheticScale.LegacyToolchain.Toolchain05ArchiveAudit.Strategies.ConverterStrategy02",
+      "action": "repair",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-archive-audit-10-003",
+      "handler": "SyntheticScale.LegacyToolchain.Toolchain05ArchiveAudit.Services.ReplayService03",
+      "strategy": "SyntheticScale.LegacyToolchain.Toolchain05ArchiveAudit.Strategies.ReplayStrategy03",
+      "action": "normalize",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-archive-audit-10-004",
+      "handler": "SyntheticScale.LegacyToolchain.Toolchain05ArchiveAudit.Services.ArchiveService04",
+      "strategy": "SyntheticScale.LegacyToolchain.Toolchain05ArchiveAudit.Strategies.ArchiveStrategy04",
+      "action": "migrate",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-archive-audit-10-005",
+      "handler": "SyntheticScale.LegacyToolchain.Toolchain05ArchiveAudit.Services.ManifestService05",
+      "strategy": "SyntheticScale.LegacyToolchain.Toolchain05ArchiveAudit.Strategies.ManifestStrategy05",
+      "action": "bridge",
+      "priority": 6,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-05-archive-audit-10-006",
+      "handler": "SyntheticScale.LegacyToolchain.Toolchain05ArchiveAudit.Services.AdapterService06",
+      "strategy": "SyntheticScale.LegacyToolchain.Toolchain05ArchiveAudit.Strategies.AdapterStrategy06",
+      "action": "shim",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-archive-audit-10-007",
+      "handler": "SyntheticScale.LegacyToolchain.Toolchain05ArchiveAudit.Services.ScriptService07",
+      "strategy": "SyntheticScale.LegacyToolchain.Toolchain05ArchiveAudit.Strategies.ScriptStrategy07",
+      "action": "stage",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-archive-audit-10-008",
+      "handler": "SyntheticScale.LegacyToolchain.Toolchain05ArchiveAudit.Services.ConverterService08",
+      "strategy": "SyntheticScale.LegacyToolchain.Toolchain05ArchiveAudit.Strategies.ConverterStrategy08",
+      "action": "repair",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-archive-audit-10-009",
+      "handler": "SyntheticScale.LegacyToolchain.Toolchain05ArchiveAudit.Services.ReplayService09",
+      "strategy": "SyntheticScale.LegacyToolchain.Toolchain05ArchiveAudit.Strategies.ReplayStrategy09",
+      "action": "normalize",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-archive-audit-10-010",
+      "handler": "SyntheticScale.LegacyToolchain.Toolchain05ArchiveAudit.Services.ArchiveService10",
+      "strategy": "SyntheticScale.LegacyToolchain.Toolchain05ArchiveAudit.Strategies.ArchiveStrategy10",
+      "action": "migrate",
+      "priority": 4,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-05-archive-audit-10-011",
+      "handler": "SyntheticScale.LegacyToolchain.Toolchain05ArchiveAudit.Services.ManifestService11",
+      "strategy": "SyntheticScale.LegacyToolchain.Toolchain05ArchiveAudit.Strategies.ManifestStrategy11",
+      "action": "bridge",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-archive-audit-10-012",
+      "handler": "SyntheticScale.LegacyToolchain.Toolchain05ArchiveAudit.Services.AdapterService12",
+      "strategy": "SyntheticScale.LegacyToolchain.Toolchain05ArchiveAudit.Strategies.AdapterStrategy12",
+      "action": "shim",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-archive-audit-10-013",
+      "handler": "SyntheticScale.LegacyToolchain.Toolchain05ArchiveAudit.Services.ScriptService13",
+      "strategy": "SyntheticScale.LegacyToolchain.Toolchain05ArchiveAudit.Strategies.ScriptStrategy13",
+      "action": "stage",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-archive-audit-10-014",
+      "handler": "SyntheticScale.LegacyToolchain.Toolchain05ArchiveAudit.Services.ConverterService14",
+      "strategy": "SyntheticScale.LegacyToolchain.Toolchain05ArchiveAudit.Strategies.ConverterStrategy14",
+      "action": "repair",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-archive-audit-10-015",
+      "handler": "SyntheticScale.LegacyToolchain.Toolchain05ArchiveAudit.Services.ReplayService15",
+      "strategy": "SyntheticScale.LegacyToolchain.Toolchain05ArchiveAudit.Strategies.ReplayStrategy15",
+      "action": "normalize",
+      "priority": 2,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-05-archive-audit-10-016",
+      "handler": "SyntheticScale.LegacyToolchain.Toolchain05ArchiveAudit.Services.ArchiveService16",
+      "strategy": "SyntheticScale.LegacyToolchain.Toolchain05ArchiveAudit.Strategies.ArchiveStrategy16",
+      "action": "migrate",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-archive-audit-10-017",
+      "handler": "SyntheticScale.LegacyToolchain.Toolchain05ArchiveAudit.Services.ManifestService17",
+      "strategy": "SyntheticScale.LegacyToolchain.Toolchain05ArchiveAudit.Strategies.ManifestStrategy17",
+      "action": "bridge",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-archive-audit-10-018",
+      "handler": "SyntheticScale.LegacyToolchain.Toolchain05ArchiveAudit.Services.AdapterService18",
+      "strategy": "SyntheticScale.LegacyToolchain.Toolchain05ArchiveAudit.Strategies.AdapterStrategy18",
+      "action": "shim",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-archive-audit-10-019",
+      "handler": "SyntheticScale.LegacyToolchain.Toolchain05ArchiveAudit.Services.ScriptService19",
+      "strategy": "SyntheticScale.LegacyToolchain.Toolchain05ArchiveAudit.Strategies.ScriptStrategy19",
+      "action": "stage",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-archive-audit-10-020",
+      "handler": "SyntheticScale.LegacyToolchain.Toolchain05ArchiveAudit.Services.ConverterService20",
+      "strategy": "SyntheticScale.LegacyToolchain.Toolchain05ArchiveAudit.Strategies.ConverterStrategy20",
+      "action": "repair",
+      "priority": 7,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-05-archive-audit-10-021",
+      "handler": "SyntheticScale.LegacyToolchain.Toolchain05ArchiveAudit.Services.ReplayService21",
+      "strategy": "SyntheticScale.LegacyToolchain.Toolchain05ArchiveAudit.Strategies.ReplayStrategy21",
+      "action": "normalize",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-archive-audit-10-022",
+      "handler": "SyntheticScale.LegacyToolchain.Toolchain05ArchiveAudit.Services.ArchiveService22",
+      "strategy": "SyntheticScale.LegacyToolchain.Toolchain05ArchiveAudit.Strategies.ArchiveStrategy22",
+      "action": "migrate",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-archive-audit-10-023",
+      "handler": "SyntheticScale.LegacyToolchain.Toolchain05ArchiveAudit.Services.ManifestService23",
+      "strategy": "SyntheticScale.LegacyToolchain.Toolchain05ArchiveAudit.Strategies.ManifestStrategy23",
+      "action": "bridge",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-archive-audit-10-024",
+      "handler": "SyntheticScale.LegacyToolchain.Toolchain05ArchiveAudit.Services.AdapterService24",
+      "strategy": "SyntheticScale.LegacyToolchain.Toolchain05ArchiveAudit.Strategies.AdapterStrategy24",
+      "action": "shim",
+      "priority": 4,
+      "enabled": true
+    }
+  ]
+}

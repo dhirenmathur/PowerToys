@@ -1,0 +1,88 @@
+CREATE TABLE IF NOT EXISTS pack_interactive_03_compatibility_board_02 (
+    id INTEGER PRIMARY KEY,
+    pack_id TEXT NOT NULL,
+    noun TEXT NOT NULL,
+    verb TEXT NOT NULL,
+    weight INTEGER NOT NULL
+);
+
+INSERT INTO pack_interactive_03_compatibility_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-compatibility-board', 'compatibility', 'convert', 1);
+INSERT INTO pack_interactive_03_compatibility_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-compatibility-board', 'bridge', 'replay', 2);
+INSERT INTO pack_interactive_03_compatibility_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-compatibility-board', 'adapter', 'shim', 3);
+INSERT INTO pack_interactive_03_compatibility_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-compatibility-board', 'script', 'stage', 4);
+INSERT INTO pack_interactive_03_compatibility_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-compatibility-board', 'converter', 'repair', 5);
+INSERT INTO pack_interactive_03_compatibility_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-compatibility-board', 'replay', 'normalize', 6);
+INSERT INTO pack_interactive_03_compatibility_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-compatibility-board', 'compatibility', 'convert', 7);
+INSERT INTO pack_interactive_03_compatibility_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-compatibility-board', 'bridge', 'replay', 8);
+INSERT INTO pack_interactive_03_compatibility_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-compatibility-board', 'adapter', 'shim', 9);
+INSERT INTO pack_interactive_03_compatibility_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-compatibility-board', 'script', 'stage', 10);
+INSERT INTO pack_interactive_03_compatibility_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-compatibility-board', 'converter', 'repair', 11);
+INSERT INTO pack_interactive_03_compatibility_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-compatibility-board', 'replay', 'normalize', 12);
+INSERT INTO pack_interactive_03_compatibility_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-compatibility-board', 'compatibility', 'convert', 13);
+INSERT INTO pack_interactive_03_compatibility_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-compatibility-board', 'bridge', 'replay', 14);
+INSERT INTO pack_interactive_03_compatibility_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-compatibility-board', 'adapter', 'shim', 15);
+INSERT INTO pack_interactive_03_compatibility_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-compatibility-board', 'script', 'stage', 16);
+INSERT INTO pack_interactive_03_compatibility_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-compatibility-board', 'converter', 'repair', 17);
+INSERT INTO pack_interactive_03_compatibility_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-compatibility-board', 'replay', 'normalize', 1);
+INSERT INTO pack_interactive_03_compatibility_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-compatibility-board', 'compatibility', 'convert', 2);
+INSERT INTO pack_interactive_03_compatibility_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-compatibility-board', 'bridge', 'replay', 3);
+INSERT INTO pack_interactive_03_compatibility_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-compatibility-board', 'adapter', 'shim', 4);
+INSERT INTO pack_interactive_03_compatibility_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-compatibility-board', 'script', 'stage', 5);
+INSERT INTO pack_interactive_03_compatibility_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-compatibility-board', 'converter', 'repair', 6);
+INSERT INTO pack_interactive_03_compatibility_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-compatibility-board', 'replay', 'normalize', 7);
+INSERT INTO pack_interactive_03_compatibility_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-compatibility-board', 'compatibility', 'convert', 8);
+INSERT INTO pack_interactive_03_compatibility_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-compatibility-board', 'bridge', 'replay', 9);
+INSERT INTO pack_interactive_03_compatibility_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-compatibility-board', 'adapter', 'shim', 10);
+INSERT INTO pack_interactive_03_compatibility_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-compatibility-board', 'script', 'stage', 11);
+INSERT INTO pack_interactive_03_compatibility_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-compatibility-board', 'converter', 'repair', 12);
+INSERT INTO pack_interactive_03_compatibility_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-compatibility-board', 'replay', 'normalize', 13);
+INSERT INTO pack_interactive_03_compatibility_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-compatibility-board', 'compatibility', 'convert', 14);
+INSERT INTO pack_interactive_03_compatibility_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-compatibility-board', 'bridge', 'replay', 15);
+INSERT INTO pack_interactive_03_compatibility_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-compatibility-board', 'adapter', 'shim', 16);
+INSERT INTO pack_interactive_03_compatibility_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-compatibility-board', 'script', 'stage', 17);
+INSERT INTO pack_interactive_03_compatibility_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-compatibility-board', 'converter', 'repair', 1);
+INSERT INTO pack_interactive_03_compatibility_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-compatibility-board', 'replay', 'normalize', 2);
+INSERT INTO pack_interactive_03_compatibility_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-compatibility-board', 'compatibility', 'convert', 3);
+INSERT INTO pack_interactive_03_compatibility_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-compatibility-board', 'bridge', 'replay', 4);
+INSERT INTO pack_interactive_03_compatibility_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-compatibility-board', 'adapter', 'shim', 5);
+INSERT INTO pack_interactive_03_compatibility_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-compatibility-board', 'script', 'stage', 6);
+INSERT INTO pack_interactive_03_compatibility_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-compatibility-board', 'converter', 'repair', 7);
+INSERT INTO pack_interactive_03_compatibility_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-compatibility-board', 'replay', 'normalize', 8);
+INSERT INTO pack_interactive_03_compatibility_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-compatibility-board', 'compatibility', 'convert', 9);
+INSERT INTO pack_interactive_03_compatibility_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-compatibility-board', 'bridge', 'replay', 10);
+INSERT INTO pack_interactive_03_compatibility_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-compatibility-board', 'adapter', 'shim', 11);
+INSERT INTO pack_interactive_03_compatibility_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-compatibility-board', 'script', 'stage', 12);
+INSERT INTO pack_interactive_03_compatibility_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-compatibility-board', 'converter', 'repair', 13);
+INSERT INTO pack_interactive_03_compatibility_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-compatibility-board', 'replay', 'normalize', 14);
+INSERT INTO pack_interactive_03_compatibility_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-compatibility-board', 'compatibility', 'convert', 15);
+INSERT INTO pack_interactive_03_compatibility_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-compatibility-board', 'bridge', 'replay', 16);
+INSERT INTO pack_interactive_03_compatibility_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-compatibility-board', 'adapter', 'shim', 17);
+INSERT INTO pack_interactive_03_compatibility_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-compatibility-board', 'script', 'stage', 1);
+INSERT INTO pack_interactive_03_compatibility_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-compatibility-board', 'converter', 'repair', 2);
+INSERT INTO pack_interactive_03_compatibility_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-compatibility-board', 'replay', 'normalize', 3);
+INSERT INTO pack_interactive_03_compatibility_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-compatibility-board', 'compatibility', 'convert', 4);
+INSERT INTO pack_interactive_03_compatibility_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-compatibility-board', 'bridge', 'replay', 5);
+INSERT INTO pack_interactive_03_compatibility_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-compatibility-board', 'adapter', 'shim', 6);
+INSERT INTO pack_interactive_03_compatibility_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-compatibility-board', 'script', 'stage', 7);
+INSERT INTO pack_interactive_03_compatibility_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-compatibility-board', 'converter', 'repair', 8);
+INSERT INTO pack_interactive_03_compatibility_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-compatibility-board', 'replay', 'normalize', 9);
+INSERT INTO pack_interactive_03_compatibility_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-compatibility-board', 'compatibility', 'convert', 10);
+INSERT INTO pack_interactive_03_compatibility_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-compatibility-board', 'bridge', 'replay', 11);
+INSERT INTO pack_interactive_03_compatibility_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-compatibility-board', 'adapter', 'shim', 12);
+INSERT INTO pack_interactive_03_compatibility_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-compatibility-board', 'script', 'stage', 13);
+INSERT INTO pack_interactive_03_compatibility_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-compatibility-board', 'converter', 'repair', 14);
+INSERT INTO pack_interactive_03_compatibility_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-compatibility-board', 'replay', 'normalize', 15);
+INSERT INTO pack_interactive_03_compatibility_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-compatibility-board', 'compatibility', 'convert', 16);
+INSERT INTO pack_interactive_03_compatibility_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-compatibility-board', 'bridge', 'replay', 17);
+INSERT INTO pack_interactive_03_compatibility_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-compatibility-board', 'adapter', 'shim', 1);
+INSERT INTO pack_interactive_03_compatibility_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-compatibility-board', 'script', 'stage', 2);
+INSERT INTO pack_interactive_03_compatibility_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-compatibility-board', 'converter', 'repair', 3);
+INSERT INTO pack_interactive_03_compatibility_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-compatibility-board', 'replay', 'normalize', 4);
+INSERT INTO pack_interactive_03_compatibility_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-compatibility-board', 'compatibility', 'convert', 5);
+INSERT INTO pack_interactive_03_compatibility_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-compatibility-board', 'bridge', 'replay', 6);
+INSERT INTO pack_interactive_03_compatibility_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-compatibility-board', 'adapter', 'shim', 7);
+INSERT INTO pack_interactive_03_compatibility_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-compatibility-board', 'script', 'stage', 8);
+INSERT INTO pack_interactive_03_compatibility_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-compatibility-board', 'converter', 'repair', 9);
+INSERT INTO pack_interactive_03_compatibility_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-compatibility-board', 'replay', 'normalize', 10);
+INSERT INTO pack_interactive_03_compatibility_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-compatibility-board', 'compatibility', 'convert', 11);
+INSERT INTO pack_interactive_03_compatibility_board_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-compatibility-board', 'bridge', 'replay', 12);

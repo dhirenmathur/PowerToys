@@ -1,0 +1,205 @@
+{
+  "packId": "toolchain-02-migration-assembler",
+  "rules": [
+    {
+      "id": "toolchain-02-migration-assembler-04-000",
+      "handler": "SyntheticScale.LegacyToolchain.Toolchain02MigrationAssembler.Services.MigrationService00",
+      "strategy": "SyntheticScale.LegacyToolchain.Toolchain02MigrationAssembler.Strategies.MigrationStrategy00",
+      "action": "bridge",
+      "priority": 1,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-02-migration-assembler-04-001",
+      "handler": "SyntheticScale.LegacyToolchain.Toolchain02MigrationAssembler.Services.CompatibilityService01",
+      "strategy": "SyntheticScale.LegacyToolchain.Toolchain02MigrationAssembler.Strategies.CompatibilityStrategy01",
+      "action": "convert",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-02-migration-assembler-04-002",
+      "handler": "SyntheticScale.LegacyToolchain.Toolchain02MigrationAssembler.Services.BridgeService02",
+      "strategy": "SyntheticScale.LegacyToolchain.Toolchain02MigrationAssembler.Strategies.BridgeStrategy02",
+      "action": "replay",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-02-migration-assembler-04-003",
+      "handler": "SyntheticScale.LegacyToolchain.Toolchain02MigrationAssembler.Services.AdapterService03",
+      "strategy": "SyntheticScale.LegacyToolchain.Toolchain02MigrationAssembler.Strategies.AdapterStrategy03",
+      "action": "shim",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-02-migration-assembler-04-004",
+      "handler": "SyntheticScale.LegacyToolchain.Toolchain02MigrationAssembler.Services.ScriptService04",
+      "strategy": "SyntheticScale.LegacyToolchain.Toolchain02MigrationAssembler.Strategies.ScriptStrategy04",
+      "action": "stage",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-02-migration-assembler-04-005",
+      "handler": "SyntheticScale.LegacyToolchain.Toolchain02MigrationAssembler.Services.ConverterService05",
+      "strategy": "SyntheticScale.LegacyToolchain.Toolchain02MigrationAssembler.Strategies.ConverterStrategy05",
+      "action": "repair",
+      "priority": 6,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-02-migration-assembler-04-006",
+      "handler": "SyntheticScale.LegacyToolchain.Toolchain02MigrationAssembler.Services.MigrationService06",
+      "strategy": "SyntheticScale.LegacyToolchain.Toolchain02MigrationAssembler.Strategies.MigrationStrategy06",
+      "action": "bridge",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-02-migration-assembler-04-007",
+      "handler": "SyntheticScale.LegacyToolchain.Toolchain02MigrationAssembler.Services.CompatibilityService07",
+      "strategy": "SyntheticScale.LegacyToolchain.Toolchain02MigrationAssembler.Strategies.CompatibilityStrategy07",
+      "action": "convert",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-02-migration-assembler-04-008",
+      "handler": "SyntheticScale.LegacyToolchain.Toolchain02MigrationAssembler.Services.BridgeService08",
+      "strategy": "SyntheticScale.LegacyToolchain.Toolchain02MigrationAssembler.Strategies.BridgeStrategy08",
+      "action": "replay",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-02-migration-assembler-04-009",
+      "handler": "SyntheticScale.LegacyToolchain.Toolchain02MigrationAssembler.Services.AdapterService09",
+      "strategy": "SyntheticScale.LegacyToolchain.Toolchain02MigrationAssembler.Strategies.AdapterStrategy09",
+      "action": "shim",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-02-migration-assembler-04-010",
+      "handler": "SyntheticScale.LegacyToolchain.Toolchain02MigrationAssembler.Services.ScriptService10",
+      "strategy": "SyntheticScale.LegacyToolchain.Toolchain02MigrationAssembler.Strategies.ScriptStrategy10",
+      "action": "stage",
+      "priority": 4,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-02-migration-assembler-04-011",
+      "handler": "SyntheticScale.LegacyToolchain.Toolchain02MigrationAssembler.Services.ConverterService11",
+      "strategy": "SyntheticScale.LegacyToolchain.Toolchain02MigrationAssembler.Strategies.ConverterStrategy11",
+      "action": "repair",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-02-migration-assembler-04-012",
+      "handler": "SyntheticScale.LegacyToolchain.Toolchain02MigrationAssembler.Services.MigrationService12",
+      "strategy": "SyntheticScale.LegacyToolchain.Toolchain02MigrationAssembler.Strategies.MigrationStrategy12",
+      "action": "bridge",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-02-migration-assembler-04-013",
+      "handler": "SyntheticScale.LegacyToolchain.Toolchain02MigrationAssembler.Services.CompatibilityService13",
+      "strategy": "SyntheticScale.LegacyToolchain.Toolchain02MigrationAssembler.Strategies.CompatibilityStrategy13",
+      "action": "convert",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-02-migration-assembler-04-014",
+      "handler": "SyntheticScale.LegacyToolchain.Toolchain02MigrationAssembler.Services.BridgeService14",
+      "strategy": "SyntheticScale.LegacyToolchain.Toolchain02MigrationAssembler.Strategies.BridgeStrategy14",
+      "action": "replay",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-02-migration-assembler-04-015",
+      "handler": "SyntheticScale.LegacyToolchain.Toolchain02MigrationAssembler.Services.AdapterService15",
+      "strategy": "SyntheticScale.LegacyToolchain.Toolchain02MigrationAssembler.Strategies.AdapterStrategy15",
+      "action": "shim",
+      "priority": 2,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-02-migration-assembler-04-016",
+      "handler": "SyntheticScale.LegacyToolchain.Toolchain02MigrationAssembler.Services.ScriptService16",
+      "strategy": "SyntheticScale.LegacyToolchain.Toolchain02MigrationAssembler.Strategies.ScriptStrategy16",
+      "action": "stage",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-02-migration-assembler-04-017",
+      "handler": "SyntheticScale.LegacyToolchain.Toolchain02MigrationAssembler.Services.ConverterService17",
+      "strategy": "SyntheticScale.LegacyToolchain.Toolchain02MigrationAssembler.Strategies.ConverterStrategy17",
+      "action": "repair",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-02-migration-assembler-04-018",
+      "handler": "SyntheticScale.LegacyToolchain.Toolchain02MigrationAssembler.Services.MigrationService18",
+      "strategy": "SyntheticScale.LegacyToolchain.Toolchain02MigrationAssembler.Strategies.MigrationStrategy18",
+      "action": "bridge",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-02-migration-assembler-04-019",
+      "handler": "SyntheticScale.LegacyToolchain.Toolchain02MigrationAssembler.Services.CompatibilityService19",
+      "strategy": "SyntheticScale.LegacyToolchain.Toolchain02MigrationAssembler.Strategies.CompatibilityStrategy19",
+      "action": "convert",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-02-migration-assembler-04-020",
+      "handler": "SyntheticScale.LegacyToolchain.Toolchain02MigrationAssembler.Services.BridgeService20",
+      "strategy": "SyntheticScale.LegacyToolchain.Toolchain02MigrationAssembler.Strategies.BridgeStrategy20",
+      "action": "replay",
+      "priority": 7,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-02-migration-assembler-04-021",
+      "handler": "SyntheticScale.LegacyToolchain.Toolchain02MigrationAssembler.Services.AdapterService21",
+      "strategy": "SyntheticScale.LegacyToolchain.Toolchain02MigrationAssembler.Strategies.AdapterStrategy21",
+      "action": "shim",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-02-migration-assembler-04-022",
+      "handler": "SyntheticScale.LegacyToolchain.Toolchain02MigrationAssembler.Services.ScriptService22",
+      "strategy": "SyntheticScale.LegacyToolchain.Toolchain02MigrationAssembler.Strategies.ScriptStrategy22",
+      "action": "stage",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-02-migration-assembler-04-023",
+      "handler": "SyntheticScale.LegacyToolchain.Toolchain02MigrationAssembler.Services.ConverterService23",
+      "strategy": "SyntheticScale.LegacyToolchain.Toolchain02MigrationAssembler.Strategies.ConverterStrategy23",
+      "action": "repair",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-02-migration-assembler-04-024",
+      "handler": "SyntheticScale.LegacyToolchain.Toolchain02MigrationAssembler.Services.MigrationService24",
+      "strategy": "SyntheticScale.LegacyToolchain.Toolchain02MigrationAssembler.Strategies.MigrationStrategy24",
+      "action": "bridge",
+      "priority": 4,
+      "enabled": true
+    }
+  ]
+}

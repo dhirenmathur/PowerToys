@@ -1,0 +1,119 @@
+{
+  "contract": "PackManifest",
+  "schemaVersion": "1.0",
+  "suite": "LegacyToolchain",
+  "packId": "connector-06-shim-broker",
+  "displayName": "Connector 06 Shim Broker",
+  "description": "Connector 06 Shim Broker handles legacy builds, conversion tooling, migration scripts, and compatibility surfaces flows centered on script, converter, replay.",
+  "archetype": "ConnectorPack",
+  "integrationMode": "isolated",
+  "sizeBudget": {
+    "targetFiles": 260,
+    "targetLines": 120000
+  },
+  "domainNouns": [
+    "Script",
+    "Converter",
+    "Replay",
+    "Archive",
+    "Manifest",
+    "Shim"
+  ],
+  "behaviors": [
+    "stage",
+    "repair",
+    "normalize",
+    "migrate",
+    "bridge",
+    "convert"
+  ],
+  "inheritanceTree": {
+    "csharp": [
+      "PackAgentBase<TContext, TResult>",
+      "ExecutionCoordinatorBase",
+      "PipelineStrategyBase<TState>"
+    ],
+    "native": [
+      "pack_runtime_state",
+      "pack_provider_vtable",
+      "pack_module_adapter"
+    ]
+  },
+  "settings": [
+    {
+      "name": "scriptPolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how script data is processed during stage flows."
+    },
+    {
+      "name": "converterPolicy",
+      "type": "int",
+      "default": 13,
+      "description": "Controls how converter data is processed during repair flows."
+    },
+    {
+      "name": "replayPolicy",
+      "type": "string",
+      "default": "replay",
+      "description": "Controls how replay data is processed during normalize flows."
+    },
+    {
+      "name": "archivePolicy",
+      "type": "enum",
+      "default": "ArchiveMode",
+      "description": "Controls how archive data is processed during migrate flows."
+    },
+    {
+      "name": "manifestPolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how manifest data is processed during bridge flows."
+    },
+    {
+      "name": "shimPolicy",
+      "type": "int",
+      "default": 17,
+      "description": "Controls how shim data is processed during convert flows."
+    }
+  ],
+  "resources": [
+    "ScriptResource",
+    "ConverterResource",
+    "ReplayResource",
+    "ArchiveResource",
+    "ManifestResource",
+    "ShimResource"
+  ],
+  "dependencies": [
+    "legacytoolchain.shared.contracts",
+    "legacytoolchain.shared.telemetry",
+    "connector-05-archive-extension"
+  ],
+  "tests": [
+    "Validate script reconciliation under stage flows",
+    "Validate converter reconciliation under repair flows",
+    "Validate replay reconciliation under normalize flows",
+    "Validate archive reconciliation under migrate flows"
+  ],
+  "schemas": [
+    "ScriptSchema",
+    "ConverterSchema",
+    "ReplaySchema",
+    "ArchiveSchema"
+  ],
+  "generatedArtifacts": {
+    "expectedFiles": 260,
+    "targetLines": 120000,
+    "templateRef": "templates/ConnectorPack.template.json",
+    "graphStressors": [
+      "duplicate-type-names",
+      "partial-classes",
+      "generic-repositories",
+      "xaml-code-behind",
+      "com-style-idl",
+      "schema-to-code-links",
+      "test-production-mirror"
+    ]
+  }
+}

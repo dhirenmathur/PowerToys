@@ -1,0 +1,119 @@
+{
+  "contract": "PackManifest",
+  "schemaVersion": "1.0",
+  "suite": "LegacyToolchain",
+  "packId": "provider-03-compatibility-resolver",
+  "displayName": "Provider 03 Compatibility Resolver",
+  "description": "Provider 03 Compatibility Resolver handles legacy builds, conversion tooling, migration scripts, and compatibility surfaces flows centered on compatibility, bridge, adapter.",
+  "archetype": "ProviderPack",
+  "integrationMode": "isolated",
+  "sizeBudget": {
+    "targetFiles": 250,
+    "targetLines": 105000
+  },
+  "domainNouns": [
+    "Compatibility",
+    "Bridge",
+    "Adapter",
+    "Script",
+    "Converter",
+    "Replay"
+  ],
+  "behaviors": [
+    "convert",
+    "replay",
+    "shim",
+    "stage",
+    "repair",
+    "normalize"
+  ],
+  "inheritanceTree": {
+    "csharp": [
+      "PackAgentBase<TContext, TResult>",
+      "ExecutionCoordinatorBase",
+      "PipelineStrategyBase<TState>"
+    ],
+    "native": [
+      "pack_runtime_state",
+      "pack_provider_vtable",
+      "pack_module_adapter"
+    ]
+  },
+  "settings": [
+    {
+      "name": "compatibilityPolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how compatibility data is processed during convert flows."
+    },
+    {
+      "name": "bridgePolicy",
+      "type": "int",
+      "default": 13,
+      "description": "Controls how bridge data is processed during replay flows."
+    },
+    {
+      "name": "adapterPolicy",
+      "type": "string",
+      "default": "adapter",
+      "description": "Controls how adapter data is processed during shim flows."
+    },
+    {
+      "name": "scriptPolicy",
+      "type": "enum",
+      "default": "ScriptMode",
+      "description": "Controls how script data is processed during stage flows."
+    },
+    {
+      "name": "converterPolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how converter data is processed during repair flows."
+    },
+    {
+      "name": "replayPolicy",
+      "type": "int",
+      "default": 17,
+      "description": "Controls how replay data is processed during normalize flows."
+    }
+  ],
+  "resources": [
+    "CompatibilityResource",
+    "BridgeResource",
+    "AdapterResource",
+    "ScriptResource",
+    "ConverterResource",
+    "ReplayResource"
+  ],
+  "dependencies": [
+    "legacytoolchain.shared.contracts",
+    "legacytoolchain.shared.telemetry",
+    "provider-02-migration-catalog"
+  ],
+  "tests": [
+    "Validate compatibility reconciliation under convert flows",
+    "Validate bridge reconciliation under replay flows",
+    "Validate adapter reconciliation under shim flows",
+    "Validate script reconciliation under stage flows"
+  ],
+  "schemas": [
+    "CompatibilitySchema",
+    "BridgeSchema",
+    "AdapterSchema",
+    "ScriptSchema"
+  ],
+  "generatedArtifacts": {
+    "expectedFiles": 250,
+    "targetLines": 105000,
+    "templateRef": "templates/ProviderPack.template.json",
+    "graphStressors": [
+      "duplicate-type-names",
+      "partial-classes",
+      "generic-repositories",
+      "xaml-code-behind",
+      "com-style-idl",
+      "schema-to-code-links",
+      "test-production-mirror"
+    ]
+  }
+}

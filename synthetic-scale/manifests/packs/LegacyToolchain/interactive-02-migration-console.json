@@ -1,0 +1,119 @@
+{
+  "contract": "PackManifest",
+  "schemaVersion": "1.0",
+  "suite": "LegacyToolchain",
+  "packId": "interactive-02-migration-console",
+  "displayName": "Interactive 02 Migration Console",
+  "description": "Interactive 02 Migration Console handles legacy builds, conversion tooling, migration scripts, and compatibility surfaces flows centered on migration, compatibility, bridge.",
+  "archetype": "InteractiveModule",
+  "integrationMode": "isolated",
+  "sizeBudget": {
+    "targetFiles": 220,
+    "targetLines": 90000
+  },
+  "domainNouns": [
+    "Migration",
+    "Compatibility",
+    "Bridge",
+    "Adapter",
+    "Script",
+    "Converter"
+  ],
+  "behaviors": [
+    "bridge",
+    "convert",
+    "replay",
+    "shim",
+    "stage",
+    "repair"
+  ],
+  "inheritanceTree": {
+    "csharp": [
+      "PackAgentBase<TContext, TResult>",
+      "ExecutionCoordinatorBase",
+      "PipelineStrategyBase<TState>"
+    ],
+    "native": [
+      "pack_runtime_state",
+      "pack_provider_vtable",
+      "pack_module_adapter"
+    ]
+  },
+  "settings": [
+    {
+      "name": "migrationPolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how migration data is processed during bridge flows."
+    },
+    {
+      "name": "compatibilityPolicy",
+      "type": "int",
+      "default": 13,
+      "description": "Controls how compatibility data is processed during convert flows."
+    },
+    {
+      "name": "bridgePolicy",
+      "type": "string",
+      "default": "bridge",
+      "description": "Controls how bridge data is processed during replay flows."
+    },
+    {
+      "name": "adapterPolicy",
+      "type": "enum",
+      "default": "AdapterMode",
+      "description": "Controls how adapter data is processed during shim flows."
+    },
+    {
+      "name": "scriptPolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how script data is processed during stage flows."
+    },
+    {
+      "name": "converterPolicy",
+      "type": "int",
+      "default": 17,
+      "description": "Controls how converter data is processed during repair flows."
+    }
+  ],
+  "resources": [
+    "MigrationResource",
+    "CompatibilityResource",
+    "BridgeResource",
+    "AdapterResource",
+    "ScriptResource",
+    "ConverterResource"
+  ],
+  "dependencies": [
+    "legacytoolchain.shared.contracts",
+    "legacytoolchain.shared.telemetry",
+    "interactive-01-legacy-studio"
+  ],
+  "tests": [
+    "Validate migration reconciliation under bridge flows",
+    "Validate compatibility reconciliation under convert flows",
+    "Validate bridge reconciliation under replay flows",
+    "Validate adapter reconciliation under shim flows"
+  ],
+  "schemas": [
+    "MigrationSchema",
+    "CompatibilitySchema",
+    "BridgeSchema",
+    "AdapterSchema"
+  ],
+  "generatedArtifacts": {
+    "expectedFiles": 220,
+    "targetLines": 90000,
+    "templateRef": "templates/InteractiveModule.template.json",
+    "graphStressors": [
+      "duplicate-type-names",
+      "partial-classes",
+      "generic-repositories",
+      "xaml-code-behind",
+      "com-style-idl",
+      "schema-to-code-links",
+      "test-production-mirror"
+    ]
+  }
+}

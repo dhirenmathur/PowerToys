@@ -1,0 +1,783 @@
+<catalog name="connector-07-replay-bridge-bindings-010" namespace="SyntheticScale.LegacyToolchain.Connector07ReplayBridge">
+  <entry id="0000" noun="converter" verb="repair">
+    <handler type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Services.ConverterService00" />
+    <validator type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Strategies.ConverterStrategy00" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Telemetry.ConverterSignal00" />
+    <resource key="Converter.Resource.00" culture="en-US" />
+    <steps>
+      <step order="1" action="repair" />
+      <step order="2" action="validate-converter" />
+      <step order="3" action="commit-converter" />
+    </steps>
+  </entry>
+  <entry id="0001" noun="replay" verb="normalize">
+    <handler type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Services.ReplayService01" />
+    <validator type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Strategies.ReplayStrategy01" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Telemetry.ReplaySignal01" />
+    <resource key="Replay.Resource.01" culture="en-US" />
+    <steps>
+      <step order="1" action="normalize" />
+      <step order="2" action="validate-replay" />
+      <step order="3" action="commit-replay" />
+    </steps>
+  </entry>
+  <entry id="0002" noun="archive" verb="migrate">
+    <handler type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Services.ArchiveService02" />
+    <validator type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Strategies.ArchiveStrategy02" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Telemetry.ArchiveSignal02" />
+    <resource key="Archive.Resource.02" culture="en-US" />
+    <steps>
+      <step order="1" action="migrate" />
+      <step order="2" action="validate-archive" />
+      <step order="3" action="commit-archive" />
+    </steps>
+  </entry>
+  <entry id="0003" noun="manifest" verb="bridge">
+    <handler type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Services.ManifestService03" />
+    <validator type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Strategies.ManifestStrategy03" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Telemetry.ManifestSignal03" />
+    <resource key="Manifest.Resource.03" culture="en-US" />
+    <steps>
+      <step order="1" action="bridge" />
+      <step order="2" action="validate-manifest" />
+      <step order="3" action="commit-manifest" />
+    </steps>
+  </entry>
+  <entry id="0004" noun="shim" verb="convert">
+    <handler type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Services.ShimService04" />
+    <validator type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Strategies.ShimStrategy04" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Telemetry.ShimSignal04" />
+    <resource key="Shim.Resource.04" culture="en-US" />
+    <steps>
+      <step order="1" action="convert" />
+      <step order="2" action="validate-shim" />
+      <step order="3" action="commit-shim" />
+    </steps>
+  </entry>
+  <entry id="0005" noun="batch" verb="replay">
+    <handler type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Services.BatchService05" />
+    <validator type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Strategies.BatchStrategy05" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Telemetry.BatchSignal05" />
+    <resource key="Batch.Resource.05" culture="en-US" />
+    <steps>
+      <step order="1" action="replay" />
+      <step order="2" action="validate-batch" />
+      <step order="3" action="commit-batch" />
+    </steps>
+  </entry>
+  <entry id="0006" noun="converter" verb="repair">
+    <handler type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Services.ConverterService06" />
+    <validator type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Strategies.ConverterStrategy06" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Telemetry.ConverterSignal06" />
+    <resource key="Converter.Resource.06" culture="en-US" />
+    <steps>
+      <step order="1" action="repair" />
+      <step order="2" action="validate-converter" />
+      <step order="3" action="commit-converter" />
+    </steps>
+  </entry>
+  <entry id="0007" noun="replay" verb="normalize">
+    <handler type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Services.ReplayService07" />
+    <validator type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Strategies.ReplayStrategy07" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Telemetry.ReplaySignal07" />
+    <resource key="Replay.Resource.07" culture="en-US" />
+    <steps>
+      <step order="1" action="normalize" />
+      <step order="2" action="validate-replay" />
+      <step order="3" action="commit-replay" />
+    </steps>
+  </entry>
+  <entry id="0008" noun="archive" verb="migrate">
+    <handler type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Services.ArchiveService08" />
+    <validator type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Strategies.ArchiveStrategy08" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Telemetry.ArchiveSignal08" />
+    <resource key="Archive.Resource.08" culture="en-US" />
+    <steps>
+      <step order="1" action="migrate" />
+      <step order="2" action="validate-archive" />
+      <step order="3" action="commit-archive" />
+    </steps>
+  </entry>
+  <entry id="0009" noun="manifest" verb="bridge">
+    <handler type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Services.ManifestService09" />
+    <validator type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Strategies.ManifestStrategy09" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Telemetry.ManifestSignal09" />
+    <resource key="Manifest.Resource.09" culture="en-US" />
+    <steps>
+      <step order="1" action="bridge" />
+      <step order="2" action="validate-manifest" />
+      <step order="3" action="commit-manifest" />
+    </steps>
+  </entry>
+  <entry id="0010" noun="shim" verb="convert">
+    <handler type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Services.ShimService10" />
+    <validator type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Strategies.ShimStrategy10" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Telemetry.ShimSignal10" />
+    <resource key="Shim.Resource.10" culture="en-US" />
+    <steps>
+      <step order="1" action="convert" />
+      <step order="2" action="validate-shim" />
+      <step order="3" action="commit-shim" />
+    </steps>
+  </entry>
+  <entry id="0011" noun="batch" verb="replay">
+    <handler type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Services.BatchService11" />
+    <validator type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Strategies.BatchStrategy11" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Telemetry.BatchSignal11" />
+    <resource key="Batch.Resource.11" culture="en-US" />
+    <steps>
+      <step order="1" action="replay" />
+      <step order="2" action="validate-batch" />
+      <step order="3" action="commit-batch" />
+    </steps>
+  </entry>
+  <entry id="0012" noun="converter" verb="repair">
+    <handler type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Services.ConverterService12" />
+    <validator type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Strategies.ConverterStrategy12" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Telemetry.ConverterSignal12" />
+    <resource key="Converter.Resource.12" culture="en-US" />
+    <steps>
+      <step order="1" action="repair" />
+      <step order="2" action="validate-converter" />
+      <step order="3" action="commit-converter" />
+    </steps>
+  </entry>
+  <entry id="0013" noun="replay" verb="normalize">
+    <handler type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Services.ReplayService13" />
+    <validator type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Strategies.ReplayStrategy13" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Telemetry.ReplaySignal13" />
+    <resource key="Replay.Resource.13" culture="en-US" />
+    <steps>
+      <step order="1" action="normalize" />
+      <step order="2" action="validate-replay" />
+      <step order="3" action="commit-replay" />
+    </steps>
+  </entry>
+  <entry id="0014" noun="archive" verb="migrate">
+    <handler type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Services.ArchiveService14" />
+    <validator type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Strategies.ArchiveStrategy14" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Telemetry.ArchiveSignal14" />
+    <resource key="Archive.Resource.14" culture="en-US" />
+    <steps>
+      <step order="1" action="migrate" />
+      <step order="2" action="validate-archive" />
+      <step order="3" action="commit-archive" />
+    </steps>
+  </entry>
+  <entry id="0015" noun="manifest" verb="bridge">
+    <handler type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Services.ManifestService15" />
+    <validator type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Strategies.ManifestStrategy15" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Telemetry.ManifestSignal15" />
+    <resource key="Manifest.Resource.15" culture="en-US" />
+    <steps>
+      <step order="1" action="bridge" />
+      <step order="2" action="validate-manifest" />
+      <step order="3" action="commit-manifest" />
+    </steps>
+  </entry>
+  <entry id="0016" noun="shim" verb="convert">
+    <handler type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Services.ShimService16" />
+    <validator type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Strategies.ShimStrategy16" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Telemetry.ShimSignal16" />
+    <resource key="Shim.Resource.16" culture="en-US" />
+    <steps>
+      <step order="1" action="convert" />
+      <step order="2" action="validate-shim" />
+      <step order="3" action="commit-shim" />
+    </steps>
+  </entry>
+  <entry id="0017" noun="batch" verb="replay">
+    <handler type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Services.BatchService17" />
+    <validator type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Strategies.BatchStrategy17" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Telemetry.BatchSignal17" />
+    <resource key="Batch.Resource.17" culture="en-US" />
+    <steps>
+      <step order="1" action="replay" />
+      <step order="2" action="validate-batch" />
+      <step order="3" action="commit-batch" />
+    </steps>
+  </entry>
+  <entry id="0018" noun="converter" verb="repair">
+    <handler type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Services.ConverterService18" />
+    <validator type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Strategies.ConverterStrategy18" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Telemetry.ConverterSignal18" />
+    <resource key="Converter.Resource.18" culture="en-US" />
+    <steps>
+      <step order="1" action="repair" />
+      <step order="2" action="validate-converter" />
+      <step order="3" action="commit-converter" />
+    </steps>
+  </entry>
+  <entry id="0019" noun="replay" verb="normalize">
+    <handler type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Services.ReplayService19" />
+    <validator type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Strategies.ReplayStrategy19" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Telemetry.ReplaySignal19" />
+    <resource key="Replay.Resource.19" culture="en-US" />
+    <steps>
+      <step order="1" action="normalize" />
+      <step order="2" action="validate-replay" />
+      <step order="3" action="commit-replay" />
+    </steps>
+  </entry>
+  <entry id="0020" noun="archive" verb="migrate">
+    <handler type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Services.ArchiveService20" />
+    <validator type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Strategies.ArchiveStrategy20" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Telemetry.ArchiveSignal20" />
+    <resource key="Archive.Resource.20" culture="en-US" />
+    <steps>
+      <step order="1" action="migrate" />
+      <step order="2" action="validate-archive" />
+      <step order="3" action="commit-archive" />
+    </steps>
+  </entry>
+  <entry id="0021" noun="manifest" verb="bridge">
+    <handler type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Services.ManifestService21" />
+    <validator type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Strategies.ManifestStrategy21" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Telemetry.ManifestSignal21" />
+    <resource key="Manifest.Resource.21" culture="en-US" />
+    <steps>
+      <step order="1" action="bridge" />
+      <step order="2" action="validate-manifest" />
+      <step order="3" action="commit-manifest" />
+    </steps>
+  </entry>
+  <entry id="0022" noun="shim" verb="convert">
+    <handler type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Services.ShimService22" />
+    <validator type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Strategies.ShimStrategy22" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Telemetry.ShimSignal22" />
+    <resource key="Shim.Resource.22" culture="en-US" />
+    <steps>
+      <step order="1" action="convert" />
+      <step order="2" action="validate-shim" />
+      <step order="3" action="commit-shim" />
+    </steps>
+  </entry>
+  <entry id="0023" noun="batch" verb="replay">
+    <handler type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Services.BatchService23" />
+    <validator type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Strategies.BatchStrategy23" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Telemetry.BatchSignal23" />
+    <resource key="Batch.Resource.23" culture="en-US" />
+    <steps>
+      <step order="1" action="replay" />
+      <step order="2" action="validate-batch" />
+      <step order="3" action="commit-batch" />
+    </steps>
+  </entry>
+  <entry id="0024" noun="converter" verb="repair">
+    <handler type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Services.ConverterService24" />
+    <validator type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Strategies.ConverterStrategy24" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Telemetry.ConverterSignal24" />
+    <resource key="Converter.Resource.24" culture="en-US" />
+    <steps>
+      <step order="1" action="repair" />
+      <step order="2" action="validate-converter" />
+      <step order="3" action="commit-converter" />
+    </steps>
+  </entry>
+  <entry id="0025" noun="replay" verb="normalize">
+    <handler type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Services.ReplayService25" />
+    <validator type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Strategies.ReplayStrategy25" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Telemetry.ReplaySignal25" />
+    <resource key="Replay.Resource.25" culture="en-US" />
+    <steps>
+      <step order="1" action="normalize" />
+      <step order="2" action="validate-replay" />
+      <step order="3" action="commit-replay" />
+    </steps>
+  </entry>
+  <entry id="0026" noun="archive" verb="migrate">
+    <handler type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Services.ArchiveService26" />
+    <validator type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Strategies.ArchiveStrategy26" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Telemetry.ArchiveSignal26" />
+    <resource key="Archive.Resource.26" culture="en-US" />
+    <steps>
+      <step order="1" action="migrate" />
+      <step order="2" action="validate-archive" />
+      <step order="3" action="commit-archive" />
+    </steps>
+  </entry>
+  <entry id="0027" noun="manifest" verb="bridge">
+    <handler type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Services.ManifestService27" />
+    <validator type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Strategies.ManifestStrategy27" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Telemetry.ManifestSignal27" />
+    <resource key="Manifest.Resource.27" culture="en-US" />
+    <steps>
+      <step order="1" action="bridge" />
+      <step order="2" action="validate-manifest" />
+      <step order="3" action="commit-manifest" />
+    </steps>
+  </entry>
+  <entry id="0028" noun="shim" verb="convert">
+    <handler type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Services.ShimService28" />
+    <validator type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Strategies.ShimStrategy28" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Telemetry.ShimSignal28" />
+    <resource key="Shim.Resource.28" culture="en-US" />
+    <steps>
+      <step order="1" action="convert" />
+      <step order="2" action="validate-shim" />
+      <step order="3" action="commit-shim" />
+    </steps>
+  </entry>
+  <entry id="0029" noun="batch" verb="replay">
+    <handler type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Services.BatchService29" />
+    <validator type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Strategies.BatchStrategy29" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Telemetry.BatchSignal29" />
+    <resource key="Batch.Resource.29" culture="en-US" />
+    <steps>
+      <step order="1" action="replay" />
+      <step order="2" action="validate-batch" />
+      <step order="3" action="commit-batch" />
+    </steps>
+  </entry>
+  <entry id="0030" noun="converter" verb="repair">
+    <handler type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Services.ConverterService30" />
+    <validator type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Strategies.ConverterStrategy30" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Telemetry.ConverterSignal30" />
+    <resource key="Converter.Resource.30" culture="en-US" />
+    <steps>
+      <step order="1" action="repair" />
+      <step order="2" action="validate-converter" />
+      <step order="3" action="commit-converter" />
+    </steps>
+  </entry>
+  <entry id="0031" noun="replay" verb="normalize">
+    <handler type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Services.ReplayService31" />
+    <validator type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Strategies.ReplayStrategy31" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Telemetry.ReplaySignal31" />
+    <resource key="Replay.Resource.31" culture="en-US" />
+    <steps>
+      <step order="1" action="normalize" />
+      <step order="2" action="validate-replay" />
+      <step order="3" action="commit-replay" />
+    </steps>
+  </entry>
+  <entry id="0032" noun="archive" verb="migrate">
+    <handler type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Services.ArchiveService32" />
+    <validator type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Strategies.ArchiveStrategy32" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Telemetry.ArchiveSignal32" />
+    <resource key="Archive.Resource.32" culture="en-US" />
+    <steps>
+      <step order="1" action="migrate" />
+      <step order="2" action="validate-archive" />
+      <step order="3" action="commit-archive" />
+    </steps>
+  </entry>
+  <entry id="0033" noun="manifest" verb="bridge">
+    <handler type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Services.ManifestService33" />
+    <validator type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Strategies.ManifestStrategy33" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Telemetry.ManifestSignal33" />
+    <resource key="Manifest.Resource.33" culture="en-US" />
+    <steps>
+      <step order="1" action="bridge" />
+      <step order="2" action="validate-manifest" />
+      <step order="3" action="commit-manifest" />
+    </steps>
+  </entry>
+  <entry id="0034" noun="shim" verb="convert">
+    <handler type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Services.ShimService34" />
+    <validator type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Strategies.ShimStrategy34" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Telemetry.ShimSignal34" />
+    <resource key="Shim.Resource.34" culture="en-US" />
+    <steps>
+      <step order="1" action="convert" />
+      <step order="2" action="validate-shim" />
+      <step order="3" action="commit-shim" />
+    </steps>
+  </entry>
+  <entry id="0035" noun="batch" verb="replay">
+    <handler type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Services.BatchService35" />
+    <validator type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Strategies.BatchStrategy35" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Telemetry.BatchSignal35" />
+    <resource key="Batch.Resource.35" culture="en-US" />
+    <steps>
+      <step order="1" action="replay" />
+      <step order="2" action="validate-batch" />
+      <step order="3" action="commit-batch" />
+    </steps>
+  </entry>
+  <entry id="0036" noun="converter" verb="repair">
+    <handler type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Services.ConverterService36" />
+    <validator type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Strategies.ConverterStrategy36" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Telemetry.ConverterSignal36" />
+    <resource key="Converter.Resource.36" culture="en-US" />
+    <steps>
+      <step order="1" action="repair" />
+      <step order="2" action="validate-converter" />
+      <step order="3" action="commit-converter" />
+    </steps>
+  </entry>
+  <entry id="0037" noun="replay" verb="normalize">
+    <handler type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Services.ReplayService37" />
+    <validator type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Strategies.ReplayStrategy37" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Telemetry.ReplaySignal37" />
+    <resource key="Replay.Resource.37" culture="en-US" />
+    <steps>
+      <step order="1" action="normalize" />
+      <step order="2" action="validate-replay" />
+      <step order="3" action="commit-replay" />
+    </steps>
+  </entry>
+  <entry id="0038" noun="archive" verb="migrate">
+    <handler type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Services.ArchiveService38" />
+    <validator type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Strategies.ArchiveStrategy38" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Telemetry.ArchiveSignal38" />
+    <resource key="Archive.Resource.38" culture="en-US" />
+    <steps>
+      <step order="1" action="migrate" />
+      <step order="2" action="validate-archive" />
+      <step order="3" action="commit-archive" />
+    </steps>
+  </entry>
+  <entry id="0039" noun="manifest" verb="bridge">
+    <handler type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Services.ManifestService39" />
+    <validator type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Strategies.ManifestStrategy39" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Telemetry.ManifestSignal39" />
+    <resource key="Manifest.Resource.39" culture="en-US" />
+    <steps>
+      <step order="1" action="bridge" />
+      <step order="2" action="validate-manifest" />
+      <step order="3" action="commit-manifest" />
+    </steps>
+  </entry>
+  <entry id="0040" noun="shim" verb="convert">
+    <handler type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Services.ShimService40" />
+    <validator type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Strategies.ShimStrategy40" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Telemetry.ShimSignal40" />
+    <resource key="Shim.Resource.40" culture="en-US" />
+    <steps>
+      <step order="1" action="convert" />
+      <step order="2" action="validate-shim" />
+      <step order="3" action="commit-shim" />
+    </steps>
+  </entry>
+  <entry id="0041" noun="batch" verb="replay">
+    <handler type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Services.BatchService41" />
+    <validator type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Strategies.BatchStrategy41" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Telemetry.BatchSignal41" />
+    <resource key="Batch.Resource.41" culture="en-US" />
+    <steps>
+      <step order="1" action="replay" />
+      <step order="2" action="validate-batch" />
+      <step order="3" action="commit-batch" />
+    </steps>
+  </entry>
+  <entry id="0042" noun="converter" verb="repair">
+    <handler type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Services.ConverterService42" />
+    <validator type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Strategies.ConverterStrategy42" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Telemetry.ConverterSignal42" />
+    <resource key="Converter.Resource.42" culture="en-US" />
+    <steps>
+      <step order="1" action="repair" />
+      <step order="2" action="validate-converter" />
+      <step order="3" action="commit-converter" />
+    </steps>
+  </entry>
+  <entry id="0043" noun="replay" verb="normalize">
+    <handler type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Services.ReplayService43" />
+    <validator type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Strategies.ReplayStrategy43" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Telemetry.ReplaySignal43" />
+    <resource key="Replay.Resource.43" culture="en-US" />
+    <steps>
+      <step order="1" action="normalize" />
+      <step order="2" action="validate-replay" />
+      <step order="3" action="commit-replay" />
+    </steps>
+  </entry>
+  <entry id="0044" noun="archive" verb="migrate">
+    <handler type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Services.ArchiveService44" />
+    <validator type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Strategies.ArchiveStrategy44" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Telemetry.ArchiveSignal44" />
+    <resource key="Archive.Resource.44" culture="en-US" />
+    <steps>
+      <step order="1" action="migrate" />
+      <step order="2" action="validate-archive" />
+      <step order="3" action="commit-archive" />
+    </steps>
+  </entry>
+  <entry id="0045" noun="manifest" verb="bridge">
+    <handler type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Services.ManifestService45" />
+    <validator type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Strategies.ManifestStrategy45" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Telemetry.ManifestSignal45" />
+    <resource key="Manifest.Resource.45" culture="en-US" />
+    <steps>
+      <step order="1" action="bridge" />
+      <step order="2" action="validate-manifest" />
+      <step order="3" action="commit-manifest" />
+    </steps>
+  </entry>
+  <entry id="0046" noun="shim" verb="convert">
+    <handler type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Services.ShimService46" />
+    <validator type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Strategies.ShimStrategy46" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Telemetry.ShimSignal46" />
+    <resource key="Shim.Resource.46" culture="en-US" />
+    <steps>
+      <step order="1" action="convert" />
+      <step order="2" action="validate-shim" />
+      <step order="3" action="commit-shim" />
+    </steps>
+  </entry>
+  <entry id="0047" noun="batch" verb="replay">
+    <handler type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Services.BatchService47" />
+    <validator type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Strategies.BatchStrategy47" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Telemetry.BatchSignal47" />
+    <resource key="Batch.Resource.47" culture="en-US" />
+    <steps>
+      <step order="1" action="replay" />
+      <step order="2" action="validate-batch" />
+      <step order="3" action="commit-batch" />
+    </steps>
+  </entry>
+  <entry id="0048" noun="converter" verb="repair">
+    <handler type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Services.ConverterService48" />
+    <validator type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Strategies.ConverterStrategy48" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Telemetry.ConverterSignal48" />
+    <resource key="Converter.Resource.48" culture="en-US" />
+    <steps>
+      <step order="1" action="repair" />
+      <step order="2" action="validate-converter" />
+      <step order="3" action="commit-converter" />
+    </steps>
+  </entry>
+  <entry id="0049" noun="replay" verb="normalize">
+    <handler type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Services.ReplayService49" />
+    <validator type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Strategies.ReplayStrategy49" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Telemetry.ReplaySignal49" />
+    <resource key="Replay.Resource.49" culture="en-US" />
+    <steps>
+      <step order="1" action="normalize" />
+      <step order="2" action="validate-replay" />
+      <step order="3" action="commit-replay" />
+    </steps>
+  </entry>
+  <entry id="0050" noun="archive" verb="migrate">
+    <handler type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Services.ArchiveService50" />
+    <validator type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Strategies.ArchiveStrategy50" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Telemetry.ArchiveSignal50" />
+    <resource key="Archive.Resource.50" culture="en-US" />
+    <steps>
+      <step order="1" action="migrate" />
+      <step order="2" action="validate-archive" />
+      <step order="3" action="commit-archive" />
+    </steps>
+  </entry>
+  <entry id="0051" noun="manifest" verb="bridge">
+    <handler type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Services.ManifestService51" />
+    <validator type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Strategies.ManifestStrategy51" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Telemetry.ManifestSignal51" />
+    <resource key="Manifest.Resource.51" culture="en-US" />
+    <steps>
+      <step order="1" action="bridge" />
+      <step order="2" action="validate-manifest" />
+      <step order="3" action="commit-manifest" />
+    </steps>
+  </entry>
+  <entry id="0052" noun="shim" verb="convert">
+    <handler type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Services.ShimService52" />
+    <validator type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Strategies.ShimStrategy52" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Telemetry.ShimSignal52" />
+    <resource key="Shim.Resource.52" culture="en-US" />
+    <steps>
+      <step order="1" action="convert" />
+      <step order="2" action="validate-shim" />
+      <step order="3" action="commit-shim" />
+    </steps>
+  </entry>
+  <entry id="0053" noun="batch" verb="replay">
+    <handler type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Services.BatchService53" />
+    <validator type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Strategies.BatchStrategy53" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Telemetry.BatchSignal53" />
+    <resource key="Batch.Resource.53" culture="en-US" />
+    <steps>
+      <step order="1" action="replay" />
+      <step order="2" action="validate-batch" />
+      <step order="3" action="commit-batch" />
+    </steps>
+  </entry>
+  <entry id="0054" noun="converter" verb="repair">
+    <handler type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Services.ConverterService54" />
+    <validator type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Strategies.ConverterStrategy54" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Telemetry.ConverterSignal54" />
+    <resource key="Converter.Resource.54" culture="en-US" />
+    <steps>
+      <step order="1" action="repair" />
+      <step order="2" action="validate-converter" />
+      <step order="3" action="commit-converter" />
+    </steps>
+  </entry>
+  <entry id="0055" noun="replay" verb="normalize">
+    <handler type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Services.ReplayService55" />
+    <validator type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Strategies.ReplayStrategy55" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Telemetry.ReplaySignal55" />
+    <resource key="Replay.Resource.55" culture="en-US" />
+    <steps>
+      <step order="1" action="normalize" />
+      <step order="2" action="validate-replay" />
+      <step order="3" action="commit-replay" />
+    </steps>
+  </entry>
+  <entry id="0056" noun="archive" verb="migrate">
+    <handler type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Services.ArchiveService56" />
+    <validator type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Strategies.ArchiveStrategy56" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Telemetry.ArchiveSignal56" />
+    <resource key="Archive.Resource.56" culture="en-US" />
+    <steps>
+      <step order="1" action="migrate" />
+      <step order="2" action="validate-archive" />
+      <step order="3" action="commit-archive" />
+    </steps>
+  </entry>
+  <entry id="0057" noun="manifest" verb="bridge">
+    <handler type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Services.ManifestService57" />
+    <validator type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Strategies.ManifestStrategy57" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Telemetry.ManifestSignal57" />
+    <resource key="Manifest.Resource.57" culture="en-US" />
+    <steps>
+      <step order="1" action="bridge" />
+      <step order="2" action="validate-manifest" />
+      <step order="3" action="commit-manifest" />
+    </steps>
+  </entry>
+  <entry id="0058" noun="shim" verb="convert">
+    <handler type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Services.ShimService58" />
+    <validator type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Strategies.ShimStrategy58" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Telemetry.ShimSignal58" />
+    <resource key="Shim.Resource.58" culture="en-US" />
+    <steps>
+      <step order="1" action="convert" />
+      <step order="2" action="validate-shim" />
+      <step order="3" action="commit-shim" />
+    </steps>
+  </entry>
+  <entry id="0059" noun="batch" verb="replay">
+    <handler type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Services.BatchService59" />
+    <validator type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Strategies.BatchStrategy59" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Telemetry.BatchSignal59" />
+    <resource key="Batch.Resource.59" culture="en-US" />
+    <steps>
+      <step order="1" action="replay" />
+      <step order="2" action="validate-batch" />
+      <step order="3" action="commit-batch" />
+    </steps>
+  </entry>
+  <entry id="0060" noun="converter" verb="repair">
+    <handler type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Services.ConverterService60" />
+    <validator type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Strategies.ConverterStrategy60" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Telemetry.ConverterSignal60" />
+    <resource key="Converter.Resource.60" culture="en-US" />
+    <steps>
+      <step order="1" action="repair" />
+      <step order="2" action="validate-converter" />
+      <step order="3" action="commit-converter" />
+    </steps>
+  </entry>
+  <entry id="0061" noun="replay" verb="normalize">
+    <handler type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Services.ReplayService61" />
+    <validator type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Strategies.ReplayStrategy61" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Telemetry.ReplaySignal61" />
+    <resource key="Replay.Resource.61" culture="en-US" />
+    <steps>
+      <step order="1" action="normalize" />
+      <step order="2" action="validate-replay" />
+      <step order="3" action="commit-replay" />
+    </steps>
+  </entry>
+  <entry id="0062" noun="archive" verb="migrate">
+    <handler type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Services.ArchiveService62" />
+    <validator type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Strategies.ArchiveStrategy62" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Telemetry.ArchiveSignal62" />
+    <resource key="Archive.Resource.62" culture="en-US" />
+    <steps>
+      <step order="1" action="migrate" />
+      <step order="2" action="validate-archive" />
+      <step order="3" action="commit-archive" />
+    </steps>
+  </entry>
+  <entry id="0063" noun="manifest" verb="bridge">
+    <handler type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Services.ManifestService63" />
+    <validator type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Strategies.ManifestStrategy63" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Telemetry.ManifestSignal63" />
+    <resource key="Manifest.Resource.63" culture="en-US" />
+    <steps>
+      <step order="1" action="bridge" />
+      <step order="2" action="validate-manifest" />
+      <step order="3" action="commit-manifest" />
+    </steps>
+  </entry>
+  <entry id="0064" noun="shim" verb="convert">
+    <handler type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Services.ShimService64" />
+    <validator type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Strategies.ShimStrategy64" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Telemetry.ShimSignal64" />
+    <resource key="Shim.Resource.64" culture="en-US" />
+    <steps>
+      <step order="1" action="convert" />
+      <step order="2" action="validate-shim" />
+      <step order="3" action="commit-shim" />
+    </steps>
+  </entry>
+  <entry id="0065" noun="batch" verb="replay">
+    <handler type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Services.BatchService65" />
+    <validator type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Strategies.BatchStrategy65" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Telemetry.BatchSignal65" />
+    <resource key="Batch.Resource.65" culture="en-US" />
+    <steps>
+      <step order="1" action="replay" />
+      <step order="2" action="validate-batch" />
+      <step order="3" action="commit-batch" />
+    </steps>
+  </entry>
+  <entry id="0066" noun="converter" verb="repair">
+    <handler type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Services.ConverterService66" />
+    <validator type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Strategies.ConverterStrategy66" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Telemetry.ConverterSignal66" />
+    <resource key="Converter.Resource.66" culture="en-US" />
+    <steps>
+      <step order="1" action="repair" />
+      <step order="2" action="validate-converter" />
+      <step order="3" action="commit-converter" />
+    </steps>
+  </entry>
+  <entry id="0067" noun="replay" verb="normalize">
+    <handler type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Services.ReplayService67" />
+    <validator type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Strategies.ReplayStrategy67" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Telemetry.ReplaySignal67" />
+    <resource key="Replay.Resource.67" culture="en-US" />
+    <steps>
+      <step order="1" action="normalize" />
+      <step order="2" action="validate-replay" />
+      <step order="3" action="commit-replay" />
+    </steps>
+  </entry>
+  <entry id="0068" noun="archive" verb="migrate">
+    <handler type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Services.ArchiveService68" />
+    <validator type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Strategies.ArchiveStrategy68" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Telemetry.ArchiveSignal68" />
+    <resource key="Archive.Resource.68" culture="en-US" />
+    <steps>
+      <step order="1" action="migrate" />
+      <step order="2" action="validate-archive" />
+      <step order="3" action="commit-archive" />
+    </steps>
+  </entry>
+  <entry id="0069" noun="manifest" verb="bridge">
+    <handler type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Services.ManifestService69" />
+    <validator type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Strategies.ManifestStrategy69" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Telemetry.ManifestSignal69" />
+    <resource key="Manifest.Resource.69" culture="en-US" />
+    <steps>
+      <step order="1" action="bridge" />
+      <step order="2" action="validate-manifest" />
+      <step order="3" action="commit-manifest" />
+    </steps>
+  </entry>
+  <entry id="0070" noun="shim" verb="convert">
+    <handler type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Services.ShimService70" />
+    <validator type="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Strategies.ShimStrategy70" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Connector07ReplayBridge.Telemetry.ShimSignal70" />
+    <resource key="Shim.Resource.70" culture="en-US" />
+    <steps>
+      <step order="1" action="convert" />
+      <step order="2" action="validate-shim" />
+      <step order="3" action="commit-shim" />
+    </steps>
+  </entry>
+</catalog>

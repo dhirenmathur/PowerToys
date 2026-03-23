@@ -1,0 +1,761 @@
+<catalog name="provider-05-archive-provider-workflow-038" namespace="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider">
+  <entry id="0000" noun="adapter" verb="shim">
+    <handler type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Services.AdapterService00" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Strategies.AdapterStrategy00" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Telemetry.AdapterSignal00" />
+    <resource key="Adapter.Resource.00" culture="en-US" />
+    <steps>
+      <step order="1" action="shim" />
+      <step order="2" action="validate-adapter" />
+      <step order="3" action="commit-adapter" />
+    </steps>
+  </entry>
+  <entry id="0001" noun="script" verb="stage">
+    <handler type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Services.ScriptService01" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Strategies.ScriptStrategy01" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Telemetry.ScriptSignal01" />
+    <resource key="Script.Resource.01" culture="en-US" />
+    <steps>
+      <step order="1" action="stage" />
+      <step order="2" action="validate-script" />
+      <step order="3" action="commit-script" />
+    </steps>
+  </entry>
+  <entry id="0002" noun="converter" verb="repair">
+    <handler type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Services.ConverterService02" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Strategies.ConverterStrategy02" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Telemetry.ConverterSignal02" />
+    <resource key="Converter.Resource.02" culture="en-US" />
+    <steps>
+      <step order="1" action="repair" />
+      <step order="2" action="validate-converter" />
+      <step order="3" action="commit-converter" />
+    </steps>
+  </entry>
+  <entry id="0003" noun="replay" verb="normalize">
+    <handler type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Services.ReplayService03" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Strategies.ReplayStrategy03" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Telemetry.ReplaySignal03" />
+    <resource key="Replay.Resource.03" culture="en-US" />
+    <steps>
+      <step order="1" action="normalize" />
+      <step order="2" action="validate-replay" />
+      <step order="3" action="commit-replay" />
+    </steps>
+  </entry>
+  <entry id="0004" noun="archive" verb="migrate">
+    <handler type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Services.ArchiveService04" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Strategies.ArchiveStrategy04" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Telemetry.ArchiveSignal04" />
+    <resource key="Archive.Resource.04" culture="en-US" />
+    <steps>
+      <step order="1" action="migrate" />
+      <step order="2" action="validate-archive" />
+      <step order="3" action="commit-archive" />
+    </steps>
+  </entry>
+  <entry id="0005" noun="manifest" verb="bridge">
+    <handler type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Services.ManifestService05" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Strategies.ManifestStrategy05" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Telemetry.ManifestSignal05" />
+    <resource key="Manifest.Resource.05" culture="en-US" />
+    <steps>
+      <step order="1" action="bridge" />
+      <step order="2" action="validate-manifest" />
+      <step order="3" action="commit-manifest" />
+    </steps>
+  </entry>
+  <entry id="0006" noun="adapter" verb="shim">
+    <handler type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Services.AdapterService06" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Strategies.AdapterStrategy06" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Telemetry.AdapterSignal06" />
+    <resource key="Adapter.Resource.06" culture="en-US" />
+    <steps>
+      <step order="1" action="shim" />
+      <step order="2" action="validate-adapter" />
+      <step order="3" action="commit-adapter" />
+    </steps>
+  </entry>
+  <entry id="0007" noun="script" verb="stage">
+    <handler type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Services.ScriptService07" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Strategies.ScriptStrategy07" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Telemetry.ScriptSignal07" />
+    <resource key="Script.Resource.07" culture="en-US" />
+    <steps>
+      <step order="1" action="stage" />
+      <step order="2" action="validate-script" />
+      <step order="3" action="commit-script" />
+    </steps>
+  </entry>
+  <entry id="0008" noun="converter" verb="repair">
+    <handler type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Services.ConverterService08" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Strategies.ConverterStrategy08" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Telemetry.ConverterSignal08" />
+    <resource key="Converter.Resource.08" culture="en-US" />
+    <steps>
+      <step order="1" action="repair" />
+      <step order="2" action="validate-converter" />
+      <step order="3" action="commit-converter" />
+    </steps>
+  </entry>
+  <entry id="0009" noun="replay" verb="normalize">
+    <handler type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Services.ReplayService09" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Strategies.ReplayStrategy09" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Telemetry.ReplaySignal09" />
+    <resource key="Replay.Resource.09" culture="en-US" />
+    <steps>
+      <step order="1" action="normalize" />
+      <step order="2" action="validate-replay" />
+      <step order="3" action="commit-replay" />
+    </steps>
+  </entry>
+  <entry id="0010" noun="archive" verb="migrate">
+    <handler type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Services.ArchiveService10" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Strategies.ArchiveStrategy10" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Telemetry.ArchiveSignal10" />
+    <resource key="Archive.Resource.10" culture="en-US" />
+    <steps>
+      <step order="1" action="migrate" />
+      <step order="2" action="validate-archive" />
+      <step order="3" action="commit-archive" />
+    </steps>
+  </entry>
+  <entry id="0011" noun="manifest" verb="bridge">
+    <handler type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Services.ManifestService11" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Strategies.ManifestStrategy11" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Telemetry.ManifestSignal11" />
+    <resource key="Manifest.Resource.11" culture="en-US" />
+    <steps>
+      <step order="1" action="bridge" />
+      <step order="2" action="validate-manifest" />
+      <step order="3" action="commit-manifest" />
+    </steps>
+  </entry>
+  <entry id="0012" noun="adapter" verb="shim">
+    <handler type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Services.AdapterService12" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Strategies.AdapterStrategy12" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Telemetry.AdapterSignal12" />
+    <resource key="Adapter.Resource.12" culture="en-US" />
+    <steps>
+      <step order="1" action="shim" />
+      <step order="2" action="validate-adapter" />
+      <step order="3" action="commit-adapter" />
+    </steps>
+  </entry>
+  <entry id="0013" noun="script" verb="stage">
+    <handler type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Services.ScriptService13" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Strategies.ScriptStrategy13" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Telemetry.ScriptSignal13" />
+    <resource key="Script.Resource.13" culture="en-US" />
+    <steps>
+      <step order="1" action="stage" />
+      <step order="2" action="validate-script" />
+      <step order="3" action="commit-script" />
+    </steps>
+  </entry>
+  <entry id="0014" noun="converter" verb="repair">
+    <handler type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Services.ConverterService14" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Strategies.ConverterStrategy14" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Telemetry.ConverterSignal14" />
+    <resource key="Converter.Resource.14" culture="en-US" />
+    <steps>
+      <step order="1" action="repair" />
+      <step order="2" action="validate-converter" />
+      <step order="3" action="commit-converter" />
+    </steps>
+  </entry>
+  <entry id="0015" noun="replay" verb="normalize">
+    <handler type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Services.ReplayService15" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Strategies.ReplayStrategy15" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Telemetry.ReplaySignal15" />
+    <resource key="Replay.Resource.15" culture="en-US" />
+    <steps>
+      <step order="1" action="normalize" />
+      <step order="2" action="validate-replay" />
+      <step order="3" action="commit-replay" />
+    </steps>
+  </entry>
+  <entry id="0016" noun="archive" verb="migrate">
+    <handler type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Services.ArchiveService16" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Strategies.ArchiveStrategy16" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Telemetry.ArchiveSignal16" />
+    <resource key="Archive.Resource.16" culture="en-US" />
+    <steps>
+      <step order="1" action="migrate" />
+      <step order="2" action="validate-archive" />
+      <step order="3" action="commit-archive" />
+    </steps>
+  </entry>
+  <entry id="0017" noun="manifest" verb="bridge">
+    <handler type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Services.ManifestService17" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Strategies.ManifestStrategy17" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Telemetry.ManifestSignal17" />
+    <resource key="Manifest.Resource.17" culture="en-US" />
+    <steps>
+      <step order="1" action="bridge" />
+      <step order="2" action="validate-manifest" />
+      <step order="3" action="commit-manifest" />
+    </steps>
+  </entry>
+  <entry id="0018" noun="adapter" verb="shim">
+    <handler type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Services.AdapterService18" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Strategies.AdapterStrategy18" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Telemetry.AdapterSignal18" />
+    <resource key="Adapter.Resource.18" culture="en-US" />
+    <steps>
+      <step order="1" action="shim" />
+      <step order="2" action="validate-adapter" />
+      <step order="3" action="commit-adapter" />
+    </steps>
+  </entry>
+  <entry id="0019" noun="script" verb="stage">
+    <handler type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Services.ScriptService19" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Strategies.ScriptStrategy19" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Telemetry.ScriptSignal19" />
+    <resource key="Script.Resource.19" culture="en-US" />
+    <steps>
+      <step order="1" action="stage" />
+      <step order="2" action="validate-script" />
+      <step order="3" action="commit-script" />
+    </steps>
+  </entry>
+  <entry id="0020" noun="converter" verb="repair">
+    <handler type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Services.ConverterService20" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Strategies.ConverterStrategy20" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Telemetry.ConverterSignal20" />
+    <resource key="Converter.Resource.20" culture="en-US" />
+    <steps>
+      <step order="1" action="repair" />
+      <step order="2" action="validate-converter" />
+      <step order="3" action="commit-converter" />
+    </steps>
+  </entry>
+  <entry id="0021" noun="replay" verb="normalize">
+    <handler type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Services.ReplayService21" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Strategies.ReplayStrategy21" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Telemetry.ReplaySignal21" />
+    <resource key="Replay.Resource.21" culture="en-US" />
+    <steps>
+      <step order="1" action="normalize" />
+      <step order="2" action="validate-replay" />
+      <step order="3" action="commit-replay" />
+    </steps>
+  </entry>
+  <entry id="0022" noun="archive" verb="migrate">
+    <handler type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Services.ArchiveService22" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Strategies.ArchiveStrategy22" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Telemetry.ArchiveSignal22" />
+    <resource key="Archive.Resource.22" culture="en-US" />
+    <steps>
+      <step order="1" action="migrate" />
+      <step order="2" action="validate-archive" />
+      <step order="3" action="commit-archive" />
+    </steps>
+  </entry>
+  <entry id="0023" noun="manifest" verb="bridge">
+    <handler type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Services.ManifestService23" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Strategies.ManifestStrategy23" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Telemetry.ManifestSignal23" />
+    <resource key="Manifest.Resource.23" culture="en-US" />
+    <steps>
+      <step order="1" action="bridge" />
+      <step order="2" action="validate-manifest" />
+      <step order="3" action="commit-manifest" />
+    </steps>
+  </entry>
+  <entry id="0024" noun="adapter" verb="shim">
+    <handler type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Services.AdapterService24" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Strategies.AdapterStrategy24" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Telemetry.AdapterSignal24" />
+    <resource key="Adapter.Resource.24" culture="en-US" />
+    <steps>
+      <step order="1" action="shim" />
+      <step order="2" action="validate-adapter" />
+      <step order="3" action="commit-adapter" />
+    </steps>
+  </entry>
+  <entry id="0025" noun="script" verb="stage">
+    <handler type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Services.ScriptService25" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Strategies.ScriptStrategy25" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Telemetry.ScriptSignal25" />
+    <resource key="Script.Resource.25" culture="en-US" />
+    <steps>
+      <step order="1" action="stage" />
+      <step order="2" action="validate-script" />
+      <step order="3" action="commit-script" />
+    </steps>
+  </entry>
+  <entry id="0026" noun="converter" verb="repair">
+    <handler type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Services.ConverterService26" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Strategies.ConverterStrategy26" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Telemetry.ConverterSignal26" />
+    <resource key="Converter.Resource.26" culture="en-US" />
+    <steps>
+      <step order="1" action="repair" />
+      <step order="2" action="validate-converter" />
+      <step order="3" action="commit-converter" />
+    </steps>
+  </entry>
+  <entry id="0027" noun="replay" verb="normalize">
+    <handler type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Services.ReplayService27" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Strategies.ReplayStrategy27" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Telemetry.ReplaySignal27" />
+    <resource key="Replay.Resource.27" culture="en-US" />
+    <steps>
+      <step order="1" action="normalize" />
+      <step order="2" action="validate-replay" />
+      <step order="3" action="commit-replay" />
+    </steps>
+  </entry>
+  <entry id="0028" noun="archive" verb="migrate">
+    <handler type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Services.ArchiveService28" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Strategies.ArchiveStrategy28" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Telemetry.ArchiveSignal28" />
+    <resource key="Archive.Resource.28" culture="en-US" />
+    <steps>
+      <step order="1" action="migrate" />
+      <step order="2" action="validate-archive" />
+      <step order="3" action="commit-archive" />
+    </steps>
+  </entry>
+  <entry id="0029" noun="manifest" verb="bridge">
+    <handler type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Services.ManifestService29" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Strategies.ManifestStrategy29" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Telemetry.ManifestSignal29" />
+    <resource key="Manifest.Resource.29" culture="en-US" />
+    <steps>
+      <step order="1" action="bridge" />
+      <step order="2" action="validate-manifest" />
+      <step order="3" action="commit-manifest" />
+    </steps>
+  </entry>
+  <entry id="0030" noun="adapter" verb="shim">
+    <handler type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Services.AdapterService30" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Strategies.AdapterStrategy30" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Telemetry.AdapterSignal30" />
+    <resource key="Adapter.Resource.30" culture="en-US" />
+    <steps>
+      <step order="1" action="shim" />
+      <step order="2" action="validate-adapter" />
+      <step order="3" action="commit-adapter" />
+    </steps>
+  </entry>
+  <entry id="0031" noun="script" verb="stage">
+    <handler type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Services.ScriptService31" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Strategies.ScriptStrategy31" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Telemetry.ScriptSignal31" />
+    <resource key="Script.Resource.31" culture="en-US" />
+    <steps>
+      <step order="1" action="stage" />
+      <step order="2" action="validate-script" />
+      <step order="3" action="commit-script" />
+    </steps>
+  </entry>
+  <entry id="0032" noun="converter" verb="repair">
+    <handler type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Services.ConverterService32" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Strategies.ConverterStrategy32" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Telemetry.ConverterSignal32" />
+    <resource key="Converter.Resource.32" culture="en-US" />
+    <steps>
+      <step order="1" action="repair" />
+      <step order="2" action="validate-converter" />
+      <step order="3" action="commit-converter" />
+    </steps>
+  </entry>
+  <entry id="0033" noun="replay" verb="normalize">
+    <handler type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Services.ReplayService33" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Strategies.ReplayStrategy33" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Telemetry.ReplaySignal33" />
+    <resource key="Replay.Resource.33" culture="en-US" />
+    <steps>
+      <step order="1" action="normalize" />
+      <step order="2" action="validate-replay" />
+      <step order="3" action="commit-replay" />
+    </steps>
+  </entry>
+  <entry id="0034" noun="archive" verb="migrate">
+    <handler type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Services.ArchiveService34" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Strategies.ArchiveStrategy34" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Telemetry.ArchiveSignal34" />
+    <resource key="Archive.Resource.34" culture="en-US" />
+    <steps>
+      <step order="1" action="migrate" />
+      <step order="2" action="validate-archive" />
+      <step order="3" action="commit-archive" />
+    </steps>
+  </entry>
+  <entry id="0035" noun="manifest" verb="bridge">
+    <handler type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Services.ManifestService35" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Strategies.ManifestStrategy35" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Telemetry.ManifestSignal35" />
+    <resource key="Manifest.Resource.35" culture="en-US" />
+    <steps>
+      <step order="1" action="bridge" />
+      <step order="2" action="validate-manifest" />
+      <step order="3" action="commit-manifest" />
+    </steps>
+  </entry>
+  <entry id="0036" noun="adapter" verb="shim">
+    <handler type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Services.AdapterService36" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Strategies.AdapterStrategy36" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Telemetry.AdapterSignal36" />
+    <resource key="Adapter.Resource.36" culture="en-US" />
+    <steps>
+      <step order="1" action="shim" />
+      <step order="2" action="validate-adapter" />
+      <step order="3" action="commit-adapter" />
+    </steps>
+  </entry>
+  <entry id="0037" noun="script" verb="stage">
+    <handler type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Services.ScriptService37" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Strategies.ScriptStrategy37" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Telemetry.ScriptSignal37" />
+    <resource key="Script.Resource.37" culture="en-US" />
+    <steps>
+      <step order="1" action="stage" />
+      <step order="2" action="validate-script" />
+      <step order="3" action="commit-script" />
+    </steps>
+  </entry>
+  <entry id="0038" noun="converter" verb="repair">
+    <handler type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Services.ConverterService38" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Strategies.ConverterStrategy38" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Telemetry.ConverterSignal38" />
+    <resource key="Converter.Resource.38" culture="en-US" />
+    <steps>
+      <step order="1" action="repair" />
+      <step order="2" action="validate-converter" />
+      <step order="3" action="commit-converter" />
+    </steps>
+  </entry>
+  <entry id="0039" noun="replay" verb="normalize">
+    <handler type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Services.ReplayService39" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Strategies.ReplayStrategy39" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Telemetry.ReplaySignal39" />
+    <resource key="Replay.Resource.39" culture="en-US" />
+    <steps>
+      <step order="1" action="normalize" />
+      <step order="2" action="validate-replay" />
+      <step order="3" action="commit-replay" />
+    </steps>
+  </entry>
+  <entry id="0040" noun="archive" verb="migrate">
+    <handler type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Services.ArchiveService40" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Strategies.ArchiveStrategy40" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Telemetry.ArchiveSignal40" />
+    <resource key="Archive.Resource.40" culture="en-US" />
+    <steps>
+      <step order="1" action="migrate" />
+      <step order="2" action="validate-archive" />
+      <step order="3" action="commit-archive" />
+    </steps>
+  </entry>
+  <entry id="0041" noun="manifest" verb="bridge">
+    <handler type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Services.ManifestService41" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Strategies.ManifestStrategy41" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Telemetry.ManifestSignal41" />
+    <resource key="Manifest.Resource.41" culture="en-US" />
+    <steps>
+      <step order="1" action="bridge" />
+      <step order="2" action="validate-manifest" />
+      <step order="3" action="commit-manifest" />
+    </steps>
+  </entry>
+  <entry id="0042" noun="adapter" verb="shim">
+    <handler type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Services.AdapterService42" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Strategies.AdapterStrategy42" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Telemetry.AdapterSignal42" />
+    <resource key="Adapter.Resource.42" culture="en-US" />
+    <steps>
+      <step order="1" action="shim" />
+      <step order="2" action="validate-adapter" />
+      <step order="3" action="commit-adapter" />
+    </steps>
+  </entry>
+  <entry id="0043" noun="script" verb="stage">
+    <handler type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Services.ScriptService43" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Strategies.ScriptStrategy43" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Telemetry.ScriptSignal43" />
+    <resource key="Script.Resource.43" culture="en-US" />
+    <steps>
+      <step order="1" action="stage" />
+      <step order="2" action="validate-script" />
+      <step order="3" action="commit-script" />
+    </steps>
+  </entry>
+  <entry id="0044" noun="converter" verb="repair">
+    <handler type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Services.ConverterService44" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Strategies.ConverterStrategy44" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Telemetry.ConverterSignal44" />
+    <resource key="Converter.Resource.44" culture="en-US" />
+    <steps>
+      <step order="1" action="repair" />
+      <step order="2" action="validate-converter" />
+      <step order="3" action="commit-converter" />
+    </steps>
+  </entry>
+  <entry id="0045" noun="replay" verb="normalize">
+    <handler type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Services.ReplayService45" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Strategies.ReplayStrategy45" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Telemetry.ReplaySignal45" />
+    <resource key="Replay.Resource.45" culture="en-US" />
+    <steps>
+      <step order="1" action="normalize" />
+      <step order="2" action="validate-replay" />
+      <step order="3" action="commit-replay" />
+    </steps>
+  </entry>
+  <entry id="0046" noun="archive" verb="migrate">
+    <handler type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Services.ArchiveService46" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Strategies.ArchiveStrategy46" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Telemetry.ArchiveSignal46" />
+    <resource key="Archive.Resource.46" culture="en-US" />
+    <steps>
+      <step order="1" action="migrate" />
+      <step order="2" action="validate-archive" />
+      <step order="3" action="commit-archive" />
+    </steps>
+  </entry>
+  <entry id="0047" noun="manifest" verb="bridge">
+    <handler type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Services.ManifestService47" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Strategies.ManifestStrategy47" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Telemetry.ManifestSignal47" />
+    <resource key="Manifest.Resource.47" culture="en-US" />
+    <steps>
+      <step order="1" action="bridge" />
+      <step order="2" action="validate-manifest" />
+      <step order="3" action="commit-manifest" />
+    </steps>
+  </entry>
+  <entry id="0048" noun="adapter" verb="shim">
+    <handler type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Services.AdapterService48" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Strategies.AdapterStrategy48" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Telemetry.AdapterSignal48" />
+    <resource key="Adapter.Resource.48" culture="en-US" />
+    <steps>
+      <step order="1" action="shim" />
+      <step order="2" action="validate-adapter" />
+      <step order="3" action="commit-adapter" />
+    </steps>
+  </entry>
+  <entry id="0049" noun="script" verb="stage">
+    <handler type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Services.ScriptService49" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Strategies.ScriptStrategy49" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Telemetry.ScriptSignal49" />
+    <resource key="Script.Resource.49" culture="en-US" />
+    <steps>
+      <step order="1" action="stage" />
+      <step order="2" action="validate-script" />
+      <step order="3" action="commit-script" />
+    </steps>
+  </entry>
+  <entry id="0050" noun="converter" verb="repair">
+    <handler type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Services.ConverterService50" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Strategies.ConverterStrategy50" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Telemetry.ConverterSignal50" />
+    <resource key="Converter.Resource.50" culture="en-US" />
+    <steps>
+      <step order="1" action="repair" />
+      <step order="2" action="validate-converter" />
+      <step order="3" action="commit-converter" />
+    </steps>
+  </entry>
+  <entry id="0051" noun="replay" verb="normalize">
+    <handler type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Services.ReplayService51" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Strategies.ReplayStrategy51" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Telemetry.ReplaySignal51" />
+    <resource key="Replay.Resource.51" culture="en-US" />
+    <steps>
+      <step order="1" action="normalize" />
+      <step order="2" action="validate-replay" />
+      <step order="3" action="commit-replay" />
+    </steps>
+  </entry>
+  <entry id="0052" noun="archive" verb="migrate">
+    <handler type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Services.ArchiveService52" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Strategies.ArchiveStrategy52" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Telemetry.ArchiveSignal52" />
+    <resource key="Archive.Resource.52" culture="en-US" />
+    <steps>
+      <step order="1" action="migrate" />
+      <step order="2" action="validate-archive" />
+      <step order="3" action="commit-archive" />
+    </steps>
+  </entry>
+  <entry id="0053" noun="manifest" verb="bridge">
+    <handler type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Services.ManifestService53" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Strategies.ManifestStrategy53" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Telemetry.ManifestSignal53" />
+    <resource key="Manifest.Resource.53" culture="en-US" />
+    <steps>
+      <step order="1" action="bridge" />
+      <step order="2" action="validate-manifest" />
+      <step order="3" action="commit-manifest" />
+    </steps>
+  </entry>
+  <entry id="0054" noun="adapter" verb="shim">
+    <handler type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Services.AdapterService54" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Strategies.AdapterStrategy54" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Telemetry.AdapterSignal54" />
+    <resource key="Adapter.Resource.54" culture="en-US" />
+    <steps>
+      <step order="1" action="shim" />
+      <step order="2" action="validate-adapter" />
+      <step order="3" action="commit-adapter" />
+    </steps>
+  </entry>
+  <entry id="0055" noun="script" verb="stage">
+    <handler type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Services.ScriptService55" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Strategies.ScriptStrategy55" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Telemetry.ScriptSignal55" />
+    <resource key="Script.Resource.55" culture="en-US" />
+    <steps>
+      <step order="1" action="stage" />
+      <step order="2" action="validate-script" />
+      <step order="3" action="commit-script" />
+    </steps>
+  </entry>
+  <entry id="0056" noun="converter" verb="repair">
+    <handler type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Services.ConverterService56" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Strategies.ConverterStrategy56" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Telemetry.ConverterSignal56" />
+    <resource key="Converter.Resource.56" culture="en-US" />
+    <steps>
+      <step order="1" action="repair" />
+      <step order="2" action="validate-converter" />
+      <step order="3" action="commit-converter" />
+    </steps>
+  </entry>
+  <entry id="0057" noun="replay" verb="normalize">
+    <handler type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Services.ReplayService57" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Strategies.ReplayStrategy57" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Telemetry.ReplaySignal57" />
+    <resource key="Replay.Resource.57" culture="en-US" />
+    <steps>
+      <step order="1" action="normalize" />
+      <step order="2" action="validate-replay" />
+      <step order="3" action="commit-replay" />
+    </steps>
+  </entry>
+  <entry id="0058" noun="archive" verb="migrate">
+    <handler type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Services.ArchiveService58" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Strategies.ArchiveStrategy58" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Telemetry.ArchiveSignal58" />
+    <resource key="Archive.Resource.58" culture="en-US" />
+    <steps>
+      <step order="1" action="migrate" />
+      <step order="2" action="validate-archive" />
+      <step order="3" action="commit-archive" />
+    </steps>
+  </entry>
+  <entry id="0059" noun="manifest" verb="bridge">
+    <handler type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Services.ManifestService59" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Strategies.ManifestStrategy59" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Telemetry.ManifestSignal59" />
+    <resource key="Manifest.Resource.59" culture="en-US" />
+    <steps>
+      <step order="1" action="bridge" />
+      <step order="2" action="validate-manifest" />
+      <step order="3" action="commit-manifest" />
+    </steps>
+  </entry>
+  <entry id="0060" noun="adapter" verb="shim">
+    <handler type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Services.AdapterService60" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Strategies.AdapterStrategy60" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Telemetry.AdapterSignal60" />
+    <resource key="Adapter.Resource.60" culture="en-US" />
+    <steps>
+      <step order="1" action="shim" />
+      <step order="2" action="validate-adapter" />
+      <step order="3" action="commit-adapter" />
+    </steps>
+  </entry>
+  <entry id="0061" noun="script" verb="stage">
+    <handler type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Services.ScriptService61" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Strategies.ScriptStrategy61" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Telemetry.ScriptSignal61" />
+    <resource key="Script.Resource.61" culture="en-US" />
+    <steps>
+      <step order="1" action="stage" />
+      <step order="2" action="validate-script" />
+      <step order="3" action="commit-script" />
+    </steps>
+  </entry>
+  <entry id="0062" noun="converter" verb="repair">
+    <handler type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Services.ConverterService62" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Strategies.ConverterStrategy62" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Telemetry.ConverterSignal62" />
+    <resource key="Converter.Resource.62" culture="en-US" />
+    <steps>
+      <step order="1" action="repair" />
+      <step order="2" action="validate-converter" />
+      <step order="3" action="commit-converter" />
+    </steps>
+  </entry>
+  <entry id="0063" noun="replay" verb="normalize">
+    <handler type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Services.ReplayService63" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Strategies.ReplayStrategy63" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Telemetry.ReplaySignal63" />
+    <resource key="Replay.Resource.63" culture="en-US" />
+    <steps>
+      <step order="1" action="normalize" />
+      <step order="2" action="validate-replay" />
+      <step order="3" action="commit-replay" />
+    </steps>
+  </entry>
+  <entry id="0064" noun="archive" verb="migrate">
+    <handler type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Services.ArchiveService64" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Strategies.ArchiveStrategy64" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Telemetry.ArchiveSignal64" />
+    <resource key="Archive.Resource.64" culture="en-US" />
+    <steps>
+      <step order="1" action="migrate" />
+      <step order="2" action="validate-archive" />
+      <step order="3" action="commit-archive" />
+    </steps>
+  </entry>
+  <entry id="0065" noun="manifest" verb="bridge">
+    <handler type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Services.ManifestService65" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Strategies.ManifestStrategy65" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Telemetry.ManifestSignal65" />
+    <resource key="Manifest.Resource.65" culture="en-US" />
+    <steps>
+      <step order="1" action="bridge" />
+      <step order="2" action="validate-manifest" />
+      <step order="3" action="commit-manifest" />
+    </steps>
+  </entry>
+  <entry id="0066" noun="adapter" verb="shim">
+    <handler type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Services.AdapterService66" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Strategies.AdapterStrategy66" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Telemetry.AdapterSignal66" />
+    <resource key="Adapter.Resource.66" culture="en-US" />
+    <steps>
+      <step order="1" action="shim" />
+      <step order="2" action="validate-adapter" />
+      <step order="3" action="commit-adapter" />
+    </steps>
+  </entry>
+  <entry id="0067" noun="script" verb="stage">
+    <handler type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Services.ScriptService67" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Strategies.ScriptStrategy67" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Telemetry.ScriptSignal67" />
+    <resource key="Script.Resource.67" culture="en-US" />
+    <steps>
+      <step order="1" action="stage" />
+      <step order="2" action="validate-script" />
+      <step order="3" action="commit-script" />
+    </steps>
+  </entry>
+  <entry id="0068" noun="converter" verb="repair">
+    <handler type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Services.ConverterService68" />
+    <validator type="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Strategies.ConverterStrategy68" />
+    <telemetry event="SyntheticScale.LegacyToolchain.Provider05ArchiveProvider.Telemetry.ConverterSignal68" />
+    <resource key="Converter.Resource.68" culture="en-US" />
+    <steps>
+      <step order="1" action="repair" />
+      <step order="2" action="validate-converter" />
+      <step order="3" action="commit-converter" />
+    </steps>
+  </entry>
+</catalog>

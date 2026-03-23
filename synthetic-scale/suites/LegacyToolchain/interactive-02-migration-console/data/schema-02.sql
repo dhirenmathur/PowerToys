@@ -1,0 +1,88 @@
+CREATE TABLE IF NOT EXISTS pack_interactive_02_migration_console_02 (
+    id INTEGER PRIMARY KEY,
+    pack_id TEXT NOT NULL,
+    noun TEXT NOT NULL,
+    verb TEXT NOT NULL,
+    weight INTEGER NOT NULL
+);
+
+INSERT INTO pack_interactive_02_migration_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-migration-console', 'migration', 'bridge', 1);
+INSERT INTO pack_interactive_02_migration_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-migration-console', 'compatibility', 'convert', 2);
+INSERT INTO pack_interactive_02_migration_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-migration-console', 'bridge', 'replay', 3);
+INSERT INTO pack_interactive_02_migration_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-migration-console', 'adapter', 'shim', 4);
+INSERT INTO pack_interactive_02_migration_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-migration-console', 'script', 'stage', 5);
+INSERT INTO pack_interactive_02_migration_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-migration-console', 'converter', 'repair', 6);
+INSERT INTO pack_interactive_02_migration_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-migration-console', 'migration', 'bridge', 7);
+INSERT INTO pack_interactive_02_migration_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-migration-console', 'compatibility', 'convert', 8);
+INSERT INTO pack_interactive_02_migration_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-migration-console', 'bridge', 'replay', 9);
+INSERT INTO pack_interactive_02_migration_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-migration-console', 'adapter', 'shim', 10);
+INSERT INTO pack_interactive_02_migration_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-migration-console', 'script', 'stage', 11);
+INSERT INTO pack_interactive_02_migration_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-migration-console', 'converter', 'repair', 12);
+INSERT INTO pack_interactive_02_migration_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-migration-console', 'migration', 'bridge', 13);
+INSERT INTO pack_interactive_02_migration_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-migration-console', 'compatibility', 'convert', 14);
+INSERT INTO pack_interactive_02_migration_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-migration-console', 'bridge', 'replay', 15);
+INSERT INTO pack_interactive_02_migration_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-migration-console', 'adapter', 'shim', 16);
+INSERT INTO pack_interactive_02_migration_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-migration-console', 'script', 'stage', 17);
+INSERT INTO pack_interactive_02_migration_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-migration-console', 'converter', 'repair', 1);
+INSERT INTO pack_interactive_02_migration_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-migration-console', 'migration', 'bridge', 2);
+INSERT INTO pack_interactive_02_migration_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-migration-console', 'compatibility', 'convert', 3);
+INSERT INTO pack_interactive_02_migration_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-migration-console', 'bridge', 'replay', 4);
+INSERT INTO pack_interactive_02_migration_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-migration-console', 'adapter', 'shim', 5);
+INSERT INTO pack_interactive_02_migration_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-migration-console', 'script', 'stage', 6);
+INSERT INTO pack_interactive_02_migration_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-migration-console', 'converter', 'repair', 7);
+INSERT INTO pack_interactive_02_migration_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-migration-console', 'migration', 'bridge', 8);
+INSERT INTO pack_interactive_02_migration_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-migration-console', 'compatibility', 'convert', 9);
+INSERT INTO pack_interactive_02_migration_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-migration-console', 'bridge', 'replay', 10);
+INSERT INTO pack_interactive_02_migration_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-migration-console', 'adapter', 'shim', 11);
+INSERT INTO pack_interactive_02_migration_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-migration-console', 'script', 'stage', 12);
+INSERT INTO pack_interactive_02_migration_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-migration-console', 'converter', 'repair', 13);
+INSERT INTO pack_interactive_02_migration_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-migration-console', 'migration', 'bridge', 14);
+INSERT INTO pack_interactive_02_migration_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-migration-console', 'compatibility', 'convert', 15);
+INSERT INTO pack_interactive_02_migration_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-migration-console', 'bridge', 'replay', 16);
+INSERT INTO pack_interactive_02_migration_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-migration-console', 'adapter', 'shim', 17);
+INSERT INTO pack_interactive_02_migration_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-migration-console', 'script', 'stage', 1);
+INSERT INTO pack_interactive_02_migration_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-migration-console', 'converter', 'repair', 2);
+INSERT INTO pack_interactive_02_migration_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-migration-console', 'migration', 'bridge', 3);
+INSERT INTO pack_interactive_02_migration_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-migration-console', 'compatibility', 'convert', 4);
+INSERT INTO pack_interactive_02_migration_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-migration-console', 'bridge', 'replay', 5);
+INSERT INTO pack_interactive_02_migration_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-migration-console', 'adapter', 'shim', 6);
+INSERT INTO pack_interactive_02_migration_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-migration-console', 'script', 'stage', 7);
+INSERT INTO pack_interactive_02_migration_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-migration-console', 'converter', 'repair', 8);
+INSERT INTO pack_interactive_02_migration_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-migration-console', 'migration', 'bridge', 9);
+INSERT INTO pack_interactive_02_migration_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-migration-console', 'compatibility', 'convert', 10);
+INSERT INTO pack_interactive_02_migration_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-migration-console', 'bridge', 'replay', 11);
+INSERT INTO pack_interactive_02_migration_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-migration-console', 'adapter', 'shim', 12);
+INSERT INTO pack_interactive_02_migration_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-migration-console', 'script', 'stage', 13);
+INSERT INTO pack_interactive_02_migration_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-migration-console', 'converter', 'repair', 14);
+INSERT INTO pack_interactive_02_migration_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-migration-console', 'migration', 'bridge', 15);
+INSERT INTO pack_interactive_02_migration_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-migration-console', 'compatibility', 'convert', 16);
+INSERT INTO pack_interactive_02_migration_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-migration-console', 'bridge', 'replay', 17);
+INSERT INTO pack_interactive_02_migration_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-migration-console', 'adapter', 'shim', 1);
+INSERT INTO pack_interactive_02_migration_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-migration-console', 'script', 'stage', 2);
+INSERT INTO pack_interactive_02_migration_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-migration-console', 'converter', 'repair', 3);
+INSERT INTO pack_interactive_02_migration_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-migration-console', 'migration', 'bridge', 4);
+INSERT INTO pack_interactive_02_migration_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-migration-console', 'compatibility', 'convert', 5);
+INSERT INTO pack_interactive_02_migration_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-migration-console', 'bridge', 'replay', 6);
+INSERT INTO pack_interactive_02_migration_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-migration-console', 'adapter', 'shim', 7);
+INSERT INTO pack_interactive_02_migration_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-migration-console', 'script', 'stage', 8);
+INSERT INTO pack_interactive_02_migration_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-migration-console', 'converter', 'repair', 9);
+INSERT INTO pack_interactive_02_migration_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-migration-console', 'migration', 'bridge', 10);
+INSERT INTO pack_interactive_02_migration_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-migration-console', 'compatibility', 'convert', 11);
+INSERT INTO pack_interactive_02_migration_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-migration-console', 'bridge', 'replay', 12);
+INSERT INTO pack_interactive_02_migration_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-migration-console', 'adapter', 'shim', 13);
+INSERT INTO pack_interactive_02_migration_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-migration-console', 'script', 'stage', 14);
+INSERT INTO pack_interactive_02_migration_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-migration-console', 'converter', 'repair', 15);
+INSERT INTO pack_interactive_02_migration_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-migration-console', 'migration', 'bridge', 16);
+INSERT INTO pack_interactive_02_migration_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-migration-console', 'compatibility', 'convert', 17);
+INSERT INTO pack_interactive_02_migration_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-migration-console', 'bridge', 'replay', 1);
+INSERT INTO pack_interactive_02_migration_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-migration-console', 'adapter', 'shim', 2);
+INSERT INTO pack_interactive_02_migration_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-migration-console', 'script', 'stage', 3);
+INSERT INTO pack_interactive_02_migration_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-migration-console', 'converter', 'repair', 4);
+INSERT INTO pack_interactive_02_migration_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-migration-console', 'migration', 'bridge', 5);
+INSERT INTO pack_interactive_02_migration_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-migration-console', 'compatibility', 'convert', 6);
+INSERT INTO pack_interactive_02_migration_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-migration-console', 'bridge', 'replay', 7);
+INSERT INTO pack_interactive_02_migration_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-migration-console', 'adapter', 'shim', 8);
+INSERT INTO pack_interactive_02_migration_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-migration-console', 'script', 'stage', 9);
+INSERT INTO pack_interactive_02_migration_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-migration-console', 'converter', 'repair', 10);
+INSERT INTO pack_interactive_02_migration_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-migration-console', 'migration', 'bridge', 11);
+INSERT INTO pack_interactive_02_migration_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-migration-console', 'compatibility', 'convert', 12);

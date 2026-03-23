@@ -1,0 +1,119 @@
+{
+  "contract": "PackManifest",
+  "schemaVersion": "1.0",
+  "suite": "LegacyToolchain",
+  "packId": "provider-04-bridge-registry",
+  "displayName": "Provider 04 Bridge Registry",
+  "description": "Provider 04 Bridge Registry handles legacy builds, conversion tooling, migration scripts, and compatibility surfaces flows centered on bridge, adapter, script.",
+  "archetype": "ProviderPack",
+  "integrationMode": "isolated",
+  "sizeBudget": {
+    "targetFiles": 250,
+    "targetLines": 105000
+  },
+  "domainNouns": [
+    "Bridge",
+    "Adapter",
+    "Script",
+    "Converter",
+    "Replay",
+    "Archive"
+  ],
+  "behaviors": [
+    "replay",
+    "shim",
+    "stage",
+    "repair",
+    "normalize",
+    "migrate"
+  ],
+  "inheritanceTree": {
+    "csharp": [
+      "PackAgentBase<TContext, TResult>",
+      "ExecutionCoordinatorBase",
+      "PipelineStrategyBase<TState>"
+    ],
+    "native": [
+      "pack_runtime_state",
+      "pack_provider_vtable",
+      "pack_module_adapter"
+    ]
+  },
+  "settings": [
+    {
+      "name": "bridgePolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how bridge data is processed during replay flows."
+    },
+    {
+      "name": "adapterPolicy",
+      "type": "int",
+      "default": 13,
+      "description": "Controls how adapter data is processed during shim flows."
+    },
+    {
+      "name": "scriptPolicy",
+      "type": "string",
+      "default": "script",
+      "description": "Controls how script data is processed during stage flows."
+    },
+    {
+      "name": "converterPolicy",
+      "type": "enum",
+      "default": "ConverterMode",
+      "description": "Controls how converter data is processed during repair flows."
+    },
+    {
+      "name": "replayPolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how replay data is processed during normalize flows."
+    },
+    {
+      "name": "archivePolicy",
+      "type": "int",
+      "default": 17,
+      "description": "Controls how archive data is processed during migrate flows."
+    }
+  ],
+  "resources": [
+    "BridgeResource",
+    "AdapterResource",
+    "ScriptResource",
+    "ConverterResource",
+    "ReplayResource",
+    "ArchiveResource"
+  ],
+  "dependencies": [
+    "legacytoolchain.shared.contracts",
+    "legacytoolchain.shared.telemetry",
+    "provider-03-compatibility-resolver"
+  ],
+  "tests": [
+    "Validate bridge reconciliation under replay flows",
+    "Validate adapter reconciliation under shim flows",
+    "Validate script reconciliation under stage flows",
+    "Validate converter reconciliation under repair flows"
+  ],
+  "schemas": [
+    "BridgeSchema",
+    "AdapterSchema",
+    "ScriptSchema",
+    "ConverterSchema"
+  ],
+  "generatedArtifacts": {
+    "expectedFiles": 250,
+    "targetLines": 105000,
+    "templateRef": "templates/ProviderPack.template.json",
+    "graphStressors": [
+      "duplicate-type-names",
+      "partial-classes",
+      "generic-repositories",
+      "xaml-code-behind",
+      "com-style-idl",
+      "schema-to-code-links",
+      "test-production-mirror"
+    ]
+  }
+}

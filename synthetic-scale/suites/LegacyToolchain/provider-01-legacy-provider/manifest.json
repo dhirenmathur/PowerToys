@@ -1,0 +1,118 @@
+{
+  "contract": "PackManifest",
+  "schemaVersion": "1.0",
+  "suite": "LegacyToolchain",
+  "packId": "provider-01-legacy-provider",
+  "displayName": "Provider 01 Legacy Provider",
+  "description": "Provider 01 Legacy Provider handles legacy builds, conversion tooling, migration scripts, and compatibility surfaces flows centered on legacy, migration, compatibility.",
+  "archetype": "ProviderPack",
+  "integrationMode": "isolated",
+  "sizeBudget": {
+    "targetFiles": 250,
+    "targetLines": 105000
+  },
+  "domainNouns": [
+    "Legacy",
+    "Migration",
+    "Compatibility",
+    "Bridge",
+    "Adapter",
+    "Script"
+  ],
+  "behaviors": [
+    "migrate",
+    "bridge",
+    "convert",
+    "replay",
+    "shim",
+    "stage"
+  ],
+  "inheritanceTree": {
+    "csharp": [
+      "PackAgentBase<TContext, TResult>",
+      "ExecutionCoordinatorBase",
+      "PipelineStrategyBase<TState>"
+    ],
+    "native": [
+      "pack_runtime_state",
+      "pack_provider_vtable",
+      "pack_module_adapter"
+    ]
+  },
+  "settings": [
+    {
+      "name": "legacyPolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how legacy data is processed during migrate flows."
+    },
+    {
+      "name": "migrationPolicy",
+      "type": "int",
+      "default": 13,
+      "description": "Controls how migration data is processed during bridge flows."
+    },
+    {
+      "name": "compatibilityPolicy",
+      "type": "string",
+      "default": "compatibility",
+      "description": "Controls how compatibility data is processed during convert flows."
+    },
+    {
+      "name": "bridgePolicy",
+      "type": "enum",
+      "default": "BridgeMode",
+      "description": "Controls how bridge data is processed during replay flows."
+    },
+    {
+      "name": "adapterPolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how adapter data is processed during shim flows."
+    },
+    {
+      "name": "scriptPolicy",
+      "type": "int",
+      "default": 17,
+      "description": "Controls how script data is processed during stage flows."
+    }
+  ],
+  "resources": [
+    "LegacyResource",
+    "MigrationResource",
+    "CompatibilityResource",
+    "BridgeResource",
+    "AdapterResource",
+    "ScriptResource"
+  ],
+  "dependencies": [
+    "legacytoolchain.shared.contracts",
+    "legacytoolchain.shared.telemetry"
+  ],
+  "tests": [
+    "Validate legacy reconciliation under migrate flows",
+    "Validate migration reconciliation under bridge flows",
+    "Validate compatibility reconciliation under convert flows",
+    "Validate bridge reconciliation under replay flows"
+  ],
+  "schemas": [
+    "LegacySchema",
+    "MigrationSchema",
+    "CompatibilitySchema",
+    "BridgeSchema"
+  ],
+  "generatedArtifacts": {
+    "expectedFiles": 250,
+    "targetLines": 105000,
+    "templateRef": "templates/ProviderPack.template.json",
+    "graphStressors": [
+      "duplicate-type-names",
+      "partial-classes",
+      "generic-repositories",
+      "xaml-code-behind",
+      "com-style-idl",
+      "schema-to-code-links",
+      "test-production-mirror"
+    ]
+  }
+}

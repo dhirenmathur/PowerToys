@@ -1,0 +1,117 @@
+{
+  "packId": "interactive-05-archive-explorer",
+  "rules": [
+    {
+      "id": "interactive-05-archive-explorer-00-000",
+      "handler": "SyntheticScale.LegacyToolchain.Interactive05ArchiveExplorer.Services.AdapterService00",
+      "strategy": "SyntheticScale.LegacyToolchain.Interactive05ArchiveExplorer.Strategies.AdapterStrategy00",
+      "action": "shim",
+      "priority": 1,
+      "enabled": false
+    },
+    {
+      "id": "interactive-05-archive-explorer-00-001",
+      "handler": "SyntheticScale.LegacyToolchain.Interactive05ArchiveExplorer.Services.ScriptService01",
+      "strategy": "SyntheticScale.LegacyToolchain.Interactive05ArchiveExplorer.Strategies.ScriptStrategy01",
+      "action": "stage",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "interactive-05-archive-explorer-00-002",
+      "handler": "SyntheticScale.LegacyToolchain.Interactive05ArchiveExplorer.Services.ConverterService02",
+      "strategy": "SyntheticScale.LegacyToolchain.Interactive05ArchiveExplorer.Strategies.ConverterStrategy02",
+      "action": "repair",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "interactive-05-archive-explorer-00-003",
+      "handler": "SyntheticScale.LegacyToolchain.Interactive05ArchiveExplorer.Services.ReplayService03",
+      "strategy": "SyntheticScale.LegacyToolchain.Interactive05ArchiveExplorer.Strategies.ReplayStrategy03",
+      "action": "normalize",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "interactive-05-archive-explorer-00-004",
+      "handler": "SyntheticScale.LegacyToolchain.Interactive05ArchiveExplorer.Services.ArchiveService04",
+      "strategy": "SyntheticScale.LegacyToolchain.Interactive05ArchiveExplorer.Strategies.ArchiveStrategy04",
+      "action": "migrate",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "interactive-05-archive-explorer-00-005",
+      "handler": "SyntheticScale.LegacyToolchain.Interactive05ArchiveExplorer.Services.ManifestService05",
+      "strategy": "SyntheticScale.LegacyToolchain.Interactive05ArchiveExplorer.Strategies.ManifestStrategy05",
+      "action": "bridge",
+      "priority": 6,
+      "enabled": false
+    },
+    {
+      "id": "interactive-05-archive-explorer-00-006",
+      "handler": "SyntheticScale.LegacyToolchain.Interactive05ArchiveExplorer.Services.AdapterService06",
+      "strategy": "SyntheticScale.LegacyToolchain.Interactive05ArchiveExplorer.Strategies.AdapterStrategy06",
+      "action": "shim",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "interactive-05-archive-explorer-00-007",
+      "handler": "SyntheticScale.LegacyToolchain.Interactive05ArchiveExplorer.Services.ScriptService07",
+      "strategy": "SyntheticScale.LegacyToolchain.Interactive05ArchiveExplorer.Strategies.ScriptStrategy07",
+      "action": "stage",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "interactive-05-archive-explorer-00-008",
+      "handler": "SyntheticScale.LegacyToolchain.Interactive05ArchiveExplorer.Services.ConverterService08",
+      "strategy": "SyntheticScale.LegacyToolchain.Interactive05ArchiveExplorer.Strategies.ConverterStrategy08",
+      "action": "repair",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "interactive-05-archive-explorer-00-009",
+      "handler": "SyntheticScale.LegacyToolchain.Interactive05ArchiveExplorer.Services.ReplayService09",
+      "strategy": "SyntheticScale.LegacyToolchain.Interactive05ArchiveExplorer.Strategies.ReplayStrategy09",
+      "action": "normalize",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "interactive-05-archive-explorer-00-010",
+      "handler": "SyntheticScale.LegacyToolchain.Interactive05ArchiveExplorer.Services.ArchiveService10",
+      "strategy": "SyntheticScale.LegacyToolchain.Interactive05ArchiveExplorer.Strategies.ArchiveStrategy10",
+      "action": "migrate",
+      "priority": 4,
+      "enabled": false
+    },
+    {
+      "id": "interactive-05-archive-explorer-00-011",
+      "handler": "SyntheticScale.LegacyToolchain.Interactive05ArchiveExplorer.Services.ManifestService11",
+      "strategy": "SyntheticScale.LegacyToolchain.Interactive05ArchiveExplorer.Strategies.ManifestStrategy11",
+      "action": "bridge",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "interactive-05-archive-explorer-00-012",
+      "handler": "SyntheticScale.LegacyToolchain.Interactive05ArchiveExplorer.Services.AdapterService12",
+      "strategy": "SyntheticScale.LegacyToolchain.Interactive05ArchiveExplorer.Strategies.AdapterStrategy12",
+      "action": "shim",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "interactive-05-archive-explorer-00-013",
+      "handler": "SyntheticScale.LegacyToolchain.Interactive05ArchiveExplorer.Services.ScriptService13",
+      "strategy": "SyntheticScale.LegacyToolchain.Interactive05ArchiveExplorer.Strategies.ScriptStrategy13",
+      "action": "stage",
+      "priority": 7,
+      "enabled": true
+    }
+  ]
+}

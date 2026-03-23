@@ -1,0 +1,205 @@
+{
+  "packId": "toolchain-06-shim-compiler",
+  "rules": [
+    {
+      "id": "toolchain-06-shim-compiler-03-000",
+      "handler": "SyntheticScale.LegacyToolchain.Toolchain06ShimCompiler.Services.ScriptService00",
+      "strategy": "SyntheticScale.LegacyToolchain.Toolchain06ShimCompiler.Strategies.ScriptStrategy00",
+      "action": "stage",
+      "priority": 1,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-06-shim-compiler-03-001",
+      "handler": "SyntheticScale.LegacyToolchain.Toolchain06ShimCompiler.Services.ConverterService01",
+      "strategy": "SyntheticScale.LegacyToolchain.Toolchain06ShimCompiler.Strategies.ConverterStrategy01",
+      "action": "repair",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-06-shim-compiler-03-002",
+      "handler": "SyntheticScale.LegacyToolchain.Toolchain06ShimCompiler.Services.ReplayService02",
+      "strategy": "SyntheticScale.LegacyToolchain.Toolchain06ShimCompiler.Strategies.ReplayStrategy02",
+      "action": "normalize",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-06-shim-compiler-03-003",
+      "handler": "SyntheticScale.LegacyToolchain.Toolchain06ShimCompiler.Services.ArchiveService03",
+      "strategy": "SyntheticScale.LegacyToolchain.Toolchain06ShimCompiler.Strategies.ArchiveStrategy03",
+      "action": "migrate",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-06-shim-compiler-03-004",
+      "handler": "SyntheticScale.LegacyToolchain.Toolchain06ShimCompiler.Services.ManifestService04",
+      "strategy": "SyntheticScale.LegacyToolchain.Toolchain06ShimCompiler.Strategies.ManifestStrategy04",
+      "action": "bridge",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-06-shim-compiler-03-005",
+      "handler": "SyntheticScale.LegacyToolchain.Toolchain06ShimCompiler.Services.ShimService05",
+      "strategy": "SyntheticScale.LegacyToolchain.Toolchain06ShimCompiler.Strategies.ShimStrategy05",
+      "action": "convert",
+      "priority": 6,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-06-shim-compiler-03-006",
+      "handler": "SyntheticScale.LegacyToolchain.Toolchain06ShimCompiler.Services.ScriptService06",
+      "strategy": "SyntheticScale.LegacyToolchain.Toolchain06ShimCompiler.Strategies.ScriptStrategy06",
+      "action": "stage",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-06-shim-compiler-03-007",
+      "handler": "SyntheticScale.LegacyToolchain.Toolchain06ShimCompiler.Services.ConverterService07",
+      "strategy": "SyntheticScale.LegacyToolchain.Toolchain06ShimCompiler.Strategies.ConverterStrategy07",
+      "action": "repair",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-06-shim-compiler-03-008",
+      "handler": "SyntheticScale.LegacyToolchain.Toolchain06ShimCompiler.Services.ReplayService08",
+      "strategy": "SyntheticScale.LegacyToolchain.Toolchain06ShimCompiler.Strategies.ReplayStrategy08",
+      "action": "normalize",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-06-shim-compiler-03-009",
+      "handler": "SyntheticScale.LegacyToolchain.Toolchain06ShimCompiler.Services.ArchiveService09",
+      "strategy": "SyntheticScale.LegacyToolchain.Toolchain06ShimCompiler.Strategies.ArchiveStrategy09",
+      "action": "migrate",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-06-shim-compiler-03-010",
+      "handler": "SyntheticScale.LegacyToolchain.Toolchain06ShimCompiler.Services.ManifestService10",
+      "strategy": "SyntheticScale.LegacyToolchain.Toolchain06ShimCompiler.Strategies.ManifestStrategy10",
+      "action": "bridge",
+      "priority": 4,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-06-shim-compiler-03-011",
+      "handler": "SyntheticScale.LegacyToolchain.Toolchain06ShimCompiler.Services.ShimService11",
+      "strategy": "SyntheticScale.LegacyToolchain.Toolchain06ShimCompiler.Strategies.ShimStrategy11",
+      "action": "convert",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-06-shim-compiler-03-012",
+      "handler": "SyntheticScale.LegacyToolchain.Toolchain06ShimCompiler.Services.ScriptService12",
+      "strategy": "SyntheticScale.LegacyToolchain.Toolchain06ShimCompiler.Strategies.ScriptStrategy12",
+      "action": "stage",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-06-shim-compiler-03-013",
+      "handler": "SyntheticScale.LegacyToolchain.Toolchain06ShimCompiler.Services.ConverterService13",
+      "strategy": "SyntheticScale.LegacyToolchain.Toolchain06ShimCompiler.Strategies.ConverterStrategy13",
+      "action": "repair",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-06-shim-compiler-03-014",
+      "handler": "SyntheticScale.LegacyToolchain.Toolchain06ShimCompiler.Services.ReplayService14",
+      "strategy": "SyntheticScale.LegacyToolchain.Toolchain06ShimCompiler.Strategies.ReplayStrategy14",
+      "action": "normalize",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-06-shim-compiler-03-015",
+      "handler": "SyntheticScale.LegacyToolchain.Toolchain06ShimCompiler.Services.ArchiveService15",
+      "strategy": "SyntheticScale.LegacyToolchain.Toolchain06ShimCompiler.Strategies.ArchiveStrategy15",
+      "action": "migrate",
+      "priority": 2,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-06-shim-compiler-03-016",
+      "handler": "SyntheticScale.LegacyToolchain.Toolchain06ShimCompiler.Services.ManifestService16",
+      "strategy": "SyntheticScale.LegacyToolchain.Toolchain06ShimCompiler.Strategies.ManifestStrategy16",
+      "action": "bridge",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-06-shim-compiler-03-017",
+      "handler": "SyntheticScale.LegacyToolchain.Toolchain06ShimCompiler.Services.ShimService17",
+      "strategy": "SyntheticScale.LegacyToolchain.Toolchain06ShimCompiler.Strategies.ShimStrategy17",
+      "action": "convert",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-06-shim-compiler-03-018",
+      "handler": "SyntheticScale.LegacyToolchain.Toolchain06ShimCompiler.Services.ScriptService18",
+      "strategy": "SyntheticScale.LegacyToolchain.Toolchain06ShimCompiler.Strategies.ScriptStrategy18",
+      "action": "stage",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-06-shim-compiler-03-019",
+      "handler": "SyntheticScale.LegacyToolchain.Toolchain06ShimCompiler.Services.ConverterService19",
+      "strategy": "SyntheticScale.LegacyToolchain.Toolchain06ShimCompiler.Strategies.ConverterStrategy19",
+      "action": "repair",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-06-shim-compiler-03-020",
+      "handler": "SyntheticScale.LegacyToolchain.Toolchain06ShimCompiler.Services.ReplayService20",
+      "strategy": "SyntheticScale.LegacyToolchain.Toolchain06ShimCompiler.Strategies.ReplayStrategy20",
+      "action": "normalize",
+      "priority": 7,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-06-shim-compiler-03-021",
+      "handler": "SyntheticScale.LegacyToolchain.Toolchain06ShimCompiler.Services.ArchiveService21",
+      "strategy": "SyntheticScale.LegacyToolchain.Toolchain06ShimCompiler.Strategies.ArchiveStrategy21",
+      "action": "migrate",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-06-shim-compiler-03-022",
+      "handler": "SyntheticScale.LegacyToolchain.Toolchain06ShimCompiler.Services.ManifestService22",
+      "strategy": "SyntheticScale.LegacyToolchain.Toolchain06ShimCompiler.Strategies.ManifestStrategy22",
+      "action": "bridge",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-06-shim-compiler-03-023",
+      "handler": "SyntheticScale.LegacyToolchain.Toolchain06ShimCompiler.Services.ShimService23",
+      "strategy": "SyntheticScale.LegacyToolchain.Toolchain06ShimCompiler.Strategies.ShimStrategy23",
+      "action": "convert",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-06-shim-compiler-03-024",
+      "handler": "SyntheticScale.LegacyToolchain.Toolchain06ShimCompiler.Services.ScriptService24",
+      "strategy": "SyntheticScale.LegacyToolchain.Toolchain06ShimCompiler.Strategies.ScriptStrategy24",
+      "action": "stage",
+      "priority": 4,
+      "enabled": true
+    }
+  ]
+}

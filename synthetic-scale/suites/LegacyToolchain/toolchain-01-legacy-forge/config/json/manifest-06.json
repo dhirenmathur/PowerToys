@@ -1,0 +1,205 @@
+{
+  "packId": "toolchain-01-legacy-forge",
+  "rules": [
+    {
+      "id": "toolchain-01-legacy-forge-06-000",
+      "handler": "SyntheticScale.LegacyToolchain.Toolchain01LegacyForge.Services.LegacyService00",
+      "strategy": "SyntheticScale.LegacyToolchain.Toolchain01LegacyForge.Strategies.LegacyStrategy00",
+      "action": "migrate",
+      "priority": 1,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-01-legacy-forge-06-001",
+      "handler": "SyntheticScale.LegacyToolchain.Toolchain01LegacyForge.Services.MigrationService01",
+      "strategy": "SyntheticScale.LegacyToolchain.Toolchain01LegacyForge.Strategies.MigrationStrategy01",
+      "action": "bridge",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-01-legacy-forge-06-002",
+      "handler": "SyntheticScale.LegacyToolchain.Toolchain01LegacyForge.Services.CompatibilityService02",
+      "strategy": "SyntheticScale.LegacyToolchain.Toolchain01LegacyForge.Strategies.CompatibilityStrategy02",
+      "action": "convert",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-01-legacy-forge-06-003",
+      "handler": "SyntheticScale.LegacyToolchain.Toolchain01LegacyForge.Services.BridgeService03",
+      "strategy": "SyntheticScale.LegacyToolchain.Toolchain01LegacyForge.Strategies.BridgeStrategy03",
+      "action": "replay",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-01-legacy-forge-06-004",
+      "handler": "SyntheticScale.LegacyToolchain.Toolchain01LegacyForge.Services.AdapterService04",
+      "strategy": "SyntheticScale.LegacyToolchain.Toolchain01LegacyForge.Strategies.AdapterStrategy04",
+      "action": "shim",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-01-legacy-forge-06-005",
+      "handler": "SyntheticScale.LegacyToolchain.Toolchain01LegacyForge.Services.ScriptService05",
+      "strategy": "SyntheticScale.LegacyToolchain.Toolchain01LegacyForge.Strategies.ScriptStrategy05",
+      "action": "stage",
+      "priority": 6,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-01-legacy-forge-06-006",
+      "handler": "SyntheticScale.LegacyToolchain.Toolchain01LegacyForge.Services.LegacyService06",
+      "strategy": "SyntheticScale.LegacyToolchain.Toolchain01LegacyForge.Strategies.LegacyStrategy06",
+      "action": "migrate",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-01-legacy-forge-06-007",
+      "handler": "SyntheticScale.LegacyToolchain.Toolchain01LegacyForge.Services.MigrationService07",
+      "strategy": "SyntheticScale.LegacyToolchain.Toolchain01LegacyForge.Strategies.MigrationStrategy07",
+      "action": "bridge",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-01-legacy-forge-06-008",
+      "handler": "SyntheticScale.LegacyToolchain.Toolchain01LegacyForge.Services.CompatibilityService08",
+      "strategy": "SyntheticScale.LegacyToolchain.Toolchain01LegacyForge.Strategies.CompatibilityStrategy08",
+      "action": "convert",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-01-legacy-forge-06-009",
+      "handler": "SyntheticScale.LegacyToolchain.Toolchain01LegacyForge.Services.BridgeService09",
+      "strategy": "SyntheticScale.LegacyToolchain.Toolchain01LegacyForge.Strategies.BridgeStrategy09",
+      "action": "replay",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-01-legacy-forge-06-010",
+      "handler": "SyntheticScale.LegacyToolchain.Toolchain01LegacyForge.Services.AdapterService10",
+      "strategy": "SyntheticScale.LegacyToolchain.Toolchain01LegacyForge.Strategies.AdapterStrategy10",
+      "action": "shim",
+      "priority": 4,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-01-legacy-forge-06-011",
+      "handler": "SyntheticScale.LegacyToolchain.Toolchain01LegacyForge.Services.ScriptService11",
+      "strategy": "SyntheticScale.LegacyToolchain.Toolchain01LegacyForge.Strategies.ScriptStrategy11",
+      "action": "stage",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-01-legacy-forge-06-012",
+      "handler": "SyntheticScale.LegacyToolchain.Toolchain01LegacyForge.Services.LegacyService12",
+      "strategy": "SyntheticScale.LegacyToolchain.Toolchain01LegacyForge.Strategies.LegacyStrategy12",
+      "action": "migrate",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-01-legacy-forge-06-013",
+      "handler": "SyntheticScale.LegacyToolchain.Toolchain01LegacyForge.Services.MigrationService13",
+      "strategy": "SyntheticScale.LegacyToolchain.Toolchain01LegacyForge.Strategies.MigrationStrategy13",
+      "action": "bridge",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-01-legacy-forge-06-014",
+      "handler": "SyntheticScale.LegacyToolchain.Toolchain01LegacyForge.Services.CompatibilityService14",
+      "strategy": "SyntheticScale.LegacyToolchain.Toolchain01LegacyForge.Strategies.CompatibilityStrategy14",
+      "action": "convert",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-01-legacy-forge-06-015",
+      "handler": "SyntheticScale.LegacyToolchain.Toolchain01LegacyForge.Services.BridgeService15",
+      "strategy": "SyntheticScale.LegacyToolchain.Toolchain01LegacyForge.Strategies.BridgeStrategy15",
+      "action": "replay",
+      "priority": 2,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-01-legacy-forge-06-016",
+      "handler": "SyntheticScale.LegacyToolchain.Toolchain01LegacyForge.Services.AdapterService16",
+      "strategy": "SyntheticScale.LegacyToolchain.Toolchain01LegacyForge.Strategies.AdapterStrategy16",
+      "action": "shim",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-01-legacy-forge-06-017",
+      "handler": "SyntheticScale.LegacyToolchain.Toolchain01LegacyForge.Services.ScriptService17",
+      "strategy": "SyntheticScale.LegacyToolchain.Toolchain01LegacyForge.Strategies.ScriptStrategy17",
+      "action": "stage",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-01-legacy-forge-06-018",
+      "handler": "SyntheticScale.LegacyToolchain.Toolchain01LegacyForge.Services.LegacyService18",
+      "strategy": "SyntheticScale.LegacyToolchain.Toolchain01LegacyForge.Strategies.LegacyStrategy18",
+      "action": "migrate",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-01-legacy-forge-06-019",
+      "handler": "SyntheticScale.LegacyToolchain.Toolchain01LegacyForge.Services.MigrationService19",
+      "strategy": "SyntheticScale.LegacyToolchain.Toolchain01LegacyForge.Strategies.MigrationStrategy19",
+      "action": "bridge",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-01-legacy-forge-06-020",
+      "handler": "SyntheticScale.LegacyToolchain.Toolchain01LegacyForge.Services.CompatibilityService20",
+      "strategy": "SyntheticScale.LegacyToolchain.Toolchain01LegacyForge.Strategies.CompatibilityStrategy20",
+      "action": "convert",
+      "priority": 7,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-01-legacy-forge-06-021",
+      "handler": "SyntheticScale.LegacyToolchain.Toolchain01LegacyForge.Services.BridgeService21",
+      "strategy": "SyntheticScale.LegacyToolchain.Toolchain01LegacyForge.Strategies.BridgeStrategy21",
+      "action": "replay",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-01-legacy-forge-06-022",
+      "handler": "SyntheticScale.LegacyToolchain.Toolchain01LegacyForge.Services.AdapterService22",
+      "strategy": "SyntheticScale.LegacyToolchain.Toolchain01LegacyForge.Strategies.AdapterStrategy22",
+      "action": "shim",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-01-legacy-forge-06-023",
+      "handler": "SyntheticScale.LegacyToolchain.Toolchain01LegacyForge.Services.ScriptService23",
+      "strategy": "SyntheticScale.LegacyToolchain.Toolchain01LegacyForge.Strategies.ScriptStrategy23",
+      "action": "stage",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-01-legacy-forge-06-024",
+      "handler": "SyntheticScale.LegacyToolchain.Toolchain01LegacyForge.Services.LegacyService24",
+      "strategy": "SyntheticScale.LegacyToolchain.Toolchain01LegacyForge.Strategies.LegacyStrategy24",
+      "action": "migrate",
+      "priority": 4,
+      "enabled": true
+    }
+  ]
+}
