@@ -22,6 +22,7 @@ namespace Microsoft.PowerToys.Run.Plugin.PowerToys.Components
                 UtilityKey.CropAndLock => "Images/CropAndLock.png",
                 UtilityKey.EnvironmentVariables => "Images/EnvironmentVariables.png",
                 UtilityKey.Workspaces => "Images/Workspaces.png",
+                UtilityKey.SyntheticLauncherExtensionBroker => "Images/PowerToys.light.png",
                 _ => null,
             };
         }
@@ -40,6 +41,7 @@ namespace Microsoft.PowerToys.Run.Plugin.PowerToys.Components
                 UtilityKey.CropAndLock => SettingsDeepLink.SettingsWindow.CropAndLock,
                 UtilityKey.EnvironmentVariables => SettingsDeepLink.SettingsWindow.EnvironmentVariables,
                 UtilityKey.Workspaces => SettingsDeepLink.SettingsWindow.Workspaces,
+                UtilityKey.SyntheticLauncherExtensionBroker => SettingsDeepLink.SettingsWindow.LauncherExtensionBroker,
                 _ => null,
             };
         }

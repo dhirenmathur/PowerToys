@@ -8,6 +8,7 @@ using System.IO;
 using System.Linq;
 using System.Threading;
 
+using ManagedCommon.SyntheticScale;
 using Microsoft.PowerToys.Run.Plugin.PowerToys.Components;
 using Microsoft.PowerToys.Run.Plugin.PowerToys.Properties;
 using Microsoft.PowerToys.Settings.UI.Library;
@@ -197,6 +198,19 @@ namespace Microsoft.PowerToys.Run.Plugin.PowerToys
                     eventHandle.Set();
                     return true;
                 }));
+            }
+
+            if (SyntheticScaleManifestRepository.TryGetGoldenPack("SDKExtensions", "connector-01-launcher-extension-broker", out var launcherBrokerPack))
+            {
+                _utilities.Add(new Utility(
+                    UtilityKey.SyntheticLauncherExtensionBroker,
+                    launcherBrokerPack.DisplayName,
+                    true,
+                    _ =>
+                    {
+                        Common.UI.SettingsDeepLink.OpenSettings(Common.UI.SettingsDeepLink.SettingsWindow.LauncherExtensionBroker);
+                        return true;
+                    }));
             }
 
             _watcher = new FileSystemWatcher
