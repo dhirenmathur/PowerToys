@@ -447,6 +447,11 @@ namespace Microsoft.PowerToys.Settings.UI
                 case "Workspaces": return typeof(WorkspacesPage);
                 case "CmdPal": return typeof(CmdPalPage);
                 case "ZoomIt": return typeof(ZoomItPage);
+                case "WindowPolicyStudio": return typeof(SyntheticWindowPolicyPage);
+                case "OrchestrationStudio": return typeof(SyntheticOrchestrationStudioPage);
+                case "PreviewProviderFabric": return typeof(SyntheticPreviewProviderFabricPage);
+                case "PaletteExtension": return typeof(SyntheticPaletteExtensionPage);
+                case "LauncherExtensionBroker": return typeof(SyntheticLauncherExtensionBrokerPage);
                 default:
                     // Fallback to Dashboard
                     Debug.Assert(false, "Unexpected SettingsWindow argument value");

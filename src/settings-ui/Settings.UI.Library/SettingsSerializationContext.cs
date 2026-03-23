@@ -74,6 +74,12 @@ namespace Microsoft.PowerToys.Settings.UI.Library
     [JsonSerializable(typeof(PowerRenameSettings))]
     [JsonSerializable(typeof(RegistryPreviewSettings))]
     [JsonSerializable(typeof(ShortcutGuideSettings))]
+    [JsonSerializable(typeof(SyntheticWindowPolicySettings))]
+    [JsonSerializable(typeof(SyntheticOrchestrationSettings))]
+    [JsonSerializable(typeof(SyntheticPreviewProviderSettings))]
+    [JsonSerializable(typeof(SyntheticPaletteExtensionSettings))]
+    [JsonSerializable(typeof(SyntheticLauncherExtensionSettings))]
+    [JsonSerializable(typeof(SyntheticPolicyBaselineSettings))]
     [JsonSerializable(typeof(WorkspacesSettings))]
     [JsonSerializable(typeof(ZoomItSettings))]
 
@@ -114,6 +120,7 @@ namespace Microsoft.PowerToys.Settings.UI.Library
     [JsonSerializable(typeof(RegistryPreviewProperties))]
     [JsonSerializable(typeof(ShortcutConflictProperties))]
     [JsonSerializable(typeof(ShortcutGuideProperties))]
+    [JsonSerializable(typeof(SyntheticGoldenPackProperties))]
     [JsonSerializable(typeof(WorkspacesProperties))]
     [JsonSerializable(typeof(ZoomItProperties))]
 

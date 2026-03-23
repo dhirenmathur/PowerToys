@@ -60,6 +60,7 @@ public sealed class SettingsResource : BaseResource
             { nameof(ModuleType.MeasureTool),               CreateModuleFunctionData<MeasureToolSettings> },
             { nameof(ModuleType.ShortcutGuide),             CreateModuleFunctionData<ShortcutGuideSettings> },
             { nameof(ModuleType.PowerOCR),                  CreateModuleFunctionData<PowerOcrSettings> },
+            { SyntheticPolicyBaselineSettings.ModuleName,   CreateModuleFunctionData<SyntheticPolicyBaselineSettings> },
             { nameof(ModuleType.Workspaces),                CreateModuleFunctionData<WorkspacesSettings> },
             { nameof(ModuleType.ZoomIt),                    CreateModuleFunctionData<ZoomItSettings> },
 

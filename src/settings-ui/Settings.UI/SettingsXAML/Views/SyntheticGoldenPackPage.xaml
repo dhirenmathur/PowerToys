@@ -1,0 +1,140 @@
+﻿<local:NavigablePage
+    x:Class="Microsoft.PowerToys.Settings.UI.Views.SyntheticGoldenPackPage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:local="using:Microsoft.PowerToys.Settings.UI.Helpers"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    AutomationProperties.LandmarkType="Main"
+    mc:Ignorable="d">
+
+    <ScrollViewer>
+        <StackPanel Padding="24,16,24,24" Spacing="16">
+            <TextBlock
+                Style="{ThemeResource TitleTextBlockStyle}"
+                Text="{x:Bind ViewModel.DisplayName, Mode=OneWay}"
+                TextWrapping="WrapWholeWords" />
+
+            <TextBlock
+                Foreground="{ThemeResource TextFillColorSecondaryBrush}"
+                Text="{x:Bind ViewModel.Description, Mode=OneWay}"
+                TextWrapping="WrapWholeWords" />
+
+            <InfoBar
+                IsClosable="False"
+                IsOpen="{x:Bind ViewModel.ManifestAvailable, Converter={StaticResource BoolNegationConverter}, Mode=OneWay}"
+                Message="{x:Bind ViewModel.StatusMessage, Mode=OneWay}"
+                Severity="Warning" />
+
+            <TextBlock
+                Foreground="{ThemeResource TextFillColorTertiaryBrush}"
+                Text="{x:Bind ViewModel.StatusMessage, Mode=OneWay}"
+                TextWrapping="WrapWholeWords" />
+
+            <ToggleSwitch
+                Header="Enable experimental synthetic pack settings"
+                IsOn="{x:Bind ViewModel.IsEnabled, Mode=TwoWay}" />
+
+            <ComboBox
+                Header="Primary behavior"
+                ItemsSource="{x:Bind ViewModel.BehaviorOptions, Mode=OneWay}"
+                SelectedItem="{x:Bind ViewModel.SelectedBehavior, Mode=TwoWay}" />
+
+            <ComboBox
+                Header="Primary resource"
+                ItemsSource="{x:Bind ViewModel.ResourceOptions, Mode=OneWay}"
+                SelectedItem="{x:Bind ViewModel.SelectedResource, Mode=TwoWay}" />
+
+            <TextBox
+                Header="Refresh cadence (seconds)"
+                Text="{x:Bind ViewModel.RefreshIntervalText, Mode=TwoWay}" />
+
+            <TextBox
+                AcceptsReturn="True"
+                Header="Notes"
+                MinHeight="96"
+                Text="{x:Bind ViewModel.Notes, Mode=TwoWay}"
+                TextWrapping="Wrap" />
+
+            <TextBox
+                Header="Suite"
+                IsReadOnly="True"
+                Text="{x:Bind ViewModel.Suite, Mode=OneWay}" />
+
+            <TextBox
+                Header="Pack identifier"
+                IsReadOnly="True"
+                Text="{x:Bind ViewModel.PackId, Mode=OneWay}" />
+
+            <TextBox
+                Header="Archetype"
+                IsReadOnly="True"
+                Text="{x:Bind ViewModel.Archetype, Mode=OneWay}" />
+
+            <TextBox
+                Header="Integration mode"
+                IsReadOnly="True"
+                Text="{x:Bind ViewModel.IntegrationMode, Mode=OneWay}" />
+
+            <TextBox
+                AcceptsReturn="True"
+                Header="Domain nouns"
+                IsReadOnly="True"
+                Text="{x:Bind ViewModel.DomainSummary, Mode=OneWay}"
+                TextWrapping="Wrap" />
+
+            <TextBox
+                AcceptsReturn="True"
+                Header="Settings contract"
+                IsReadOnly="True"
+                MinHeight="120"
+                Text="{x:Bind ViewModel.SettingsSummary, Mode=OneWay}"
+                TextWrapping="Wrap" />
+
+            <TextBox
+                AcceptsReturn="True"
+                Header="Dependencies"
+                IsReadOnly="True"
+                Text="{x:Bind ViewModel.DependencySummary, Mode=OneWay}"
+                TextWrapping="Wrap" />
+
+            <TextBox
+                AcceptsReturn="True"
+                Header="Schemas"
+                IsReadOnly="True"
+                Text="{x:Bind ViewModel.SchemaSummary, Mode=OneWay}"
+                TextWrapping="Wrap" />
+
+            <TextBox
+                AcceptsReturn="True"
+                Header="Test matrix"
+                IsReadOnly="True"
+                MinHeight="96"
+                Text="{x:Bind ViewModel.TestSummary, Mode=OneWay}"
+                TextWrapping="Wrap" />
+
+            <TextBox
+                AcceptsReturn="True"
+                Header="Indexer stressors"
+                IsReadOnly="True"
+                MinHeight="96"
+                Text="{x:Bind ViewModel.StressorSummary, Mode=OneWay}"
+                TextWrapping="Wrap" />
+
+            <TextBox
+                Header="Budget"
+                IsReadOnly="True"
+                Text="{x:Bind ViewModel.BudgetSummary, Mode=OneWay}" />
+
+            <TextBox
+                Header="Manifest path"
+                IsReadOnly="True"
+                Text="{x:Bind ViewModel.ManifestPath, Mode=OneWay}" />
+
+            <TextBox
+                Header="Settings path"
+                IsReadOnly="True"
+                Text="{x:Bind ViewModel.SettingsFilePath, Mode=OneWay}" />
+        </StackPanel>
+    </ScrollViewer>
+</local:NavigablePage>
