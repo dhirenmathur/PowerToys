@@ -1,0 +1,605 @@
+{
+  "packId": "searchindexing-catalog-15",
+  "rules": [
+    {
+      "id": "searchindexing-catalog-15-15-000",
+      "handler": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Services.QueryService00",
+      "strategy": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Strategies.QueryStrategy00",
+      "action": "crawl",
+      "priority": 1,
+      "enabled": false
+    },
+    {
+      "id": "searchindexing-catalog-15-15-001",
+      "handler": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Services.CatalogService01",
+      "strategy": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Strategies.CatalogStrategy01",
+      "action": "rank",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "searchindexing-catalog-15-15-002",
+      "handler": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Services.SegmentService02",
+      "strategy": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Strategies.SegmentStrategy02",
+      "action": "merge",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "searchindexing-catalog-15-15-003",
+      "handler": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Services.ShardService03",
+      "strategy": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Strategies.ShardStrategy03",
+      "action": "score",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "searchindexing-catalog-15-15-004",
+      "handler": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Services.RankingService04",
+      "strategy": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Strategies.RankingStrategy04",
+      "action": "segment",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "searchindexing-catalog-15-15-005",
+      "handler": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Services.CrawlerService05",
+      "strategy": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Strategies.CrawlerStrategy05",
+      "action": "hydrate",
+      "priority": 6,
+      "enabled": false
+    },
+    {
+      "id": "searchindexing-catalog-15-15-006",
+      "handler": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Services.CorpusService06",
+      "strategy": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Strategies.CorpusStrategy06",
+      "action": "stitch",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "searchindexing-catalog-15-15-007",
+      "handler": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Services.GraphService07",
+      "strategy": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Strategies.GraphStrategy07",
+      "action": "prune",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "searchindexing-catalog-15-15-008",
+      "handler": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Services.SignalService08",
+      "strategy": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Strategies.SignalStrategy08",
+      "action": "crawl",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "searchindexing-catalog-15-15-009",
+      "handler": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Services.SnapshotService09",
+      "strategy": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Strategies.SnapshotStrategy09",
+      "action": "rank",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "searchindexing-catalog-15-15-010",
+      "handler": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Services.MergeService10",
+      "strategy": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Strategies.MergeStrategy10",
+      "action": "merge",
+      "priority": 4,
+      "enabled": false
+    },
+    {
+      "id": "searchindexing-catalog-15-15-011",
+      "handler": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Services.VectorService11",
+      "strategy": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Strategies.VectorStrategy11",
+      "action": "score",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "searchindexing-catalog-15-15-012",
+      "handler": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Services.QueryService12",
+      "strategy": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Strategies.QueryStrategy12",
+      "action": "segment",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "searchindexing-catalog-15-15-013",
+      "handler": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Services.CatalogService13",
+      "strategy": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Strategies.CatalogStrategy13",
+      "action": "hydrate",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "searchindexing-catalog-15-15-014",
+      "handler": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Services.SegmentService14",
+      "strategy": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Strategies.SegmentStrategy14",
+      "action": "stitch",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "searchindexing-catalog-15-15-015",
+      "handler": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Services.ShardService15",
+      "strategy": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Strategies.ShardStrategy15",
+      "action": "prune",
+      "priority": 2,
+      "enabled": false
+    },
+    {
+      "id": "searchindexing-catalog-15-15-016",
+      "handler": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Services.RankingService16",
+      "strategy": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Strategies.RankingStrategy16",
+      "action": "crawl",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "searchindexing-catalog-15-15-017",
+      "handler": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Services.CrawlerService17",
+      "strategy": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Strategies.CrawlerStrategy17",
+      "action": "rank",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "searchindexing-catalog-15-15-018",
+      "handler": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Services.CorpusService18",
+      "strategy": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Strategies.CorpusStrategy18",
+      "action": "merge",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "searchindexing-catalog-15-15-019",
+      "handler": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Services.GraphService19",
+      "strategy": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Strategies.GraphStrategy19",
+      "action": "score",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "searchindexing-catalog-15-15-020",
+      "handler": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Services.SignalService20",
+      "strategy": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Strategies.SignalStrategy20",
+      "action": "segment",
+      "priority": 7,
+      "enabled": false
+    },
+    {
+      "id": "searchindexing-catalog-15-15-021",
+      "handler": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Services.SnapshotService21",
+      "strategy": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Strategies.SnapshotStrategy21",
+      "action": "hydrate",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "searchindexing-catalog-15-15-022",
+      "handler": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Services.MergeService22",
+      "strategy": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Strategies.MergeStrategy22",
+      "action": "stitch",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "searchindexing-catalog-15-15-023",
+      "handler": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Services.VectorService23",
+      "strategy": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Strategies.VectorStrategy23",
+      "action": "prune",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "searchindexing-catalog-15-15-024",
+      "handler": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Services.QueryService24",
+      "strategy": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Strategies.QueryStrategy24",
+      "action": "crawl",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "searchindexing-catalog-15-15-025",
+      "handler": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Services.CatalogService25",
+      "strategy": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Strategies.CatalogStrategy25",
+      "action": "rank",
+      "priority": 5,
+      "enabled": false
+    },
+    {
+      "id": "searchindexing-catalog-15-15-026",
+      "handler": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Services.SegmentService26",
+      "strategy": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Strategies.SegmentStrategy26",
+      "action": "merge",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "searchindexing-catalog-15-15-027",
+      "handler": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Services.ShardService27",
+      "strategy": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Strategies.ShardStrategy27",
+      "action": "score",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "searchindexing-catalog-15-15-028",
+      "handler": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Services.RankingService28",
+      "strategy": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Strategies.RankingStrategy28",
+      "action": "segment",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "searchindexing-catalog-15-15-029",
+      "handler": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Services.CrawlerService29",
+      "strategy": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Strategies.CrawlerStrategy29",
+      "action": "hydrate",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "searchindexing-catalog-15-15-030",
+      "handler": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Services.CorpusService30",
+      "strategy": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Strategies.CorpusStrategy30",
+      "action": "stitch",
+      "priority": 3,
+      "enabled": false
+    },
+    {
+      "id": "searchindexing-catalog-15-15-031",
+      "handler": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Services.GraphService31",
+      "strategy": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Strategies.GraphStrategy31",
+      "action": "prune",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "searchindexing-catalog-15-15-032",
+      "handler": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Services.SignalService32",
+      "strategy": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Strategies.SignalStrategy32",
+      "action": "crawl",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "searchindexing-catalog-15-15-033",
+      "handler": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Services.SnapshotService33",
+      "strategy": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Strategies.SnapshotStrategy33",
+      "action": "rank",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "searchindexing-catalog-15-15-034",
+      "handler": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Services.MergeService34",
+      "strategy": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Strategies.MergeStrategy34",
+      "action": "merge",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "searchindexing-catalog-15-15-035",
+      "handler": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Services.VectorService35",
+      "strategy": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Strategies.VectorStrategy35",
+      "action": "score",
+      "priority": 1,
+      "enabled": false
+    },
+    {
+      "id": "searchindexing-catalog-15-15-036",
+      "handler": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Services.QueryService36",
+      "strategy": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Strategies.QueryStrategy36",
+      "action": "segment",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "searchindexing-catalog-15-15-037",
+      "handler": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Services.CatalogService37",
+      "strategy": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Strategies.CatalogStrategy37",
+      "action": "hydrate",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "searchindexing-catalog-15-15-038",
+      "handler": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Services.SegmentService38",
+      "strategy": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Strategies.SegmentStrategy38",
+      "action": "stitch",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "searchindexing-catalog-15-15-039",
+      "handler": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Services.ShardService39",
+      "strategy": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Strategies.ShardStrategy39",
+      "action": "prune",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "searchindexing-catalog-15-15-040",
+      "handler": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Services.RankingService40",
+      "strategy": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Strategies.RankingStrategy40",
+      "action": "crawl",
+      "priority": 6,
+      "enabled": false
+    },
+    {
+      "id": "searchindexing-catalog-15-15-041",
+      "handler": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Services.CrawlerService41",
+      "strategy": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Strategies.CrawlerStrategy41",
+      "action": "rank",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "searchindexing-catalog-15-15-042",
+      "handler": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Services.CorpusService42",
+      "strategy": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Strategies.CorpusStrategy42",
+      "action": "merge",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "searchindexing-catalog-15-15-043",
+      "handler": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Services.GraphService43",
+      "strategy": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Strategies.GraphStrategy43",
+      "action": "score",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "searchindexing-catalog-15-15-044",
+      "handler": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Services.SignalService44",
+      "strategy": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Strategies.SignalStrategy44",
+      "action": "segment",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "searchindexing-catalog-15-15-045",
+      "handler": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Services.SnapshotService45",
+      "strategy": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Strategies.SnapshotStrategy45",
+      "action": "hydrate",
+      "priority": 4,
+      "enabled": false
+    },
+    {
+      "id": "searchindexing-catalog-15-15-046",
+      "handler": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Services.MergeService46",
+      "strategy": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Strategies.MergeStrategy46",
+      "action": "stitch",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "searchindexing-catalog-15-15-047",
+      "handler": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Services.VectorService47",
+      "strategy": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Strategies.VectorStrategy47",
+      "action": "prune",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "searchindexing-catalog-15-15-048",
+      "handler": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Services.QueryService48",
+      "strategy": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Strategies.QueryStrategy48",
+      "action": "crawl",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "searchindexing-catalog-15-15-049",
+      "handler": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Services.CatalogService49",
+      "strategy": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Strategies.CatalogStrategy49",
+      "action": "rank",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "searchindexing-catalog-15-15-050",
+      "handler": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Services.SegmentService50",
+      "strategy": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Strategies.SegmentStrategy50",
+      "action": "merge",
+      "priority": 2,
+      "enabled": false
+    },
+    {
+      "id": "searchindexing-catalog-15-15-051",
+      "handler": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Services.ShardService51",
+      "strategy": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Strategies.ShardStrategy51",
+      "action": "score",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "searchindexing-catalog-15-15-052",
+      "handler": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Services.RankingService52",
+      "strategy": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Strategies.RankingStrategy52",
+      "action": "segment",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "searchindexing-catalog-15-15-053",
+      "handler": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Services.CrawlerService53",
+      "strategy": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Strategies.CrawlerStrategy53",
+      "action": "hydrate",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "searchindexing-catalog-15-15-054",
+      "handler": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Services.CorpusService54",
+      "strategy": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Strategies.CorpusStrategy54",
+      "action": "stitch",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "searchindexing-catalog-15-15-055",
+      "handler": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Services.GraphService55",
+      "strategy": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Strategies.GraphStrategy55",
+      "action": "prune",
+      "priority": 7,
+      "enabled": false
+    },
+    {
+      "id": "searchindexing-catalog-15-15-056",
+      "handler": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Services.SignalService56",
+      "strategy": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Strategies.SignalStrategy56",
+      "action": "crawl",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "searchindexing-catalog-15-15-057",
+      "handler": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Services.SnapshotService57",
+      "strategy": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Strategies.SnapshotStrategy57",
+      "action": "rank",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "searchindexing-catalog-15-15-058",
+      "handler": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Services.MergeService58",
+      "strategy": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Strategies.MergeStrategy58",
+      "action": "merge",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "searchindexing-catalog-15-15-059",
+      "handler": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Services.VectorService59",
+      "strategy": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Strategies.VectorStrategy59",
+      "action": "score",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "searchindexing-catalog-15-15-060",
+      "handler": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Services.QueryService60",
+      "strategy": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Strategies.QueryStrategy60",
+      "action": "segment",
+      "priority": 5,
+      "enabled": false
+    },
+    {
+      "id": "searchindexing-catalog-15-15-061",
+      "handler": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Services.CatalogService61",
+      "strategy": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Strategies.CatalogStrategy61",
+      "action": "hydrate",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "searchindexing-catalog-15-15-062",
+      "handler": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Services.SegmentService62",
+      "strategy": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Strategies.SegmentStrategy62",
+      "action": "stitch",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "searchindexing-catalog-15-15-063",
+      "handler": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Services.ShardService63",
+      "strategy": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Strategies.ShardStrategy63",
+      "action": "prune",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "searchindexing-catalog-15-15-064",
+      "handler": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Services.RankingService64",
+      "strategy": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Strategies.RankingStrategy64",
+      "action": "crawl",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "searchindexing-catalog-15-15-065",
+      "handler": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Services.CrawlerService65",
+      "strategy": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Strategies.CrawlerStrategy65",
+      "action": "rank",
+      "priority": 3,
+      "enabled": false
+    },
+    {
+      "id": "searchindexing-catalog-15-15-066",
+      "handler": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Services.CorpusService66",
+      "strategy": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Strategies.CorpusStrategy66",
+      "action": "merge",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "searchindexing-catalog-15-15-067",
+      "handler": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Services.GraphService67",
+      "strategy": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Strategies.GraphStrategy67",
+      "action": "score",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "searchindexing-catalog-15-15-068",
+      "handler": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Services.SignalService68",
+      "strategy": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Strategies.SignalStrategy68",
+      "action": "segment",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "searchindexing-catalog-15-15-069",
+      "handler": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Services.SnapshotService69",
+      "strategy": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Strategies.SnapshotStrategy69",
+      "action": "hydrate",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "searchindexing-catalog-15-15-070",
+      "handler": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Services.MergeService70",
+      "strategy": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Strategies.MergeStrategy70",
+      "action": "stitch",
+      "priority": 1,
+      "enabled": false
+    },
+    {
+      "id": "searchindexing-catalog-15-15-071",
+      "handler": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Services.VectorService71",
+      "strategy": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Strategies.VectorStrategy71",
+      "action": "prune",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "searchindexing-catalog-15-15-072",
+      "handler": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Services.QueryService72",
+      "strategy": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Strategies.QueryStrategy72",
+      "action": "crawl",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "searchindexing-catalog-15-15-073",
+      "handler": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Services.CatalogService73",
+      "strategy": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Strategies.CatalogStrategy73",
+      "action": "rank",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "searchindexing-catalog-15-15-074",
+      "handler": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Services.SegmentService74",
+      "strategy": "SyntheticScale.SearchIndexing.SearchindexingCatalog15.Strategies.SegmentStrategy74",
+      "action": "merge",
+      "priority": 5,
+      "enabled": true
+    }
+  ]
+}

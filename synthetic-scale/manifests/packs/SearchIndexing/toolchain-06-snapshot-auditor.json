@@ -1,0 +1,119 @@
+{
+  "contract": "PackManifest",
+  "schemaVersion": "1.0",
+  "suite": "SearchIndexing",
+  "packId": "toolchain-06-snapshot-auditor",
+  "displayName": "Toolchain 06 Snapshot Auditor",
+  "description": "Toolchain 06 Snapshot Auditor handles indexing, catalog fusion, ranking, and graph-driven retrieval flows centered on crawler, corpus, graph.",
+  "archetype": "ToolchainPack",
+  "integrationMode": "isolated",
+  "sizeBudget": {
+    "targetFiles": 320,
+    "targetLines": 150000
+  },
+  "domainNouns": [
+    "Crawler",
+    "Corpus",
+    "Graph",
+    "Signal",
+    "Snapshot",
+    "Merge"
+  ],
+  "behaviors": [
+    "hydrate",
+    "stitch",
+    "prune",
+    "crawl",
+    "rank",
+    "merge"
+  ],
+  "inheritanceTree": {
+    "csharp": [
+      "PackAgentBase<TContext, TResult>",
+      "ExecutionCoordinatorBase",
+      "PipelineStrategyBase<TState>"
+    ],
+    "native": [
+      "pack_runtime_state",
+      "pack_provider_vtable",
+      "pack_module_adapter"
+    ]
+  },
+  "settings": [
+    {
+      "name": "crawlerPolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how crawler data is processed during hydrate flows."
+    },
+    {
+      "name": "corpusPolicy",
+      "type": "int",
+      "default": 13,
+      "description": "Controls how corpus data is processed during stitch flows."
+    },
+    {
+      "name": "graphPolicy",
+      "type": "string",
+      "default": "graph",
+      "description": "Controls how graph data is processed during prune flows."
+    },
+    {
+      "name": "signalPolicy",
+      "type": "enum",
+      "default": "SignalMode",
+      "description": "Controls how signal data is processed during crawl flows."
+    },
+    {
+      "name": "snapshotPolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how snapshot data is processed during rank flows."
+    },
+    {
+      "name": "mergePolicy",
+      "type": "int",
+      "default": 17,
+      "description": "Controls how merge data is processed during merge flows."
+    }
+  ],
+  "resources": [
+    "CrawlerResource",
+    "CorpusResource",
+    "GraphResource",
+    "SignalResource",
+    "SnapshotResource",
+    "MergeResource"
+  ],
+  "dependencies": [
+    "searchindexing.shared.contracts",
+    "searchindexing.shared.telemetry",
+    "toolchain-05-manifest-forge"
+  ],
+  "tests": [
+    "Validate crawler reconciliation under hydrate flows",
+    "Validate corpus reconciliation under stitch flows",
+    "Validate graph reconciliation under prune flows",
+    "Validate signal reconciliation under crawl flows"
+  ],
+  "schemas": [
+    "CrawlerSchema",
+    "CorpusSchema",
+    "GraphSchema",
+    "SignalSchema"
+  ],
+  "generatedArtifacts": {
+    "expectedFiles": 320,
+    "targetLines": 150000,
+    "templateRef": "templates/ToolchainPack.template.json",
+    "graphStressors": [
+      "duplicate-type-names",
+      "partial-classes",
+      "generic-repositories",
+      "xaml-code-behind",
+      "com-style-idl",
+      "schema-to-code-links",
+      "test-production-mirror"
+    ]
+  }
+}

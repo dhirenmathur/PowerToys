@@ -1,0 +1,118 @@
+{
+  "contract": "PackManifest",
+  "schemaVersion": "1.0",
+  "suite": "SearchIndexing",
+  "packId": "connector-01-palette-extension",
+  "displayName": "Connector 01 Palette Extension",
+  "description": "Connector 01 Palette Extension handles indexing, catalog fusion, ranking, and graph-driven retrieval flows centered on query, catalog, segment.",
+  "archetype": "ConnectorPack",
+  "integrationMode": "golden-cmdpal-extension",
+  "sizeBudget": {
+    "targetFiles": 260,
+    "targetLines": 120000
+  },
+  "domainNouns": [
+    "Query",
+    "Catalog",
+    "Segment",
+    "Shard",
+    "Ranking",
+    "Crawler"
+  ],
+  "behaviors": [
+    "crawl",
+    "rank",
+    "merge",
+    "score",
+    "segment",
+    "hydrate"
+  ],
+  "inheritanceTree": {
+    "csharp": [
+      "PackAgentBase<TContext, TResult>",
+      "ExecutionCoordinatorBase",
+      "PipelineStrategyBase<TState>"
+    ],
+    "native": [
+      "pack_runtime_state",
+      "pack_provider_vtable",
+      "pack_module_adapter"
+    ]
+  },
+  "settings": [
+    {
+      "name": "queryPolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how query data is processed during crawl flows."
+    },
+    {
+      "name": "catalogPolicy",
+      "type": "int",
+      "default": 13,
+      "description": "Controls how catalog data is processed during rank flows."
+    },
+    {
+      "name": "segmentPolicy",
+      "type": "string",
+      "default": "segment",
+      "description": "Controls how segment data is processed during merge flows."
+    },
+    {
+      "name": "shardPolicy",
+      "type": "enum",
+      "default": "ShardMode",
+      "description": "Controls how shard data is processed during score flows."
+    },
+    {
+      "name": "rankingPolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how ranking data is processed during segment flows."
+    },
+    {
+      "name": "crawlerPolicy",
+      "type": "int",
+      "default": 17,
+      "description": "Controls how crawler data is processed during hydrate flows."
+    }
+  ],
+  "resources": [
+    "QueryResource",
+    "CatalogResource",
+    "SegmentResource",
+    "ShardResource",
+    "RankingResource",
+    "CrawlerResource"
+  ],
+  "dependencies": [
+    "searchindexing.shared.contracts",
+    "searchindexing.shared.telemetry"
+  ],
+  "tests": [
+    "Validate query reconciliation under crawl flows",
+    "Validate catalog reconciliation under rank flows",
+    "Validate segment reconciliation under merge flows",
+    "Validate shard reconciliation under score flows"
+  ],
+  "schemas": [
+    "QuerySchema",
+    "CatalogSchema",
+    "SegmentSchema",
+    "ShardSchema"
+  ],
+  "generatedArtifacts": {
+    "expectedFiles": 260,
+    "targetLines": 120000,
+    "templateRef": "templates/ConnectorPack.template.json",
+    "graphStressors": [
+      "duplicate-type-names",
+      "partial-classes",
+      "generic-repositories",
+      "xaml-code-behind",
+      "com-style-idl",
+      "schema-to-code-links",
+      "test-production-mirror"
+    ]
+  }
+}

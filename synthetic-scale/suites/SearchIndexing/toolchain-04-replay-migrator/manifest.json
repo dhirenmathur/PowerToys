@@ -1,0 +1,119 @@
+{
+  "contract": "PackManifest",
+  "schemaVersion": "1.0",
+  "suite": "SearchIndexing",
+  "packId": "toolchain-04-replay-migrator",
+  "displayName": "Toolchain 04 Replay Migrator",
+  "description": "Toolchain 04 Replay Migrator handles indexing, catalog fusion, ranking, and graph-driven retrieval flows centered on shard, ranking, crawler.",
+  "archetype": "ToolchainPack",
+  "integrationMode": "isolated",
+  "sizeBudget": {
+    "targetFiles": 320,
+    "targetLines": 150000
+  },
+  "domainNouns": [
+    "Shard",
+    "Ranking",
+    "Crawler",
+    "Corpus",
+    "Graph",
+    "Signal"
+  ],
+  "behaviors": [
+    "score",
+    "segment",
+    "hydrate",
+    "stitch",
+    "prune",
+    "crawl"
+  ],
+  "inheritanceTree": {
+    "csharp": [
+      "PackAgentBase<TContext, TResult>",
+      "ExecutionCoordinatorBase",
+      "PipelineStrategyBase<TState>"
+    ],
+    "native": [
+      "pack_runtime_state",
+      "pack_provider_vtable",
+      "pack_module_adapter"
+    ]
+  },
+  "settings": [
+    {
+      "name": "shardPolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how shard data is processed during score flows."
+    },
+    {
+      "name": "rankingPolicy",
+      "type": "int",
+      "default": 13,
+      "description": "Controls how ranking data is processed during segment flows."
+    },
+    {
+      "name": "crawlerPolicy",
+      "type": "string",
+      "default": "crawler",
+      "description": "Controls how crawler data is processed during hydrate flows."
+    },
+    {
+      "name": "corpusPolicy",
+      "type": "enum",
+      "default": "CorpusMode",
+      "description": "Controls how corpus data is processed during stitch flows."
+    },
+    {
+      "name": "graphPolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how graph data is processed during prune flows."
+    },
+    {
+      "name": "signalPolicy",
+      "type": "int",
+      "default": 17,
+      "description": "Controls how signal data is processed during crawl flows."
+    }
+  ],
+  "resources": [
+    "ShardResource",
+    "RankingResource",
+    "CrawlerResource",
+    "CorpusResource",
+    "GraphResource",
+    "SignalResource"
+  ],
+  "dependencies": [
+    "searchindexing.shared.contracts",
+    "searchindexing.shared.telemetry",
+    "toolchain-03-schema-assembler"
+  ],
+  "tests": [
+    "Validate shard reconciliation under score flows",
+    "Validate ranking reconciliation under segment flows",
+    "Validate crawler reconciliation under hydrate flows",
+    "Validate corpus reconciliation under stitch flows"
+  ],
+  "schemas": [
+    "ShardSchema",
+    "RankingSchema",
+    "CrawlerSchema",
+    "CorpusSchema"
+  ],
+  "generatedArtifacts": {
+    "expectedFiles": 320,
+    "targetLines": 150000,
+    "templateRef": "templates/ToolchainPack.template.json",
+    "graphStressors": [
+      "duplicate-type-names",
+      "partial-classes",
+      "generic-repositories",
+      "xaml-code-behind",
+      "com-style-idl",
+      "schema-to-code-links",
+      "test-production-mirror"
+    ]
+  }
+}

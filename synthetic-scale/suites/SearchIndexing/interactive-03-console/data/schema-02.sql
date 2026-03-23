@@ -1,0 +1,88 @@
+CREATE TABLE IF NOT EXISTS pack_interactive_03_console_02 (
+    id INTEGER PRIMARY KEY,
+    pack_id TEXT NOT NULL,
+    noun TEXT NOT NULL,
+    verb TEXT NOT NULL,
+    weight INTEGER NOT NULL
+);
+
+INSERT INTO pack_interactive_03_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-console', 'segment', 'merge', 1);
+INSERT INTO pack_interactive_03_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-console', 'shard', 'score', 2);
+INSERT INTO pack_interactive_03_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-console', 'ranking', 'segment', 3);
+INSERT INTO pack_interactive_03_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-console', 'crawler', 'hydrate', 4);
+INSERT INTO pack_interactive_03_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-console', 'corpus', 'stitch', 5);
+INSERT INTO pack_interactive_03_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-console', 'graph', 'prune', 6);
+INSERT INTO pack_interactive_03_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-console', 'segment', 'merge', 7);
+INSERT INTO pack_interactive_03_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-console', 'shard', 'score', 8);
+INSERT INTO pack_interactive_03_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-console', 'ranking', 'segment', 9);
+INSERT INTO pack_interactive_03_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-console', 'crawler', 'hydrate', 10);
+INSERT INTO pack_interactive_03_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-console', 'corpus', 'stitch', 11);
+INSERT INTO pack_interactive_03_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-console', 'graph', 'prune', 12);
+INSERT INTO pack_interactive_03_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-console', 'segment', 'merge', 13);
+INSERT INTO pack_interactive_03_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-console', 'shard', 'score', 14);
+INSERT INTO pack_interactive_03_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-console', 'ranking', 'segment', 15);
+INSERT INTO pack_interactive_03_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-console', 'crawler', 'hydrate', 16);
+INSERT INTO pack_interactive_03_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-console', 'corpus', 'stitch', 17);
+INSERT INTO pack_interactive_03_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-console', 'graph', 'prune', 1);
+INSERT INTO pack_interactive_03_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-console', 'segment', 'merge', 2);
+INSERT INTO pack_interactive_03_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-console', 'shard', 'score', 3);
+INSERT INTO pack_interactive_03_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-console', 'ranking', 'segment', 4);
+INSERT INTO pack_interactive_03_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-console', 'crawler', 'hydrate', 5);
+INSERT INTO pack_interactive_03_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-console', 'corpus', 'stitch', 6);
+INSERT INTO pack_interactive_03_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-console', 'graph', 'prune', 7);
+INSERT INTO pack_interactive_03_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-console', 'segment', 'merge', 8);
+INSERT INTO pack_interactive_03_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-console', 'shard', 'score', 9);
+INSERT INTO pack_interactive_03_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-console', 'ranking', 'segment', 10);
+INSERT INTO pack_interactive_03_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-console', 'crawler', 'hydrate', 11);
+INSERT INTO pack_interactive_03_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-console', 'corpus', 'stitch', 12);
+INSERT INTO pack_interactive_03_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-console', 'graph', 'prune', 13);
+INSERT INTO pack_interactive_03_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-console', 'segment', 'merge', 14);
+INSERT INTO pack_interactive_03_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-console', 'shard', 'score', 15);
+INSERT INTO pack_interactive_03_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-console', 'ranking', 'segment', 16);
+INSERT INTO pack_interactive_03_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-console', 'crawler', 'hydrate', 17);
+INSERT INTO pack_interactive_03_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-console', 'corpus', 'stitch', 1);
+INSERT INTO pack_interactive_03_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-console', 'graph', 'prune', 2);
+INSERT INTO pack_interactive_03_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-console', 'segment', 'merge', 3);
+INSERT INTO pack_interactive_03_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-console', 'shard', 'score', 4);
+INSERT INTO pack_interactive_03_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-console', 'ranking', 'segment', 5);
+INSERT INTO pack_interactive_03_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-console', 'crawler', 'hydrate', 6);
+INSERT INTO pack_interactive_03_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-console', 'corpus', 'stitch', 7);
+INSERT INTO pack_interactive_03_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-console', 'graph', 'prune', 8);
+INSERT INTO pack_interactive_03_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-console', 'segment', 'merge', 9);
+INSERT INTO pack_interactive_03_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-console', 'shard', 'score', 10);
+INSERT INTO pack_interactive_03_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-console', 'ranking', 'segment', 11);
+INSERT INTO pack_interactive_03_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-console', 'crawler', 'hydrate', 12);
+INSERT INTO pack_interactive_03_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-console', 'corpus', 'stitch', 13);
+INSERT INTO pack_interactive_03_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-console', 'graph', 'prune', 14);
+INSERT INTO pack_interactive_03_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-console', 'segment', 'merge', 15);
+INSERT INTO pack_interactive_03_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-console', 'shard', 'score', 16);
+INSERT INTO pack_interactive_03_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-console', 'ranking', 'segment', 17);
+INSERT INTO pack_interactive_03_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-console', 'crawler', 'hydrate', 1);
+INSERT INTO pack_interactive_03_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-console', 'corpus', 'stitch', 2);
+INSERT INTO pack_interactive_03_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-console', 'graph', 'prune', 3);
+INSERT INTO pack_interactive_03_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-console', 'segment', 'merge', 4);
+INSERT INTO pack_interactive_03_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-console', 'shard', 'score', 5);
+INSERT INTO pack_interactive_03_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-console', 'ranking', 'segment', 6);
+INSERT INTO pack_interactive_03_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-console', 'crawler', 'hydrate', 7);
+INSERT INTO pack_interactive_03_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-console', 'corpus', 'stitch', 8);
+INSERT INTO pack_interactive_03_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-console', 'graph', 'prune', 9);
+INSERT INTO pack_interactive_03_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-console', 'segment', 'merge', 10);
+INSERT INTO pack_interactive_03_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-console', 'shard', 'score', 11);
+INSERT INTO pack_interactive_03_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-console', 'ranking', 'segment', 12);
+INSERT INTO pack_interactive_03_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-console', 'crawler', 'hydrate', 13);
+INSERT INTO pack_interactive_03_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-console', 'corpus', 'stitch', 14);
+INSERT INTO pack_interactive_03_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-console', 'graph', 'prune', 15);
+INSERT INTO pack_interactive_03_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-console', 'segment', 'merge', 16);
+INSERT INTO pack_interactive_03_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-console', 'shard', 'score', 17);
+INSERT INTO pack_interactive_03_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-console', 'ranking', 'segment', 1);
+INSERT INTO pack_interactive_03_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-console', 'crawler', 'hydrate', 2);
+INSERT INTO pack_interactive_03_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-console', 'corpus', 'stitch', 3);
+INSERT INTO pack_interactive_03_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-console', 'graph', 'prune', 4);
+INSERT INTO pack_interactive_03_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-console', 'segment', 'merge', 5);
+INSERT INTO pack_interactive_03_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-console', 'shard', 'score', 6);
+INSERT INTO pack_interactive_03_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-console', 'ranking', 'segment', 7);
+INSERT INTO pack_interactive_03_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-console', 'crawler', 'hydrate', 8);
+INSERT INTO pack_interactive_03_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-console', 'corpus', 'stitch', 9);
+INSERT INTO pack_interactive_03_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-console', 'graph', 'prune', 10);
+INSERT INTO pack_interactive_03_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-console', 'segment', 'merge', 11);
+INSERT INTO pack_interactive_03_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-03-console', 'shard', 'score', 12);

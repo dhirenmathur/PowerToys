@@ -1,0 +1,205 @@
+{
+  "packId": "connector-02-launcher-plugin",
+  "rules": [
+    {
+      "id": "connector-02-launcher-plugin-10-000",
+      "handler": "SyntheticScale.SearchIndexing.Connector02LauncherPlugin.Services.CatalogService00",
+      "strategy": "SyntheticScale.SearchIndexing.Connector02LauncherPlugin.Strategies.CatalogStrategy00",
+      "action": "rank",
+      "priority": 1,
+      "enabled": false
+    },
+    {
+      "id": "connector-02-launcher-plugin-10-001",
+      "handler": "SyntheticScale.SearchIndexing.Connector02LauncherPlugin.Services.SegmentService01",
+      "strategy": "SyntheticScale.SearchIndexing.Connector02LauncherPlugin.Strategies.SegmentStrategy01",
+      "action": "merge",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "connector-02-launcher-plugin-10-002",
+      "handler": "SyntheticScale.SearchIndexing.Connector02LauncherPlugin.Services.ShardService02",
+      "strategy": "SyntheticScale.SearchIndexing.Connector02LauncherPlugin.Strategies.ShardStrategy02",
+      "action": "score",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "connector-02-launcher-plugin-10-003",
+      "handler": "SyntheticScale.SearchIndexing.Connector02LauncherPlugin.Services.RankingService03",
+      "strategy": "SyntheticScale.SearchIndexing.Connector02LauncherPlugin.Strategies.RankingStrategy03",
+      "action": "segment",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "connector-02-launcher-plugin-10-004",
+      "handler": "SyntheticScale.SearchIndexing.Connector02LauncherPlugin.Services.CrawlerService04",
+      "strategy": "SyntheticScale.SearchIndexing.Connector02LauncherPlugin.Strategies.CrawlerStrategy04",
+      "action": "hydrate",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "connector-02-launcher-plugin-10-005",
+      "handler": "SyntheticScale.SearchIndexing.Connector02LauncherPlugin.Services.CorpusService05",
+      "strategy": "SyntheticScale.SearchIndexing.Connector02LauncherPlugin.Strategies.CorpusStrategy05",
+      "action": "stitch",
+      "priority": 6,
+      "enabled": false
+    },
+    {
+      "id": "connector-02-launcher-plugin-10-006",
+      "handler": "SyntheticScale.SearchIndexing.Connector02LauncherPlugin.Services.CatalogService06",
+      "strategy": "SyntheticScale.SearchIndexing.Connector02LauncherPlugin.Strategies.CatalogStrategy06",
+      "action": "rank",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "connector-02-launcher-plugin-10-007",
+      "handler": "SyntheticScale.SearchIndexing.Connector02LauncherPlugin.Services.SegmentService07",
+      "strategy": "SyntheticScale.SearchIndexing.Connector02LauncherPlugin.Strategies.SegmentStrategy07",
+      "action": "merge",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "connector-02-launcher-plugin-10-008",
+      "handler": "SyntheticScale.SearchIndexing.Connector02LauncherPlugin.Services.ShardService08",
+      "strategy": "SyntheticScale.SearchIndexing.Connector02LauncherPlugin.Strategies.ShardStrategy08",
+      "action": "score",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "connector-02-launcher-plugin-10-009",
+      "handler": "SyntheticScale.SearchIndexing.Connector02LauncherPlugin.Services.RankingService09",
+      "strategy": "SyntheticScale.SearchIndexing.Connector02LauncherPlugin.Strategies.RankingStrategy09",
+      "action": "segment",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "connector-02-launcher-plugin-10-010",
+      "handler": "SyntheticScale.SearchIndexing.Connector02LauncherPlugin.Services.CrawlerService10",
+      "strategy": "SyntheticScale.SearchIndexing.Connector02LauncherPlugin.Strategies.CrawlerStrategy10",
+      "action": "hydrate",
+      "priority": 4,
+      "enabled": false
+    },
+    {
+      "id": "connector-02-launcher-plugin-10-011",
+      "handler": "SyntheticScale.SearchIndexing.Connector02LauncherPlugin.Services.CorpusService11",
+      "strategy": "SyntheticScale.SearchIndexing.Connector02LauncherPlugin.Strategies.CorpusStrategy11",
+      "action": "stitch",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "connector-02-launcher-plugin-10-012",
+      "handler": "SyntheticScale.SearchIndexing.Connector02LauncherPlugin.Services.CatalogService12",
+      "strategy": "SyntheticScale.SearchIndexing.Connector02LauncherPlugin.Strategies.CatalogStrategy12",
+      "action": "rank",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "connector-02-launcher-plugin-10-013",
+      "handler": "SyntheticScale.SearchIndexing.Connector02LauncherPlugin.Services.SegmentService13",
+      "strategy": "SyntheticScale.SearchIndexing.Connector02LauncherPlugin.Strategies.SegmentStrategy13",
+      "action": "merge",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "connector-02-launcher-plugin-10-014",
+      "handler": "SyntheticScale.SearchIndexing.Connector02LauncherPlugin.Services.ShardService14",
+      "strategy": "SyntheticScale.SearchIndexing.Connector02LauncherPlugin.Strategies.ShardStrategy14",
+      "action": "score",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "connector-02-launcher-plugin-10-015",
+      "handler": "SyntheticScale.SearchIndexing.Connector02LauncherPlugin.Services.RankingService15",
+      "strategy": "SyntheticScale.SearchIndexing.Connector02LauncherPlugin.Strategies.RankingStrategy15",
+      "action": "segment",
+      "priority": 2,
+      "enabled": false
+    },
+    {
+      "id": "connector-02-launcher-plugin-10-016",
+      "handler": "SyntheticScale.SearchIndexing.Connector02LauncherPlugin.Services.CrawlerService16",
+      "strategy": "SyntheticScale.SearchIndexing.Connector02LauncherPlugin.Strategies.CrawlerStrategy16",
+      "action": "hydrate",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "connector-02-launcher-plugin-10-017",
+      "handler": "SyntheticScale.SearchIndexing.Connector02LauncherPlugin.Services.CorpusService17",
+      "strategy": "SyntheticScale.SearchIndexing.Connector02LauncherPlugin.Strategies.CorpusStrategy17",
+      "action": "stitch",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "connector-02-launcher-plugin-10-018",
+      "handler": "SyntheticScale.SearchIndexing.Connector02LauncherPlugin.Services.CatalogService18",
+      "strategy": "SyntheticScale.SearchIndexing.Connector02LauncherPlugin.Strategies.CatalogStrategy18",
+      "action": "rank",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "connector-02-launcher-plugin-10-019",
+      "handler": "SyntheticScale.SearchIndexing.Connector02LauncherPlugin.Services.SegmentService19",
+      "strategy": "SyntheticScale.SearchIndexing.Connector02LauncherPlugin.Strategies.SegmentStrategy19",
+      "action": "merge",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "connector-02-launcher-plugin-10-020",
+      "handler": "SyntheticScale.SearchIndexing.Connector02LauncherPlugin.Services.ShardService20",
+      "strategy": "SyntheticScale.SearchIndexing.Connector02LauncherPlugin.Strategies.ShardStrategy20",
+      "action": "score",
+      "priority": 7,
+      "enabled": false
+    },
+    {
+      "id": "connector-02-launcher-plugin-10-021",
+      "handler": "SyntheticScale.SearchIndexing.Connector02LauncherPlugin.Services.RankingService21",
+      "strategy": "SyntheticScale.SearchIndexing.Connector02LauncherPlugin.Strategies.RankingStrategy21",
+      "action": "segment",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "connector-02-launcher-plugin-10-022",
+      "handler": "SyntheticScale.SearchIndexing.Connector02LauncherPlugin.Services.CrawlerService22",
+      "strategy": "SyntheticScale.SearchIndexing.Connector02LauncherPlugin.Strategies.CrawlerStrategy22",
+      "action": "hydrate",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "connector-02-launcher-plugin-10-023",
+      "handler": "SyntheticScale.SearchIndexing.Connector02LauncherPlugin.Services.CorpusService23",
+      "strategy": "SyntheticScale.SearchIndexing.Connector02LauncherPlugin.Strategies.CorpusStrategy23",
+      "action": "stitch",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "connector-02-launcher-plugin-10-024",
+      "handler": "SyntheticScale.SearchIndexing.Connector02LauncherPlugin.Services.CatalogService24",
+      "strategy": "SyntheticScale.SearchIndexing.Connector02LauncherPlugin.Strategies.CatalogStrategy24",
+      "action": "rank",
+      "priority": 4,
+      "enabled": true
+    }
+  ]
+}

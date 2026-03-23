@@ -1,0 +1,205 @@
+{
+  "packId": "connector-07-signal-extension",
+  "rules": [
+    {
+      "id": "connector-07-signal-extension-02-000",
+      "handler": "SyntheticScale.SearchIndexing.Connector07SignalExtension.Services.CorpusService00",
+      "strategy": "SyntheticScale.SearchIndexing.Connector07SignalExtension.Strategies.CorpusStrategy00",
+      "action": "stitch",
+      "priority": 1,
+      "enabled": false
+    },
+    {
+      "id": "connector-07-signal-extension-02-001",
+      "handler": "SyntheticScale.SearchIndexing.Connector07SignalExtension.Services.GraphService01",
+      "strategy": "SyntheticScale.SearchIndexing.Connector07SignalExtension.Strategies.GraphStrategy01",
+      "action": "prune",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "connector-07-signal-extension-02-002",
+      "handler": "SyntheticScale.SearchIndexing.Connector07SignalExtension.Services.SignalService02",
+      "strategy": "SyntheticScale.SearchIndexing.Connector07SignalExtension.Strategies.SignalStrategy02",
+      "action": "crawl",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "connector-07-signal-extension-02-003",
+      "handler": "SyntheticScale.SearchIndexing.Connector07SignalExtension.Services.SnapshotService03",
+      "strategy": "SyntheticScale.SearchIndexing.Connector07SignalExtension.Strategies.SnapshotStrategy03",
+      "action": "rank",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "connector-07-signal-extension-02-004",
+      "handler": "SyntheticScale.SearchIndexing.Connector07SignalExtension.Services.MergeService04",
+      "strategy": "SyntheticScale.SearchIndexing.Connector07SignalExtension.Strategies.MergeStrategy04",
+      "action": "merge",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "connector-07-signal-extension-02-005",
+      "handler": "SyntheticScale.SearchIndexing.Connector07SignalExtension.Services.VectorService05",
+      "strategy": "SyntheticScale.SearchIndexing.Connector07SignalExtension.Strategies.VectorStrategy05",
+      "action": "score",
+      "priority": 6,
+      "enabled": false
+    },
+    {
+      "id": "connector-07-signal-extension-02-006",
+      "handler": "SyntheticScale.SearchIndexing.Connector07SignalExtension.Services.CorpusService06",
+      "strategy": "SyntheticScale.SearchIndexing.Connector07SignalExtension.Strategies.CorpusStrategy06",
+      "action": "stitch",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "connector-07-signal-extension-02-007",
+      "handler": "SyntheticScale.SearchIndexing.Connector07SignalExtension.Services.GraphService07",
+      "strategy": "SyntheticScale.SearchIndexing.Connector07SignalExtension.Strategies.GraphStrategy07",
+      "action": "prune",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "connector-07-signal-extension-02-008",
+      "handler": "SyntheticScale.SearchIndexing.Connector07SignalExtension.Services.SignalService08",
+      "strategy": "SyntheticScale.SearchIndexing.Connector07SignalExtension.Strategies.SignalStrategy08",
+      "action": "crawl",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "connector-07-signal-extension-02-009",
+      "handler": "SyntheticScale.SearchIndexing.Connector07SignalExtension.Services.SnapshotService09",
+      "strategy": "SyntheticScale.SearchIndexing.Connector07SignalExtension.Strategies.SnapshotStrategy09",
+      "action": "rank",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "connector-07-signal-extension-02-010",
+      "handler": "SyntheticScale.SearchIndexing.Connector07SignalExtension.Services.MergeService10",
+      "strategy": "SyntheticScale.SearchIndexing.Connector07SignalExtension.Strategies.MergeStrategy10",
+      "action": "merge",
+      "priority": 4,
+      "enabled": false
+    },
+    {
+      "id": "connector-07-signal-extension-02-011",
+      "handler": "SyntheticScale.SearchIndexing.Connector07SignalExtension.Services.VectorService11",
+      "strategy": "SyntheticScale.SearchIndexing.Connector07SignalExtension.Strategies.VectorStrategy11",
+      "action": "score",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "connector-07-signal-extension-02-012",
+      "handler": "SyntheticScale.SearchIndexing.Connector07SignalExtension.Services.CorpusService12",
+      "strategy": "SyntheticScale.SearchIndexing.Connector07SignalExtension.Strategies.CorpusStrategy12",
+      "action": "stitch",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "connector-07-signal-extension-02-013",
+      "handler": "SyntheticScale.SearchIndexing.Connector07SignalExtension.Services.GraphService13",
+      "strategy": "SyntheticScale.SearchIndexing.Connector07SignalExtension.Strategies.GraphStrategy13",
+      "action": "prune",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "connector-07-signal-extension-02-014",
+      "handler": "SyntheticScale.SearchIndexing.Connector07SignalExtension.Services.SignalService14",
+      "strategy": "SyntheticScale.SearchIndexing.Connector07SignalExtension.Strategies.SignalStrategy14",
+      "action": "crawl",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "connector-07-signal-extension-02-015",
+      "handler": "SyntheticScale.SearchIndexing.Connector07SignalExtension.Services.SnapshotService15",
+      "strategy": "SyntheticScale.SearchIndexing.Connector07SignalExtension.Strategies.SnapshotStrategy15",
+      "action": "rank",
+      "priority": 2,
+      "enabled": false
+    },
+    {
+      "id": "connector-07-signal-extension-02-016",
+      "handler": "SyntheticScale.SearchIndexing.Connector07SignalExtension.Services.MergeService16",
+      "strategy": "SyntheticScale.SearchIndexing.Connector07SignalExtension.Strategies.MergeStrategy16",
+      "action": "merge",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "connector-07-signal-extension-02-017",
+      "handler": "SyntheticScale.SearchIndexing.Connector07SignalExtension.Services.VectorService17",
+      "strategy": "SyntheticScale.SearchIndexing.Connector07SignalExtension.Strategies.VectorStrategy17",
+      "action": "score",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "connector-07-signal-extension-02-018",
+      "handler": "SyntheticScale.SearchIndexing.Connector07SignalExtension.Services.CorpusService18",
+      "strategy": "SyntheticScale.SearchIndexing.Connector07SignalExtension.Strategies.CorpusStrategy18",
+      "action": "stitch",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "connector-07-signal-extension-02-019",
+      "handler": "SyntheticScale.SearchIndexing.Connector07SignalExtension.Services.GraphService19",
+      "strategy": "SyntheticScale.SearchIndexing.Connector07SignalExtension.Strategies.GraphStrategy19",
+      "action": "prune",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "connector-07-signal-extension-02-020",
+      "handler": "SyntheticScale.SearchIndexing.Connector07SignalExtension.Services.SignalService20",
+      "strategy": "SyntheticScale.SearchIndexing.Connector07SignalExtension.Strategies.SignalStrategy20",
+      "action": "crawl",
+      "priority": 7,
+      "enabled": false
+    },
+    {
+      "id": "connector-07-signal-extension-02-021",
+      "handler": "SyntheticScale.SearchIndexing.Connector07SignalExtension.Services.SnapshotService21",
+      "strategy": "SyntheticScale.SearchIndexing.Connector07SignalExtension.Strategies.SnapshotStrategy21",
+      "action": "rank",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "connector-07-signal-extension-02-022",
+      "handler": "SyntheticScale.SearchIndexing.Connector07SignalExtension.Services.MergeService22",
+      "strategy": "SyntheticScale.SearchIndexing.Connector07SignalExtension.Strategies.MergeStrategy22",
+      "action": "merge",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "connector-07-signal-extension-02-023",
+      "handler": "SyntheticScale.SearchIndexing.Connector07SignalExtension.Services.VectorService23",
+      "strategy": "SyntheticScale.SearchIndexing.Connector07SignalExtension.Strategies.VectorStrategy23",
+      "action": "score",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "connector-07-signal-extension-02-024",
+      "handler": "SyntheticScale.SearchIndexing.Connector07SignalExtension.Services.CorpusService24",
+      "strategy": "SyntheticScale.SearchIndexing.Connector07SignalExtension.Strategies.CorpusStrategy24",
+      "action": "stitch",
+      "priority": 4,
+      "enabled": true
+    }
+  ]
+}

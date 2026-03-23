@@ -1,0 +1,157 @@
+{
+  "packId": "provider-03-resolution-hub",
+  "rules": [
+    {
+      "id": "provider-03-resolution-hub-05-000",
+      "handler": "SyntheticScale.SearchIndexing.Provider03ResolutionHub.Services.SegmentService00",
+      "strategy": "SyntheticScale.SearchIndexing.Provider03ResolutionHub.Strategies.SegmentStrategy00",
+      "action": "merge",
+      "priority": 1,
+      "enabled": false
+    },
+    {
+      "id": "provider-03-resolution-hub-05-001",
+      "handler": "SyntheticScale.SearchIndexing.Provider03ResolutionHub.Services.ShardService01",
+      "strategy": "SyntheticScale.SearchIndexing.Provider03ResolutionHub.Strategies.ShardStrategy01",
+      "action": "score",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "provider-03-resolution-hub-05-002",
+      "handler": "SyntheticScale.SearchIndexing.Provider03ResolutionHub.Services.RankingService02",
+      "strategy": "SyntheticScale.SearchIndexing.Provider03ResolutionHub.Strategies.RankingStrategy02",
+      "action": "segment",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "provider-03-resolution-hub-05-003",
+      "handler": "SyntheticScale.SearchIndexing.Provider03ResolutionHub.Services.CrawlerService03",
+      "strategy": "SyntheticScale.SearchIndexing.Provider03ResolutionHub.Strategies.CrawlerStrategy03",
+      "action": "hydrate",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "provider-03-resolution-hub-05-004",
+      "handler": "SyntheticScale.SearchIndexing.Provider03ResolutionHub.Services.CorpusService04",
+      "strategy": "SyntheticScale.SearchIndexing.Provider03ResolutionHub.Strategies.CorpusStrategy04",
+      "action": "stitch",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "provider-03-resolution-hub-05-005",
+      "handler": "SyntheticScale.SearchIndexing.Provider03ResolutionHub.Services.GraphService05",
+      "strategy": "SyntheticScale.SearchIndexing.Provider03ResolutionHub.Strategies.GraphStrategy05",
+      "action": "prune",
+      "priority": 6,
+      "enabled": false
+    },
+    {
+      "id": "provider-03-resolution-hub-05-006",
+      "handler": "SyntheticScale.SearchIndexing.Provider03ResolutionHub.Services.SegmentService06",
+      "strategy": "SyntheticScale.SearchIndexing.Provider03ResolutionHub.Strategies.SegmentStrategy06",
+      "action": "merge",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "provider-03-resolution-hub-05-007",
+      "handler": "SyntheticScale.SearchIndexing.Provider03ResolutionHub.Services.ShardService07",
+      "strategy": "SyntheticScale.SearchIndexing.Provider03ResolutionHub.Strategies.ShardStrategy07",
+      "action": "score",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "provider-03-resolution-hub-05-008",
+      "handler": "SyntheticScale.SearchIndexing.Provider03ResolutionHub.Services.RankingService08",
+      "strategy": "SyntheticScale.SearchIndexing.Provider03ResolutionHub.Strategies.RankingStrategy08",
+      "action": "segment",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "provider-03-resolution-hub-05-009",
+      "handler": "SyntheticScale.SearchIndexing.Provider03ResolutionHub.Services.CrawlerService09",
+      "strategy": "SyntheticScale.SearchIndexing.Provider03ResolutionHub.Strategies.CrawlerStrategy09",
+      "action": "hydrate",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "provider-03-resolution-hub-05-010",
+      "handler": "SyntheticScale.SearchIndexing.Provider03ResolutionHub.Services.CorpusService10",
+      "strategy": "SyntheticScale.SearchIndexing.Provider03ResolutionHub.Strategies.CorpusStrategy10",
+      "action": "stitch",
+      "priority": 4,
+      "enabled": false
+    },
+    {
+      "id": "provider-03-resolution-hub-05-011",
+      "handler": "SyntheticScale.SearchIndexing.Provider03ResolutionHub.Services.GraphService11",
+      "strategy": "SyntheticScale.SearchIndexing.Provider03ResolutionHub.Strategies.GraphStrategy11",
+      "action": "prune",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "provider-03-resolution-hub-05-012",
+      "handler": "SyntheticScale.SearchIndexing.Provider03ResolutionHub.Services.SegmentService12",
+      "strategy": "SyntheticScale.SearchIndexing.Provider03ResolutionHub.Strategies.SegmentStrategy12",
+      "action": "merge",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "provider-03-resolution-hub-05-013",
+      "handler": "SyntheticScale.SearchIndexing.Provider03ResolutionHub.Services.ShardService13",
+      "strategy": "SyntheticScale.SearchIndexing.Provider03ResolutionHub.Strategies.ShardStrategy13",
+      "action": "score",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "provider-03-resolution-hub-05-014",
+      "handler": "SyntheticScale.SearchIndexing.Provider03ResolutionHub.Services.RankingService14",
+      "strategy": "SyntheticScale.SearchIndexing.Provider03ResolutionHub.Strategies.RankingStrategy14",
+      "action": "segment",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "provider-03-resolution-hub-05-015",
+      "handler": "SyntheticScale.SearchIndexing.Provider03ResolutionHub.Services.CrawlerService15",
+      "strategy": "SyntheticScale.SearchIndexing.Provider03ResolutionHub.Strategies.CrawlerStrategy15",
+      "action": "hydrate",
+      "priority": 2,
+      "enabled": false
+    },
+    {
+      "id": "provider-03-resolution-hub-05-016",
+      "handler": "SyntheticScale.SearchIndexing.Provider03ResolutionHub.Services.CorpusService16",
+      "strategy": "SyntheticScale.SearchIndexing.Provider03ResolutionHub.Strategies.CorpusStrategy16",
+      "action": "stitch",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "provider-03-resolution-hub-05-017",
+      "handler": "SyntheticScale.SearchIndexing.Provider03ResolutionHub.Services.GraphService17",
+      "strategy": "SyntheticScale.SearchIndexing.Provider03ResolutionHub.Strategies.GraphStrategy17",
+      "action": "prune",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "provider-03-resolution-hub-05-018",
+      "handler": "SyntheticScale.SearchIndexing.Provider03ResolutionHub.Services.SegmentService18",
+      "strategy": "SyntheticScale.SearchIndexing.Provider03ResolutionHub.Strategies.SegmentStrategy18",
+      "action": "merge",
+      "priority": 5,
+      "enabled": true
+    }
+  ]
+}

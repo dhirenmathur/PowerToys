@@ -1,0 +1,117 @@
+{
+  "packId": "interactive-02-studio",
+  "rules": [
+    {
+      "id": "interactive-02-studio-01-000",
+      "handler": "SyntheticScale.SearchIndexing.Interactive02Studio.Services.CatalogService00",
+      "strategy": "SyntheticScale.SearchIndexing.Interactive02Studio.Strategies.CatalogStrategy00",
+      "action": "rank",
+      "priority": 1,
+      "enabled": false
+    },
+    {
+      "id": "interactive-02-studio-01-001",
+      "handler": "SyntheticScale.SearchIndexing.Interactive02Studio.Services.SegmentService01",
+      "strategy": "SyntheticScale.SearchIndexing.Interactive02Studio.Strategies.SegmentStrategy01",
+      "action": "merge",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "interactive-02-studio-01-002",
+      "handler": "SyntheticScale.SearchIndexing.Interactive02Studio.Services.ShardService02",
+      "strategy": "SyntheticScale.SearchIndexing.Interactive02Studio.Strategies.ShardStrategy02",
+      "action": "score",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "interactive-02-studio-01-003",
+      "handler": "SyntheticScale.SearchIndexing.Interactive02Studio.Services.RankingService03",
+      "strategy": "SyntheticScale.SearchIndexing.Interactive02Studio.Strategies.RankingStrategy03",
+      "action": "segment",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "interactive-02-studio-01-004",
+      "handler": "SyntheticScale.SearchIndexing.Interactive02Studio.Services.CrawlerService04",
+      "strategy": "SyntheticScale.SearchIndexing.Interactive02Studio.Strategies.CrawlerStrategy04",
+      "action": "hydrate",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "interactive-02-studio-01-005",
+      "handler": "SyntheticScale.SearchIndexing.Interactive02Studio.Services.CorpusService05",
+      "strategy": "SyntheticScale.SearchIndexing.Interactive02Studio.Strategies.CorpusStrategy05",
+      "action": "stitch",
+      "priority": 6,
+      "enabled": false
+    },
+    {
+      "id": "interactive-02-studio-01-006",
+      "handler": "SyntheticScale.SearchIndexing.Interactive02Studio.Services.CatalogService06",
+      "strategy": "SyntheticScale.SearchIndexing.Interactive02Studio.Strategies.CatalogStrategy06",
+      "action": "rank",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "interactive-02-studio-01-007",
+      "handler": "SyntheticScale.SearchIndexing.Interactive02Studio.Services.SegmentService07",
+      "strategy": "SyntheticScale.SearchIndexing.Interactive02Studio.Strategies.SegmentStrategy07",
+      "action": "merge",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "interactive-02-studio-01-008",
+      "handler": "SyntheticScale.SearchIndexing.Interactive02Studio.Services.ShardService08",
+      "strategy": "SyntheticScale.SearchIndexing.Interactive02Studio.Strategies.ShardStrategy08",
+      "action": "score",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "interactive-02-studio-01-009",
+      "handler": "SyntheticScale.SearchIndexing.Interactive02Studio.Services.RankingService09",
+      "strategy": "SyntheticScale.SearchIndexing.Interactive02Studio.Strategies.RankingStrategy09",
+      "action": "segment",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "interactive-02-studio-01-010",
+      "handler": "SyntheticScale.SearchIndexing.Interactive02Studio.Services.CrawlerService10",
+      "strategy": "SyntheticScale.SearchIndexing.Interactive02Studio.Strategies.CrawlerStrategy10",
+      "action": "hydrate",
+      "priority": 4,
+      "enabled": false
+    },
+    {
+      "id": "interactive-02-studio-01-011",
+      "handler": "SyntheticScale.SearchIndexing.Interactive02Studio.Services.CorpusService11",
+      "strategy": "SyntheticScale.SearchIndexing.Interactive02Studio.Strategies.CorpusStrategy11",
+      "action": "stitch",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "interactive-02-studio-01-012",
+      "handler": "SyntheticScale.SearchIndexing.Interactive02Studio.Services.CatalogService12",
+      "strategy": "SyntheticScale.SearchIndexing.Interactive02Studio.Strategies.CatalogStrategy12",
+      "action": "rank",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "interactive-02-studio-01-013",
+      "handler": "SyntheticScale.SearchIndexing.Interactive02Studio.Services.SegmentService13",
+      "strategy": "SyntheticScale.SearchIndexing.Interactive02Studio.Strategies.SegmentStrategy13",
+      "action": "merge",
+      "priority": 7,
+      "enabled": true
+    }
+  ]
+}

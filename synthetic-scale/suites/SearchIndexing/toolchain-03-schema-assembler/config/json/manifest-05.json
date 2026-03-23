@@ -1,0 +1,189 @@
+{
+  "packId": "toolchain-03-schema-assembler",
+  "rules": [
+    {
+      "id": "toolchain-03-schema-assembler-05-000",
+      "handler": "SyntheticScale.SearchIndexing.Toolchain03SchemaAssembler.Services.SegmentService00",
+      "strategy": "SyntheticScale.SearchIndexing.Toolchain03SchemaAssembler.Strategies.SegmentStrategy00",
+      "action": "merge",
+      "priority": 1,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-03-schema-assembler-05-001",
+      "handler": "SyntheticScale.SearchIndexing.Toolchain03SchemaAssembler.Services.ShardService01",
+      "strategy": "SyntheticScale.SearchIndexing.Toolchain03SchemaAssembler.Strategies.ShardStrategy01",
+      "action": "score",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-03-schema-assembler-05-002",
+      "handler": "SyntheticScale.SearchIndexing.Toolchain03SchemaAssembler.Services.RankingService02",
+      "strategy": "SyntheticScale.SearchIndexing.Toolchain03SchemaAssembler.Strategies.RankingStrategy02",
+      "action": "segment",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-03-schema-assembler-05-003",
+      "handler": "SyntheticScale.SearchIndexing.Toolchain03SchemaAssembler.Services.CrawlerService03",
+      "strategy": "SyntheticScale.SearchIndexing.Toolchain03SchemaAssembler.Strategies.CrawlerStrategy03",
+      "action": "hydrate",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-03-schema-assembler-05-004",
+      "handler": "SyntheticScale.SearchIndexing.Toolchain03SchemaAssembler.Services.CorpusService04",
+      "strategy": "SyntheticScale.SearchIndexing.Toolchain03SchemaAssembler.Strategies.CorpusStrategy04",
+      "action": "stitch",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-03-schema-assembler-05-005",
+      "handler": "SyntheticScale.SearchIndexing.Toolchain03SchemaAssembler.Services.GraphService05",
+      "strategy": "SyntheticScale.SearchIndexing.Toolchain03SchemaAssembler.Strategies.GraphStrategy05",
+      "action": "prune",
+      "priority": 6,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-03-schema-assembler-05-006",
+      "handler": "SyntheticScale.SearchIndexing.Toolchain03SchemaAssembler.Services.SegmentService06",
+      "strategy": "SyntheticScale.SearchIndexing.Toolchain03SchemaAssembler.Strategies.SegmentStrategy06",
+      "action": "merge",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-03-schema-assembler-05-007",
+      "handler": "SyntheticScale.SearchIndexing.Toolchain03SchemaAssembler.Services.ShardService07",
+      "strategy": "SyntheticScale.SearchIndexing.Toolchain03SchemaAssembler.Strategies.ShardStrategy07",
+      "action": "score",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-03-schema-assembler-05-008",
+      "handler": "SyntheticScale.SearchIndexing.Toolchain03SchemaAssembler.Services.RankingService08",
+      "strategy": "SyntheticScale.SearchIndexing.Toolchain03SchemaAssembler.Strategies.RankingStrategy08",
+      "action": "segment",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-03-schema-assembler-05-009",
+      "handler": "SyntheticScale.SearchIndexing.Toolchain03SchemaAssembler.Services.CrawlerService09",
+      "strategy": "SyntheticScale.SearchIndexing.Toolchain03SchemaAssembler.Strategies.CrawlerStrategy09",
+      "action": "hydrate",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-03-schema-assembler-05-010",
+      "handler": "SyntheticScale.SearchIndexing.Toolchain03SchemaAssembler.Services.CorpusService10",
+      "strategy": "SyntheticScale.SearchIndexing.Toolchain03SchemaAssembler.Strategies.CorpusStrategy10",
+      "action": "stitch",
+      "priority": 4,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-03-schema-assembler-05-011",
+      "handler": "SyntheticScale.SearchIndexing.Toolchain03SchemaAssembler.Services.GraphService11",
+      "strategy": "SyntheticScale.SearchIndexing.Toolchain03SchemaAssembler.Strategies.GraphStrategy11",
+      "action": "prune",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-03-schema-assembler-05-012",
+      "handler": "SyntheticScale.SearchIndexing.Toolchain03SchemaAssembler.Services.SegmentService12",
+      "strategy": "SyntheticScale.SearchIndexing.Toolchain03SchemaAssembler.Strategies.SegmentStrategy12",
+      "action": "merge",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-03-schema-assembler-05-013",
+      "handler": "SyntheticScale.SearchIndexing.Toolchain03SchemaAssembler.Services.ShardService13",
+      "strategy": "SyntheticScale.SearchIndexing.Toolchain03SchemaAssembler.Strategies.ShardStrategy13",
+      "action": "score",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-03-schema-assembler-05-014",
+      "handler": "SyntheticScale.SearchIndexing.Toolchain03SchemaAssembler.Services.RankingService14",
+      "strategy": "SyntheticScale.SearchIndexing.Toolchain03SchemaAssembler.Strategies.RankingStrategy14",
+      "action": "segment",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-03-schema-assembler-05-015",
+      "handler": "SyntheticScale.SearchIndexing.Toolchain03SchemaAssembler.Services.CrawlerService15",
+      "strategy": "SyntheticScale.SearchIndexing.Toolchain03SchemaAssembler.Strategies.CrawlerStrategy15",
+      "action": "hydrate",
+      "priority": 2,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-03-schema-assembler-05-016",
+      "handler": "SyntheticScale.SearchIndexing.Toolchain03SchemaAssembler.Services.CorpusService16",
+      "strategy": "SyntheticScale.SearchIndexing.Toolchain03SchemaAssembler.Strategies.CorpusStrategy16",
+      "action": "stitch",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-03-schema-assembler-05-017",
+      "handler": "SyntheticScale.SearchIndexing.Toolchain03SchemaAssembler.Services.GraphService17",
+      "strategy": "SyntheticScale.SearchIndexing.Toolchain03SchemaAssembler.Strategies.GraphStrategy17",
+      "action": "prune",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-03-schema-assembler-05-018",
+      "handler": "SyntheticScale.SearchIndexing.Toolchain03SchemaAssembler.Services.SegmentService18",
+      "strategy": "SyntheticScale.SearchIndexing.Toolchain03SchemaAssembler.Strategies.SegmentStrategy18",
+      "action": "merge",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-03-schema-assembler-05-019",
+      "handler": "SyntheticScale.SearchIndexing.Toolchain03SchemaAssembler.Services.ShardService19",
+      "strategy": "SyntheticScale.SearchIndexing.Toolchain03SchemaAssembler.Strategies.ShardStrategy19",
+      "action": "score",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-03-schema-assembler-05-020",
+      "handler": "SyntheticScale.SearchIndexing.Toolchain03SchemaAssembler.Services.RankingService20",
+      "strategy": "SyntheticScale.SearchIndexing.Toolchain03SchemaAssembler.Strategies.RankingStrategy20",
+      "action": "segment",
+      "priority": 7,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-03-schema-assembler-05-021",
+      "handler": "SyntheticScale.SearchIndexing.Toolchain03SchemaAssembler.Services.CrawlerService21",
+      "strategy": "SyntheticScale.SearchIndexing.Toolchain03SchemaAssembler.Strategies.CrawlerStrategy21",
+      "action": "hydrate",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-03-schema-assembler-05-022",
+      "handler": "SyntheticScale.SearchIndexing.Toolchain03SchemaAssembler.Services.CorpusService22",
+      "strategy": "SyntheticScale.SearchIndexing.Toolchain03SchemaAssembler.Strategies.CorpusStrategy22",
+      "action": "stitch",
+      "priority": 2,
+      "enabled": true
+    }
+  ]
+}

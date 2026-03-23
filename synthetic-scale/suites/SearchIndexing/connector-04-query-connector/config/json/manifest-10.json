@@ -1,0 +1,205 @@
+{
+  "packId": "connector-04-query-connector",
+  "rules": [
+    {
+      "id": "connector-04-query-connector-10-000",
+      "handler": "SyntheticScale.SearchIndexing.Connector04QueryConnector.Services.ShardService00",
+      "strategy": "SyntheticScale.SearchIndexing.Connector04QueryConnector.Strategies.ShardStrategy00",
+      "action": "score",
+      "priority": 1,
+      "enabled": false
+    },
+    {
+      "id": "connector-04-query-connector-10-001",
+      "handler": "SyntheticScale.SearchIndexing.Connector04QueryConnector.Services.RankingService01",
+      "strategy": "SyntheticScale.SearchIndexing.Connector04QueryConnector.Strategies.RankingStrategy01",
+      "action": "segment",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-query-connector-10-002",
+      "handler": "SyntheticScale.SearchIndexing.Connector04QueryConnector.Services.CrawlerService02",
+      "strategy": "SyntheticScale.SearchIndexing.Connector04QueryConnector.Strategies.CrawlerStrategy02",
+      "action": "hydrate",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-query-connector-10-003",
+      "handler": "SyntheticScale.SearchIndexing.Connector04QueryConnector.Services.CorpusService03",
+      "strategy": "SyntheticScale.SearchIndexing.Connector04QueryConnector.Strategies.CorpusStrategy03",
+      "action": "stitch",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-query-connector-10-004",
+      "handler": "SyntheticScale.SearchIndexing.Connector04QueryConnector.Services.GraphService04",
+      "strategy": "SyntheticScale.SearchIndexing.Connector04QueryConnector.Strategies.GraphStrategy04",
+      "action": "prune",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-query-connector-10-005",
+      "handler": "SyntheticScale.SearchIndexing.Connector04QueryConnector.Services.SignalService05",
+      "strategy": "SyntheticScale.SearchIndexing.Connector04QueryConnector.Strategies.SignalStrategy05",
+      "action": "crawl",
+      "priority": 6,
+      "enabled": false
+    },
+    {
+      "id": "connector-04-query-connector-10-006",
+      "handler": "SyntheticScale.SearchIndexing.Connector04QueryConnector.Services.ShardService06",
+      "strategy": "SyntheticScale.SearchIndexing.Connector04QueryConnector.Strategies.ShardStrategy06",
+      "action": "score",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-query-connector-10-007",
+      "handler": "SyntheticScale.SearchIndexing.Connector04QueryConnector.Services.RankingService07",
+      "strategy": "SyntheticScale.SearchIndexing.Connector04QueryConnector.Strategies.RankingStrategy07",
+      "action": "segment",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-query-connector-10-008",
+      "handler": "SyntheticScale.SearchIndexing.Connector04QueryConnector.Services.CrawlerService08",
+      "strategy": "SyntheticScale.SearchIndexing.Connector04QueryConnector.Strategies.CrawlerStrategy08",
+      "action": "hydrate",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-query-connector-10-009",
+      "handler": "SyntheticScale.SearchIndexing.Connector04QueryConnector.Services.CorpusService09",
+      "strategy": "SyntheticScale.SearchIndexing.Connector04QueryConnector.Strategies.CorpusStrategy09",
+      "action": "stitch",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-query-connector-10-010",
+      "handler": "SyntheticScale.SearchIndexing.Connector04QueryConnector.Services.GraphService10",
+      "strategy": "SyntheticScale.SearchIndexing.Connector04QueryConnector.Strategies.GraphStrategy10",
+      "action": "prune",
+      "priority": 4,
+      "enabled": false
+    },
+    {
+      "id": "connector-04-query-connector-10-011",
+      "handler": "SyntheticScale.SearchIndexing.Connector04QueryConnector.Services.SignalService11",
+      "strategy": "SyntheticScale.SearchIndexing.Connector04QueryConnector.Strategies.SignalStrategy11",
+      "action": "crawl",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-query-connector-10-012",
+      "handler": "SyntheticScale.SearchIndexing.Connector04QueryConnector.Services.ShardService12",
+      "strategy": "SyntheticScale.SearchIndexing.Connector04QueryConnector.Strategies.ShardStrategy12",
+      "action": "score",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-query-connector-10-013",
+      "handler": "SyntheticScale.SearchIndexing.Connector04QueryConnector.Services.RankingService13",
+      "strategy": "SyntheticScale.SearchIndexing.Connector04QueryConnector.Strategies.RankingStrategy13",
+      "action": "segment",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-query-connector-10-014",
+      "handler": "SyntheticScale.SearchIndexing.Connector04QueryConnector.Services.CrawlerService14",
+      "strategy": "SyntheticScale.SearchIndexing.Connector04QueryConnector.Strategies.CrawlerStrategy14",
+      "action": "hydrate",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-query-connector-10-015",
+      "handler": "SyntheticScale.SearchIndexing.Connector04QueryConnector.Services.CorpusService15",
+      "strategy": "SyntheticScale.SearchIndexing.Connector04QueryConnector.Strategies.CorpusStrategy15",
+      "action": "stitch",
+      "priority": 2,
+      "enabled": false
+    },
+    {
+      "id": "connector-04-query-connector-10-016",
+      "handler": "SyntheticScale.SearchIndexing.Connector04QueryConnector.Services.GraphService16",
+      "strategy": "SyntheticScale.SearchIndexing.Connector04QueryConnector.Strategies.GraphStrategy16",
+      "action": "prune",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-query-connector-10-017",
+      "handler": "SyntheticScale.SearchIndexing.Connector04QueryConnector.Services.SignalService17",
+      "strategy": "SyntheticScale.SearchIndexing.Connector04QueryConnector.Strategies.SignalStrategy17",
+      "action": "crawl",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-query-connector-10-018",
+      "handler": "SyntheticScale.SearchIndexing.Connector04QueryConnector.Services.ShardService18",
+      "strategy": "SyntheticScale.SearchIndexing.Connector04QueryConnector.Strategies.ShardStrategy18",
+      "action": "score",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-query-connector-10-019",
+      "handler": "SyntheticScale.SearchIndexing.Connector04QueryConnector.Services.RankingService19",
+      "strategy": "SyntheticScale.SearchIndexing.Connector04QueryConnector.Strategies.RankingStrategy19",
+      "action": "segment",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-query-connector-10-020",
+      "handler": "SyntheticScale.SearchIndexing.Connector04QueryConnector.Services.CrawlerService20",
+      "strategy": "SyntheticScale.SearchIndexing.Connector04QueryConnector.Strategies.CrawlerStrategy20",
+      "action": "hydrate",
+      "priority": 7,
+      "enabled": false
+    },
+    {
+      "id": "connector-04-query-connector-10-021",
+      "handler": "SyntheticScale.SearchIndexing.Connector04QueryConnector.Services.CorpusService21",
+      "strategy": "SyntheticScale.SearchIndexing.Connector04QueryConnector.Strategies.CorpusStrategy21",
+      "action": "stitch",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-query-connector-10-022",
+      "handler": "SyntheticScale.SearchIndexing.Connector04QueryConnector.Services.GraphService22",
+      "strategy": "SyntheticScale.SearchIndexing.Connector04QueryConnector.Strategies.GraphStrategy22",
+      "action": "prune",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-query-connector-10-023",
+      "handler": "SyntheticScale.SearchIndexing.Connector04QueryConnector.Services.SignalService23",
+      "strategy": "SyntheticScale.SearchIndexing.Connector04QueryConnector.Strategies.SignalStrategy23",
+      "action": "crawl",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-query-connector-10-024",
+      "handler": "SyntheticScale.SearchIndexing.Connector04QueryConnector.Services.ShardService24",
+      "strategy": "SyntheticScale.SearchIndexing.Connector04QueryConnector.Strategies.ShardStrategy24",
+      "action": "score",
+      "priority": 4,
+      "enabled": true
+    }
+  ]
+}

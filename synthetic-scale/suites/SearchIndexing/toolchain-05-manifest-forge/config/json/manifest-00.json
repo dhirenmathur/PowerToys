@@ -1,0 +1,189 @@
+{
+  "packId": "toolchain-05-manifest-forge",
+  "rules": [
+    {
+      "id": "toolchain-05-manifest-forge-00-000",
+      "handler": "SyntheticScale.SearchIndexing.Toolchain05ManifestForge.Services.RankingService00",
+      "strategy": "SyntheticScale.SearchIndexing.Toolchain05ManifestForge.Strategies.RankingStrategy00",
+      "action": "segment",
+      "priority": 1,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-05-manifest-forge-00-001",
+      "handler": "SyntheticScale.SearchIndexing.Toolchain05ManifestForge.Services.CrawlerService01",
+      "strategy": "SyntheticScale.SearchIndexing.Toolchain05ManifestForge.Strategies.CrawlerStrategy01",
+      "action": "hydrate",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-manifest-forge-00-002",
+      "handler": "SyntheticScale.SearchIndexing.Toolchain05ManifestForge.Services.CorpusService02",
+      "strategy": "SyntheticScale.SearchIndexing.Toolchain05ManifestForge.Strategies.CorpusStrategy02",
+      "action": "stitch",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-manifest-forge-00-003",
+      "handler": "SyntheticScale.SearchIndexing.Toolchain05ManifestForge.Services.GraphService03",
+      "strategy": "SyntheticScale.SearchIndexing.Toolchain05ManifestForge.Strategies.GraphStrategy03",
+      "action": "prune",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-manifest-forge-00-004",
+      "handler": "SyntheticScale.SearchIndexing.Toolchain05ManifestForge.Services.SignalService04",
+      "strategy": "SyntheticScale.SearchIndexing.Toolchain05ManifestForge.Strategies.SignalStrategy04",
+      "action": "crawl",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-manifest-forge-00-005",
+      "handler": "SyntheticScale.SearchIndexing.Toolchain05ManifestForge.Services.SnapshotService05",
+      "strategy": "SyntheticScale.SearchIndexing.Toolchain05ManifestForge.Strategies.SnapshotStrategy05",
+      "action": "rank",
+      "priority": 6,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-05-manifest-forge-00-006",
+      "handler": "SyntheticScale.SearchIndexing.Toolchain05ManifestForge.Services.RankingService06",
+      "strategy": "SyntheticScale.SearchIndexing.Toolchain05ManifestForge.Strategies.RankingStrategy06",
+      "action": "segment",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-manifest-forge-00-007",
+      "handler": "SyntheticScale.SearchIndexing.Toolchain05ManifestForge.Services.CrawlerService07",
+      "strategy": "SyntheticScale.SearchIndexing.Toolchain05ManifestForge.Strategies.CrawlerStrategy07",
+      "action": "hydrate",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-manifest-forge-00-008",
+      "handler": "SyntheticScale.SearchIndexing.Toolchain05ManifestForge.Services.CorpusService08",
+      "strategy": "SyntheticScale.SearchIndexing.Toolchain05ManifestForge.Strategies.CorpusStrategy08",
+      "action": "stitch",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-manifest-forge-00-009",
+      "handler": "SyntheticScale.SearchIndexing.Toolchain05ManifestForge.Services.GraphService09",
+      "strategy": "SyntheticScale.SearchIndexing.Toolchain05ManifestForge.Strategies.GraphStrategy09",
+      "action": "prune",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-manifest-forge-00-010",
+      "handler": "SyntheticScale.SearchIndexing.Toolchain05ManifestForge.Services.SignalService10",
+      "strategy": "SyntheticScale.SearchIndexing.Toolchain05ManifestForge.Strategies.SignalStrategy10",
+      "action": "crawl",
+      "priority": 4,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-05-manifest-forge-00-011",
+      "handler": "SyntheticScale.SearchIndexing.Toolchain05ManifestForge.Services.SnapshotService11",
+      "strategy": "SyntheticScale.SearchIndexing.Toolchain05ManifestForge.Strategies.SnapshotStrategy11",
+      "action": "rank",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-manifest-forge-00-012",
+      "handler": "SyntheticScale.SearchIndexing.Toolchain05ManifestForge.Services.RankingService12",
+      "strategy": "SyntheticScale.SearchIndexing.Toolchain05ManifestForge.Strategies.RankingStrategy12",
+      "action": "segment",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-manifest-forge-00-013",
+      "handler": "SyntheticScale.SearchIndexing.Toolchain05ManifestForge.Services.CrawlerService13",
+      "strategy": "SyntheticScale.SearchIndexing.Toolchain05ManifestForge.Strategies.CrawlerStrategy13",
+      "action": "hydrate",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-manifest-forge-00-014",
+      "handler": "SyntheticScale.SearchIndexing.Toolchain05ManifestForge.Services.CorpusService14",
+      "strategy": "SyntheticScale.SearchIndexing.Toolchain05ManifestForge.Strategies.CorpusStrategy14",
+      "action": "stitch",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-manifest-forge-00-015",
+      "handler": "SyntheticScale.SearchIndexing.Toolchain05ManifestForge.Services.GraphService15",
+      "strategy": "SyntheticScale.SearchIndexing.Toolchain05ManifestForge.Strategies.GraphStrategy15",
+      "action": "prune",
+      "priority": 2,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-05-manifest-forge-00-016",
+      "handler": "SyntheticScale.SearchIndexing.Toolchain05ManifestForge.Services.SignalService16",
+      "strategy": "SyntheticScale.SearchIndexing.Toolchain05ManifestForge.Strategies.SignalStrategy16",
+      "action": "crawl",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-manifest-forge-00-017",
+      "handler": "SyntheticScale.SearchIndexing.Toolchain05ManifestForge.Services.SnapshotService17",
+      "strategy": "SyntheticScale.SearchIndexing.Toolchain05ManifestForge.Strategies.SnapshotStrategy17",
+      "action": "rank",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-manifest-forge-00-018",
+      "handler": "SyntheticScale.SearchIndexing.Toolchain05ManifestForge.Services.RankingService18",
+      "strategy": "SyntheticScale.SearchIndexing.Toolchain05ManifestForge.Strategies.RankingStrategy18",
+      "action": "segment",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-manifest-forge-00-019",
+      "handler": "SyntheticScale.SearchIndexing.Toolchain05ManifestForge.Services.CrawlerService19",
+      "strategy": "SyntheticScale.SearchIndexing.Toolchain05ManifestForge.Strategies.CrawlerStrategy19",
+      "action": "hydrate",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-manifest-forge-00-020",
+      "handler": "SyntheticScale.SearchIndexing.Toolchain05ManifestForge.Services.CorpusService20",
+      "strategy": "SyntheticScale.SearchIndexing.Toolchain05ManifestForge.Strategies.CorpusStrategy20",
+      "action": "stitch",
+      "priority": 7,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-05-manifest-forge-00-021",
+      "handler": "SyntheticScale.SearchIndexing.Toolchain05ManifestForge.Services.GraphService21",
+      "strategy": "SyntheticScale.SearchIndexing.Toolchain05ManifestForge.Strategies.GraphStrategy21",
+      "action": "prune",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-manifest-forge-00-022",
+      "handler": "SyntheticScale.SearchIndexing.Toolchain05ManifestForge.Services.SignalService22",
+      "strategy": "SyntheticScale.SearchIndexing.Toolchain05ManifestForge.Strategies.SignalStrategy22",
+      "action": "crawl",
+      "priority": 2,
+      "enabled": true
+    }
+  ]
+}

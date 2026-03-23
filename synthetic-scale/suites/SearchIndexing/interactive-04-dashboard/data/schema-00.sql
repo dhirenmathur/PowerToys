@@ -1,0 +1,88 @@
+CREATE TABLE IF NOT EXISTS pack_interactive_04_dashboard_00 (
+    id INTEGER PRIMARY KEY,
+    pack_id TEXT NOT NULL,
+    noun TEXT NOT NULL,
+    verb TEXT NOT NULL,
+    weight INTEGER NOT NULL
+);
+
+INSERT INTO pack_interactive_04_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-dashboard', 'shard', 'score', 1);
+INSERT INTO pack_interactive_04_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-dashboard', 'ranking', 'segment', 2);
+INSERT INTO pack_interactive_04_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-dashboard', 'crawler', 'hydrate', 3);
+INSERT INTO pack_interactive_04_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-dashboard', 'corpus', 'stitch', 4);
+INSERT INTO pack_interactive_04_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-dashboard', 'graph', 'prune', 5);
+INSERT INTO pack_interactive_04_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-dashboard', 'signal', 'crawl', 6);
+INSERT INTO pack_interactive_04_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-dashboard', 'shard', 'score', 7);
+INSERT INTO pack_interactive_04_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-dashboard', 'ranking', 'segment', 8);
+INSERT INTO pack_interactive_04_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-dashboard', 'crawler', 'hydrate', 9);
+INSERT INTO pack_interactive_04_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-dashboard', 'corpus', 'stitch', 10);
+INSERT INTO pack_interactive_04_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-dashboard', 'graph', 'prune', 11);
+INSERT INTO pack_interactive_04_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-dashboard', 'signal', 'crawl', 12);
+INSERT INTO pack_interactive_04_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-dashboard', 'shard', 'score', 13);
+INSERT INTO pack_interactive_04_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-dashboard', 'ranking', 'segment', 14);
+INSERT INTO pack_interactive_04_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-dashboard', 'crawler', 'hydrate', 15);
+INSERT INTO pack_interactive_04_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-dashboard', 'corpus', 'stitch', 16);
+INSERT INTO pack_interactive_04_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-dashboard', 'graph', 'prune', 17);
+INSERT INTO pack_interactive_04_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-dashboard', 'signal', 'crawl', 1);
+INSERT INTO pack_interactive_04_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-dashboard', 'shard', 'score', 2);
+INSERT INTO pack_interactive_04_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-dashboard', 'ranking', 'segment', 3);
+INSERT INTO pack_interactive_04_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-dashboard', 'crawler', 'hydrate', 4);
+INSERT INTO pack_interactive_04_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-dashboard', 'corpus', 'stitch', 5);
+INSERT INTO pack_interactive_04_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-dashboard', 'graph', 'prune', 6);
+INSERT INTO pack_interactive_04_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-dashboard', 'signal', 'crawl', 7);
+INSERT INTO pack_interactive_04_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-dashboard', 'shard', 'score', 8);
+INSERT INTO pack_interactive_04_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-dashboard', 'ranking', 'segment', 9);
+INSERT INTO pack_interactive_04_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-dashboard', 'crawler', 'hydrate', 10);
+INSERT INTO pack_interactive_04_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-dashboard', 'corpus', 'stitch', 11);
+INSERT INTO pack_interactive_04_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-dashboard', 'graph', 'prune', 12);
+INSERT INTO pack_interactive_04_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-dashboard', 'signal', 'crawl', 13);
+INSERT INTO pack_interactive_04_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-dashboard', 'shard', 'score', 14);
+INSERT INTO pack_interactive_04_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-dashboard', 'ranking', 'segment', 15);
+INSERT INTO pack_interactive_04_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-dashboard', 'crawler', 'hydrate', 16);
+INSERT INTO pack_interactive_04_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-dashboard', 'corpus', 'stitch', 17);
+INSERT INTO pack_interactive_04_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-dashboard', 'graph', 'prune', 1);
+INSERT INTO pack_interactive_04_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-dashboard', 'signal', 'crawl', 2);
+INSERT INTO pack_interactive_04_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-dashboard', 'shard', 'score', 3);
+INSERT INTO pack_interactive_04_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-dashboard', 'ranking', 'segment', 4);
+INSERT INTO pack_interactive_04_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-dashboard', 'crawler', 'hydrate', 5);
+INSERT INTO pack_interactive_04_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-dashboard', 'corpus', 'stitch', 6);
+INSERT INTO pack_interactive_04_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-dashboard', 'graph', 'prune', 7);
+INSERT INTO pack_interactive_04_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-dashboard', 'signal', 'crawl', 8);
+INSERT INTO pack_interactive_04_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-dashboard', 'shard', 'score', 9);
+INSERT INTO pack_interactive_04_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-dashboard', 'ranking', 'segment', 10);
+INSERT INTO pack_interactive_04_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-dashboard', 'crawler', 'hydrate', 11);
+INSERT INTO pack_interactive_04_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-dashboard', 'corpus', 'stitch', 12);
+INSERT INTO pack_interactive_04_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-dashboard', 'graph', 'prune', 13);
+INSERT INTO pack_interactive_04_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-dashboard', 'signal', 'crawl', 14);
+INSERT INTO pack_interactive_04_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-dashboard', 'shard', 'score', 15);
+INSERT INTO pack_interactive_04_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-dashboard', 'ranking', 'segment', 16);
+INSERT INTO pack_interactive_04_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-dashboard', 'crawler', 'hydrate', 17);
+INSERT INTO pack_interactive_04_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-dashboard', 'corpus', 'stitch', 1);
+INSERT INTO pack_interactive_04_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-dashboard', 'graph', 'prune', 2);
+INSERT INTO pack_interactive_04_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-dashboard', 'signal', 'crawl', 3);
+INSERT INTO pack_interactive_04_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-dashboard', 'shard', 'score', 4);
+INSERT INTO pack_interactive_04_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-dashboard', 'ranking', 'segment', 5);
+INSERT INTO pack_interactive_04_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-dashboard', 'crawler', 'hydrate', 6);
+INSERT INTO pack_interactive_04_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-dashboard', 'corpus', 'stitch', 7);
+INSERT INTO pack_interactive_04_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-dashboard', 'graph', 'prune', 8);
+INSERT INTO pack_interactive_04_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-dashboard', 'signal', 'crawl', 9);
+INSERT INTO pack_interactive_04_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-dashboard', 'shard', 'score', 10);
+INSERT INTO pack_interactive_04_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-dashboard', 'ranking', 'segment', 11);
+INSERT INTO pack_interactive_04_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-dashboard', 'crawler', 'hydrate', 12);
+INSERT INTO pack_interactive_04_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-dashboard', 'corpus', 'stitch', 13);
+INSERT INTO pack_interactive_04_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-dashboard', 'graph', 'prune', 14);
+INSERT INTO pack_interactive_04_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-dashboard', 'signal', 'crawl', 15);
+INSERT INTO pack_interactive_04_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-dashboard', 'shard', 'score', 16);
+INSERT INTO pack_interactive_04_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-dashboard', 'ranking', 'segment', 17);
+INSERT INTO pack_interactive_04_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-dashboard', 'crawler', 'hydrate', 1);
+INSERT INTO pack_interactive_04_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-dashboard', 'corpus', 'stitch', 2);
+INSERT INTO pack_interactive_04_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-dashboard', 'graph', 'prune', 3);
+INSERT INTO pack_interactive_04_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-dashboard', 'signal', 'crawl', 4);
+INSERT INTO pack_interactive_04_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-dashboard', 'shard', 'score', 5);
+INSERT INTO pack_interactive_04_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-dashboard', 'ranking', 'segment', 6);
+INSERT INTO pack_interactive_04_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-dashboard', 'crawler', 'hydrate', 7);
+INSERT INTO pack_interactive_04_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-dashboard', 'corpus', 'stitch', 8);
+INSERT INTO pack_interactive_04_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-dashboard', 'graph', 'prune', 9);
+INSERT INTO pack_interactive_04_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-dashboard', 'signal', 'crawl', 10);
+INSERT INTO pack_interactive_04_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-dashboard', 'shard', 'score', 11);
+INSERT INTO pack_interactive_04_dashboard_00 (pack_id, noun, verb, weight) VALUES ('interactive-04-dashboard', 'ranking', 'segment', 12);

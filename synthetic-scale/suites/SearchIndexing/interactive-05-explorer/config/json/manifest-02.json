@@ -1,0 +1,117 @@
+{
+  "packId": "interactive-05-explorer",
+  "rules": [
+    {
+      "id": "interactive-05-explorer-02-000",
+      "handler": "SyntheticScale.SearchIndexing.Interactive05Explorer.Services.RankingService00",
+      "strategy": "SyntheticScale.SearchIndexing.Interactive05Explorer.Strategies.RankingStrategy00",
+      "action": "segment",
+      "priority": 1,
+      "enabled": false
+    },
+    {
+      "id": "interactive-05-explorer-02-001",
+      "handler": "SyntheticScale.SearchIndexing.Interactive05Explorer.Services.CrawlerService01",
+      "strategy": "SyntheticScale.SearchIndexing.Interactive05Explorer.Strategies.CrawlerStrategy01",
+      "action": "hydrate",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "interactive-05-explorer-02-002",
+      "handler": "SyntheticScale.SearchIndexing.Interactive05Explorer.Services.CorpusService02",
+      "strategy": "SyntheticScale.SearchIndexing.Interactive05Explorer.Strategies.CorpusStrategy02",
+      "action": "stitch",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "interactive-05-explorer-02-003",
+      "handler": "SyntheticScale.SearchIndexing.Interactive05Explorer.Services.GraphService03",
+      "strategy": "SyntheticScale.SearchIndexing.Interactive05Explorer.Strategies.GraphStrategy03",
+      "action": "prune",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "interactive-05-explorer-02-004",
+      "handler": "SyntheticScale.SearchIndexing.Interactive05Explorer.Services.SignalService04",
+      "strategy": "SyntheticScale.SearchIndexing.Interactive05Explorer.Strategies.SignalStrategy04",
+      "action": "crawl",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "interactive-05-explorer-02-005",
+      "handler": "SyntheticScale.SearchIndexing.Interactive05Explorer.Services.SnapshotService05",
+      "strategy": "SyntheticScale.SearchIndexing.Interactive05Explorer.Strategies.SnapshotStrategy05",
+      "action": "rank",
+      "priority": 6,
+      "enabled": false
+    },
+    {
+      "id": "interactive-05-explorer-02-006",
+      "handler": "SyntheticScale.SearchIndexing.Interactive05Explorer.Services.RankingService06",
+      "strategy": "SyntheticScale.SearchIndexing.Interactive05Explorer.Strategies.RankingStrategy06",
+      "action": "segment",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "interactive-05-explorer-02-007",
+      "handler": "SyntheticScale.SearchIndexing.Interactive05Explorer.Services.CrawlerService07",
+      "strategy": "SyntheticScale.SearchIndexing.Interactive05Explorer.Strategies.CrawlerStrategy07",
+      "action": "hydrate",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "interactive-05-explorer-02-008",
+      "handler": "SyntheticScale.SearchIndexing.Interactive05Explorer.Services.CorpusService08",
+      "strategy": "SyntheticScale.SearchIndexing.Interactive05Explorer.Strategies.CorpusStrategy08",
+      "action": "stitch",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "interactive-05-explorer-02-009",
+      "handler": "SyntheticScale.SearchIndexing.Interactive05Explorer.Services.GraphService09",
+      "strategy": "SyntheticScale.SearchIndexing.Interactive05Explorer.Strategies.GraphStrategy09",
+      "action": "prune",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "interactive-05-explorer-02-010",
+      "handler": "SyntheticScale.SearchIndexing.Interactive05Explorer.Services.SignalService10",
+      "strategy": "SyntheticScale.SearchIndexing.Interactive05Explorer.Strategies.SignalStrategy10",
+      "action": "crawl",
+      "priority": 4,
+      "enabled": false
+    },
+    {
+      "id": "interactive-05-explorer-02-011",
+      "handler": "SyntheticScale.SearchIndexing.Interactive05Explorer.Services.SnapshotService11",
+      "strategy": "SyntheticScale.SearchIndexing.Interactive05Explorer.Strategies.SnapshotStrategy11",
+      "action": "rank",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "interactive-05-explorer-02-012",
+      "handler": "SyntheticScale.SearchIndexing.Interactive05Explorer.Services.RankingService12",
+      "strategy": "SyntheticScale.SearchIndexing.Interactive05Explorer.Strategies.RankingStrategy12",
+      "action": "segment",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "interactive-05-explorer-02-013",
+      "handler": "SyntheticScale.SearchIndexing.Interactive05Explorer.Services.CrawlerService13",
+      "strategy": "SyntheticScale.SearchIndexing.Interactive05Explorer.Strategies.CrawlerStrategy13",
+      "action": "hydrate",
+      "priority": 7,
+      "enabled": true
+    }
+  ]
+}

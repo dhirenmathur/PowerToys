@@ -1,0 +1,157 @@
+{
+  "packId": "provider-06-query-registry",
+  "rules": [
+    {
+      "id": "provider-06-query-registry-00-000",
+      "handler": "SyntheticScale.SearchIndexing.Provider06QueryRegistry.Services.CrawlerService00",
+      "strategy": "SyntheticScale.SearchIndexing.Provider06QueryRegistry.Strategies.CrawlerStrategy00",
+      "action": "hydrate",
+      "priority": 1,
+      "enabled": false
+    },
+    {
+      "id": "provider-06-query-registry-00-001",
+      "handler": "SyntheticScale.SearchIndexing.Provider06QueryRegistry.Services.CorpusService01",
+      "strategy": "SyntheticScale.SearchIndexing.Provider06QueryRegistry.Strategies.CorpusStrategy01",
+      "action": "stitch",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "provider-06-query-registry-00-002",
+      "handler": "SyntheticScale.SearchIndexing.Provider06QueryRegistry.Services.GraphService02",
+      "strategy": "SyntheticScale.SearchIndexing.Provider06QueryRegistry.Strategies.GraphStrategy02",
+      "action": "prune",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "provider-06-query-registry-00-003",
+      "handler": "SyntheticScale.SearchIndexing.Provider06QueryRegistry.Services.SignalService03",
+      "strategy": "SyntheticScale.SearchIndexing.Provider06QueryRegistry.Strategies.SignalStrategy03",
+      "action": "crawl",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "provider-06-query-registry-00-004",
+      "handler": "SyntheticScale.SearchIndexing.Provider06QueryRegistry.Services.SnapshotService04",
+      "strategy": "SyntheticScale.SearchIndexing.Provider06QueryRegistry.Strategies.SnapshotStrategy04",
+      "action": "rank",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "provider-06-query-registry-00-005",
+      "handler": "SyntheticScale.SearchIndexing.Provider06QueryRegistry.Services.MergeService05",
+      "strategy": "SyntheticScale.SearchIndexing.Provider06QueryRegistry.Strategies.MergeStrategy05",
+      "action": "merge",
+      "priority": 6,
+      "enabled": false
+    },
+    {
+      "id": "provider-06-query-registry-00-006",
+      "handler": "SyntheticScale.SearchIndexing.Provider06QueryRegistry.Services.CrawlerService06",
+      "strategy": "SyntheticScale.SearchIndexing.Provider06QueryRegistry.Strategies.CrawlerStrategy06",
+      "action": "hydrate",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "provider-06-query-registry-00-007",
+      "handler": "SyntheticScale.SearchIndexing.Provider06QueryRegistry.Services.CorpusService07",
+      "strategy": "SyntheticScale.SearchIndexing.Provider06QueryRegistry.Strategies.CorpusStrategy07",
+      "action": "stitch",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "provider-06-query-registry-00-008",
+      "handler": "SyntheticScale.SearchIndexing.Provider06QueryRegistry.Services.GraphService08",
+      "strategy": "SyntheticScale.SearchIndexing.Provider06QueryRegistry.Strategies.GraphStrategy08",
+      "action": "prune",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "provider-06-query-registry-00-009",
+      "handler": "SyntheticScale.SearchIndexing.Provider06QueryRegistry.Services.SignalService09",
+      "strategy": "SyntheticScale.SearchIndexing.Provider06QueryRegistry.Strategies.SignalStrategy09",
+      "action": "crawl",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "provider-06-query-registry-00-010",
+      "handler": "SyntheticScale.SearchIndexing.Provider06QueryRegistry.Services.SnapshotService10",
+      "strategy": "SyntheticScale.SearchIndexing.Provider06QueryRegistry.Strategies.SnapshotStrategy10",
+      "action": "rank",
+      "priority": 4,
+      "enabled": false
+    },
+    {
+      "id": "provider-06-query-registry-00-011",
+      "handler": "SyntheticScale.SearchIndexing.Provider06QueryRegistry.Services.MergeService11",
+      "strategy": "SyntheticScale.SearchIndexing.Provider06QueryRegistry.Strategies.MergeStrategy11",
+      "action": "merge",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "provider-06-query-registry-00-012",
+      "handler": "SyntheticScale.SearchIndexing.Provider06QueryRegistry.Services.CrawlerService12",
+      "strategy": "SyntheticScale.SearchIndexing.Provider06QueryRegistry.Strategies.CrawlerStrategy12",
+      "action": "hydrate",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "provider-06-query-registry-00-013",
+      "handler": "SyntheticScale.SearchIndexing.Provider06QueryRegistry.Services.CorpusService13",
+      "strategy": "SyntheticScale.SearchIndexing.Provider06QueryRegistry.Strategies.CorpusStrategy13",
+      "action": "stitch",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "provider-06-query-registry-00-014",
+      "handler": "SyntheticScale.SearchIndexing.Provider06QueryRegistry.Services.GraphService14",
+      "strategy": "SyntheticScale.SearchIndexing.Provider06QueryRegistry.Strategies.GraphStrategy14",
+      "action": "prune",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "provider-06-query-registry-00-015",
+      "handler": "SyntheticScale.SearchIndexing.Provider06QueryRegistry.Services.SignalService15",
+      "strategy": "SyntheticScale.SearchIndexing.Provider06QueryRegistry.Strategies.SignalStrategy15",
+      "action": "crawl",
+      "priority": 2,
+      "enabled": false
+    },
+    {
+      "id": "provider-06-query-registry-00-016",
+      "handler": "SyntheticScale.SearchIndexing.Provider06QueryRegistry.Services.SnapshotService16",
+      "strategy": "SyntheticScale.SearchIndexing.Provider06QueryRegistry.Strategies.SnapshotStrategy16",
+      "action": "rank",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "provider-06-query-registry-00-017",
+      "handler": "SyntheticScale.SearchIndexing.Provider06QueryRegistry.Services.MergeService17",
+      "strategy": "SyntheticScale.SearchIndexing.Provider06QueryRegistry.Strategies.MergeStrategy17",
+      "action": "merge",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "provider-06-query-registry-00-018",
+      "handler": "SyntheticScale.SearchIndexing.Provider06QueryRegistry.Services.CrawlerService18",
+      "strategy": "SyntheticScale.SearchIndexing.Provider06QueryRegistry.Strategies.CrawlerStrategy18",
+      "action": "hydrate",
+      "priority": 5,
+      "enabled": true
+    }
+  ]
+}

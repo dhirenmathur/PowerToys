@@ -1,0 +1,189 @@
+{
+  "packId": "toolchain-01-pipeline-forge",
+  "rules": [
+    {
+      "id": "toolchain-01-pipeline-forge-06-000",
+      "handler": "SyntheticScale.SearchIndexing.Toolchain01PipelineForge.Services.QueryService00",
+      "strategy": "SyntheticScale.SearchIndexing.Toolchain01PipelineForge.Strategies.QueryStrategy00",
+      "action": "crawl",
+      "priority": 1,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-01-pipeline-forge-06-001",
+      "handler": "SyntheticScale.SearchIndexing.Toolchain01PipelineForge.Services.CatalogService01",
+      "strategy": "SyntheticScale.SearchIndexing.Toolchain01PipelineForge.Strategies.CatalogStrategy01",
+      "action": "rank",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-01-pipeline-forge-06-002",
+      "handler": "SyntheticScale.SearchIndexing.Toolchain01PipelineForge.Services.SegmentService02",
+      "strategy": "SyntheticScale.SearchIndexing.Toolchain01PipelineForge.Strategies.SegmentStrategy02",
+      "action": "merge",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-01-pipeline-forge-06-003",
+      "handler": "SyntheticScale.SearchIndexing.Toolchain01PipelineForge.Services.ShardService03",
+      "strategy": "SyntheticScale.SearchIndexing.Toolchain01PipelineForge.Strategies.ShardStrategy03",
+      "action": "score",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-01-pipeline-forge-06-004",
+      "handler": "SyntheticScale.SearchIndexing.Toolchain01PipelineForge.Services.RankingService04",
+      "strategy": "SyntheticScale.SearchIndexing.Toolchain01PipelineForge.Strategies.RankingStrategy04",
+      "action": "segment",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-01-pipeline-forge-06-005",
+      "handler": "SyntheticScale.SearchIndexing.Toolchain01PipelineForge.Services.CrawlerService05",
+      "strategy": "SyntheticScale.SearchIndexing.Toolchain01PipelineForge.Strategies.CrawlerStrategy05",
+      "action": "hydrate",
+      "priority": 6,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-01-pipeline-forge-06-006",
+      "handler": "SyntheticScale.SearchIndexing.Toolchain01PipelineForge.Services.QueryService06",
+      "strategy": "SyntheticScale.SearchIndexing.Toolchain01PipelineForge.Strategies.QueryStrategy06",
+      "action": "crawl",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-01-pipeline-forge-06-007",
+      "handler": "SyntheticScale.SearchIndexing.Toolchain01PipelineForge.Services.CatalogService07",
+      "strategy": "SyntheticScale.SearchIndexing.Toolchain01PipelineForge.Strategies.CatalogStrategy07",
+      "action": "rank",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-01-pipeline-forge-06-008",
+      "handler": "SyntheticScale.SearchIndexing.Toolchain01PipelineForge.Services.SegmentService08",
+      "strategy": "SyntheticScale.SearchIndexing.Toolchain01PipelineForge.Strategies.SegmentStrategy08",
+      "action": "merge",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-01-pipeline-forge-06-009",
+      "handler": "SyntheticScale.SearchIndexing.Toolchain01PipelineForge.Services.ShardService09",
+      "strategy": "SyntheticScale.SearchIndexing.Toolchain01PipelineForge.Strategies.ShardStrategy09",
+      "action": "score",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-01-pipeline-forge-06-010",
+      "handler": "SyntheticScale.SearchIndexing.Toolchain01PipelineForge.Services.RankingService10",
+      "strategy": "SyntheticScale.SearchIndexing.Toolchain01PipelineForge.Strategies.RankingStrategy10",
+      "action": "segment",
+      "priority": 4,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-01-pipeline-forge-06-011",
+      "handler": "SyntheticScale.SearchIndexing.Toolchain01PipelineForge.Services.CrawlerService11",
+      "strategy": "SyntheticScale.SearchIndexing.Toolchain01PipelineForge.Strategies.CrawlerStrategy11",
+      "action": "hydrate",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-01-pipeline-forge-06-012",
+      "handler": "SyntheticScale.SearchIndexing.Toolchain01PipelineForge.Services.QueryService12",
+      "strategy": "SyntheticScale.SearchIndexing.Toolchain01PipelineForge.Strategies.QueryStrategy12",
+      "action": "crawl",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-01-pipeline-forge-06-013",
+      "handler": "SyntheticScale.SearchIndexing.Toolchain01PipelineForge.Services.CatalogService13",
+      "strategy": "SyntheticScale.SearchIndexing.Toolchain01PipelineForge.Strategies.CatalogStrategy13",
+      "action": "rank",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-01-pipeline-forge-06-014",
+      "handler": "SyntheticScale.SearchIndexing.Toolchain01PipelineForge.Services.SegmentService14",
+      "strategy": "SyntheticScale.SearchIndexing.Toolchain01PipelineForge.Strategies.SegmentStrategy14",
+      "action": "merge",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-01-pipeline-forge-06-015",
+      "handler": "SyntheticScale.SearchIndexing.Toolchain01PipelineForge.Services.ShardService15",
+      "strategy": "SyntheticScale.SearchIndexing.Toolchain01PipelineForge.Strategies.ShardStrategy15",
+      "action": "score",
+      "priority": 2,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-01-pipeline-forge-06-016",
+      "handler": "SyntheticScale.SearchIndexing.Toolchain01PipelineForge.Services.RankingService16",
+      "strategy": "SyntheticScale.SearchIndexing.Toolchain01PipelineForge.Strategies.RankingStrategy16",
+      "action": "segment",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-01-pipeline-forge-06-017",
+      "handler": "SyntheticScale.SearchIndexing.Toolchain01PipelineForge.Services.CrawlerService17",
+      "strategy": "SyntheticScale.SearchIndexing.Toolchain01PipelineForge.Strategies.CrawlerStrategy17",
+      "action": "hydrate",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-01-pipeline-forge-06-018",
+      "handler": "SyntheticScale.SearchIndexing.Toolchain01PipelineForge.Services.QueryService18",
+      "strategy": "SyntheticScale.SearchIndexing.Toolchain01PipelineForge.Strategies.QueryStrategy18",
+      "action": "crawl",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-01-pipeline-forge-06-019",
+      "handler": "SyntheticScale.SearchIndexing.Toolchain01PipelineForge.Services.CatalogService19",
+      "strategy": "SyntheticScale.SearchIndexing.Toolchain01PipelineForge.Strategies.CatalogStrategy19",
+      "action": "rank",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-01-pipeline-forge-06-020",
+      "handler": "SyntheticScale.SearchIndexing.Toolchain01PipelineForge.Services.SegmentService20",
+      "strategy": "SyntheticScale.SearchIndexing.Toolchain01PipelineForge.Strategies.SegmentStrategy20",
+      "action": "merge",
+      "priority": 7,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-01-pipeline-forge-06-021",
+      "handler": "SyntheticScale.SearchIndexing.Toolchain01PipelineForge.Services.ShardService21",
+      "strategy": "SyntheticScale.SearchIndexing.Toolchain01PipelineForge.Strategies.ShardStrategy21",
+      "action": "score",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-01-pipeline-forge-06-022",
+      "handler": "SyntheticScale.SearchIndexing.Toolchain01PipelineForge.Services.RankingService22",
+      "strategy": "SyntheticScale.SearchIndexing.Toolchain01PipelineForge.Strategies.RankingStrategy22",
+      "action": "segment",
+      "priority": 2,
+      "enabled": true
+    }
+  ]
+}

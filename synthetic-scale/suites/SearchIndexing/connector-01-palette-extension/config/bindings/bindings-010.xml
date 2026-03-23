@@ -1,0 +1,783 @@
+<catalog name="connector-01-palette-extension-bindings-010" namespace="SyntheticScale.SearchIndexing.Connector01PaletteExtension">
+  <entry id="0000" noun="query" verb="crawl">
+    <handler type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Services.QueryService00" />
+    <validator type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Strategies.QueryStrategy00" />
+    <telemetry event="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Telemetry.QuerySignal00" />
+    <resource key="Query.Resource.00" culture="en-US" />
+    <steps>
+      <step order="1" action="crawl" />
+      <step order="2" action="validate-query" />
+      <step order="3" action="commit-query" />
+    </steps>
+  </entry>
+  <entry id="0001" noun="catalog" verb="rank">
+    <handler type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Services.CatalogService01" />
+    <validator type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Strategies.CatalogStrategy01" />
+    <telemetry event="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Telemetry.CatalogSignal01" />
+    <resource key="Catalog.Resource.01" culture="en-US" />
+    <steps>
+      <step order="1" action="rank" />
+      <step order="2" action="validate-catalog" />
+      <step order="3" action="commit-catalog" />
+    </steps>
+  </entry>
+  <entry id="0002" noun="segment" verb="merge">
+    <handler type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Services.SegmentService02" />
+    <validator type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Strategies.SegmentStrategy02" />
+    <telemetry event="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Telemetry.SegmentSignal02" />
+    <resource key="Segment.Resource.02" culture="en-US" />
+    <steps>
+      <step order="1" action="merge" />
+      <step order="2" action="validate-segment" />
+      <step order="3" action="commit-segment" />
+    </steps>
+  </entry>
+  <entry id="0003" noun="shard" verb="score">
+    <handler type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Services.ShardService03" />
+    <validator type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Strategies.ShardStrategy03" />
+    <telemetry event="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Telemetry.ShardSignal03" />
+    <resource key="Shard.Resource.03" culture="en-US" />
+    <steps>
+      <step order="1" action="score" />
+      <step order="2" action="validate-shard" />
+      <step order="3" action="commit-shard" />
+    </steps>
+  </entry>
+  <entry id="0004" noun="ranking" verb="segment">
+    <handler type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Services.RankingService04" />
+    <validator type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Strategies.RankingStrategy04" />
+    <telemetry event="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Telemetry.RankingSignal04" />
+    <resource key="Ranking.Resource.04" culture="en-US" />
+    <steps>
+      <step order="1" action="segment" />
+      <step order="2" action="validate-ranking" />
+      <step order="3" action="commit-ranking" />
+    </steps>
+  </entry>
+  <entry id="0005" noun="crawler" verb="hydrate">
+    <handler type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Services.CrawlerService05" />
+    <validator type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Strategies.CrawlerStrategy05" />
+    <telemetry event="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Telemetry.CrawlerSignal05" />
+    <resource key="Crawler.Resource.05" culture="en-US" />
+    <steps>
+      <step order="1" action="hydrate" />
+      <step order="2" action="validate-crawler" />
+      <step order="3" action="commit-crawler" />
+    </steps>
+  </entry>
+  <entry id="0006" noun="query" verb="crawl">
+    <handler type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Services.QueryService06" />
+    <validator type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Strategies.QueryStrategy06" />
+    <telemetry event="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Telemetry.QuerySignal06" />
+    <resource key="Query.Resource.06" culture="en-US" />
+    <steps>
+      <step order="1" action="crawl" />
+      <step order="2" action="validate-query" />
+      <step order="3" action="commit-query" />
+    </steps>
+  </entry>
+  <entry id="0007" noun="catalog" verb="rank">
+    <handler type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Services.CatalogService07" />
+    <validator type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Strategies.CatalogStrategy07" />
+    <telemetry event="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Telemetry.CatalogSignal07" />
+    <resource key="Catalog.Resource.07" culture="en-US" />
+    <steps>
+      <step order="1" action="rank" />
+      <step order="2" action="validate-catalog" />
+      <step order="3" action="commit-catalog" />
+    </steps>
+  </entry>
+  <entry id="0008" noun="segment" verb="merge">
+    <handler type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Services.SegmentService08" />
+    <validator type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Strategies.SegmentStrategy08" />
+    <telemetry event="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Telemetry.SegmentSignal08" />
+    <resource key="Segment.Resource.08" culture="en-US" />
+    <steps>
+      <step order="1" action="merge" />
+      <step order="2" action="validate-segment" />
+      <step order="3" action="commit-segment" />
+    </steps>
+  </entry>
+  <entry id="0009" noun="shard" verb="score">
+    <handler type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Services.ShardService09" />
+    <validator type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Strategies.ShardStrategy09" />
+    <telemetry event="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Telemetry.ShardSignal09" />
+    <resource key="Shard.Resource.09" culture="en-US" />
+    <steps>
+      <step order="1" action="score" />
+      <step order="2" action="validate-shard" />
+      <step order="3" action="commit-shard" />
+    </steps>
+  </entry>
+  <entry id="0010" noun="ranking" verb="segment">
+    <handler type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Services.RankingService10" />
+    <validator type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Strategies.RankingStrategy10" />
+    <telemetry event="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Telemetry.RankingSignal10" />
+    <resource key="Ranking.Resource.10" culture="en-US" />
+    <steps>
+      <step order="1" action="segment" />
+      <step order="2" action="validate-ranking" />
+      <step order="3" action="commit-ranking" />
+    </steps>
+  </entry>
+  <entry id="0011" noun="crawler" verb="hydrate">
+    <handler type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Services.CrawlerService11" />
+    <validator type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Strategies.CrawlerStrategy11" />
+    <telemetry event="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Telemetry.CrawlerSignal11" />
+    <resource key="Crawler.Resource.11" culture="en-US" />
+    <steps>
+      <step order="1" action="hydrate" />
+      <step order="2" action="validate-crawler" />
+      <step order="3" action="commit-crawler" />
+    </steps>
+  </entry>
+  <entry id="0012" noun="query" verb="crawl">
+    <handler type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Services.QueryService12" />
+    <validator type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Strategies.QueryStrategy12" />
+    <telemetry event="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Telemetry.QuerySignal12" />
+    <resource key="Query.Resource.12" culture="en-US" />
+    <steps>
+      <step order="1" action="crawl" />
+      <step order="2" action="validate-query" />
+      <step order="3" action="commit-query" />
+    </steps>
+  </entry>
+  <entry id="0013" noun="catalog" verb="rank">
+    <handler type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Services.CatalogService13" />
+    <validator type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Strategies.CatalogStrategy13" />
+    <telemetry event="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Telemetry.CatalogSignal13" />
+    <resource key="Catalog.Resource.13" culture="en-US" />
+    <steps>
+      <step order="1" action="rank" />
+      <step order="2" action="validate-catalog" />
+      <step order="3" action="commit-catalog" />
+    </steps>
+  </entry>
+  <entry id="0014" noun="segment" verb="merge">
+    <handler type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Services.SegmentService14" />
+    <validator type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Strategies.SegmentStrategy14" />
+    <telemetry event="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Telemetry.SegmentSignal14" />
+    <resource key="Segment.Resource.14" culture="en-US" />
+    <steps>
+      <step order="1" action="merge" />
+      <step order="2" action="validate-segment" />
+      <step order="3" action="commit-segment" />
+    </steps>
+  </entry>
+  <entry id="0015" noun="shard" verb="score">
+    <handler type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Services.ShardService15" />
+    <validator type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Strategies.ShardStrategy15" />
+    <telemetry event="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Telemetry.ShardSignal15" />
+    <resource key="Shard.Resource.15" culture="en-US" />
+    <steps>
+      <step order="1" action="score" />
+      <step order="2" action="validate-shard" />
+      <step order="3" action="commit-shard" />
+    </steps>
+  </entry>
+  <entry id="0016" noun="ranking" verb="segment">
+    <handler type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Services.RankingService16" />
+    <validator type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Strategies.RankingStrategy16" />
+    <telemetry event="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Telemetry.RankingSignal16" />
+    <resource key="Ranking.Resource.16" culture="en-US" />
+    <steps>
+      <step order="1" action="segment" />
+      <step order="2" action="validate-ranking" />
+      <step order="3" action="commit-ranking" />
+    </steps>
+  </entry>
+  <entry id="0017" noun="crawler" verb="hydrate">
+    <handler type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Services.CrawlerService17" />
+    <validator type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Strategies.CrawlerStrategy17" />
+    <telemetry event="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Telemetry.CrawlerSignal17" />
+    <resource key="Crawler.Resource.17" culture="en-US" />
+    <steps>
+      <step order="1" action="hydrate" />
+      <step order="2" action="validate-crawler" />
+      <step order="3" action="commit-crawler" />
+    </steps>
+  </entry>
+  <entry id="0018" noun="query" verb="crawl">
+    <handler type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Services.QueryService18" />
+    <validator type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Strategies.QueryStrategy18" />
+    <telemetry event="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Telemetry.QuerySignal18" />
+    <resource key="Query.Resource.18" culture="en-US" />
+    <steps>
+      <step order="1" action="crawl" />
+      <step order="2" action="validate-query" />
+      <step order="3" action="commit-query" />
+    </steps>
+  </entry>
+  <entry id="0019" noun="catalog" verb="rank">
+    <handler type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Services.CatalogService19" />
+    <validator type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Strategies.CatalogStrategy19" />
+    <telemetry event="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Telemetry.CatalogSignal19" />
+    <resource key="Catalog.Resource.19" culture="en-US" />
+    <steps>
+      <step order="1" action="rank" />
+      <step order="2" action="validate-catalog" />
+      <step order="3" action="commit-catalog" />
+    </steps>
+  </entry>
+  <entry id="0020" noun="segment" verb="merge">
+    <handler type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Services.SegmentService20" />
+    <validator type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Strategies.SegmentStrategy20" />
+    <telemetry event="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Telemetry.SegmentSignal20" />
+    <resource key="Segment.Resource.20" culture="en-US" />
+    <steps>
+      <step order="1" action="merge" />
+      <step order="2" action="validate-segment" />
+      <step order="3" action="commit-segment" />
+    </steps>
+  </entry>
+  <entry id="0021" noun="shard" verb="score">
+    <handler type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Services.ShardService21" />
+    <validator type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Strategies.ShardStrategy21" />
+    <telemetry event="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Telemetry.ShardSignal21" />
+    <resource key="Shard.Resource.21" culture="en-US" />
+    <steps>
+      <step order="1" action="score" />
+      <step order="2" action="validate-shard" />
+      <step order="3" action="commit-shard" />
+    </steps>
+  </entry>
+  <entry id="0022" noun="ranking" verb="segment">
+    <handler type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Services.RankingService22" />
+    <validator type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Strategies.RankingStrategy22" />
+    <telemetry event="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Telemetry.RankingSignal22" />
+    <resource key="Ranking.Resource.22" culture="en-US" />
+    <steps>
+      <step order="1" action="segment" />
+      <step order="2" action="validate-ranking" />
+      <step order="3" action="commit-ranking" />
+    </steps>
+  </entry>
+  <entry id="0023" noun="crawler" verb="hydrate">
+    <handler type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Services.CrawlerService23" />
+    <validator type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Strategies.CrawlerStrategy23" />
+    <telemetry event="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Telemetry.CrawlerSignal23" />
+    <resource key="Crawler.Resource.23" culture="en-US" />
+    <steps>
+      <step order="1" action="hydrate" />
+      <step order="2" action="validate-crawler" />
+      <step order="3" action="commit-crawler" />
+    </steps>
+  </entry>
+  <entry id="0024" noun="query" verb="crawl">
+    <handler type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Services.QueryService24" />
+    <validator type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Strategies.QueryStrategy24" />
+    <telemetry event="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Telemetry.QuerySignal24" />
+    <resource key="Query.Resource.24" culture="en-US" />
+    <steps>
+      <step order="1" action="crawl" />
+      <step order="2" action="validate-query" />
+      <step order="3" action="commit-query" />
+    </steps>
+  </entry>
+  <entry id="0025" noun="catalog" verb="rank">
+    <handler type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Services.CatalogService25" />
+    <validator type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Strategies.CatalogStrategy25" />
+    <telemetry event="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Telemetry.CatalogSignal25" />
+    <resource key="Catalog.Resource.25" culture="en-US" />
+    <steps>
+      <step order="1" action="rank" />
+      <step order="2" action="validate-catalog" />
+      <step order="3" action="commit-catalog" />
+    </steps>
+  </entry>
+  <entry id="0026" noun="segment" verb="merge">
+    <handler type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Services.SegmentService26" />
+    <validator type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Strategies.SegmentStrategy26" />
+    <telemetry event="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Telemetry.SegmentSignal26" />
+    <resource key="Segment.Resource.26" culture="en-US" />
+    <steps>
+      <step order="1" action="merge" />
+      <step order="2" action="validate-segment" />
+      <step order="3" action="commit-segment" />
+    </steps>
+  </entry>
+  <entry id="0027" noun="shard" verb="score">
+    <handler type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Services.ShardService27" />
+    <validator type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Strategies.ShardStrategy27" />
+    <telemetry event="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Telemetry.ShardSignal27" />
+    <resource key="Shard.Resource.27" culture="en-US" />
+    <steps>
+      <step order="1" action="score" />
+      <step order="2" action="validate-shard" />
+      <step order="3" action="commit-shard" />
+    </steps>
+  </entry>
+  <entry id="0028" noun="ranking" verb="segment">
+    <handler type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Services.RankingService28" />
+    <validator type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Strategies.RankingStrategy28" />
+    <telemetry event="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Telemetry.RankingSignal28" />
+    <resource key="Ranking.Resource.28" culture="en-US" />
+    <steps>
+      <step order="1" action="segment" />
+      <step order="2" action="validate-ranking" />
+      <step order="3" action="commit-ranking" />
+    </steps>
+  </entry>
+  <entry id="0029" noun="crawler" verb="hydrate">
+    <handler type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Services.CrawlerService29" />
+    <validator type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Strategies.CrawlerStrategy29" />
+    <telemetry event="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Telemetry.CrawlerSignal29" />
+    <resource key="Crawler.Resource.29" culture="en-US" />
+    <steps>
+      <step order="1" action="hydrate" />
+      <step order="2" action="validate-crawler" />
+      <step order="3" action="commit-crawler" />
+    </steps>
+  </entry>
+  <entry id="0030" noun="query" verb="crawl">
+    <handler type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Services.QueryService30" />
+    <validator type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Strategies.QueryStrategy30" />
+    <telemetry event="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Telemetry.QuerySignal30" />
+    <resource key="Query.Resource.30" culture="en-US" />
+    <steps>
+      <step order="1" action="crawl" />
+      <step order="2" action="validate-query" />
+      <step order="3" action="commit-query" />
+    </steps>
+  </entry>
+  <entry id="0031" noun="catalog" verb="rank">
+    <handler type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Services.CatalogService31" />
+    <validator type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Strategies.CatalogStrategy31" />
+    <telemetry event="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Telemetry.CatalogSignal31" />
+    <resource key="Catalog.Resource.31" culture="en-US" />
+    <steps>
+      <step order="1" action="rank" />
+      <step order="2" action="validate-catalog" />
+      <step order="3" action="commit-catalog" />
+    </steps>
+  </entry>
+  <entry id="0032" noun="segment" verb="merge">
+    <handler type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Services.SegmentService32" />
+    <validator type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Strategies.SegmentStrategy32" />
+    <telemetry event="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Telemetry.SegmentSignal32" />
+    <resource key="Segment.Resource.32" culture="en-US" />
+    <steps>
+      <step order="1" action="merge" />
+      <step order="2" action="validate-segment" />
+      <step order="3" action="commit-segment" />
+    </steps>
+  </entry>
+  <entry id="0033" noun="shard" verb="score">
+    <handler type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Services.ShardService33" />
+    <validator type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Strategies.ShardStrategy33" />
+    <telemetry event="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Telemetry.ShardSignal33" />
+    <resource key="Shard.Resource.33" culture="en-US" />
+    <steps>
+      <step order="1" action="score" />
+      <step order="2" action="validate-shard" />
+      <step order="3" action="commit-shard" />
+    </steps>
+  </entry>
+  <entry id="0034" noun="ranking" verb="segment">
+    <handler type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Services.RankingService34" />
+    <validator type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Strategies.RankingStrategy34" />
+    <telemetry event="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Telemetry.RankingSignal34" />
+    <resource key="Ranking.Resource.34" culture="en-US" />
+    <steps>
+      <step order="1" action="segment" />
+      <step order="2" action="validate-ranking" />
+      <step order="3" action="commit-ranking" />
+    </steps>
+  </entry>
+  <entry id="0035" noun="crawler" verb="hydrate">
+    <handler type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Services.CrawlerService35" />
+    <validator type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Strategies.CrawlerStrategy35" />
+    <telemetry event="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Telemetry.CrawlerSignal35" />
+    <resource key="Crawler.Resource.35" culture="en-US" />
+    <steps>
+      <step order="1" action="hydrate" />
+      <step order="2" action="validate-crawler" />
+      <step order="3" action="commit-crawler" />
+    </steps>
+  </entry>
+  <entry id="0036" noun="query" verb="crawl">
+    <handler type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Services.QueryService36" />
+    <validator type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Strategies.QueryStrategy36" />
+    <telemetry event="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Telemetry.QuerySignal36" />
+    <resource key="Query.Resource.36" culture="en-US" />
+    <steps>
+      <step order="1" action="crawl" />
+      <step order="2" action="validate-query" />
+      <step order="3" action="commit-query" />
+    </steps>
+  </entry>
+  <entry id="0037" noun="catalog" verb="rank">
+    <handler type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Services.CatalogService37" />
+    <validator type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Strategies.CatalogStrategy37" />
+    <telemetry event="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Telemetry.CatalogSignal37" />
+    <resource key="Catalog.Resource.37" culture="en-US" />
+    <steps>
+      <step order="1" action="rank" />
+      <step order="2" action="validate-catalog" />
+      <step order="3" action="commit-catalog" />
+    </steps>
+  </entry>
+  <entry id="0038" noun="segment" verb="merge">
+    <handler type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Services.SegmentService38" />
+    <validator type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Strategies.SegmentStrategy38" />
+    <telemetry event="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Telemetry.SegmentSignal38" />
+    <resource key="Segment.Resource.38" culture="en-US" />
+    <steps>
+      <step order="1" action="merge" />
+      <step order="2" action="validate-segment" />
+      <step order="3" action="commit-segment" />
+    </steps>
+  </entry>
+  <entry id="0039" noun="shard" verb="score">
+    <handler type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Services.ShardService39" />
+    <validator type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Strategies.ShardStrategy39" />
+    <telemetry event="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Telemetry.ShardSignal39" />
+    <resource key="Shard.Resource.39" culture="en-US" />
+    <steps>
+      <step order="1" action="score" />
+      <step order="2" action="validate-shard" />
+      <step order="3" action="commit-shard" />
+    </steps>
+  </entry>
+  <entry id="0040" noun="ranking" verb="segment">
+    <handler type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Services.RankingService40" />
+    <validator type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Strategies.RankingStrategy40" />
+    <telemetry event="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Telemetry.RankingSignal40" />
+    <resource key="Ranking.Resource.40" culture="en-US" />
+    <steps>
+      <step order="1" action="segment" />
+      <step order="2" action="validate-ranking" />
+      <step order="3" action="commit-ranking" />
+    </steps>
+  </entry>
+  <entry id="0041" noun="crawler" verb="hydrate">
+    <handler type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Services.CrawlerService41" />
+    <validator type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Strategies.CrawlerStrategy41" />
+    <telemetry event="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Telemetry.CrawlerSignal41" />
+    <resource key="Crawler.Resource.41" culture="en-US" />
+    <steps>
+      <step order="1" action="hydrate" />
+      <step order="2" action="validate-crawler" />
+      <step order="3" action="commit-crawler" />
+    </steps>
+  </entry>
+  <entry id="0042" noun="query" verb="crawl">
+    <handler type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Services.QueryService42" />
+    <validator type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Strategies.QueryStrategy42" />
+    <telemetry event="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Telemetry.QuerySignal42" />
+    <resource key="Query.Resource.42" culture="en-US" />
+    <steps>
+      <step order="1" action="crawl" />
+      <step order="2" action="validate-query" />
+      <step order="3" action="commit-query" />
+    </steps>
+  </entry>
+  <entry id="0043" noun="catalog" verb="rank">
+    <handler type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Services.CatalogService43" />
+    <validator type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Strategies.CatalogStrategy43" />
+    <telemetry event="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Telemetry.CatalogSignal43" />
+    <resource key="Catalog.Resource.43" culture="en-US" />
+    <steps>
+      <step order="1" action="rank" />
+      <step order="2" action="validate-catalog" />
+      <step order="3" action="commit-catalog" />
+    </steps>
+  </entry>
+  <entry id="0044" noun="segment" verb="merge">
+    <handler type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Services.SegmentService44" />
+    <validator type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Strategies.SegmentStrategy44" />
+    <telemetry event="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Telemetry.SegmentSignal44" />
+    <resource key="Segment.Resource.44" culture="en-US" />
+    <steps>
+      <step order="1" action="merge" />
+      <step order="2" action="validate-segment" />
+      <step order="3" action="commit-segment" />
+    </steps>
+  </entry>
+  <entry id="0045" noun="shard" verb="score">
+    <handler type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Services.ShardService45" />
+    <validator type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Strategies.ShardStrategy45" />
+    <telemetry event="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Telemetry.ShardSignal45" />
+    <resource key="Shard.Resource.45" culture="en-US" />
+    <steps>
+      <step order="1" action="score" />
+      <step order="2" action="validate-shard" />
+      <step order="3" action="commit-shard" />
+    </steps>
+  </entry>
+  <entry id="0046" noun="ranking" verb="segment">
+    <handler type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Services.RankingService46" />
+    <validator type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Strategies.RankingStrategy46" />
+    <telemetry event="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Telemetry.RankingSignal46" />
+    <resource key="Ranking.Resource.46" culture="en-US" />
+    <steps>
+      <step order="1" action="segment" />
+      <step order="2" action="validate-ranking" />
+      <step order="3" action="commit-ranking" />
+    </steps>
+  </entry>
+  <entry id="0047" noun="crawler" verb="hydrate">
+    <handler type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Services.CrawlerService47" />
+    <validator type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Strategies.CrawlerStrategy47" />
+    <telemetry event="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Telemetry.CrawlerSignal47" />
+    <resource key="Crawler.Resource.47" culture="en-US" />
+    <steps>
+      <step order="1" action="hydrate" />
+      <step order="2" action="validate-crawler" />
+      <step order="3" action="commit-crawler" />
+    </steps>
+  </entry>
+  <entry id="0048" noun="query" verb="crawl">
+    <handler type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Services.QueryService48" />
+    <validator type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Strategies.QueryStrategy48" />
+    <telemetry event="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Telemetry.QuerySignal48" />
+    <resource key="Query.Resource.48" culture="en-US" />
+    <steps>
+      <step order="1" action="crawl" />
+      <step order="2" action="validate-query" />
+      <step order="3" action="commit-query" />
+    </steps>
+  </entry>
+  <entry id="0049" noun="catalog" verb="rank">
+    <handler type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Services.CatalogService49" />
+    <validator type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Strategies.CatalogStrategy49" />
+    <telemetry event="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Telemetry.CatalogSignal49" />
+    <resource key="Catalog.Resource.49" culture="en-US" />
+    <steps>
+      <step order="1" action="rank" />
+      <step order="2" action="validate-catalog" />
+      <step order="3" action="commit-catalog" />
+    </steps>
+  </entry>
+  <entry id="0050" noun="segment" verb="merge">
+    <handler type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Services.SegmentService50" />
+    <validator type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Strategies.SegmentStrategy50" />
+    <telemetry event="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Telemetry.SegmentSignal50" />
+    <resource key="Segment.Resource.50" culture="en-US" />
+    <steps>
+      <step order="1" action="merge" />
+      <step order="2" action="validate-segment" />
+      <step order="3" action="commit-segment" />
+    </steps>
+  </entry>
+  <entry id="0051" noun="shard" verb="score">
+    <handler type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Services.ShardService51" />
+    <validator type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Strategies.ShardStrategy51" />
+    <telemetry event="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Telemetry.ShardSignal51" />
+    <resource key="Shard.Resource.51" culture="en-US" />
+    <steps>
+      <step order="1" action="score" />
+      <step order="2" action="validate-shard" />
+      <step order="3" action="commit-shard" />
+    </steps>
+  </entry>
+  <entry id="0052" noun="ranking" verb="segment">
+    <handler type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Services.RankingService52" />
+    <validator type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Strategies.RankingStrategy52" />
+    <telemetry event="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Telemetry.RankingSignal52" />
+    <resource key="Ranking.Resource.52" culture="en-US" />
+    <steps>
+      <step order="1" action="segment" />
+      <step order="2" action="validate-ranking" />
+      <step order="3" action="commit-ranking" />
+    </steps>
+  </entry>
+  <entry id="0053" noun="crawler" verb="hydrate">
+    <handler type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Services.CrawlerService53" />
+    <validator type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Strategies.CrawlerStrategy53" />
+    <telemetry event="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Telemetry.CrawlerSignal53" />
+    <resource key="Crawler.Resource.53" culture="en-US" />
+    <steps>
+      <step order="1" action="hydrate" />
+      <step order="2" action="validate-crawler" />
+      <step order="3" action="commit-crawler" />
+    </steps>
+  </entry>
+  <entry id="0054" noun="query" verb="crawl">
+    <handler type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Services.QueryService54" />
+    <validator type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Strategies.QueryStrategy54" />
+    <telemetry event="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Telemetry.QuerySignal54" />
+    <resource key="Query.Resource.54" culture="en-US" />
+    <steps>
+      <step order="1" action="crawl" />
+      <step order="2" action="validate-query" />
+      <step order="3" action="commit-query" />
+    </steps>
+  </entry>
+  <entry id="0055" noun="catalog" verb="rank">
+    <handler type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Services.CatalogService55" />
+    <validator type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Strategies.CatalogStrategy55" />
+    <telemetry event="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Telemetry.CatalogSignal55" />
+    <resource key="Catalog.Resource.55" culture="en-US" />
+    <steps>
+      <step order="1" action="rank" />
+      <step order="2" action="validate-catalog" />
+      <step order="3" action="commit-catalog" />
+    </steps>
+  </entry>
+  <entry id="0056" noun="segment" verb="merge">
+    <handler type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Services.SegmentService56" />
+    <validator type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Strategies.SegmentStrategy56" />
+    <telemetry event="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Telemetry.SegmentSignal56" />
+    <resource key="Segment.Resource.56" culture="en-US" />
+    <steps>
+      <step order="1" action="merge" />
+      <step order="2" action="validate-segment" />
+      <step order="3" action="commit-segment" />
+    </steps>
+  </entry>
+  <entry id="0057" noun="shard" verb="score">
+    <handler type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Services.ShardService57" />
+    <validator type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Strategies.ShardStrategy57" />
+    <telemetry event="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Telemetry.ShardSignal57" />
+    <resource key="Shard.Resource.57" culture="en-US" />
+    <steps>
+      <step order="1" action="score" />
+      <step order="2" action="validate-shard" />
+      <step order="3" action="commit-shard" />
+    </steps>
+  </entry>
+  <entry id="0058" noun="ranking" verb="segment">
+    <handler type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Services.RankingService58" />
+    <validator type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Strategies.RankingStrategy58" />
+    <telemetry event="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Telemetry.RankingSignal58" />
+    <resource key="Ranking.Resource.58" culture="en-US" />
+    <steps>
+      <step order="1" action="segment" />
+      <step order="2" action="validate-ranking" />
+      <step order="3" action="commit-ranking" />
+    </steps>
+  </entry>
+  <entry id="0059" noun="crawler" verb="hydrate">
+    <handler type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Services.CrawlerService59" />
+    <validator type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Strategies.CrawlerStrategy59" />
+    <telemetry event="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Telemetry.CrawlerSignal59" />
+    <resource key="Crawler.Resource.59" culture="en-US" />
+    <steps>
+      <step order="1" action="hydrate" />
+      <step order="2" action="validate-crawler" />
+      <step order="3" action="commit-crawler" />
+    </steps>
+  </entry>
+  <entry id="0060" noun="query" verb="crawl">
+    <handler type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Services.QueryService60" />
+    <validator type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Strategies.QueryStrategy60" />
+    <telemetry event="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Telemetry.QuerySignal60" />
+    <resource key="Query.Resource.60" culture="en-US" />
+    <steps>
+      <step order="1" action="crawl" />
+      <step order="2" action="validate-query" />
+      <step order="3" action="commit-query" />
+    </steps>
+  </entry>
+  <entry id="0061" noun="catalog" verb="rank">
+    <handler type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Services.CatalogService61" />
+    <validator type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Strategies.CatalogStrategy61" />
+    <telemetry event="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Telemetry.CatalogSignal61" />
+    <resource key="Catalog.Resource.61" culture="en-US" />
+    <steps>
+      <step order="1" action="rank" />
+      <step order="2" action="validate-catalog" />
+      <step order="3" action="commit-catalog" />
+    </steps>
+  </entry>
+  <entry id="0062" noun="segment" verb="merge">
+    <handler type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Services.SegmentService62" />
+    <validator type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Strategies.SegmentStrategy62" />
+    <telemetry event="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Telemetry.SegmentSignal62" />
+    <resource key="Segment.Resource.62" culture="en-US" />
+    <steps>
+      <step order="1" action="merge" />
+      <step order="2" action="validate-segment" />
+      <step order="3" action="commit-segment" />
+    </steps>
+  </entry>
+  <entry id="0063" noun="shard" verb="score">
+    <handler type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Services.ShardService63" />
+    <validator type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Strategies.ShardStrategy63" />
+    <telemetry event="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Telemetry.ShardSignal63" />
+    <resource key="Shard.Resource.63" culture="en-US" />
+    <steps>
+      <step order="1" action="score" />
+      <step order="2" action="validate-shard" />
+      <step order="3" action="commit-shard" />
+    </steps>
+  </entry>
+  <entry id="0064" noun="ranking" verb="segment">
+    <handler type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Services.RankingService64" />
+    <validator type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Strategies.RankingStrategy64" />
+    <telemetry event="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Telemetry.RankingSignal64" />
+    <resource key="Ranking.Resource.64" culture="en-US" />
+    <steps>
+      <step order="1" action="segment" />
+      <step order="2" action="validate-ranking" />
+      <step order="3" action="commit-ranking" />
+    </steps>
+  </entry>
+  <entry id="0065" noun="crawler" verb="hydrate">
+    <handler type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Services.CrawlerService65" />
+    <validator type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Strategies.CrawlerStrategy65" />
+    <telemetry event="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Telemetry.CrawlerSignal65" />
+    <resource key="Crawler.Resource.65" culture="en-US" />
+    <steps>
+      <step order="1" action="hydrate" />
+      <step order="2" action="validate-crawler" />
+      <step order="3" action="commit-crawler" />
+    </steps>
+  </entry>
+  <entry id="0066" noun="query" verb="crawl">
+    <handler type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Services.QueryService66" />
+    <validator type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Strategies.QueryStrategy66" />
+    <telemetry event="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Telemetry.QuerySignal66" />
+    <resource key="Query.Resource.66" culture="en-US" />
+    <steps>
+      <step order="1" action="crawl" />
+      <step order="2" action="validate-query" />
+      <step order="3" action="commit-query" />
+    </steps>
+  </entry>
+  <entry id="0067" noun="catalog" verb="rank">
+    <handler type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Services.CatalogService67" />
+    <validator type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Strategies.CatalogStrategy67" />
+    <telemetry event="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Telemetry.CatalogSignal67" />
+    <resource key="Catalog.Resource.67" culture="en-US" />
+    <steps>
+      <step order="1" action="rank" />
+      <step order="2" action="validate-catalog" />
+      <step order="3" action="commit-catalog" />
+    </steps>
+  </entry>
+  <entry id="0068" noun="segment" verb="merge">
+    <handler type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Services.SegmentService68" />
+    <validator type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Strategies.SegmentStrategy68" />
+    <telemetry event="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Telemetry.SegmentSignal68" />
+    <resource key="Segment.Resource.68" culture="en-US" />
+    <steps>
+      <step order="1" action="merge" />
+      <step order="2" action="validate-segment" />
+      <step order="3" action="commit-segment" />
+    </steps>
+  </entry>
+  <entry id="0069" noun="shard" verb="score">
+    <handler type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Services.ShardService69" />
+    <validator type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Strategies.ShardStrategy69" />
+    <telemetry event="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Telemetry.ShardSignal69" />
+    <resource key="Shard.Resource.69" culture="en-US" />
+    <steps>
+      <step order="1" action="score" />
+      <step order="2" action="validate-shard" />
+      <step order="3" action="commit-shard" />
+    </steps>
+  </entry>
+  <entry id="0070" noun="ranking" verb="segment">
+    <handler type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Services.RankingService70" />
+    <validator type="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Strategies.RankingStrategy70" />
+    <telemetry event="SyntheticScale.SearchIndexing.Connector01PaletteExtension.Telemetry.RankingSignal70" />
+    <resource key="Ranking.Resource.70" culture="en-US" />
+    <steps>
+      <step order="1" action="segment" />
+      <step order="2" action="validate-ranking" />
+      <step order="3" action="commit-ranking" />
+    </steps>
+  </entry>
+</catalog>

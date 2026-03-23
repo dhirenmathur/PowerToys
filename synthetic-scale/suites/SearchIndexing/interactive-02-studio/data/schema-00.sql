@@ -1,0 +1,88 @@
+CREATE TABLE IF NOT EXISTS pack_interactive_02_studio_00 (
+    id INTEGER PRIMARY KEY,
+    pack_id TEXT NOT NULL,
+    noun TEXT NOT NULL,
+    verb TEXT NOT NULL,
+    weight INTEGER NOT NULL
+);
+
+INSERT INTO pack_interactive_02_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-studio', 'catalog', 'rank', 1);
+INSERT INTO pack_interactive_02_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-studio', 'segment', 'merge', 2);
+INSERT INTO pack_interactive_02_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-studio', 'shard', 'score', 3);
+INSERT INTO pack_interactive_02_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-studio', 'ranking', 'segment', 4);
+INSERT INTO pack_interactive_02_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-studio', 'crawler', 'hydrate', 5);
+INSERT INTO pack_interactive_02_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-studio', 'corpus', 'stitch', 6);
+INSERT INTO pack_interactive_02_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-studio', 'catalog', 'rank', 7);
+INSERT INTO pack_interactive_02_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-studio', 'segment', 'merge', 8);
+INSERT INTO pack_interactive_02_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-studio', 'shard', 'score', 9);
+INSERT INTO pack_interactive_02_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-studio', 'ranking', 'segment', 10);
+INSERT INTO pack_interactive_02_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-studio', 'crawler', 'hydrate', 11);
+INSERT INTO pack_interactive_02_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-studio', 'corpus', 'stitch', 12);
+INSERT INTO pack_interactive_02_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-studio', 'catalog', 'rank', 13);
+INSERT INTO pack_interactive_02_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-studio', 'segment', 'merge', 14);
+INSERT INTO pack_interactive_02_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-studio', 'shard', 'score', 15);
+INSERT INTO pack_interactive_02_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-studio', 'ranking', 'segment', 16);
+INSERT INTO pack_interactive_02_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-studio', 'crawler', 'hydrate', 17);
+INSERT INTO pack_interactive_02_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-studio', 'corpus', 'stitch', 1);
+INSERT INTO pack_interactive_02_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-studio', 'catalog', 'rank', 2);
+INSERT INTO pack_interactive_02_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-studio', 'segment', 'merge', 3);
+INSERT INTO pack_interactive_02_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-studio', 'shard', 'score', 4);
+INSERT INTO pack_interactive_02_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-studio', 'ranking', 'segment', 5);
+INSERT INTO pack_interactive_02_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-studio', 'crawler', 'hydrate', 6);
+INSERT INTO pack_interactive_02_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-studio', 'corpus', 'stitch', 7);
+INSERT INTO pack_interactive_02_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-studio', 'catalog', 'rank', 8);
+INSERT INTO pack_interactive_02_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-studio', 'segment', 'merge', 9);
+INSERT INTO pack_interactive_02_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-studio', 'shard', 'score', 10);
+INSERT INTO pack_interactive_02_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-studio', 'ranking', 'segment', 11);
+INSERT INTO pack_interactive_02_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-studio', 'crawler', 'hydrate', 12);
+INSERT INTO pack_interactive_02_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-studio', 'corpus', 'stitch', 13);
+INSERT INTO pack_interactive_02_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-studio', 'catalog', 'rank', 14);
+INSERT INTO pack_interactive_02_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-studio', 'segment', 'merge', 15);
+INSERT INTO pack_interactive_02_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-studio', 'shard', 'score', 16);
+INSERT INTO pack_interactive_02_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-studio', 'ranking', 'segment', 17);
+INSERT INTO pack_interactive_02_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-studio', 'crawler', 'hydrate', 1);
+INSERT INTO pack_interactive_02_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-studio', 'corpus', 'stitch', 2);
+INSERT INTO pack_interactive_02_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-studio', 'catalog', 'rank', 3);
+INSERT INTO pack_interactive_02_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-studio', 'segment', 'merge', 4);
+INSERT INTO pack_interactive_02_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-studio', 'shard', 'score', 5);
+INSERT INTO pack_interactive_02_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-studio', 'ranking', 'segment', 6);
+INSERT INTO pack_interactive_02_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-studio', 'crawler', 'hydrate', 7);
+INSERT INTO pack_interactive_02_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-studio', 'corpus', 'stitch', 8);
+INSERT INTO pack_interactive_02_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-studio', 'catalog', 'rank', 9);
+INSERT INTO pack_interactive_02_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-studio', 'segment', 'merge', 10);
+INSERT INTO pack_interactive_02_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-studio', 'shard', 'score', 11);
+INSERT INTO pack_interactive_02_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-studio', 'ranking', 'segment', 12);
+INSERT INTO pack_interactive_02_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-studio', 'crawler', 'hydrate', 13);
+INSERT INTO pack_interactive_02_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-studio', 'corpus', 'stitch', 14);
+INSERT INTO pack_interactive_02_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-studio', 'catalog', 'rank', 15);
+INSERT INTO pack_interactive_02_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-studio', 'segment', 'merge', 16);
+INSERT INTO pack_interactive_02_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-studio', 'shard', 'score', 17);
+INSERT INTO pack_interactive_02_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-studio', 'ranking', 'segment', 1);
+INSERT INTO pack_interactive_02_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-studio', 'crawler', 'hydrate', 2);
+INSERT INTO pack_interactive_02_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-studio', 'corpus', 'stitch', 3);
+INSERT INTO pack_interactive_02_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-studio', 'catalog', 'rank', 4);
+INSERT INTO pack_interactive_02_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-studio', 'segment', 'merge', 5);
+INSERT INTO pack_interactive_02_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-studio', 'shard', 'score', 6);
+INSERT INTO pack_interactive_02_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-studio', 'ranking', 'segment', 7);
+INSERT INTO pack_interactive_02_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-studio', 'crawler', 'hydrate', 8);
+INSERT INTO pack_interactive_02_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-studio', 'corpus', 'stitch', 9);
+INSERT INTO pack_interactive_02_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-studio', 'catalog', 'rank', 10);
+INSERT INTO pack_interactive_02_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-studio', 'segment', 'merge', 11);
+INSERT INTO pack_interactive_02_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-studio', 'shard', 'score', 12);
+INSERT INTO pack_interactive_02_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-studio', 'ranking', 'segment', 13);
+INSERT INTO pack_interactive_02_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-studio', 'crawler', 'hydrate', 14);
+INSERT INTO pack_interactive_02_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-studio', 'corpus', 'stitch', 15);
+INSERT INTO pack_interactive_02_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-studio', 'catalog', 'rank', 16);
+INSERT INTO pack_interactive_02_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-studio', 'segment', 'merge', 17);
+INSERT INTO pack_interactive_02_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-studio', 'shard', 'score', 1);
+INSERT INTO pack_interactive_02_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-studio', 'ranking', 'segment', 2);
+INSERT INTO pack_interactive_02_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-studio', 'crawler', 'hydrate', 3);
+INSERT INTO pack_interactive_02_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-studio', 'corpus', 'stitch', 4);
+INSERT INTO pack_interactive_02_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-studio', 'catalog', 'rank', 5);
+INSERT INTO pack_interactive_02_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-studio', 'segment', 'merge', 6);
+INSERT INTO pack_interactive_02_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-studio', 'shard', 'score', 7);
+INSERT INTO pack_interactive_02_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-studio', 'ranking', 'segment', 8);
+INSERT INTO pack_interactive_02_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-studio', 'crawler', 'hydrate', 9);
+INSERT INTO pack_interactive_02_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-studio', 'corpus', 'stitch', 10);
+INSERT INTO pack_interactive_02_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-studio', 'catalog', 'rank', 11);
+INSERT INTO pack_interactive_02_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-studio', 'segment', 'merge', 12);

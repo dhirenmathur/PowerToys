@@ -1,0 +1,205 @@
+{
+  "packId": "connector-06-harvest-bridge",
+  "rules": [
+    {
+      "id": "connector-06-harvest-bridge-00-000",
+      "handler": "SyntheticScale.SearchIndexing.Connector06HarvestBridge.Services.CrawlerService00",
+      "strategy": "SyntheticScale.SearchIndexing.Connector06HarvestBridge.Strategies.CrawlerStrategy00",
+      "action": "hydrate",
+      "priority": 1,
+      "enabled": false
+    },
+    {
+      "id": "connector-06-harvest-bridge-00-001",
+      "handler": "SyntheticScale.SearchIndexing.Connector06HarvestBridge.Services.CorpusService01",
+      "strategy": "SyntheticScale.SearchIndexing.Connector06HarvestBridge.Strategies.CorpusStrategy01",
+      "action": "stitch",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "connector-06-harvest-bridge-00-002",
+      "handler": "SyntheticScale.SearchIndexing.Connector06HarvestBridge.Services.GraphService02",
+      "strategy": "SyntheticScale.SearchIndexing.Connector06HarvestBridge.Strategies.GraphStrategy02",
+      "action": "prune",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "connector-06-harvest-bridge-00-003",
+      "handler": "SyntheticScale.SearchIndexing.Connector06HarvestBridge.Services.SignalService03",
+      "strategy": "SyntheticScale.SearchIndexing.Connector06HarvestBridge.Strategies.SignalStrategy03",
+      "action": "crawl",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "connector-06-harvest-bridge-00-004",
+      "handler": "SyntheticScale.SearchIndexing.Connector06HarvestBridge.Services.SnapshotService04",
+      "strategy": "SyntheticScale.SearchIndexing.Connector06HarvestBridge.Strategies.SnapshotStrategy04",
+      "action": "rank",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "connector-06-harvest-bridge-00-005",
+      "handler": "SyntheticScale.SearchIndexing.Connector06HarvestBridge.Services.MergeService05",
+      "strategy": "SyntheticScale.SearchIndexing.Connector06HarvestBridge.Strategies.MergeStrategy05",
+      "action": "merge",
+      "priority": 6,
+      "enabled": false
+    },
+    {
+      "id": "connector-06-harvest-bridge-00-006",
+      "handler": "SyntheticScale.SearchIndexing.Connector06HarvestBridge.Services.CrawlerService06",
+      "strategy": "SyntheticScale.SearchIndexing.Connector06HarvestBridge.Strategies.CrawlerStrategy06",
+      "action": "hydrate",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "connector-06-harvest-bridge-00-007",
+      "handler": "SyntheticScale.SearchIndexing.Connector06HarvestBridge.Services.CorpusService07",
+      "strategy": "SyntheticScale.SearchIndexing.Connector06HarvestBridge.Strategies.CorpusStrategy07",
+      "action": "stitch",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "connector-06-harvest-bridge-00-008",
+      "handler": "SyntheticScale.SearchIndexing.Connector06HarvestBridge.Services.GraphService08",
+      "strategy": "SyntheticScale.SearchIndexing.Connector06HarvestBridge.Strategies.GraphStrategy08",
+      "action": "prune",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "connector-06-harvest-bridge-00-009",
+      "handler": "SyntheticScale.SearchIndexing.Connector06HarvestBridge.Services.SignalService09",
+      "strategy": "SyntheticScale.SearchIndexing.Connector06HarvestBridge.Strategies.SignalStrategy09",
+      "action": "crawl",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "connector-06-harvest-bridge-00-010",
+      "handler": "SyntheticScale.SearchIndexing.Connector06HarvestBridge.Services.SnapshotService10",
+      "strategy": "SyntheticScale.SearchIndexing.Connector06HarvestBridge.Strategies.SnapshotStrategy10",
+      "action": "rank",
+      "priority": 4,
+      "enabled": false
+    },
+    {
+      "id": "connector-06-harvest-bridge-00-011",
+      "handler": "SyntheticScale.SearchIndexing.Connector06HarvestBridge.Services.MergeService11",
+      "strategy": "SyntheticScale.SearchIndexing.Connector06HarvestBridge.Strategies.MergeStrategy11",
+      "action": "merge",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "connector-06-harvest-bridge-00-012",
+      "handler": "SyntheticScale.SearchIndexing.Connector06HarvestBridge.Services.CrawlerService12",
+      "strategy": "SyntheticScale.SearchIndexing.Connector06HarvestBridge.Strategies.CrawlerStrategy12",
+      "action": "hydrate",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "connector-06-harvest-bridge-00-013",
+      "handler": "SyntheticScale.SearchIndexing.Connector06HarvestBridge.Services.CorpusService13",
+      "strategy": "SyntheticScale.SearchIndexing.Connector06HarvestBridge.Strategies.CorpusStrategy13",
+      "action": "stitch",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "connector-06-harvest-bridge-00-014",
+      "handler": "SyntheticScale.SearchIndexing.Connector06HarvestBridge.Services.GraphService14",
+      "strategy": "SyntheticScale.SearchIndexing.Connector06HarvestBridge.Strategies.GraphStrategy14",
+      "action": "prune",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "connector-06-harvest-bridge-00-015",
+      "handler": "SyntheticScale.SearchIndexing.Connector06HarvestBridge.Services.SignalService15",
+      "strategy": "SyntheticScale.SearchIndexing.Connector06HarvestBridge.Strategies.SignalStrategy15",
+      "action": "crawl",
+      "priority": 2,
+      "enabled": false
+    },
+    {
+      "id": "connector-06-harvest-bridge-00-016",
+      "handler": "SyntheticScale.SearchIndexing.Connector06HarvestBridge.Services.SnapshotService16",
+      "strategy": "SyntheticScale.SearchIndexing.Connector06HarvestBridge.Strategies.SnapshotStrategy16",
+      "action": "rank",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "connector-06-harvest-bridge-00-017",
+      "handler": "SyntheticScale.SearchIndexing.Connector06HarvestBridge.Services.MergeService17",
+      "strategy": "SyntheticScale.SearchIndexing.Connector06HarvestBridge.Strategies.MergeStrategy17",
+      "action": "merge",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "connector-06-harvest-bridge-00-018",
+      "handler": "SyntheticScale.SearchIndexing.Connector06HarvestBridge.Services.CrawlerService18",
+      "strategy": "SyntheticScale.SearchIndexing.Connector06HarvestBridge.Strategies.CrawlerStrategy18",
+      "action": "hydrate",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "connector-06-harvest-bridge-00-019",
+      "handler": "SyntheticScale.SearchIndexing.Connector06HarvestBridge.Services.CorpusService19",
+      "strategy": "SyntheticScale.SearchIndexing.Connector06HarvestBridge.Strategies.CorpusStrategy19",
+      "action": "stitch",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "connector-06-harvest-bridge-00-020",
+      "handler": "SyntheticScale.SearchIndexing.Connector06HarvestBridge.Services.GraphService20",
+      "strategy": "SyntheticScale.SearchIndexing.Connector06HarvestBridge.Strategies.GraphStrategy20",
+      "action": "prune",
+      "priority": 7,
+      "enabled": false
+    },
+    {
+      "id": "connector-06-harvest-bridge-00-021",
+      "handler": "SyntheticScale.SearchIndexing.Connector06HarvestBridge.Services.SignalService21",
+      "strategy": "SyntheticScale.SearchIndexing.Connector06HarvestBridge.Strategies.SignalStrategy21",
+      "action": "crawl",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "connector-06-harvest-bridge-00-022",
+      "handler": "SyntheticScale.SearchIndexing.Connector06HarvestBridge.Services.SnapshotService22",
+      "strategy": "SyntheticScale.SearchIndexing.Connector06HarvestBridge.Strategies.SnapshotStrategy22",
+      "action": "rank",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "connector-06-harvest-bridge-00-023",
+      "handler": "SyntheticScale.SearchIndexing.Connector06HarvestBridge.Services.MergeService23",
+      "strategy": "SyntheticScale.SearchIndexing.Connector06HarvestBridge.Strategies.MergeStrategy23",
+      "action": "merge",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "connector-06-harvest-bridge-00-024",
+      "handler": "SyntheticScale.SearchIndexing.Connector06HarvestBridge.Services.CrawlerService24",
+      "strategy": "SyntheticScale.SearchIndexing.Connector06HarvestBridge.Strategies.CrawlerStrategy24",
+      "action": "hydrate",
+      "priority": 4,
+      "enabled": true
+    }
+  ]
+}

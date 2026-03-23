@@ -1,0 +1,119 @@
+{
+  "contract": "PackManifest",
+  "schemaVersion": "1.0",
+  "suite": "SearchIndexing",
+  "packId": "toolchain-03-schema-assembler",
+  "displayName": "Toolchain 03 Schema Assembler",
+  "description": "Toolchain 03 Schema Assembler handles indexing, catalog fusion, ranking, and graph-driven retrieval flows centered on segment, shard, ranking.",
+  "archetype": "ToolchainPack",
+  "integrationMode": "isolated",
+  "sizeBudget": {
+    "targetFiles": 320,
+    "targetLines": 150000
+  },
+  "domainNouns": [
+    "Segment",
+    "Shard",
+    "Ranking",
+    "Crawler",
+    "Corpus",
+    "Graph"
+  ],
+  "behaviors": [
+    "merge",
+    "score",
+    "segment",
+    "hydrate",
+    "stitch",
+    "prune"
+  ],
+  "inheritanceTree": {
+    "csharp": [
+      "PackAgentBase<TContext, TResult>",
+      "ExecutionCoordinatorBase",
+      "PipelineStrategyBase<TState>"
+    ],
+    "native": [
+      "pack_runtime_state",
+      "pack_provider_vtable",
+      "pack_module_adapter"
+    ]
+  },
+  "settings": [
+    {
+      "name": "segmentPolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how segment data is processed during merge flows."
+    },
+    {
+      "name": "shardPolicy",
+      "type": "int",
+      "default": 13,
+      "description": "Controls how shard data is processed during score flows."
+    },
+    {
+      "name": "rankingPolicy",
+      "type": "string",
+      "default": "ranking",
+      "description": "Controls how ranking data is processed during segment flows."
+    },
+    {
+      "name": "crawlerPolicy",
+      "type": "enum",
+      "default": "CrawlerMode",
+      "description": "Controls how crawler data is processed during hydrate flows."
+    },
+    {
+      "name": "corpusPolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how corpus data is processed during stitch flows."
+    },
+    {
+      "name": "graphPolicy",
+      "type": "int",
+      "default": 17,
+      "description": "Controls how graph data is processed during prune flows."
+    }
+  ],
+  "resources": [
+    "SegmentResource",
+    "ShardResource",
+    "RankingResource",
+    "CrawlerResource",
+    "CorpusResource",
+    "GraphResource"
+  ],
+  "dependencies": [
+    "searchindexing.shared.contracts",
+    "searchindexing.shared.telemetry",
+    "toolchain-02-audit-toolkit"
+  ],
+  "tests": [
+    "Validate segment reconciliation under merge flows",
+    "Validate shard reconciliation under score flows",
+    "Validate ranking reconciliation under segment flows",
+    "Validate crawler reconciliation under hydrate flows"
+  ],
+  "schemas": [
+    "SegmentSchema",
+    "ShardSchema",
+    "RankingSchema",
+    "CrawlerSchema"
+  ],
+  "generatedArtifacts": {
+    "expectedFiles": 320,
+    "targetLines": 150000,
+    "templateRef": "templates/ToolchainPack.template.json",
+    "graphStressors": [
+      "duplicate-type-names",
+      "partial-classes",
+      "generic-repositories",
+      "xaml-code-behind",
+      "com-style-idl",
+      "schema-to-code-links",
+      "test-production-mirror"
+    ]
+  }
+}

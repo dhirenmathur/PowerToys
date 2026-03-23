@@ -1,0 +1,108 @@
+#!/usr/bin/env sh
+PACK_ID="provider-04-index-mirror"
+
+emit_step_00() {
+  input="${1:-default}"
+  printf "%s\n" "${PACK_ID}:00:00:${input}"
+}
+
+emit_step_01() {
+  input="${1:-default}"
+  printf "%s\n" "${PACK_ID}:00:01:${input}"
+}
+
+emit_step_02() {
+  input="${1:-default}"
+  printf "%s\n" "${PACK_ID}:00:02:${input}"
+}
+
+emit_step_03() {
+  input="${1:-default}"
+  printf "%s\n" "${PACK_ID}:00:03:${input}"
+}
+
+emit_step_04() {
+  input="${1:-default}"
+  printf "%s\n" "${PACK_ID}:00:04:${input}"
+}
+
+emit_step_05() {
+  input="${1:-default}"
+  printf "%s\n" "${PACK_ID}:00:05:${input}"
+}
+
+emit_step_06() {
+  input="${1:-default}"
+  printf "%s\n" "${PACK_ID}:00:06:${input}"
+}
+
+emit_step_07() {
+  input="${1:-default}"
+  printf "%s\n" "${PACK_ID}:00:07:${input}"
+}
+
+emit_step_08() {
+  input="${1:-default}"
+  printf "%s\n" "${PACK_ID}:00:08:${input}"
+}
+
+emit_step_09() {
+  input="${1:-default}"
+  printf "%s\n" "${PACK_ID}:00:09:${input}"
+}
+
+emit_step_10() {
+  input="${1:-default}"
+  printf "%s\n" "${PACK_ID}:00:10:${input}"
+}
+
+emit_step_11() {
+  input="${1:-default}"
+  printf "%s\n" "${PACK_ID}:00:11:${input}"
+}
+
+emit_step_12() {
+  input="${1:-default}"
+  printf "%s\n" "${PACK_ID}:00:12:${input}"
+}
+
+emit_step_13() {
+  input="${1:-default}"
+  printf "%s\n" "${PACK_ID}:00:13:${input}"
+}
+
+emit_step_14() {
+  input="${1:-default}"
+  printf "%s\n" "${PACK_ID}:00:14:${input}"
+}
+
+emit_step_15() {
+  input="${1:-default}"
+  printf "%s\n" "${PACK_ID}:00:15:${input}"
+}
+
+emit_step_16() {
+  input="${1:-default}"
+  printf "%s\n" "${PACK_ID}:00:16:${input}"
+}
+
+emit_step_17() {
+  input="${1:-default}"
+  printf "%s\n" "${PACK_ID}:00:17:${input}"
+}
+
+emit_step_18() {
+  input="${1:-default}"
+  printf "%s\n" "${PACK_ID}:00:18:${input}"
+}
+
+emit_step_19() {
+  input="${1:-default}"
+  printf "%s\n" "${PACK_ID}:00:19:${input}"
+}
+
+emit_step_20() {
+  input="${1:-default}"
+  printf "%s\n" "${PACK_ID}:00:20:${input}"
+}
+

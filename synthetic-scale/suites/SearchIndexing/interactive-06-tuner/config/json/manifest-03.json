@@ -1,0 +1,117 @@
+{
+  "packId": "interactive-06-tuner",
+  "rules": [
+    {
+      "id": "interactive-06-tuner-03-000",
+      "handler": "SyntheticScale.SearchIndexing.Interactive06Tuner.Services.CrawlerService00",
+      "strategy": "SyntheticScale.SearchIndexing.Interactive06Tuner.Strategies.CrawlerStrategy00",
+      "action": "hydrate",
+      "priority": 1,
+      "enabled": false
+    },
+    {
+      "id": "interactive-06-tuner-03-001",
+      "handler": "SyntheticScale.SearchIndexing.Interactive06Tuner.Services.CorpusService01",
+      "strategy": "SyntheticScale.SearchIndexing.Interactive06Tuner.Strategies.CorpusStrategy01",
+      "action": "stitch",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "interactive-06-tuner-03-002",
+      "handler": "SyntheticScale.SearchIndexing.Interactive06Tuner.Services.GraphService02",
+      "strategy": "SyntheticScale.SearchIndexing.Interactive06Tuner.Strategies.GraphStrategy02",
+      "action": "prune",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "interactive-06-tuner-03-003",
+      "handler": "SyntheticScale.SearchIndexing.Interactive06Tuner.Services.SignalService03",
+      "strategy": "SyntheticScale.SearchIndexing.Interactive06Tuner.Strategies.SignalStrategy03",
+      "action": "crawl",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "interactive-06-tuner-03-004",
+      "handler": "SyntheticScale.SearchIndexing.Interactive06Tuner.Services.SnapshotService04",
+      "strategy": "SyntheticScale.SearchIndexing.Interactive06Tuner.Strategies.SnapshotStrategy04",
+      "action": "rank",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "interactive-06-tuner-03-005",
+      "handler": "SyntheticScale.SearchIndexing.Interactive06Tuner.Services.MergeService05",
+      "strategy": "SyntheticScale.SearchIndexing.Interactive06Tuner.Strategies.MergeStrategy05",
+      "action": "merge",
+      "priority": 6,
+      "enabled": false
+    },
+    {
+      "id": "interactive-06-tuner-03-006",
+      "handler": "SyntheticScale.SearchIndexing.Interactive06Tuner.Services.CrawlerService06",
+      "strategy": "SyntheticScale.SearchIndexing.Interactive06Tuner.Strategies.CrawlerStrategy06",
+      "action": "hydrate",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "interactive-06-tuner-03-007",
+      "handler": "SyntheticScale.SearchIndexing.Interactive06Tuner.Services.CorpusService07",
+      "strategy": "SyntheticScale.SearchIndexing.Interactive06Tuner.Strategies.CorpusStrategy07",
+      "action": "stitch",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "interactive-06-tuner-03-008",
+      "handler": "SyntheticScale.SearchIndexing.Interactive06Tuner.Services.GraphService08",
+      "strategy": "SyntheticScale.SearchIndexing.Interactive06Tuner.Strategies.GraphStrategy08",
+      "action": "prune",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "interactive-06-tuner-03-009",
+      "handler": "SyntheticScale.SearchIndexing.Interactive06Tuner.Services.SignalService09",
+      "strategy": "SyntheticScale.SearchIndexing.Interactive06Tuner.Strategies.SignalStrategy09",
+      "action": "crawl",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "interactive-06-tuner-03-010",
+      "handler": "SyntheticScale.SearchIndexing.Interactive06Tuner.Services.SnapshotService10",
+      "strategy": "SyntheticScale.SearchIndexing.Interactive06Tuner.Strategies.SnapshotStrategy10",
+      "action": "rank",
+      "priority": 4,
+      "enabled": false
+    },
+    {
+      "id": "interactive-06-tuner-03-011",
+      "handler": "SyntheticScale.SearchIndexing.Interactive06Tuner.Services.MergeService11",
+      "strategy": "SyntheticScale.SearchIndexing.Interactive06Tuner.Strategies.MergeStrategy11",
+      "action": "merge",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "interactive-06-tuner-03-012",
+      "handler": "SyntheticScale.SearchIndexing.Interactive06Tuner.Services.CrawlerService12",
+      "strategy": "SyntheticScale.SearchIndexing.Interactive06Tuner.Strategies.CrawlerStrategy12",
+      "action": "hydrate",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "interactive-06-tuner-03-013",
+      "handler": "SyntheticScale.SearchIndexing.Interactive06Tuner.Services.CorpusService13",
+      "strategy": "SyntheticScale.SearchIndexing.Interactive06Tuner.Strategies.CorpusStrategy13",
+      "action": "stitch",
+      "priority": 7,
+      "enabled": true
+    }
+  ]
+}

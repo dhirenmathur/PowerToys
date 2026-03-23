@@ -1,0 +1,205 @@
+{
+  "packId": "connector-03-bridge-broker",
+  "rules": [
+    {
+      "id": "connector-03-bridge-broker-05-000",
+      "handler": "SyntheticScale.SearchIndexing.Connector03BridgeBroker.Services.SegmentService00",
+      "strategy": "SyntheticScale.SearchIndexing.Connector03BridgeBroker.Strategies.SegmentStrategy00",
+      "action": "merge",
+      "priority": 1,
+      "enabled": false
+    },
+    {
+      "id": "connector-03-bridge-broker-05-001",
+      "handler": "SyntheticScale.SearchIndexing.Connector03BridgeBroker.Services.ShardService01",
+      "strategy": "SyntheticScale.SearchIndexing.Connector03BridgeBroker.Strategies.ShardStrategy01",
+      "action": "score",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "connector-03-bridge-broker-05-002",
+      "handler": "SyntheticScale.SearchIndexing.Connector03BridgeBroker.Services.RankingService02",
+      "strategy": "SyntheticScale.SearchIndexing.Connector03BridgeBroker.Strategies.RankingStrategy02",
+      "action": "segment",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "connector-03-bridge-broker-05-003",
+      "handler": "SyntheticScale.SearchIndexing.Connector03BridgeBroker.Services.CrawlerService03",
+      "strategy": "SyntheticScale.SearchIndexing.Connector03BridgeBroker.Strategies.CrawlerStrategy03",
+      "action": "hydrate",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "connector-03-bridge-broker-05-004",
+      "handler": "SyntheticScale.SearchIndexing.Connector03BridgeBroker.Services.CorpusService04",
+      "strategy": "SyntheticScale.SearchIndexing.Connector03BridgeBroker.Strategies.CorpusStrategy04",
+      "action": "stitch",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "connector-03-bridge-broker-05-005",
+      "handler": "SyntheticScale.SearchIndexing.Connector03BridgeBroker.Services.GraphService05",
+      "strategy": "SyntheticScale.SearchIndexing.Connector03BridgeBroker.Strategies.GraphStrategy05",
+      "action": "prune",
+      "priority": 6,
+      "enabled": false
+    },
+    {
+      "id": "connector-03-bridge-broker-05-006",
+      "handler": "SyntheticScale.SearchIndexing.Connector03BridgeBroker.Services.SegmentService06",
+      "strategy": "SyntheticScale.SearchIndexing.Connector03BridgeBroker.Strategies.SegmentStrategy06",
+      "action": "merge",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "connector-03-bridge-broker-05-007",
+      "handler": "SyntheticScale.SearchIndexing.Connector03BridgeBroker.Services.ShardService07",
+      "strategy": "SyntheticScale.SearchIndexing.Connector03BridgeBroker.Strategies.ShardStrategy07",
+      "action": "score",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "connector-03-bridge-broker-05-008",
+      "handler": "SyntheticScale.SearchIndexing.Connector03BridgeBroker.Services.RankingService08",
+      "strategy": "SyntheticScale.SearchIndexing.Connector03BridgeBroker.Strategies.RankingStrategy08",
+      "action": "segment",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "connector-03-bridge-broker-05-009",
+      "handler": "SyntheticScale.SearchIndexing.Connector03BridgeBroker.Services.CrawlerService09",
+      "strategy": "SyntheticScale.SearchIndexing.Connector03BridgeBroker.Strategies.CrawlerStrategy09",
+      "action": "hydrate",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "connector-03-bridge-broker-05-010",
+      "handler": "SyntheticScale.SearchIndexing.Connector03BridgeBroker.Services.CorpusService10",
+      "strategy": "SyntheticScale.SearchIndexing.Connector03BridgeBroker.Strategies.CorpusStrategy10",
+      "action": "stitch",
+      "priority": 4,
+      "enabled": false
+    },
+    {
+      "id": "connector-03-bridge-broker-05-011",
+      "handler": "SyntheticScale.SearchIndexing.Connector03BridgeBroker.Services.GraphService11",
+      "strategy": "SyntheticScale.SearchIndexing.Connector03BridgeBroker.Strategies.GraphStrategy11",
+      "action": "prune",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "connector-03-bridge-broker-05-012",
+      "handler": "SyntheticScale.SearchIndexing.Connector03BridgeBroker.Services.SegmentService12",
+      "strategy": "SyntheticScale.SearchIndexing.Connector03BridgeBroker.Strategies.SegmentStrategy12",
+      "action": "merge",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "connector-03-bridge-broker-05-013",
+      "handler": "SyntheticScale.SearchIndexing.Connector03BridgeBroker.Services.ShardService13",
+      "strategy": "SyntheticScale.SearchIndexing.Connector03BridgeBroker.Strategies.ShardStrategy13",
+      "action": "score",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "connector-03-bridge-broker-05-014",
+      "handler": "SyntheticScale.SearchIndexing.Connector03BridgeBroker.Services.RankingService14",
+      "strategy": "SyntheticScale.SearchIndexing.Connector03BridgeBroker.Strategies.RankingStrategy14",
+      "action": "segment",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "connector-03-bridge-broker-05-015",
+      "handler": "SyntheticScale.SearchIndexing.Connector03BridgeBroker.Services.CrawlerService15",
+      "strategy": "SyntheticScale.SearchIndexing.Connector03BridgeBroker.Strategies.CrawlerStrategy15",
+      "action": "hydrate",
+      "priority": 2,
+      "enabled": false
+    },
+    {
+      "id": "connector-03-bridge-broker-05-016",
+      "handler": "SyntheticScale.SearchIndexing.Connector03BridgeBroker.Services.CorpusService16",
+      "strategy": "SyntheticScale.SearchIndexing.Connector03BridgeBroker.Strategies.CorpusStrategy16",
+      "action": "stitch",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "connector-03-bridge-broker-05-017",
+      "handler": "SyntheticScale.SearchIndexing.Connector03BridgeBroker.Services.GraphService17",
+      "strategy": "SyntheticScale.SearchIndexing.Connector03BridgeBroker.Strategies.GraphStrategy17",
+      "action": "prune",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "connector-03-bridge-broker-05-018",
+      "handler": "SyntheticScale.SearchIndexing.Connector03BridgeBroker.Services.SegmentService18",
+      "strategy": "SyntheticScale.SearchIndexing.Connector03BridgeBroker.Strategies.SegmentStrategy18",
+      "action": "merge",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "connector-03-bridge-broker-05-019",
+      "handler": "SyntheticScale.SearchIndexing.Connector03BridgeBroker.Services.ShardService19",
+      "strategy": "SyntheticScale.SearchIndexing.Connector03BridgeBroker.Strategies.ShardStrategy19",
+      "action": "score",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "connector-03-bridge-broker-05-020",
+      "handler": "SyntheticScale.SearchIndexing.Connector03BridgeBroker.Services.RankingService20",
+      "strategy": "SyntheticScale.SearchIndexing.Connector03BridgeBroker.Strategies.RankingStrategy20",
+      "action": "segment",
+      "priority": 7,
+      "enabled": false
+    },
+    {
+      "id": "connector-03-bridge-broker-05-021",
+      "handler": "SyntheticScale.SearchIndexing.Connector03BridgeBroker.Services.CrawlerService21",
+      "strategy": "SyntheticScale.SearchIndexing.Connector03BridgeBroker.Strategies.CrawlerStrategy21",
+      "action": "hydrate",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "connector-03-bridge-broker-05-022",
+      "handler": "SyntheticScale.SearchIndexing.Connector03BridgeBroker.Services.CorpusService22",
+      "strategy": "SyntheticScale.SearchIndexing.Connector03BridgeBroker.Strategies.CorpusStrategy22",
+      "action": "stitch",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "connector-03-bridge-broker-05-023",
+      "handler": "SyntheticScale.SearchIndexing.Connector03BridgeBroker.Services.GraphService23",
+      "strategy": "SyntheticScale.SearchIndexing.Connector03BridgeBroker.Strategies.GraphStrategy23",
+      "action": "prune",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "connector-03-bridge-broker-05-024",
+      "handler": "SyntheticScale.SearchIndexing.Connector03BridgeBroker.Services.SegmentService24",
+      "strategy": "SyntheticScale.SearchIndexing.Connector03BridgeBroker.Strategies.SegmentStrategy24",
+      "action": "merge",
+      "priority": 4,
+      "enabled": true
+    }
+  ]
+}

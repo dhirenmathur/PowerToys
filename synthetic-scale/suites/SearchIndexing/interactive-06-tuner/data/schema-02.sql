@@ -1,0 +1,88 @@
+CREATE TABLE IF NOT EXISTS pack_interactive_06_tuner_02 (
+    id INTEGER PRIMARY KEY,
+    pack_id TEXT NOT NULL,
+    noun TEXT NOT NULL,
+    verb TEXT NOT NULL,
+    weight INTEGER NOT NULL
+);
+
+INSERT INTO pack_interactive_06_tuner_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-tuner', 'crawler', 'hydrate', 1);
+INSERT INTO pack_interactive_06_tuner_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-tuner', 'corpus', 'stitch', 2);
+INSERT INTO pack_interactive_06_tuner_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-tuner', 'graph', 'prune', 3);
+INSERT INTO pack_interactive_06_tuner_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-tuner', 'signal', 'crawl', 4);
+INSERT INTO pack_interactive_06_tuner_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-tuner', 'snapshot', 'rank', 5);
+INSERT INTO pack_interactive_06_tuner_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-tuner', 'merge', 'merge', 6);
+INSERT INTO pack_interactive_06_tuner_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-tuner', 'crawler', 'hydrate', 7);
+INSERT INTO pack_interactive_06_tuner_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-tuner', 'corpus', 'stitch', 8);
+INSERT INTO pack_interactive_06_tuner_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-tuner', 'graph', 'prune', 9);
+INSERT INTO pack_interactive_06_tuner_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-tuner', 'signal', 'crawl', 10);
+INSERT INTO pack_interactive_06_tuner_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-tuner', 'snapshot', 'rank', 11);
+INSERT INTO pack_interactive_06_tuner_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-tuner', 'merge', 'merge', 12);
+INSERT INTO pack_interactive_06_tuner_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-tuner', 'crawler', 'hydrate', 13);
+INSERT INTO pack_interactive_06_tuner_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-tuner', 'corpus', 'stitch', 14);
+INSERT INTO pack_interactive_06_tuner_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-tuner', 'graph', 'prune', 15);
+INSERT INTO pack_interactive_06_tuner_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-tuner', 'signal', 'crawl', 16);
+INSERT INTO pack_interactive_06_tuner_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-tuner', 'snapshot', 'rank', 17);
+INSERT INTO pack_interactive_06_tuner_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-tuner', 'merge', 'merge', 1);
+INSERT INTO pack_interactive_06_tuner_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-tuner', 'crawler', 'hydrate', 2);
+INSERT INTO pack_interactive_06_tuner_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-tuner', 'corpus', 'stitch', 3);
+INSERT INTO pack_interactive_06_tuner_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-tuner', 'graph', 'prune', 4);
+INSERT INTO pack_interactive_06_tuner_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-tuner', 'signal', 'crawl', 5);
+INSERT INTO pack_interactive_06_tuner_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-tuner', 'snapshot', 'rank', 6);
+INSERT INTO pack_interactive_06_tuner_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-tuner', 'merge', 'merge', 7);
+INSERT INTO pack_interactive_06_tuner_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-tuner', 'crawler', 'hydrate', 8);
+INSERT INTO pack_interactive_06_tuner_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-tuner', 'corpus', 'stitch', 9);
+INSERT INTO pack_interactive_06_tuner_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-tuner', 'graph', 'prune', 10);
+INSERT INTO pack_interactive_06_tuner_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-tuner', 'signal', 'crawl', 11);
+INSERT INTO pack_interactive_06_tuner_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-tuner', 'snapshot', 'rank', 12);
+INSERT INTO pack_interactive_06_tuner_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-tuner', 'merge', 'merge', 13);
+INSERT INTO pack_interactive_06_tuner_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-tuner', 'crawler', 'hydrate', 14);
+INSERT INTO pack_interactive_06_tuner_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-tuner', 'corpus', 'stitch', 15);
+INSERT INTO pack_interactive_06_tuner_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-tuner', 'graph', 'prune', 16);
+INSERT INTO pack_interactive_06_tuner_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-tuner', 'signal', 'crawl', 17);
+INSERT INTO pack_interactive_06_tuner_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-tuner', 'snapshot', 'rank', 1);
+INSERT INTO pack_interactive_06_tuner_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-tuner', 'merge', 'merge', 2);
+INSERT INTO pack_interactive_06_tuner_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-tuner', 'crawler', 'hydrate', 3);
+INSERT INTO pack_interactive_06_tuner_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-tuner', 'corpus', 'stitch', 4);
+INSERT INTO pack_interactive_06_tuner_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-tuner', 'graph', 'prune', 5);
+INSERT INTO pack_interactive_06_tuner_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-tuner', 'signal', 'crawl', 6);
+INSERT INTO pack_interactive_06_tuner_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-tuner', 'snapshot', 'rank', 7);
+INSERT INTO pack_interactive_06_tuner_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-tuner', 'merge', 'merge', 8);
+INSERT INTO pack_interactive_06_tuner_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-tuner', 'crawler', 'hydrate', 9);
+INSERT INTO pack_interactive_06_tuner_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-tuner', 'corpus', 'stitch', 10);
+INSERT INTO pack_interactive_06_tuner_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-tuner', 'graph', 'prune', 11);
+INSERT INTO pack_interactive_06_tuner_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-tuner', 'signal', 'crawl', 12);
+INSERT INTO pack_interactive_06_tuner_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-tuner', 'snapshot', 'rank', 13);
+INSERT INTO pack_interactive_06_tuner_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-tuner', 'merge', 'merge', 14);
+INSERT INTO pack_interactive_06_tuner_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-tuner', 'crawler', 'hydrate', 15);
+INSERT INTO pack_interactive_06_tuner_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-tuner', 'corpus', 'stitch', 16);
+INSERT INTO pack_interactive_06_tuner_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-tuner', 'graph', 'prune', 17);
+INSERT INTO pack_interactive_06_tuner_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-tuner', 'signal', 'crawl', 1);
+INSERT INTO pack_interactive_06_tuner_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-tuner', 'snapshot', 'rank', 2);
+INSERT INTO pack_interactive_06_tuner_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-tuner', 'merge', 'merge', 3);
+INSERT INTO pack_interactive_06_tuner_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-tuner', 'crawler', 'hydrate', 4);
+INSERT INTO pack_interactive_06_tuner_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-tuner', 'corpus', 'stitch', 5);
+INSERT INTO pack_interactive_06_tuner_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-tuner', 'graph', 'prune', 6);
+INSERT INTO pack_interactive_06_tuner_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-tuner', 'signal', 'crawl', 7);
+INSERT INTO pack_interactive_06_tuner_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-tuner', 'snapshot', 'rank', 8);
+INSERT INTO pack_interactive_06_tuner_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-tuner', 'merge', 'merge', 9);
+INSERT INTO pack_interactive_06_tuner_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-tuner', 'crawler', 'hydrate', 10);
+INSERT INTO pack_interactive_06_tuner_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-tuner', 'corpus', 'stitch', 11);
+INSERT INTO pack_interactive_06_tuner_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-tuner', 'graph', 'prune', 12);
+INSERT INTO pack_interactive_06_tuner_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-tuner', 'signal', 'crawl', 13);
+INSERT INTO pack_interactive_06_tuner_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-tuner', 'snapshot', 'rank', 14);
+INSERT INTO pack_interactive_06_tuner_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-tuner', 'merge', 'merge', 15);
+INSERT INTO pack_interactive_06_tuner_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-tuner', 'crawler', 'hydrate', 16);
+INSERT INTO pack_interactive_06_tuner_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-tuner', 'corpus', 'stitch', 17);
+INSERT INTO pack_interactive_06_tuner_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-tuner', 'graph', 'prune', 1);
+INSERT INTO pack_interactive_06_tuner_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-tuner', 'signal', 'crawl', 2);
+INSERT INTO pack_interactive_06_tuner_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-tuner', 'snapshot', 'rank', 3);
+INSERT INTO pack_interactive_06_tuner_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-tuner', 'merge', 'merge', 4);
+INSERT INTO pack_interactive_06_tuner_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-tuner', 'crawler', 'hydrate', 5);
+INSERT INTO pack_interactive_06_tuner_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-tuner', 'corpus', 'stitch', 6);
+INSERT INTO pack_interactive_06_tuner_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-tuner', 'graph', 'prune', 7);
+INSERT INTO pack_interactive_06_tuner_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-tuner', 'signal', 'crawl', 8);
+INSERT INTO pack_interactive_06_tuner_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-tuner', 'snapshot', 'rank', 9);
+INSERT INTO pack_interactive_06_tuner_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-tuner', 'merge', 'merge', 10);
+INSERT INTO pack_interactive_06_tuner_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-tuner', 'crawler', 'hydrate', 11);
+INSERT INTO pack_interactive_06_tuner_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-tuner', 'corpus', 'stitch', 12);

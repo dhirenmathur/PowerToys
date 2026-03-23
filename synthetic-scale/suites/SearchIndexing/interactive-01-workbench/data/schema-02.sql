@@ -1,0 +1,88 @@
+CREATE TABLE IF NOT EXISTS pack_interactive_01_workbench_02 (
+    id INTEGER PRIMARY KEY,
+    pack_id TEXT NOT NULL,
+    noun TEXT NOT NULL,
+    verb TEXT NOT NULL,
+    weight INTEGER NOT NULL
+);
+
+INSERT INTO pack_interactive_01_workbench_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-workbench', 'query', 'crawl', 1);
+INSERT INTO pack_interactive_01_workbench_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-workbench', 'catalog', 'rank', 2);
+INSERT INTO pack_interactive_01_workbench_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-workbench', 'segment', 'merge', 3);
+INSERT INTO pack_interactive_01_workbench_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-workbench', 'shard', 'score', 4);
+INSERT INTO pack_interactive_01_workbench_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-workbench', 'ranking', 'segment', 5);
+INSERT INTO pack_interactive_01_workbench_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-workbench', 'crawler', 'hydrate', 6);
+INSERT INTO pack_interactive_01_workbench_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-workbench', 'query', 'crawl', 7);
+INSERT INTO pack_interactive_01_workbench_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-workbench', 'catalog', 'rank', 8);
+INSERT INTO pack_interactive_01_workbench_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-workbench', 'segment', 'merge', 9);
+INSERT INTO pack_interactive_01_workbench_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-workbench', 'shard', 'score', 10);
+INSERT INTO pack_interactive_01_workbench_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-workbench', 'ranking', 'segment', 11);
+INSERT INTO pack_interactive_01_workbench_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-workbench', 'crawler', 'hydrate', 12);
+INSERT INTO pack_interactive_01_workbench_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-workbench', 'query', 'crawl', 13);
+INSERT INTO pack_interactive_01_workbench_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-workbench', 'catalog', 'rank', 14);
+INSERT INTO pack_interactive_01_workbench_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-workbench', 'segment', 'merge', 15);
+INSERT INTO pack_interactive_01_workbench_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-workbench', 'shard', 'score', 16);
+INSERT INTO pack_interactive_01_workbench_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-workbench', 'ranking', 'segment', 17);
+INSERT INTO pack_interactive_01_workbench_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-workbench', 'crawler', 'hydrate', 1);
+INSERT INTO pack_interactive_01_workbench_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-workbench', 'query', 'crawl', 2);
+INSERT INTO pack_interactive_01_workbench_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-workbench', 'catalog', 'rank', 3);
+INSERT INTO pack_interactive_01_workbench_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-workbench', 'segment', 'merge', 4);
+INSERT INTO pack_interactive_01_workbench_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-workbench', 'shard', 'score', 5);
+INSERT INTO pack_interactive_01_workbench_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-workbench', 'ranking', 'segment', 6);
+INSERT INTO pack_interactive_01_workbench_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-workbench', 'crawler', 'hydrate', 7);
+INSERT INTO pack_interactive_01_workbench_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-workbench', 'query', 'crawl', 8);
+INSERT INTO pack_interactive_01_workbench_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-workbench', 'catalog', 'rank', 9);
+INSERT INTO pack_interactive_01_workbench_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-workbench', 'segment', 'merge', 10);
+INSERT INTO pack_interactive_01_workbench_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-workbench', 'shard', 'score', 11);
+INSERT INTO pack_interactive_01_workbench_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-workbench', 'ranking', 'segment', 12);
+INSERT INTO pack_interactive_01_workbench_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-workbench', 'crawler', 'hydrate', 13);
+INSERT INTO pack_interactive_01_workbench_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-workbench', 'query', 'crawl', 14);
+INSERT INTO pack_interactive_01_workbench_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-workbench', 'catalog', 'rank', 15);
+INSERT INTO pack_interactive_01_workbench_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-workbench', 'segment', 'merge', 16);
+INSERT INTO pack_interactive_01_workbench_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-workbench', 'shard', 'score', 17);
+INSERT INTO pack_interactive_01_workbench_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-workbench', 'ranking', 'segment', 1);
+INSERT INTO pack_interactive_01_workbench_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-workbench', 'crawler', 'hydrate', 2);
+INSERT INTO pack_interactive_01_workbench_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-workbench', 'query', 'crawl', 3);
+INSERT INTO pack_interactive_01_workbench_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-workbench', 'catalog', 'rank', 4);
+INSERT INTO pack_interactive_01_workbench_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-workbench', 'segment', 'merge', 5);
+INSERT INTO pack_interactive_01_workbench_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-workbench', 'shard', 'score', 6);
+INSERT INTO pack_interactive_01_workbench_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-workbench', 'ranking', 'segment', 7);
+INSERT INTO pack_interactive_01_workbench_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-workbench', 'crawler', 'hydrate', 8);
+INSERT INTO pack_interactive_01_workbench_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-workbench', 'query', 'crawl', 9);
+INSERT INTO pack_interactive_01_workbench_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-workbench', 'catalog', 'rank', 10);
+INSERT INTO pack_interactive_01_workbench_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-workbench', 'segment', 'merge', 11);
+INSERT INTO pack_interactive_01_workbench_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-workbench', 'shard', 'score', 12);
+INSERT INTO pack_interactive_01_workbench_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-workbench', 'ranking', 'segment', 13);
+INSERT INTO pack_interactive_01_workbench_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-workbench', 'crawler', 'hydrate', 14);
+INSERT INTO pack_interactive_01_workbench_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-workbench', 'query', 'crawl', 15);
+INSERT INTO pack_interactive_01_workbench_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-workbench', 'catalog', 'rank', 16);
+INSERT INTO pack_interactive_01_workbench_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-workbench', 'segment', 'merge', 17);
+INSERT INTO pack_interactive_01_workbench_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-workbench', 'shard', 'score', 1);
+INSERT INTO pack_interactive_01_workbench_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-workbench', 'ranking', 'segment', 2);
+INSERT INTO pack_interactive_01_workbench_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-workbench', 'crawler', 'hydrate', 3);
+INSERT INTO pack_interactive_01_workbench_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-workbench', 'query', 'crawl', 4);
+INSERT INTO pack_interactive_01_workbench_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-workbench', 'catalog', 'rank', 5);
+INSERT INTO pack_interactive_01_workbench_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-workbench', 'segment', 'merge', 6);
+INSERT INTO pack_interactive_01_workbench_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-workbench', 'shard', 'score', 7);
+INSERT INTO pack_interactive_01_workbench_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-workbench', 'ranking', 'segment', 8);
+INSERT INTO pack_interactive_01_workbench_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-workbench', 'crawler', 'hydrate', 9);
+INSERT INTO pack_interactive_01_workbench_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-workbench', 'query', 'crawl', 10);
+INSERT INTO pack_interactive_01_workbench_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-workbench', 'catalog', 'rank', 11);
+INSERT INTO pack_interactive_01_workbench_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-workbench', 'segment', 'merge', 12);
+INSERT INTO pack_interactive_01_workbench_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-workbench', 'shard', 'score', 13);
+INSERT INTO pack_interactive_01_workbench_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-workbench', 'ranking', 'segment', 14);
+INSERT INTO pack_interactive_01_workbench_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-workbench', 'crawler', 'hydrate', 15);
+INSERT INTO pack_interactive_01_workbench_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-workbench', 'query', 'crawl', 16);
+INSERT INTO pack_interactive_01_workbench_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-workbench', 'catalog', 'rank', 17);
+INSERT INTO pack_interactive_01_workbench_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-workbench', 'segment', 'merge', 1);
+INSERT INTO pack_interactive_01_workbench_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-workbench', 'shard', 'score', 2);
+INSERT INTO pack_interactive_01_workbench_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-workbench', 'ranking', 'segment', 3);
+INSERT INTO pack_interactive_01_workbench_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-workbench', 'crawler', 'hydrate', 4);
+INSERT INTO pack_interactive_01_workbench_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-workbench', 'query', 'crawl', 5);
+INSERT INTO pack_interactive_01_workbench_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-workbench', 'catalog', 'rank', 6);
+INSERT INTO pack_interactive_01_workbench_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-workbench', 'segment', 'merge', 7);
+INSERT INTO pack_interactive_01_workbench_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-workbench', 'shard', 'score', 8);
+INSERT INTO pack_interactive_01_workbench_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-workbench', 'ranking', 'segment', 9);
+INSERT INTO pack_interactive_01_workbench_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-workbench', 'crawler', 'hydrate', 10);
+INSERT INTO pack_interactive_01_workbench_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-workbench', 'query', 'crawl', 11);
+INSERT INTO pack_interactive_01_workbench_02 (pack_id, noun, verb, weight) VALUES ('interactive-01-workbench', 'catalog', 'rank', 12);

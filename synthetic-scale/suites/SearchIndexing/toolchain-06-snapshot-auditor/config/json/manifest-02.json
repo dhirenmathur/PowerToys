@@ -1,0 +1,189 @@
+{
+  "packId": "toolchain-06-snapshot-auditor",
+  "rules": [
+    {
+      "id": "toolchain-06-snapshot-auditor-02-000",
+      "handler": "SyntheticScale.SearchIndexing.Toolchain06SnapshotAuditor.Services.CrawlerService00",
+      "strategy": "SyntheticScale.SearchIndexing.Toolchain06SnapshotAuditor.Strategies.CrawlerStrategy00",
+      "action": "hydrate",
+      "priority": 1,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-06-snapshot-auditor-02-001",
+      "handler": "SyntheticScale.SearchIndexing.Toolchain06SnapshotAuditor.Services.CorpusService01",
+      "strategy": "SyntheticScale.SearchIndexing.Toolchain06SnapshotAuditor.Strategies.CorpusStrategy01",
+      "action": "stitch",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-06-snapshot-auditor-02-002",
+      "handler": "SyntheticScale.SearchIndexing.Toolchain06SnapshotAuditor.Services.GraphService02",
+      "strategy": "SyntheticScale.SearchIndexing.Toolchain06SnapshotAuditor.Strategies.GraphStrategy02",
+      "action": "prune",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-06-snapshot-auditor-02-003",
+      "handler": "SyntheticScale.SearchIndexing.Toolchain06SnapshotAuditor.Services.SignalService03",
+      "strategy": "SyntheticScale.SearchIndexing.Toolchain06SnapshotAuditor.Strategies.SignalStrategy03",
+      "action": "crawl",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-06-snapshot-auditor-02-004",
+      "handler": "SyntheticScale.SearchIndexing.Toolchain06SnapshotAuditor.Services.SnapshotService04",
+      "strategy": "SyntheticScale.SearchIndexing.Toolchain06SnapshotAuditor.Strategies.SnapshotStrategy04",
+      "action": "rank",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-06-snapshot-auditor-02-005",
+      "handler": "SyntheticScale.SearchIndexing.Toolchain06SnapshotAuditor.Services.MergeService05",
+      "strategy": "SyntheticScale.SearchIndexing.Toolchain06SnapshotAuditor.Strategies.MergeStrategy05",
+      "action": "merge",
+      "priority": 6,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-06-snapshot-auditor-02-006",
+      "handler": "SyntheticScale.SearchIndexing.Toolchain06SnapshotAuditor.Services.CrawlerService06",
+      "strategy": "SyntheticScale.SearchIndexing.Toolchain06SnapshotAuditor.Strategies.CrawlerStrategy06",
+      "action": "hydrate",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-06-snapshot-auditor-02-007",
+      "handler": "SyntheticScale.SearchIndexing.Toolchain06SnapshotAuditor.Services.CorpusService07",
+      "strategy": "SyntheticScale.SearchIndexing.Toolchain06SnapshotAuditor.Strategies.CorpusStrategy07",
+      "action": "stitch",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-06-snapshot-auditor-02-008",
+      "handler": "SyntheticScale.SearchIndexing.Toolchain06SnapshotAuditor.Services.GraphService08",
+      "strategy": "SyntheticScale.SearchIndexing.Toolchain06SnapshotAuditor.Strategies.GraphStrategy08",
+      "action": "prune",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-06-snapshot-auditor-02-009",
+      "handler": "SyntheticScale.SearchIndexing.Toolchain06SnapshotAuditor.Services.SignalService09",
+      "strategy": "SyntheticScale.SearchIndexing.Toolchain06SnapshotAuditor.Strategies.SignalStrategy09",
+      "action": "crawl",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-06-snapshot-auditor-02-010",
+      "handler": "SyntheticScale.SearchIndexing.Toolchain06SnapshotAuditor.Services.SnapshotService10",
+      "strategy": "SyntheticScale.SearchIndexing.Toolchain06SnapshotAuditor.Strategies.SnapshotStrategy10",
+      "action": "rank",
+      "priority": 4,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-06-snapshot-auditor-02-011",
+      "handler": "SyntheticScale.SearchIndexing.Toolchain06SnapshotAuditor.Services.MergeService11",
+      "strategy": "SyntheticScale.SearchIndexing.Toolchain06SnapshotAuditor.Strategies.MergeStrategy11",
+      "action": "merge",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-06-snapshot-auditor-02-012",
+      "handler": "SyntheticScale.SearchIndexing.Toolchain06SnapshotAuditor.Services.CrawlerService12",
+      "strategy": "SyntheticScale.SearchIndexing.Toolchain06SnapshotAuditor.Strategies.CrawlerStrategy12",
+      "action": "hydrate",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-06-snapshot-auditor-02-013",
+      "handler": "SyntheticScale.SearchIndexing.Toolchain06SnapshotAuditor.Services.CorpusService13",
+      "strategy": "SyntheticScale.SearchIndexing.Toolchain06SnapshotAuditor.Strategies.CorpusStrategy13",
+      "action": "stitch",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-06-snapshot-auditor-02-014",
+      "handler": "SyntheticScale.SearchIndexing.Toolchain06SnapshotAuditor.Services.GraphService14",
+      "strategy": "SyntheticScale.SearchIndexing.Toolchain06SnapshotAuditor.Strategies.GraphStrategy14",
+      "action": "prune",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-06-snapshot-auditor-02-015",
+      "handler": "SyntheticScale.SearchIndexing.Toolchain06SnapshotAuditor.Services.SignalService15",
+      "strategy": "SyntheticScale.SearchIndexing.Toolchain06SnapshotAuditor.Strategies.SignalStrategy15",
+      "action": "crawl",
+      "priority": 2,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-06-snapshot-auditor-02-016",
+      "handler": "SyntheticScale.SearchIndexing.Toolchain06SnapshotAuditor.Services.SnapshotService16",
+      "strategy": "SyntheticScale.SearchIndexing.Toolchain06SnapshotAuditor.Strategies.SnapshotStrategy16",
+      "action": "rank",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-06-snapshot-auditor-02-017",
+      "handler": "SyntheticScale.SearchIndexing.Toolchain06SnapshotAuditor.Services.MergeService17",
+      "strategy": "SyntheticScale.SearchIndexing.Toolchain06SnapshotAuditor.Strategies.MergeStrategy17",
+      "action": "merge",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-06-snapshot-auditor-02-018",
+      "handler": "SyntheticScale.SearchIndexing.Toolchain06SnapshotAuditor.Services.CrawlerService18",
+      "strategy": "SyntheticScale.SearchIndexing.Toolchain06SnapshotAuditor.Strategies.CrawlerStrategy18",
+      "action": "hydrate",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-06-snapshot-auditor-02-019",
+      "handler": "SyntheticScale.SearchIndexing.Toolchain06SnapshotAuditor.Services.CorpusService19",
+      "strategy": "SyntheticScale.SearchIndexing.Toolchain06SnapshotAuditor.Strategies.CorpusStrategy19",
+      "action": "stitch",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-06-snapshot-auditor-02-020",
+      "handler": "SyntheticScale.SearchIndexing.Toolchain06SnapshotAuditor.Services.GraphService20",
+      "strategy": "SyntheticScale.SearchIndexing.Toolchain06SnapshotAuditor.Strategies.GraphStrategy20",
+      "action": "prune",
+      "priority": 7,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-06-snapshot-auditor-02-021",
+      "handler": "SyntheticScale.SearchIndexing.Toolchain06SnapshotAuditor.Services.SignalService21",
+      "strategy": "SyntheticScale.SearchIndexing.Toolchain06SnapshotAuditor.Strategies.SignalStrategy21",
+      "action": "crawl",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-06-snapshot-auditor-02-022",
+      "handler": "SyntheticScale.SearchIndexing.Toolchain06SnapshotAuditor.Services.SnapshotService22",
+      "strategy": "SyntheticScale.SearchIndexing.Toolchain06SnapshotAuditor.Strategies.SnapshotStrategy22",
+      "action": "rank",
+      "priority": 2,
+      "enabled": true
+    }
+  ]
+}

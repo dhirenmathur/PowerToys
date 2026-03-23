@@ -1,0 +1,88 @@
+CREATE TABLE IF NOT EXISTS pack_interactive_05_explorer_00 (
+    id INTEGER PRIMARY KEY,
+    pack_id TEXT NOT NULL,
+    noun TEXT NOT NULL,
+    verb TEXT NOT NULL,
+    weight INTEGER NOT NULL
+);
+
+INSERT INTO pack_interactive_05_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-explorer', 'ranking', 'segment', 1);
+INSERT INTO pack_interactive_05_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-explorer', 'crawler', 'hydrate', 2);
+INSERT INTO pack_interactive_05_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-explorer', 'corpus', 'stitch', 3);
+INSERT INTO pack_interactive_05_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-explorer', 'graph', 'prune', 4);
+INSERT INTO pack_interactive_05_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-explorer', 'signal', 'crawl', 5);
+INSERT INTO pack_interactive_05_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-explorer', 'snapshot', 'rank', 6);
+INSERT INTO pack_interactive_05_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-explorer', 'ranking', 'segment', 7);
+INSERT INTO pack_interactive_05_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-explorer', 'crawler', 'hydrate', 8);
+INSERT INTO pack_interactive_05_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-explorer', 'corpus', 'stitch', 9);
+INSERT INTO pack_interactive_05_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-explorer', 'graph', 'prune', 10);
+INSERT INTO pack_interactive_05_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-explorer', 'signal', 'crawl', 11);
+INSERT INTO pack_interactive_05_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-explorer', 'snapshot', 'rank', 12);
+INSERT INTO pack_interactive_05_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-explorer', 'ranking', 'segment', 13);
+INSERT INTO pack_interactive_05_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-explorer', 'crawler', 'hydrate', 14);
+INSERT INTO pack_interactive_05_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-explorer', 'corpus', 'stitch', 15);
+INSERT INTO pack_interactive_05_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-explorer', 'graph', 'prune', 16);
+INSERT INTO pack_interactive_05_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-explorer', 'signal', 'crawl', 17);
+INSERT INTO pack_interactive_05_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-explorer', 'snapshot', 'rank', 1);
+INSERT INTO pack_interactive_05_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-explorer', 'ranking', 'segment', 2);
+INSERT INTO pack_interactive_05_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-explorer', 'crawler', 'hydrate', 3);
+INSERT INTO pack_interactive_05_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-explorer', 'corpus', 'stitch', 4);
+INSERT INTO pack_interactive_05_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-explorer', 'graph', 'prune', 5);
+INSERT INTO pack_interactive_05_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-explorer', 'signal', 'crawl', 6);
+INSERT INTO pack_interactive_05_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-explorer', 'snapshot', 'rank', 7);
+INSERT INTO pack_interactive_05_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-explorer', 'ranking', 'segment', 8);
+INSERT INTO pack_interactive_05_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-explorer', 'crawler', 'hydrate', 9);
+INSERT INTO pack_interactive_05_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-explorer', 'corpus', 'stitch', 10);
+INSERT INTO pack_interactive_05_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-explorer', 'graph', 'prune', 11);
+INSERT INTO pack_interactive_05_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-explorer', 'signal', 'crawl', 12);
+INSERT INTO pack_interactive_05_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-explorer', 'snapshot', 'rank', 13);
+INSERT INTO pack_interactive_05_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-explorer', 'ranking', 'segment', 14);
+INSERT INTO pack_interactive_05_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-explorer', 'crawler', 'hydrate', 15);
+INSERT INTO pack_interactive_05_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-explorer', 'corpus', 'stitch', 16);
+INSERT INTO pack_interactive_05_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-explorer', 'graph', 'prune', 17);
+INSERT INTO pack_interactive_05_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-explorer', 'signal', 'crawl', 1);
+INSERT INTO pack_interactive_05_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-explorer', 'snapshot', 'rank', 2);
+INSERT INTO pack_interactive_05_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-explorer', 'ranking', 'segment', 3);
+INSERT INTO pack_interactive_05_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-explorer', 'crawler', 'hydrate', 4);
+INSERT INTO pack_interactive_05_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-explorer', 'corpus', 'stitch', 5);
+INSERT INTO pack_interactive_05_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-explorer', 'graph', 'prune', 6);
+INSERT INTO pack_interactive_05_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-explorer', 'signal', 'crawl', 7);
+INSERT INTO pack_interactive_05_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-explorer', 'snapshot', 'rank', 8);
+INSERT INTO pack_interactive_05_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-explorer', 'ranking', 'segment', 9);
+INSERT INTO pack_interactive_05_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-explorer', 'crawler', 'hydrate', 10);
+INSERT INTO pack_interactive_05_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-explorer', 'corpus', 'stitch', 11);
+INSERT INTO pack_interactive_05_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-explorer', 'graph', 'prune', 12);
+INSERT INTO pack_interactive_05_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-explorer', 'signal', 'crawl', 13);
+INSERT INTO pack_interactive_05_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-explorer', 'snapshot', 'rank', 14);
+INSERT INTO pack_interactive_05_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-explorer', 'ranking', 'segment', 15);
+INSERT INTO pack_interactive_05_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-explorer', 'crawler', 'hydrate', 16);
+INSERT INTO pack_interactive_05_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-explorer', 'corpus', 'stitch', 17);
+INSERT INTO pack_interactive_05_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-explorer', 'graph', 'prune', 1);
+INSERT INTO pack_interactive_05_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-explorer', 'signal', 'crawl', 2);
+INSERT INTO pack_interactive_05_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-explorer', 'snapshot', 'rank', 3);
+INSERT INTO pack_interactive_05_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-explorer', 'ranking', 'segment', 4);
+INSERT INTO pack_interactive_05_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-explorer', 'crawler', 'hydrate', 5);
+INSERT INTO pack_interactive_05_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-explorer', 'corpus', 'stitch', 6);
+INSERT INTO pack_interactive_05_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-explorer', 'graph', 'prune', 7);
+INSERT INTO pack_interactive_05_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-explorer', 'signal', 'crawl', 8);
+INSERT INTO pack_interactive_05_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-explorer', 'snapshot', 'rank', 9);
+INSERT INTO pack_interactive_05_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-explorer', 'ranking', 'segment', 10);
+INSERT INTO pack_interactive_05_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-explorer', 'crawler', 'hydrate', 11);
+INSERT INTO pack_interactive_05_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-explorer', 'corpus', 'stitch', 12);
+INSERT INTO pack_interactive_05_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-explorer', 'graph', 'prune', 13);
+INSERT INTO pack_interactive_05_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-explorer', 'signal', 'crawl', 14);
+INSERT INTO pack_interactive_05_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-explorer', 'snapshot', 'rank', 15);
+INSERT INTO pack_interactive_05_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-explorer', 'ranking', 'segment', 16);
+INSERT INTO pack_interactive_05_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-explorer', 'crawler', 'hydrate', 17);
+INSERT INTO pack_interactive_05_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-explorer', 'corpus', 'stitch', 1);
+INSERT INTO pack_interactive_05_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-explorer', 'graph', 'prune', 2);
+INSERT INTO pack_interactive_05_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-explorer', 'signal', 'crawl', 3);
+INSERT INTO pack_interactive_05_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-explorer', 'snapshot', 'rank', 4);
+INSERT INTO pack_interactive_05_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-explorer', 'ranking', 'segment', 5);
+INSERT INTO pack_interactive_05_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-explorer', 'crawler', 'hydrate', 6);
+INSERT INTO pack_interactive_05_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-explorer', 'corpus', 'stitch', 7);
+INSERT INTO pack_interactive_05_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-explorer', 'graph', 'prune', 8);
+INSERT INTO pack_interactive_05_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-explorer', 'signal', 'crawl', 9);
+INSERT INTO pack_interactive_05_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-explorer', 'snapshot', 'rank', 10);
+INSERT INTO pack_interactive_05_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-explorer', 'ranking', 'segment', 11);
+INSERT INTO pack_interactive_05_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-explorer', 'crawler', 'hydrate', 12);

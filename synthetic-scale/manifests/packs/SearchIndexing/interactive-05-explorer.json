@@ -1,0 +1,119 @@
+{
+  "contract": "PackManifest",
+  "schemaVersion": "1.0",
+  "suite": "SearchIndexing",
+  "packId": "interactive-05-explorer",
+  "displayName": "Interactive 05 Explorer",
+  "description": "Interactive 05 Explorer handles indexing, catalog fusion, ranking, and graph-driven retrieval flows centered on ranking, crawler, corpus.",
+  "archetype": "InteractiveModule",
+  "integrationMode": "isolated",
+  "sizeBudget": {
+    "targetFiles": 220,
+    "targetLines": 90000
+  },
+  "domainNouns": [
+    "Ranking",
+    "Crawler",
+    "Corpus",
+    "Graph",
+    "Signal",
+    "Snapshot"
+  ],
+  "behaviors": [
+    "segment",
+    "hydrate",
+    "stitch",
+    "prune",
+    "crawl",
+    "rank"
+  ],
+  "inheritanceTree": {
+    "csharp": [
+      "PackAgentBase<TContext, TResult>",
+      "ExecutionCoordinatorBase",
+      "PipelineStrategyBase<TState>"
+    ],
+    "native": [
+      "pack_runtime_state",
+      "pack_provider_vtable",
+      "pack_module_adapter"
+    ]
+  },
+  "settings": [
+    {
+      "name": "rankingPolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how ranking data is processed during segment flows."
+    },
+    {
+      "name": "crawlerPolicy",
+      "type": "int",
+      "default": 13,
+      "description": "Controls how crawler data is processed during hydrate flows."
+    },
+    {
+      "name": "corpusPolicy",
+      "type": "string",
+      "default": "corpus",
+      "description": "Controls how corpus data is processed during stitch flows."
+    },
+    {
+      "name": "graphPolicy",
+      "type": "enum",
+      "default": "GraphMode",
+      "description": "Controls how graph data is processed during prune flows."
+    },
+    {
+      "name": "signalPolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how signal data is processed during crawl flows."
+    },
+    {
+      "name": "snapshotPolicy",
+      "type": "int",
+      "default": 17,
+      "description": "Controls how snapshot data is processed during rank flows."
+    }
+  ],
+  "resources": [
+    "RankingResource",
+    "CrawlerResource",
+    "CorpusResource",
+    "GraphResource",
+    "SignalResource",
+    "SnapshotResource"
+  ],
+  "dependencies": [
+    "searchindexing.shared.contracts",
+    "searchindexing.shared.telemetry",
+    "interactive-04-dashboard"
+  ],
+  "tests": [
+    "Validate ranking reconciliation under segment flows",
+    "Validate crawler reconciliation under hydrate flows",
+    "Validate corpus reconciliation under stitch flows",
+    "Validate graph reconciliation under prune flows"
+  ],
+  "schemas": [
+    "RankingSchema",
+    "CrawlerSchema",
+    "CorpusSchema",
+    "GraphSchema"
+  ],
+  "generatedArtifacts": {
+    "expectedFiles": 220,
+    "targetLines": 90000,
+    "templateRef": "templates/InteractiveModule.template.json",
+    "graphStressors": [
+      "duplicate-type-names",
+      "partial-classes",
+      "generic-repositories",
+      "xaml-code-behind",
+      "com-style-idl",
+      "schema-to-code-links",
+      "test-production-mirror"
+    ]
+  }
+}

@@ -1,0 +1,157 @@
+{
+  "packId": "provider-04-index-mirror",
+  "rules": [
+    {
+      "id": "provider-04-index-mirror-02-000",
+      "handler": "SyntheticScale.SearchIndexing.Provider04IndexMirror.Services.ShardService00",
+      "strategy": "SyntheticScale.SearchIndexing.Provider04IndexMirror.Strategies.ShardStrategy00",
+      "action": "score",
+      "priority": 1,
+      "enabled": false
+    },
+    {
+      "id": "provider-04-index-mirror-02-001",
+      "handler": "SyntheticScale.SearchIndexing.Provider04IndexMirror.Services.RankingService01",
+      "strategy": "SyntheticScale.SearchIndexing.Provider04IndexMirror.Strategies.RankingStrategy01",
+      "action": "segment",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "provider-04-index-mirror-02-002",
+      "handler": "SyntheticScale.SearchIndexing.Provider04IndexMirror.Services.CrawlerService02",
+      "strategy": "SyntheticScale.SearchIndexing.Provider04IndexMirror.Strategies.CrawlerStrategy02",
+      "action": "hydrate",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "provider-04-index-mirror-02-003",
+      "handler": "SyntheticScale.SearchIndexing.Provider04IndexMirror.Services.CorpusService03",
+      "strategy": "SyntheticScale.SearchIndexing.Provider04IndexMirror.Strategies.CorpusStrategy03",
+      "action": "stitch",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "provider-04-index-mirror-02-004",
+      "handler": "SyntheticScale.SearchIndexing.Provider04IndexMirror.Services.GraphService04",
+      "strategy": "SyntheticScale.SearchIndexing.Provider04IndexMirror.Strategies.GraphStrategy04",
+      "action": "prune",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "provider-04-index-mirror-02-005",
+      "handler": "SyntheticScale.SearchIndexing.Provider04IndexMirror.Services.SignalService05",
+      "strategy": "SyntheticScale.SearchIndexing.Provider04IndexMirror.Strategies.SignalStrategy05",
+      "action": "crawl",
+      "priority": 6,
+      "enabled": false
+    },
+    {
+      "id": "provider-04-index-mirror-02-006",
+      "handler": "SyntheticScale.SearchIndexing.Provider04IndexMirror.Services.ShardService06",
+      "strategy": "SyntheticScale.SearchIndexing.Provider04IndexMirror.Strategies.ShardStrategy06",
+      "action": "score",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "provider-04-index-mirror-02-007",
+      "handler": "SyntheticScale.SearchIndexing.Provider04IndexMirror.Services.RankingService07",
+      "strategy": "SyntheticScale.SearchIndexing.Provider04IndexMirror.Strategies.RankingStrategy07",
+      "action": "segment",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "provider-04-index-mirror-02-008",
+      "handler": "SyntheticScale.SearchIndexing.Provider04IndexMirror.Services.CrawlerService08",
+      "strategy": "SyntheticScale.SearchIndexing.Provider04IndexMirror.Strategies.CrawlerStrategy08",
+      "action": "hydrate",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "provider-04-index-mirror-02-009",
+      "handler": "SyntheticScale.SearchIndexing.Provider04IndexMirror.Services.CorpusService09",
+      "strategy": "SyntheticScale.SearchIndexing.Provider04IndexMirror.Strategies.CorpusStrategy09",
+      "action": "stitch",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "provider-04-index-mirror-02-010",
+      "handler": "SyntheticScale.SearchIndexing.Provider04IndexMirror.Services.GraphService10",
+      "strategy": "SyntheticScale.SearchIndexing.Provider04IndexMirror.Strategies.GraphStrategy10",
+      "action": "prune",
+      "priority": 4,
+      "enabled": false
+    },
+    {
+      "id": "provider-04-index-mirror-02-011",
+      "handler": "SyntheticScale.SearchIndexing.Provider04IndexMirror.Services.SignalService11",
+      "strategy": "SyntheticScale.SearchIndexing.Provider04IndexMirror.Strategies.SignalStrategy11",
+      "action": "crawl",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "provider-04-index-mirror-02-012",
+      "handler": "SyntheticScale.SearchIndexing.Provider04IndexMirror.Services.ShardService12",
+      "strategy": "SyntheticScale.SearchIndexing.Provider04IndexMirror.Strategies.ShardStrategy12",
+      "action": "score",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "provider-04-index-mirror-02-013",
+      "handler": "SyntheticScale.SearchIndexing.Provider04IndexMirror.Services.RankingService13",
+      "strategy": "SyntheticScale.SearchIndexing.Provider04IndexMirror.Strategies.RankingStrategy13",
+      "action": "segment",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "provider-04-index-mirror-02-014",
+      "handler": "SyntheticScale.SearchIndexing.Provider04IndexMirror.Services.CrawlerService14",
+      "strategy": "SyntheticScale.SearchIndexing.Provider04IndexMirror.Strategies.CrawlerStrategy14",
+      "action": "hydrate",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "provider-04-index-mirror-02-015",
+      "handler": "SyntheticScale.SearchIndexing.Provider04IndexMirror.Services.CorpusService15",
+      "strategy": "SyntheticScale.SearchIndexing.Provider04IndexMirror.Strategies.CorpusStrategy15",
+      "action": "stitch",
+      "priority": 2,
+      "enabled": false
+    },
+    {
+      "id": "provider-04-index-mirror-02-016",
+      "handler": "SyntheticScale.SearchIndexing.Provider04IndexMirror.Services.GraphService16",
+      "strategy": "SyntheticScale.SearchIndexing.Provider04IndexMirror.Strategies.GraphStrategy16",
+      "action": "prune",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "provider-04-index-mirror-02-017",
+      "handler": "SyntheticScale.SearchIndexing.Provider04IndexMirror.Services.SignalService17",
+      "strategy": "SyntheticScale.SearchIndexing.Provider04IndexMirror.Strategies.SignalStrategy17",
+      "action": "crawl",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "provider-04-index-mirror-02-018",
+      "handler": "SyntheticScale.SearchIndexing.Provider04IndexMirror.Services.ShardService18",
+      "strategy": "SyntheticScale.SearchIndexing.Provider04IndexMirror.Strategies.ShardStrategy18",
+      "action": "score",
+      "priority": 5,
+      "enabled": true
+    }
+  ]
+}

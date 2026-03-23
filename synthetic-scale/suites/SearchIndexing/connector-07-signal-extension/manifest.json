@@ -1,0 +1,119 @@
+{
+  "contract": "PackManifest",
+  "schemaVersion": "1.0",
+  "suite": "SearchIndexing",
+  "packId": "connector-07-signal-extension",
+  "displayName": "Connector 07 Signal Extension",
+  "description": "Connector 07 Signal Extension handles indexing, catalog fusion, ranking, and graph-driven retrieval flows centered on corpus, graph, signal.",
+  "archetype": "ConnectorPack",
+  "integrationMode": "isolated",
+  "sizeBudget": {
+    "targetFiles": 260,
+    "targetLines": 120000
+  },
+  "domainNouns": [
+    "Corpus",
+    "Graph",
+    "Signal",
+    "Snapshot",
+    "Merge",
+    "Vector"
+  ],
+  "behaviors": [
+    "stitch",
+    "prune",
+    "crawl",
+    "rank",
+    "merge",
+    "score"
+  ],
+  "inheritanceTree": {
+    "csharp": [
+      "PackAgentBase<TContext, TResult>",
+      "ExecutionCoordinatorBase",
+      "PipelineStrategyBase<TState>"
+    ],
+    "native": [
+      "pack_runtime_state",
+      "pack_provider_vtable",
+      "pack_module_adapter"
+    ]
+  },
+  "settings": [
+    {
+      "name": "corpusPolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how corpus data is processed during stitch flows."
+    },
+    {
+      "name": "graphPolicy",
+      "type": "int",
+      "default": 13,
+      "description": "Controls how graph data is processed during prune flows."
+    },
+    {
+      "name": "signalPolicy",
+      "type": "string",
+      "default": "signal",
+      "description": "Controls how signal data is processed during crawl flows."
+    },
+    {
+      "name": "snapshotPolicy",
+      "type": "enum",
+      "default": "SnapshotMode",
+      "description": "Controls how snapshot data is processed during rank flows."
+    },
+    {
+      "name": "mergePolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how merge data is processed during merge flows."
+    },
+    {
+      "name": "vectorPolicy",
+      "type": "int",
+      "default": 17,
+      "description": "Controls how vector data is processed during score flows."
+    }
+  ],
+  "resources": [
+    "CorpusResource",
+    "GraphResource",
+    "SignalResource",
+    "SnapshotResource",
+    "MergeResource",
+    "VectorResource"
+  ],
+  "dependencies": [
+    "searchindexing.shared.contracts",
+    "searchindexing.shared.telemetry",
+    "connector-06-harvest-bridge"
+  ],
+  "tests": [
+    "Validate corpus reconciliation under stitch flows",
+    "Validate graph reconciliation under prune flows",
+    "Validate signal reconciliation under crawl flows",
+    "Validate snapshot reconciliation under rank flows"
+  ],
+  "schemas": [
+    "CorpusSchema",
+    "GraphSchema",
+    "SignalSchema",
+    "SnapshotSchema"
+  ],
+  "generatedArtifacts": {
+    "expectedFiles": 260,
+    "targetLines": 120000,
+    "templateRef": "templates/ConnectorPack.template.json",
+    "graphStressors": [
+      "duplicate-type-names",
+      "partial-classes",
+      "generic-repositories",
+      "xaml-code-behind",
+      "com-style-idl",
+      "schema-to-code-links",
+      "test-production-mirror"
+    ]
+  }
+}
