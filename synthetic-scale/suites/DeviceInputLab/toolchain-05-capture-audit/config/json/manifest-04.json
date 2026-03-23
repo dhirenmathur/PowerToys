@@ -1,0 +1,189 @@
+{
+  "packId": "toolchain-05-capture-audit",
+  "rules": [
+    {
+      "id": "toolchain-05-capture-audit-04-000",
+      "handler": "SyntheticScale.DeviceInputLab.Toolchain05CaptureAudit.Services.BusService00",
+      "strategy": "SyntheticScale.DeviceInputLab.Toolchain05CaptureAudit.Strategies.BusStrategy00",
+      "action": "debounce",
+      "priority": 1,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-05-capture-audit-04-001",
+      "handler": "SyntheticScale.DeviceInputLab.Toolchain05CaptureAudit.Services.SignalService01",
+      "strategy": "SyntheticScale.DeviceInputLab.Toolchain05CaptureAudit.Strategies.SignalStrategy01",
+      "action": "measure",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-capture-audit-04-002",
+      "handler": "SyntheticScale.DeviceInputLab.Toolchain05CaptureAudit.Services.CaptureService02",
+      "strategy": "SyntheticScale.DeviceInputLab.Toolchain05CaptureAudit.Strategies.CaptureStrategy02",
+      "action": "replay",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-capture-audit-04-003",
+      "handler": "SyntheticScale.DeviceInputLab.Toolchain05CaptureAudit.Services.DriverService03",
+      "strategy": "SyntheticScale.DeviceInputLab.Toolchain05CaptureAudit.Strategies.DriverStrategy03",
+      "action": "synthesize",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-capture-audit-04-004",
+      "handler": "SyntheticScale.DeviceInputLab.Toolchain05CaptureAudit.Services.LatencyService04",
+      "strategy": "SyntheticScale.DeviceInputLab.Toolchain05CaptureAudit.Strategies.LatencyStrategy04",
+      "action": "capture",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-capture-audit-04-005",
+      "handler": "SyntheticScale.DeviceInputLab.Toolchain05CaptureAudit.Services.ProbeService05",
+      "strategy": "SyntheticScale.DeviceInputLab.Toolchain05CaptureAudit.Strategies.ProbeStrategy05",
+      "action": "route",
+      "priority": 6,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-05-capture-audit-04-006",
+      "handler": "SyntheticScale.DeviceInputLab.Toolchain05CaptureAudit.Services.BusService06",
+      "strategy": "SyntheticScale.DeviceInputLab.Toolchain05CaptureAudit.Strategies.BusStrategy06",
+      "action": "debounce",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-capture-audit-04-007",
+      "handler": "SyntheticScale.DeviceInputLab.Toolchain05CaptureAudit.Services.SignalService07",
+      "strategy": "SyntheticScale.DeviceInputLab.Toolchain05CaptureAudit.Strategies.SignalStrategy07",
+      "action": "measure",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-capture-audit-04-008",
+      "handler": "SyntheticScale.DeviceInputLab.Toolchain05CaptureAudit.Services.CaptureService08",
+      "strategy": "SyntheticScale.DeviceInputLab.Toolchain05CaptureAudit.Strategies.CaptureStrategy08",
+      "action": "replay",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-capture-audit-04-009",
+      "handler": "SyntheticScale.DeviceInputLab.Toolchain05CaptureAudit.Services.DriverService09",
+      "strategy": "SyntheticScale.DeviceInputLab.Toolchain05CaptureAudit.Strategies.DriverStrategy09",
+      "action": "synthesize",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-capture-audit-04-010",
+      "handler": "SyntheticScale.DeviceInputLab.Toolchain05CaptureAudit.Services.LatencyService10",
+      "strategy": "SyntheticScale.DeviceInputLab.Toolchain05CaptureAudit.Strategies.LatencyStrategy10",
+      "action": "capture",
+      "priority": 4,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-05-capture-audit-04-011",
+      "handler": "SyntheticScale.DeviceInputLab.Toolchain05CaptureAudit.Services.ProbeService11",
+      "strategy": "SyntheticScale.DeviceInputLab.Toolchain05CaptureAudit.Strategies.ProbeStrategy11",
+      "action": "route",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-capture-audit-04-012",
+      "handler": "SyntheticScale.DeviceInputLab.Toolchain05CaptureAudit.Services.BusService12",
+      "strategy": "SyntheticScale.DeviceInputLab.Toolchain05CaptureAudit.Strategies.BusStrategy12",
+      "action": "debounce",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-capture-audit-04-013",
+      "handler": "SyntheticScale.DeviceInputLab.Toolchain05CaptureAudit.Services.SignalService13",
+      "strategy": "SyntheticScale.DeviceInputLab.Toolchain05CaptureAudit.Strategies.SignalStrategy13",
+      "action": "measure",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-capture-audit-04-014",
+      "handler": "SyntheticScale.DeviceInputLab.Toolchain05CaptureAudit.Services.CaptureService14",
+      "strategy": "SyntheticScale.DeviceInputLab.Toolchain05CaptureAudit.Strategies.CaptureStrategy14",
+      "action": "replay",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-capture-audit-04-015",
+      "handler": "SyntheticScale.DeviceInputLab.Toolchain05CaptureAudit.Services.DriverService15",
+      "strategy": "SyntheticScale.DeviceInputLab.Toolchain05CaptureAudit.Strategies.DriverStrategy15",
+      "action": "synthesize",
+      "priority": 2,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-05-capture-audit-04-016",
+      "handler": "SyntheticScale.DeviceInputLab.Toolchain05CaptureAudit.Services.LatencyService16",
+      "strategy": "SyntheticScale.DeviceInputLab.Toolchain05CaptureAudit.Strategies.LatencyStrategy16",
+      "action": "capture",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-capture-audit-04-017",
+      "handler": "SyntheticScale.DeviceInputLab.Toolchain05CaptureAudit.Services.ProbeService17",
+      "strategy": "SyntheticScale.DeviceInputLab.Toolchain05CaptureAudit.Strategies.ProbeStrategy17",
+      "action": "route",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-capture-audit-04-018",
+      "handler": "SyntheticScale.DeviceInputLab.Toolchain05CaptureAudit.Services.BusService18",
+      "strategy": "SyntheticScale.DeviceInputLab.Toolchain05CaptureAudit.Strategies.BusStrategy18",
+      "action": "debounce",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-capture-audit-04-019",
+      "handler": "SyntheticScale.DeviceInputLab.Toolchain05CaptureAudit.Services.SignalService19",
+      "strategy": "SyntheticScale.DeviceInputLab.Toolchain05CaptureAudit.Strategies.SignalStrategy19",
+      "action": "measure",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-capture-audit-04-020",
+      "handler": "SyntheticScale.DeviceInputLab.Toolchain05CaptureAudit.Services.CaptureService20",
+      "strategy": "SyntheticScale.DeviceInputLab.Toolchain05CaptureAudit.Strategies.CaptureStrategy20",
+      "action": "replay",
+      "priority": 7,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-05-capture-audit-04-021",
+      "handler": "SyntheticScale.DeviceInputLab.Toolchain05CaptureAudit.Services.DriverService21",
+      "strategy": "SyntheticScale.DeviceInputLab.Toolchain05CaptureAudit.Strategies.DriverStrategy21",
+      "action": "synthesize",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-capture-audit-04-022",
+      "handler": "SyntheticScale.DeviceInputLab.Toolchain05CaptureAudit.Services.LatencyService22",
+      "strategy": "SyntheticScale.DeviceInputLab.Toolchain05CaptureAudit.Strategies.LatencyStrategy22",
+      "action": "capture",
+      "priority": 2,
+      "enabled": true
+    }
+  ]
+}

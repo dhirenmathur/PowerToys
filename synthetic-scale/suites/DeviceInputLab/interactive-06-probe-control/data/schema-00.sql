@@ -1,0 +1,88 @@
+CREATE TABLE IF NOT EXISTS pack_interactive_06_probe_control_00 (
+    id INTEGER PRIMARY KEY,
+    pack_id TEXT NOT NULL,
+    noun TEXT NOT NULL,
+    verb TEXT NOT NULL,
+    weight INTEGER NOT NULL
+);
+
+INSERT INTO pack_interactive_06_probe_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-probe-control', 'signal', 'measure', 1);
+INSERT INTO pack_interactive_06_probe_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-probe-control', 'capture', 'replay', 2);
+INSERT INTO pack_interactive_06_probe_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-probe-control', 'driver', 'synthesize', 3);
+INSERT INTO pack_interactive_06_probe_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-probe-control', 'latency', 'capture', 4);
+INSERT INTO pack_interactive_06_probe_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-probe-control', 'probe', 'route', 5);
+INSERT INTO pack_interactive_06_probe_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-probe-control', 'gesture', 'sample', 6);
+INSERT INTO pack_interactive_06_probe_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-probe-control', 'signal', 'measure', 7);
+INSERT INTO pack_interactive_06_probe_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-probe-control', 'capture', 'replay', 8);
+INSERT INTO pack_interactive_06_probe_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-probe-control', 'driver', 'synthesize', 9);
+INSERT INTO pack_interactive_06_probe_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-probe-control', 'latency', 'capture', 10);
+INSERT INTO pack_interactive_06_probe_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-probe-control', 'probe', 'route', 11);
+INSERT INTO pack_interactive_06_probe_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-probe-control', 'gesture', 'sample', 12);
+INSERT INTO pack_interactive_06_probe_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-probe-control', 'signal', 'measure', 13);
+INSERT INTO pack_interactive_06_probe_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-probe-control', 'capture', 'replay', 14);
+INSERT INTO pack_interactive_06_probe_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-probe-control', 'driver', 'synthesize', 15);
+INSERT INTO pack_interactive_06_probe_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-probe-control', 'latency', 'capture', 16);
+INSERT INTO pack_interactive_06_probe_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-probe-control', 'probe', 'route', 17);
+INSERT INTO pack_interactive_06_probe_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-probe-control', 'gesture', 'sample', 1);
+INSERT INTO pack_interactive_06_probe_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-probe-control', 'signal', 'measure', 2);
+INSERT INTO pack_interactive_06_probe_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-probe-control', 'capture', 'replay', 3);
+INSERT INTO pack_interactive_06_probe_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-probe-control', 'driver', 'synthesize', 4);
+INSERT INTO pack_interactive_06_probe_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-probe-control', 'latency', 'capture', 5);
+INSERT INTO pack_interactive_06_probe_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-probe-control', 'probe', 'route', 6);
+INSERT INTO pack_interactive_06_probe_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-probe-control', 'gesture', 'sample', 7);
+INSERT INTO pack_interactive_06_probe_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-probe-control', 'signal', 'measure', 8);
+INSERT INTO pack_interactive_06_probe_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-probe-control', 'capture', 'replay', 9);
+INSERT INTO pack_interactive_06_probe_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-probe-control', 'driver', 'synthesize', 10);
+INSERT INTO pack_interactive_06_probe_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-probe-control', 'latency', 'capture', 11);
+INSERT INTO pack_interactive_06_probe_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-probe-control', 'probe', 'route', 12);
+INSERT INTO pack_interactive_06_probe_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-probe-control', 'gesture', 'sample', 13);
+INSERT INTO pack_interactive_06_probe_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-probe-control', 'signal', 'measure', 14);
+INSERT INTO pack_interactive_06_probe_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-probe-control', 'capture', 'replay', 15);
+INSERT INTO pack_interactive_06_probe_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-probe-control', 'driver', 'synthesize', 16);
+INSERT INTO pack_interactive_06_probe_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-probe-control', 'latency', 'capture', 17);
+INSERT INTO pack_interactive_06_probe_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-probe-control', 'probe', 'route', 1);
+INSERT INTO pack_interactive_06_probe_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-probe-control', 'gesture', 'sample', 2);
+INSERT INTO pack_interactive_06_probe_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-probe-control', 'signal', 'measure', 3);
+INSERT INTO pack_interactive_06_probe_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-probe-control', 'capture', 'replay', 4);
+INSERT INTO pack_interactive_06_probe_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-probe-control', 'driver', 'synthesize', 5);
+INSERT INTO pack_interactive_06_probe_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-probe-control', 'latency', 'capture', 6);
+INSERT INTO pack_interactive_06_probe_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-probe-control', 'probe', 'route', 7);
+INSERT INTO pack_interactive_06_probe_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-probe-control', 'gesture', 'sample', 8);
+INSERT INTO pack_interactive_06_probe_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-probe-control', 'signal', 'measure', 9);
+INSERT INTO pack_interactive_06_probe_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-probe-control', 'capture', 'replay', 10);
+INSERT INTO pack_interactive_06_probe_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-probe-control', 'driver', 'synthesize', 11);
+INSERT INTO pack_interactive_06_probe_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-probe-control', 'latency', 'capture', 12);
+INSERT INTO pack_interactive_06_probe_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-probe-control', 'probe', 'route', 13);
+INSERT INTO pack_interactive_06_probe_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-probe-control', 'gesture', 'sample', 14);
+INSERT INTO pack_interactive_06_probe_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-probe-control', 'signal', 'measure', 15);
+INSERT INTO pack_interactive_06_probe_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-probe-control', 'capture', 'replay', 16);
+INSERT INTO pack_interactive_06_probe_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-probe-control', 'driver', 'synthesize', 17);
+INSERT INTO pack_interactive_06_probe_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-probe-control', 'latency', 'capture', 1);
+INSERT INTO pack_interactive_06_probe_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-probe-control', 'probe', 'route', 2);
+INSERT INTO pack_interactive_06_probe_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-probe-control', 'gesture', 'sample', 3);
+INSERT INTO pack_interactive_06_probe_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-probe-control', 'signal', 'measure', 4);
+INSERT INTO pack_interactive_06_probe_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-probe-control', 'capture', 'replay', 5);
+INSERT INTO pack_interactive_06_probe_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-probe-control', 'driver', 'synthesize', 6);
+INSERT INTO pack_interactive_06_probe_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-probe-control', 'latency', 'capture', 7);
+INSERT INTO pack_interactive_06_probe_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-probe-control', 'probe', 'route', 8);
+INSERT INTO pack_interactive_06_probe_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-probe-control', 'gesture', 'sample', 9);
+INSERT INTO pack_interactive_06_probe_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-probe-control', 'signal', 'measure', 10);
+INSERT INTO pack_interactive_06_probe_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-probe-control', 'capture', 'replay', 11);
+INSERT INTO pack_interactive_06_probe_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-probe-control', 'driver', 'synthesize', 12);
+INSERT INTO pack_interactive_06_probe_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-probe-control', 'latency', 'capture', 13);
+INSERT INTO pack_interactive_06_probe_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-probe-control', 'probe', 'route', 14);
+INSERT INTO pack_interactive_06_probe_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-probe-control', 'gesture', 'sample', 15);
+INSERT INTO pack_interactive_06_probe_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-probe-control', 'signal', 'measure', 16);
+INSERT INTO pack_interactive_06_probe_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-probe-control', 'capture', 'replay', 17);
+INSERT INTO pack_interactive_06_probe_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-probe-control', 'driver', 'synthesize', 1);
+INSERT INTO pack_interactive_06_probe_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-probe-control', 'latency', 'capture', 2);
+INSERT INTO pack_interactive_06_probe_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-probe-control', 'probe', 'route', 3);
+INSERT INTO pack_interactive_06_probe_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-probe-control', 'gesture', 'sample', 4);
+INSERT INTO pack_interactive_06_probe_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-probe-control', 'signal', 'measure', 5);
+INSERT INTO pack_interactive_06_probe_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-probe-control', 'capture', 'replay', 6);
+INSERT INTO pack_interactive_06_probe_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-probe-control', 'driver', 'synthesize', 7);
+INSERT INTO pack_interactive_06_probe_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-probe-control', 'latency', 'capture', 8);
+INSERT INTO pack_interactive_06_probe_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-probe-control', 'probe', 'route', 9);
+INSERT INTO pack_interactive_06_probe_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-probe-control', 'gesture', 'sample', 10);
+INSERT INTO pack_interactive_06_probe_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-probe-control', 'signal', 'measure', 11);
+INSERT INTO pack_interactive_06_probe_control_00 (pack_id, noun, verb, weight) VALUES ('interactive-06-probe-control', 'capture', 'replay', 12);

@@ -1,0 +1,783 @@
+<catalog name="connector-07-capture-broker-settings-000" namespace="SyntheticScale.DeviceInputLab.Connector07CaptureBroker">
+  <entry id="0000" noun="capture" verb="replay">
+    <handler type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Services.CaptureService00" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Strategies.CaptureStrategy00" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Telemetry.CaptureSignal00" />
+    <resource key="Capture.Resource.00" culture="en-US" />
+    <steps>
+      <step order="1" action="replay" />
+      <step order="2" action="validate-capture" />
+      <step order="3" action="commit-capture" />
+    </steps>
+  </entry>
+  <entry id="0001" noun="driver" verb="synthesize">
+    <handler type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Services.DriverService01" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Strategies.DriverStrategy01" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Telemetry.DriverSignal01" />
+    <resource key="Driver.Resource.01" culture="en-US" />
+    <steps>
+      <step order="1" action="synthesize" />
+      <step order="2" action="validate-driver" />
+      <step order="3" action="commit-driver" />
+    </steps>
+  </entry>
+  <entry id="0002" noun="latency" verb="capture">
+    <handler type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Services.LatencyService02" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Strategies.LatencyStrategy02" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Telemetry.LatencySignal02" />
+    <resource key="Latency.Resource.02" culture="en-US" />
+    <steps>
+      <step order="1" action="capture" />
+      <step order="2" action="validate-latency" />
+      <step order="3" action="commit-latency" />
+    </steps>
+  </entry>
+  <entry id="0003" noun="probe" verb="route">
+    <handler type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Services.ProbeService03" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Strategies.ProbeStrategy03" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Telemetry.ProbeSignal03" />
+    <resource key="Probe.Resource.03" culture="en-US" />
+    <steps>
+      <step order="1" action="route" />
+      <step order="2" action="validate-probe" />
+      <step order="3" action="commit-probe" />
+    </steps>
+  </entry>
+  <entry id="0004" noun="gesture" verb="sample">
+    <handler type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Services.GestureService04" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Strategies.GestureStrategy04" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Telemetry.GestureSignal04" />
+    <resource key="Gesture.Resource.04" culture="en-US" />
+    <steps>
+      <step order="1" action="sample" />
+      <step order="2" action="validate-gesture" />
+      <step order="3" action="commit-gesture" />
+    </steps>
+  </entry>
+  <entry id="0005" noun="sequence" verb="probe">
+    <handler type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Services.SequenceService05" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Strategies.SequenceStrategy05" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Telemetry.SequenceSignal05" />
+    <resource key="Sequence.Resource.05" culture="en-US" />
+    <steps>
+      <step order="1" action="probe" />
+      <step order="2" action="validate-sequence" />
+      <step order="3" action="commit-sequence" />
+    </steps>
+  </entry>
+  <entry id="0006" noun="capture" verb="replay">
+    <handler type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Services.CaptureService06" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Strategies.CaptureStrategy06" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Telemetry.CaptureSignal06" />
+    <resource key="Capture.Resource.06" culture="en-US" />
+    <steps>
+      <step order="1" action="replay" />
+      <step order="2" action="validate-capture" />
+      <step order="3" action="commit-capture" />
+    </steps>
+  </entry>
+  <entry id="0007" noun="driver" verb="synthesize">
+    <handler type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Services.DriverService07" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Strategies.DriverStrategy07" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Telemetry.DriverSignal07" />
+    <resource key="Driver.Resource.07" culture="en-US" />
+    <steps>
+      <step order="1" action="synthesize" />
+      <step order="2" action="validate-driver" />
+      <step order="3" action="commit-driver" />
+    </steps>
+  </entry>
+  <entry id="0008" noun="latency" verb="capture">
+    <handler type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Services.LatencyService08" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Strategies.LatencyStrategy08" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Telemetry.LatencySignal08" />
+    <resource key="Latency.Resource.08" culture="en-US" />
+    <steps>
+      <step order="1" action="capture" />
+      <step order="2" action="validate-latency" />
+      <step order="3" action="commit-latency" />
+    </steps>
+  </entry>
+  <entry id="0009" noun="probe" verb="route">
+    <handler type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Services.ProbeService09" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Strategies.ProbeStrategy09" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Telemetry.ProbeSignal09" />
+    <resource key="Probe.Resource.09" culture="en-US" />
+    <steps>
+      <step order="1" action="route" />
+      <step order="2" action="validate-probe" />
+      <step order="3" action="commit-probe" />
+    </steps>
+  </entry>
+  <entry id="0010" noun="gesture" verb="sample">
+    <handler type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Services.GestureService10" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Strategies.GestureStrategy10" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Telemetry.GestureSignal10" />
+    <resource key="Gesture.Resource.10" culture="en-US" />
+    <steps>
+      <step order="1" action="sample" />
+      <step order="2" action="validate-gesture" />
+      <step order="3" action="commit-gesture" />
+    </steps>
+  </entry>
+  <entry id="0011" noun="sequence" verb="probe">
+    <handler type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Services.SequenceService11" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Strategies.SequenceStrategy11" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Telemetry.SequenceSignal11" />
+    <resource key="Sequence.Resource.11" culture="en-US" />
+    <steps>
+      <step order="1" action="probe" />
+      <step order="2" action="validate-sequence" />
+      <step order="3" action="commit-sequence" />
+    </steps>
+  </entry>
+  <entry id="0012" noun="capture" verb="replay">
+    <handler type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Services.CaptureService12" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Strategies.CaptureStrategy12" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Telemetry.CaptureSignal12" />
+    <resource key="Capture.Resource.12" culture="en-US" />
+    <steps>
+      <step order="1" action="replay" />
+      <step order="2" action="validate-capture" />
+      <step order="3" action="commit-capture" />
+    </steps>
+  </entry>
+  <entry id="0013" noun="driver" verb="synthesize">
+    <handler type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Services.DriverService13" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Strategies.DriverStrategy13" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Telemetry.DriverSignal13" />
+    <resource key="Driver.Resource.13" culture="en-US" />
+    <steps>
+      <step order="1" action="synthesize" />
+      <step order="2" action="validate-driver" />
+      <step order="3" action="commit-driver" />
+    </steps>
+  </entry>
+  <entry id="0014" noun="latency" verb="capture">
+    <handler type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Services.LatencyService14" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Strategies.LatencyStrategy14" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Telemetry.LatencySignal14" />
+    <resource key="Latency.Resource.14" culture="en-US" />
+    <steps>
+      <step order="1" action="capture" />
+      <step order="2" action="validate-latency" />
+      <step order="3" action="commit-latency" />
+    </steps>
+  </entry>
+  <entry id="0015" noun="probe" verb="route">
+    <handler type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Services.ProbeService15" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Strategies.ProbeStrategy15" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Telemetry.ProbeSignal15" />
+    <resource key="Probe.Resource.15" culture="en-US" />
+    <steps>
+      <step order="1" action="route" />
+      <step order="2" action="validate-probe" />
+      <step order="3" action="commit-probe" />
+    </steps>
+  </entry>
+  <entry id="0016" noun="gesture" verb="sample">
+    <handler type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Services.GestureService16" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Strategies.GestureStrategy16" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Telemetry.GestureSignal16" />
+    <resource key="Gesture.Resource.16" culture="en-US" />
+    <steps>
+      <step order="1" action="sample" />
+      <step order="2" action="validate-gesture" />
+      <step order="3" action="commit-gesture" />
+    </steps>
+  </entry>
+  <entry id="0017" noun="sequence" verb="probe">
+    <handler type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Services.SequenceService17" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Strategies.SequenceStrategy17" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Telemetry.SequenceSignal17" />
+    <resource key="Sequence.Resource.17" culture="en-US" />
+    <steps>
+      <step order="1" action="probe" />
+      <step order="2" action="validate-sequence" />
+      <step order="3" action="commit-sequence" />
+    </steps>
+  </entry>
+  <entry id="0018" noun="capture" verb="replay">
+    <handler type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Services.CaptureService18" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Strategies.CaptureStrategy18" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Telemetry.CaptureSignal18" />
+    <resource key="Capture.Resource.18" culture="en-US" />
+    <steps>
+      <step order="1" action="replay" />
+      <step order="2" action="validate-capture" />
+      <step order="3" action="commit-capture" />
+    </steps>
+  </entry>
+  <entry id="0019" noun="driver" verb="synthesize">
+    <handler type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Services.DriverService19" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Strategies.DriverStrategy19" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Telemetry.DriverSignal19" />
+    <resource key="Driver.Resource.19" culture="en-US" />
+    <steps>
+      <step order="1" action="synthesize" />
+      <step order="2" action="validate-driver" />
+      <step order="3" action="commit-driver" />
+    </steps>
+  </entry>
+  <entry id="0020" noun="latency" verb="capture">
+    <handler type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Services.LatencyService20" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Strategies.LatencyStrategy20" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Telemetry.LatencySignal20" />
+    <resource key="Latency.Resource.20" culture="en-US" />
+    <steps>
+      <step order="1" action="capture" />
+      <step order="2" action="validate-latency" />
+      <step order="3" action="commit-latency" />
+    </steps>
+  </entry>
+  <entry id="0021" noun="probe" verb="route">
+    <handler type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Services.ProbeService21" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Strategies.ProbeStrategy21" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Telemetry.ProbeSignal21" />
+    <resource key="Probe.Resource.21" culture="en-US" />
+    <steps>
+      <step order="1" action="route" />
+      <step order="2" action="validate-probe" />
+      <step order="3" action="commit-probe" />
+    </steps>
+  </entry>
+  <entry id="0022" noun="gesture" verb="sample">
+    <handler type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Services.GestureService22" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Strategies.GestureStrategy22" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Telemetry.GestureSignal22" />
+    <resource key="Gesture.Resource.22" culture="en-US" />
+    <steps>
+      <step order="1" action="sample" />
+      <step order="2" action="validate-gesture" />
+      <step order="3" action="commit-gesture" />
+    </steps>
+  </entry>
+  <entry id="0023" noun="sequence" verb="probe">
+    <handler type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Services.SequenceService23" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Strategies.SequenceStrategy23" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Telemetry.SequenceSignal23" />
+    <resource key="Sequence.Resource.23" culture="en-US" />
+    <steps>
+      <step order="1" action="probe" />
+      <step order="2" action="validate-sequence" />
+      <step order="3" action="commit-sequence" />
+    </steps>
+  </entry>
+  <entry id="0024" noun="capture" verb="replay">
+    <handler type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Services.CaptureService24" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Strategies.CaptureStrategy24" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Telemetry.CaptureSignal24" />
+    <resource key="Capture.Resource.24" culture="en-US" />
+    <steps>
+      <step order="1" action="replay" />
+      <step order="2" action="validate-capture" />
+      <step order="3" action="commit-capture" />
+    </steps>
+  </entry>
+  <entry id="0025" noun="driver" verb="synthesize">
+    <handler type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Services.DriverService25" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Strategies.DriverStrategy25" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Telemetry.DriverSignal25" />
+    <resource key="Driver.Resource.25" culture="en-US" />
+    <steps>
+      <step order="1" action="synthesize" />
+      <step order="2" action="validate-driver" />
+      <step order="3" action="commit-driver" />
+    </steps>
+  </entry>
+  <entry id="0026" noun="latency" verb="capture">
+    <handler type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Services.LatencyService26" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Strategies.LatencyStrategy26" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Telemetry.LatencySignal26" />
+    <resource key="Latency.Resource.26" culture="en-US" />
+    <steps>
+      <step order="1" action="capture" />
+      <step order="2" action="validate-latency" />
+      <step order="3" action="commit-latency" />
+    </steps>
+  </entry>
+  <entry id="0027" noun="probe" verb="route">
+    <handler type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Services.ProbeService27" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Strategies.ProbeStrategy27" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Telemetry.ProbeSignal27" />
+    <resource key="Probe.Resource.27" culture="en-US" />
+    <steps>
+      <step order="1" action="route" />
+      <step order="2" action="validate-probe" />
+      <step order="3" action="commit-probe" />
+    </steps>
+  </entry>
+  <entry id="0028" noun="gesture" verb="sample">
+    <handler type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Services.GestureService28" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Strategies.GestureStrategy28" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Telemetry.GestureSignal28" />
+    <resource key="Gesture.Resource.28" culture="en-US" />
+    <steps>
+      <step order="1" action="sample" />
+      <step order="2" action="validate-gesture" />
+      <step order="3" action="commit-gesture" />
+    </steps>
+  </entry>
+  <entry id="0029" noun="sequence" verb="probe">
+    <handler type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Services.SequenceService29" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Strategies.SequenceStrategy29" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Telemetry.SequenceSignal29" />
+    <resource key="Sequence.Resource.29" culture="en-US" />
+    <steps>
+      <step order="1" action="probe" />
+      <step order="2" action="validate-sequence" />
+      <step order="3" action="commit-sequence" />
+    </steps>
+  </entry>
+  <entry id="0030" noun="capture" verb="replay">
+    <handler type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Services.CaptureService30" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Strategies.CaptureStrategy30" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Telemetry.CaptureSignal30" />
+    <resource key="Capture.Resource.30" culture="en-US" />
+    <steps>
+      <step order="1" action="replay" />
+      <step order="2" action="validate-capture" />
+      <step order="3" action="commit-capture" />
+    </steps>
+  </entry>
+  <entry id="0031" noun="driver" verb="synthesize">
+    <handler type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Services.DriverService31" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Strategies.DriverStrategy31" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Telemetry.DriverSignal31" />
+    <resource key="Driver.Resource.31" culture="en-US" />
+    <steps>
+      <step order="1" action="synthesize" />
+      <step order="2" action="validate-driver" />
+      <step order="3" action="commit-driver" />
+    </steps>
+  </entry>
+  <entry id="0032" noun="latency" verb="capture">
+    <handler type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Services.LatencyService32" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Strategies.LatencyStrategy32" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Telemetry.LatencySignal32" />
+    <resource key="Latency.Resource.32" culture="en-US" />
+    <steps>
+      <step order="1" action="capture" />
+      <step order="2" action="validate-latency" />
+      <step order="3" action="commit-latency" />
+    </steps>
+  </entry>
+  <entry id="0033" noun="probe" verb="route">
+    <handler type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Services.ProbeService33" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Strategies.ProbeStrategy33" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Telemetry.ProbeSignal33" />
+    <resource key="Probe.Resource.33" culture="en-US" />
+    <steps>
+      <step order="1" action="route" />
+      <step order="2" action="validate-probe" />
+      <step order="3" action="commit-probe" />
+    </steps>
+  </entry>
+  <entry id="0034" noun="gesture" verb="sample">
+    <handler type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Services.GestureService34" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Strategies.GestureStrategy34" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Telemetry.GestureSignal34" />
+    <resource key="Gesture.Resource.34" culture="en-US" />
+    <steps>
+      <step order="1" action="sample" />
+      <step order="2" action="validate-gesture" />
+      <step order="3" action="commit-gesture" />
+    </steps>
+  </entry>
+  <entry id="0035" noun="sequence" verb="probe">
+    <handler type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Services.SequenceService35" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Strategies.SequenceStrategy35" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Telemetry.SequenceSignal35" />
+    <resource key="Sequence.Resource.35" culture="en-US" />
+    <steps>
+      <step order="1" action="probe" />
+      <step order="2" action="validate-sequence" />
+      <step order="3" action="commit-sequence" />
+    </steps>
+  </entry>
+  <entry id="0036" noun="capture" verb="replay">
+    <handler type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Services.CaptureService36" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Strategies.CaptureStrategy36" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Telemetry.CaptureSignal36" />
+    <resource key="Capture.Resource.36" culture="en-US" />
+    <steps>
+      <step order="1" action="replay" />
+      <step order="2" action="validate-capture" />
+      <step order="3" action="commit-capture" />
+    </steps>
+  </entry>
+  <entry id="0037" noun="driver" verb="synthesize">
+    <handler type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Services.DriverService37" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Strategies.DriverStrategy37" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Telemetry.DriverSignal37" />
+    <resource key="Driver.Resource.37" culture="en-US" />
+    <steps>
+      <step order="1" action="synthesize" />
+      <step order="2" action="validate-driver" />
+      <step order="3" action="commit-driver" />
+    </steps>
+  </entry>
+  <entry id="0038" noun="latency" verb="capture">
+    <handler type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Services.LatencyService38" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Strategies.LatencyStrategy38" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Telemetry.LatencySignal38" />
+    <resource key="Latency.Resource.38" culture="en-US" />
+    <steps>
+      <step order="1" action="capture" />
+      <step order="2" action="validate-latency" />
+      <step order="3" action="commit-latency" />
+    </steps>
+  </entry>
+  <entry id="0039" noun="probe" verb="route">
+    <handler type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Services.ProbeService39" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Strategies.ProbeStrategy39" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Telemetry.ProbeSignal39" />
+    <resource key="Probe.Resource.39" culture="en-US" />
+    <steps>
+      <step order="1" action="route" />
+      <step order="2" action="validate-probe" />
+      <step order="3" action="commit-probe" />
+    </steps>
+  </entry>
+  <entry id="0040" noun="gesture" verb="sample">
+    <handler type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Services.GestureService40" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Strategies.GestureStrategy40" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Telemetry.GestureSignal40" />
+    <resource key="Gesture.Resource.40" culture="en-US" />
+    <steps>
+      <step order="1" action="sample" />
+      <step order="2" action="validate-gesture" />
+      <step order="3" action="commit-gesture" />
+    </steps>
+  </entry>
+  <entry id="0041" noun="sequence" verb="probe">
+    <handler type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Services.SequenceService41" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Strategies.SequenceStrategy41" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Telemetry.SequenceSignal41" />
+    <resource key="Sequence.Resource.41" culture="en-US" />
+    <steps>
+      <step order="1" action="probe" />
+      <step order="2" action="validate-sequence" />
+      <step order="3" action="commit-sequence" />
+    </steps>
+  </entry>
+  <entry id="0042" noun="capture" verb="replay">
+    <handler type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Services.CaptureService42" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Strategies.CaptureStrategy42" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Telemetry.CaptureSignal42" />
+    <resource key="Capture.Resource.42" culture="en-US" />
+    <steps>
+      <step order="1" action="replay" />
+      <step order="2" action="validate-capture" />
+      <step order="3" action="commit-capture" />
+    </steps>
+  </entry>
+  <entry id="0043" noun="driver" verb="synthesize">
+    <handler type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Services.DriverService43" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Strategies.DriverStrategy43" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Telemetry.DriverSignal43" />
+    <resource key="Driver.Resource.43" culture="en-US" />
+    <steps>
+      <step order="1" action="synthesize" />
+      <step order="2" action="validate-driver" />
+      <step order="3" action="commit-driver" />
+    </steps>
+  </entry>
+  <entry id="0044" noun="latency" verb="capture">
+    <handler type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Services.LatencyService44" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Strategies.LatencyStrategy44" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Telemetry.LatencySignal44" />
+    <resource key="Latency.Resource.44" culture="en-US" />
+    <steps>
+      <step order="1" action="capture" />
+      <step order="2" action="validate-latency" />
+      <step order="3" action="commit-latency" />
+    </steps>
+  </entry>
+  <entry id="0045" noun="probe" verb="route">
+    <handler type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Services.ProbeService45" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Strategies.ProbeStrategy45" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Telemetry.ProbeSignal45" />
+    <resource key="Probe.Resource.45" culture="en-US" />
+    <steps>
+      <step order="1" action="route" />
+      <step order="2" action="validate-probe" />
+      <step order="3" action="commit-probe" />
+    </steps>
+  </entry>
+  <entry id="0046" noun="gesture" verb="sample">
+    <handler type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Services.GestureService46" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Strategies.GestureStrategy46" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Telemetry.GestureSignal46" />
+    <resource key="Gesture.Resource.46" culture="en-US" />
+    <steps>
+      <step order="1" action="sample" />
+      <step order="2" action="validate-gesture" />
+      <step order="3" action="commit-gesture" />
+    </steps>
+  </entry>
+  <entry id="0047" noun="sequence" verb="probe">
+    <handler type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Services.SequenceService47" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Strategies.SequenceStrategy47" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Telemetry.SequenceSignal47" />
+    <resource key="Sequence.Resource.47" culture="en-US" />
+    <steps>
+      <step order="1" action="probe" />
+      <step order="2" action="validate-sequence" />
+      <step order="3" action="commit-sequence" />
+    </steps>
+  </entry>
+  <entry id="0048" noun="capture" verb="replay">
+    <handler type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Services.CaptureService48" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Strategies.CaptureStrategy48" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Telemetry.CaptureSignal48" />
+    <resource key="Capture.Resource.48" culture="en-US" />
+    <steps>
+      <step order="1" action="replay" />
+      <step order="2" action="validate-capture" />
+      <step order="3" action="commit-capture" />
+    </steps>
+  </entry>
+  <entry id="0049" noun="driver" verb="synthesize">
+    <handler type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Services.DriverService49" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Strategies.DriverStrategy49" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Telemetry.DriverSignal49" />
+    <resource key="Driver.Resource.49" culture="en-US" />
+    <steps>
+      <step order="1" action="synthesize" />
+      <step order="2" action="validate-driver" />
+      <step order="3" action="commit-driver" />
+    </steps>
+  </entry>
+  <entry id="0050" noun="latency" verb="capture">
+    <handler type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Services.LatencyService50" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Strategies.LatencyStrategy50" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Telemetry.LatencySignal50" />
+    <resource key="Latency.Resource.50" culture="en-US" />
+    <steps>
+      <step order="1" action="capture" />
+      <step order="2" action="validate-latency" />
+      <step order="3" action="commit-latency" />
+    </steps>
+  </entry>
+  <entry id="0051" noun="probe" verb="route">
+    <handler type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Services.ProbeService51" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Strategies.ProbeStrategy51" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Telemetry.ProbeSignal51" />
+    <resource key="Probe.Resource.51" culture="en-US" />
+    <steps>
+      <step order="1" action="route" />
+      <step order="2" action="validate-probe" />
+      <step order="3" action="commit-probe" />
+    </steps>
+  </entry>
+  <entry id="0052" noun="gesture" verb="sample">
+    <handler type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Services.GestureService52" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Strategies.GestureStrategy52" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Telemetry.GestureSignal52" />
+    <resource key="Gesture.Resource.52" culture="en-US" />
+    <steps>
+      <step order="1" action="sample" />
+      <step order="2" action="validate-gesture" />
+      <step order="3" action="commit-gesture" />
+    </steps>
+  </entry>
+  <entry id="0053" noun="sequence" verb="probe">
+    <handler type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Services.SequenceService53" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Strategies.SequenceStrategy53" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Telemetry.SequenceSignal53" />
+    <resource key="Sequence.Resource.53" culture="en-US" />
+    <steps>
+      <step order="1" action="probe" />
+      <step order="2" action="validate-sequence" />
+      <step order="3" action="commit-sequence" />
+    </steps>
+  </entry>
+  <entry id="0054" noun="capture" verb="replay">
+    <handler type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Services.CaptureService54" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Strategies.CaptureStrategy54" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Telemetry.CaptureSignal54" />
+    <resource key="Capture.Resource.54" culture="en-US" />
+    <steps>
+      <step order="1" action="replay" />
+      <step order="2" action="validate-capture" />
+      <step order="3" action="commit-capture" />
+    </steps>
+  </entry>
+  <entry id="0055" noun="driver" verb="synthesize">
+    <handler type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Services.DriverService55" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Strategies.DriverStrategy55" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Telemetry.DriverSignal55" />
+    <resource key="Driver.Resource.55" culture="en-US" />
+    <steps>
+      <step order="1" action="synthesize" />
+      <step order="2" action="validate-driver" />
+      <step order="3" action="commit-driver" />
+    </steps>
+  </entry>
+  <entry id="0056" noun="latency" verb="capture">
+    <handler type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Services.LatencyService56" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Strategies.LatencyStrategy56" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Telemetry.LatencySignal56" />
+    <resource key="Latency.Resource.56" culture="en-US" />
+    <steps>
+      <step order="1" action="capture" />
+      <step order="2" action="validate-latency" />
+      <step order="3" action="commit-latency" />
+    </steps>
+  </entry>
+  <entry id="0057" noun="probe" verb="route">
+    <handler type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Services.ProbeService57" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Strategies.ProbeStrategy57" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Telemetry.ProbeSignal57" />
+    <resource key="Probe.Resource.57" culture="en-US" />
+    <steps>
+      <step order="1" action="route" />
+      <step order="2" action="validate-probe" />
+      <step order="3" action="commit-probe" />
+    </steps>
+  </entry>
+  <entry id="0058" noun="gesture" verb="sample">
+    <handler type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Services.GestureService58" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Strategies.GestureStrategy58" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Telemetry.GestureSignal58" />
+    <resource key="Gesture.Resource.58" culture="en-US" />
+    <steps>
+      <step order="1" action="sample" />
+      <step order="2" action="validate-gesture" />
+      <step order="3" action="commit-gesture" />
+    </steps>
+  </entry>
+  <entry id="0059" noun="sequence" verb="probe">
+    <handler type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Services.SequenceService59" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Strategies.SequenceStrategy59" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Telemetry.SequenceSignal59" />
+    <resource key="Sequence.Resource.59" culture="en-US" />
+    <steps>
+      <step order="1" action="probe" />
+      <step order="2" action="validate-sequence" />
+      <step order="3" action="commit-sequence" />
+    </steps>
+  </entry>
+  <entry id="0060" noun="capture" verb="replay">
+    <handler type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Services.CaptureService60" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Strategies.CaptureStrategy60" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Telemetry.CaptureSignal60" />
+    <resource key="Capture.Resource.60" culture="en-US" />
+    <steps>
+      <step order="1" action="replay" />
+      <step order="2" action="validate-capture" />
+      <step order="3" action="commit-capture" />
+    </steps>
+  </entry>
+  <entry id="0061" noun="driver" verb="synthesize">
+    <handler type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Services.DriverService61" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Strategies.DriverStrategy61" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Telemetry.DriverSignal61" />
+    <resource key="Driver.Resource.61" culture="en-US" />
+    <steps>
+      <step order="1" action="synthesize" />
+      <step order="2" action="validate-driver" />
+      <step order="3" action="commit-driver" />
+    </steps>
+  </entry>
+  <entry id="0062" noun="latency" verb="capture">
+    <handler type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Services.LatencyService62" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Strategies.LatencyStrategy62" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Telemetry.LatencySignal62" />
+    <resource key="Latency.Resource.62" culture="en-US" />
+    <steps>
+      <step order="1" action="capture" />
+      <step order="2" action="validate-latency" />
+      <step order="3" action="commit-latency" />
+    </steps>
+  </entry>
+  <entry id="0063" noun="probe" verb="route">
+    <handler type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Services.ProbeService63" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Strategies.ProbeStrategy63" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Telemetry.ProbeSignal63" />
+    <resource key="Probe.Resource.63" culture="en-US" />
+    <steps>
+      <step order="1" action="route" />
+      <step order="2" action="validate-probe" />
+      <step order="3" action="commit-probe" />
+    </steps>
+  </entry>
+  <entry id="0064" noun="gesture" verb="sample">
+    <handler type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Services.GestureService64" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Strategies.GestureStrategy64" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Telemetry.GestureSignal64" />
+    <resource key="Gesture.Resource.64" culture="en-US" />
+    <steps>
+      <step order="1" action="sample" />
+      <step order="2" action="validate-gesture" />
+      <step order="3" action="commit-gesture" />
+    </steps>
+  </entry>
+  <entry id="0065" noun="sequence" verb="probe">
+    <handler type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Services.SequenceService65" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Strategies.SequenceStrategy65" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Telemetry.SequenceSignal65" />
+    <resource key="Sequence.Resource.65" culture="en-US" />
+    <steps>
+      <step order="1" action="probe" />
+      <step order="2" action="validate-sequence" />
+      <step order="3" action="commit-sequence" />
+    </steps>
+  </entry>
+  <entry id="0066" noun="capture" verb="replay">
+    <handler type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Services.CaptureService66" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Strategies.CaptureStrategy66" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Telemetry.CaptureSignal66" />
+    <resource key="Capture.Resource.66" culture="en-US" />
+    <steps>
+      <step order="1" action="replay" />
+      <step order="2" action="validate-capture" />
+      <step order="3" action="commit-capture" />
+    </steps>
+  </entry>
+  <entry id="0067" noun="driver" verb="synthesize">
+    <handler type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Services.DriverService67" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Strategies.DriverStrategy67" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Telemetry.DriverSignal67" />
+    <resource key="Driver.Resource.67" culture="en-US" />
+    <steps>
+      <step order="1" action="synthesize" />
+      <step order="2" action="validate-driver" />
+      <step order="3" action="commit-driver" />
+    </steps>
+  </entry>
+  <entry id="0068" noun="latency" verb="capture">
+    <handler type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Services.LatencyService68" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Strategies.LatencyStrategy68" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Telemetry.LatencySignal68" />
+    <resource key="Latency.Resource.68" culture="en-US" />
+    <steps>
+      <step order="1" action="capture" />
+      <step order="2" action="validate-latency" />
+      <step order="3" action="commit-latency" />
+    </steps>
+  </entry>
+  <entry id="0069" noun="probe" verb="route">
+    <handler type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Services.ProbeService69" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Strategies.ProbeStrategy69" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Telemetry.ProbeSignal69" />
+    <resource key="Probe.Resource.69" culture="en-US" />
+    <steps>
+      <step order="1" action="route" />
+      <step order="2" action="validate-probe" />
+      <step order="3" action="commit-probe" />
+    </steps>
+  </entry>
+  <entry id="0070" noun="gesture" verb="sample">
+    <handler type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Services.GestureService70" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Strategies.GestureStrategy70" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Telemetry.GestureSignal70" />
+    <resource key="Gesture.Resource.70" culture="en-US" />
+    <steps>
+      <step order="1" action="sample" />
+      <step order="2" action="validate-gesture" />
+      <step order="3" action="commit-gesture" />
+    </steps>
+  </entry>
+</catalog>

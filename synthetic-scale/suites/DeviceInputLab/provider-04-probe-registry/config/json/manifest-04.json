@@ -1,0 +1,157 @@
+{
+  "packId": "provider-04-probe-registry",
+  "rules": [
+    {
+      "id": "provider-04-probe-registry-04-000",
+      "handler": "SyntheticScale.DeviceInputLab.Provider04ProbeRegistry.Services.SensorService00",
+      "strategy": "SyntheticScale.DeviceInputLab.Provider04ProbeRegistry.Strategies.SensorStrategy00",
+      "action": "probe",
+      "priority": 1,
+      "enabled": false
+    },
+    {
+      "id": "provider-04-probe-registry-04-001",
+      "handler": "SyntheticScale.DeviceInputLab.Provider04ProbeRegistry.Services.BusService01",
+      "strategy": "SyntheticScale.DeviceInputLab.Provider04ProbeRegistry.Strategies.BusStrategy01",
+      "action": "debounce",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "provider-04-probe-registry-04-002",
+      "handler": "SyntheticScale.DeviceInputLab.Provider04ProbeRegistry.Services.SignalService02",
+      "strategy": "SyntheticScale.DeviceInputLab.Provider04ProbeRegistry.Strategies.SignalStrategy02",
+      "action": "measure",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "provider-04-probe-registry-04-003",
+      "handler": "SyntheticScale.DeviceInputLab.Provider04ProbeRegistry.Services.CaptureService03",
+      "strategy": "SyntheticScale.DeviceInputLab.Provider04ProbeRegistry.Strategies.CaptureStrategy03",
+      "action": "replay",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "provider-04-probe-registry-04-004",
+      "handler": "SyntheticScale.DeviceInputLab.Provider04ProbeRegistry.Services.DriverService04",
+      "strategy": "SyntheticScale.DeviceInputLab.Provider04ProbeRegistry.Strategies.DriverStrategy04",
+      "action": "synthesize",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "provider-04-probe-registry-04-005",
+      "handler": "SyntheticScale.DeviceInputLab.Provider04ProbeRegistry.Services.LatencyService05",
+      "strategy": "SyntheticScale.DeviceInputLab.Provider04ProbeRegistry.Strategies.LatencyStrategy05",
+      "action": "capture",
+      "priority": 6,
+      "enabled": false
+    },
+    {
+      "id": "provider-04-probe-registry-04-006",
+      "handler": "SyntheticScale.DeviceInputLab.Provider04ProbeRegistry.Services.SensorService06",
+      "strategy": "SyntheticScale.DeviceInputLab.Provider04ProbeRegistry.Strategies.SensorStrategy06",
+      "action": "probe",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "provider-04-probe-registry-04-007",
+      "handler": "SyntheticScale.DeviceInputLab.Provider04ProbeRegistry.Services.BusService07",
+      "strategy": "SyntheticScale.DeviceInputLab.Provider04ProbeRegistry.Strategies.BusStrategy07",
+      "action": "debounce",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "provider-04-probe-registry-04-008",
+      "handler": "SyntheticScale.DeviceInputLab.Provider04ProbeRegistry.Services.SignalService08",
+      "strategy": "SyntheticScale.DeviceInputLab.Provider04ProbeRegistry.Strategies.SignalStrategy08",
+      "action": "measure",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "provider-04-probe-registry-04-009",
+      "handler": "SyntheticScale.DeviceInputLab.Provider04ProbeRegistry.Services.CaptureService09",
+      "strategy": "SyntheticScale.DeviceInputLab.Provider04ProbeRegistry.Strategies.CaptureStrategy09",
+      "action": "replay",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "provider-04-probe-registry-04-010",
+      "handler": "SyntheticScale.DeviceInputLab.Provider04ProbeRegistry.Services.DriverService10",
+      "strategy": "SyntheticScale.DeviceInputLab.Provider04ProbeRegistry.Strategies.DriverStrategy10",
+      "action": "synthesize",
+      "priority": 4,
+      "enabled": false
+    },
+    {
+      "id": "provider-04-probe-registry-04-011",
+      "handler": "SyntheticScale.DeviceInputLab.Provider04ProbeRegistry.Services.LatencyService11",
+      "strategy": "SyntheticScale.DeviceInputLab.Provider04ProbeRegistry.Strategies.LatencyStrategy11",
+      "action": "capture",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "provider-04-probe-registry-04-012",
+      "handler": "SyntheticScale.DeviceInputLab.Provider04ProbeRegistry.Services.SensorService12",
+      "strategy": "SyntheticScale.DeviceInputLab.Provider04ProbeRegistry.Strategies.SensorStrategy12",
+      "action": "probe",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "provider-04-probe-registry-04-013",
+      "handler": "SyntheticScale.DeviceInputLab.Provider04ProbeRegistry.Services.BusService13",
+      "strategy": "SyntheticScale.DeviceInputLab.Provider04ProbeRegistry.Strategies.BusStrategy13",
+      "action": "debounce",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "provider-04-probe-registry-04-014",
+      "handler": "SyntheticScale.DeviceInputLab.Provider04ProbeRegistry.Services.SignalService14",
+      "strategy": "SyntheticScale.DeviceInputLab.Provider04ProbeRegistry.Strategies.SignalStrategy14",
+      "action": "measure",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "provider-04-probe-registry-04-015",
+      "handler": "SyntheticScale.DeviceInputLab.Provider04ProbeRegistry.Services.CaptureService15",
+      "strategy": "SyntheticScale.DeviceInputLab.Provider04ProbeRegistry.Strategies.CaptureStrategy15",
+      "action": "replay",
+      "priority": 2,
+      "enabled": false
+    },
+    {
+      "id": "provider-04-probe-registry-04-016",
+      "handler": "SyntheticScale.DeviceInputLab.Provider04ProbeRegistry.Services.DriverService16",
+      "strategy": "SyntheticScale.DeviceInputLab.Provider04ProbeRegistry.Strategies.DriverStrategy16",
+      "action": "synthesize",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "provider-04-probe-registry-04-017",
+      "handler": "SyntheticScale.DeviceInputLab.Provider04ProbeRegistry.Services.LatencyService17",
+      "strategy": "SyntheticScale.DeviceInputLab.Provider04ProbeRegistry.Strategies.LatencyStrategy17",
+      "action": "capture",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "provider-04-probe-registry-04-018",
+      "handler": "SyntheticScale.DeviceInputLab.Provider04ProbeRegistry.Services.SensorService18",
+      "strategy": "SyntheticScale.DeviceInputLab.Provider04ProbeRegistry.Strategies.SensorStrategy18",
+      "action": "probe",
+      "priority": 5,
+      "enabled": true
+    }
+  ]
+}

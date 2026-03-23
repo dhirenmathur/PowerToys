@@ -1,0 +1,783 @@
+<catalog name="connector-02-signal-bridge-resources-004" namespace="SyntheticScale.DeviceInputLab.Connector02SignalBridge">
+  <entry id="0000" noun="input" verb="route">
+    <handler type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Services.InputService00" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Strategies.InputStrategy00" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Telemetry.InputSignal00" />
+    <resource key="Input.Resource.00" culture="en-US" />
+    <steps>
+      <step order="1" action="route" />
+      <step order="2" action="validate-input" />
+      <step order="3" action="commit-input" />
+    </steps>
+  </entry>
+  <entry id="0001" noun="controller" verb="sample">
+    <handler type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Services.ControllerService01" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Strategies.ControllerStrategy01" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Telemetry.ControllerSignal01" />
+    <resource key="Controller.Resource.01" culture="en-US" />
+    <steps>
+      <step order="1" action="sample" />
+      <step order="2" action="validate-controller" />
+      <step order="3" action="commit-controller" />
+    </steps>
+  </entry>
+  <entry id="0002" noun="sensor" verb="probe">
+    <handler type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Services.SensorService02" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Strategies.SensorStrategy02" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Telemetry.SensorSignal02" />
+    <resource key="Sensor.Resource.02" culture="en-US" />
+    <steps>
+      <step order="1" action="probe" />
+      <step order="2" action="validate-sensor" />
+      <step order="3" action="commit-sensor" />
+    </steps>
+  </entry>
+  <entry id="0003" noun="bus" verb="debounce">
+    <handler type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Services.BusService03" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Strategies.BusStrategy03" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Telemetry.BusSignal03" />
+    <resource key="Bus.Resource.03" culture="en-US" />
+    <steps>
+      <step order="1" action="debounce" />
+      <step order="2" action="validate-bus" />
+      <step order="3" action="commit-bus" />
+    </steps>
+  </entry>
+  <entry id="0004" noun="signal" verb="measure">
+    <handler type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Services.SignalService04" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Strategies.SignalStrategy04" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Telemetry.SignalSignal04" />
+    <resource key="Signal.Resource.04" culture="en-US" />
+    <steps>
+      <step order="1" action="measure" />
+      <step order="2" action="validate-signal" />
+      <step order="3" action="commit-signal" />
+    </steps>
+  </entry>
+  <entry id="0005" noun="capture" verb="replay">
+    <handler type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Services.CaptureService05" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Strategies.CaptureStrategy05" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Telemetry.CaptureSignal05" />
+    <resource key="Capture.Resource.05" culture="en-US" />
+    <steps>
+      <step order="1" action="replay" />
+      <step order="2" action="validate-capture" />
+      <step order="3" action="commit-capture" />
+    </steps>
+  </entry>
+  <entry id="0006" noun="input" verb="route">
+    <handler type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Services.InputService06" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Strategies.InputStrategy06" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Telemetry.InputSignal06" />
+    <resource key="Input.Resource.06" culture="en-US" />
+    <steps>
+      <step order="1" action="route" />
+      <step order="2" action="validate-input" />
+      <step order="3" action="commit-input" />
+    </steps>
+  </entry>
+  <entry id="0007" noun="controller" verb="sample">
+    <handler type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Services.ControllerService07" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Strategies.ControllerStrategy07" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Telemetry.ControllerSignal07" />
+    <resource key="Controller.Resource.07" culture="en-US" />
+    <steps>
+      <step order="1" action="sample" />
+      <step order="2" action="validate-controller" />
+      <step order="3" action="commit-controller" />
+    </steps>
+  </entry>
+  <entry id="0008" noun="sensor" verb="probe">
+    <handler type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Services.SensorService08" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Strategies.SensorStrategy08" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Telemetry.SensorSignal08" />
+    <resource key="Sensor.Resource.08" culture="en-US" />
+    <steps>
+      <step order="1" action="probe" />
+      <step order="2" action="validate-sensor" />
+      <step order="3" action="commit-sensor" />
+    </steps>
+  </entry>
+  <entry id="0009" noun="bus" verb="debounce">
+    <handler type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Services.BusService09" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Strategies.BusStrategy09" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Telemetry.BusSignal09" />
+    <resource key="Bus.Resource.09" culture="en-US" />
+    <steps>
+      <step order="1" action="debounce" />
+      <step order="2" action="validate-bus" />
+      <step order="3" action="commit-bus" />
+    </steps>
+  </entry>
+  <entry id="0010" noun="signal" verb="measure">
+    <handler type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Services.SignalService10" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Strategies.SignalStrategy10" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Telemetry.SignalSignal10" />
+    <resource key="Signal.Resource.10" culture="en-US" />
+    <steps>
+      <step order="1" action="measure" />
+      <step order="2" action="validate-signal" />
+      <step order="3" action="commit-signal" />
+    </steps>
+  </entry>
+  <entry id="0011" noun="capture" verb="replay">
+    <handler type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Services.CaptureService11" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Strategies.CaptureStrategy11" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Telemetry.CaptureSignal11" />
+    <resource key="Capture.Resource.11" culture="en-US" />
+    <steps>
+      <step order="1" action="replay" />
+      <step order="2" action="validate-capture" />
+      <step order="3" action="commit-capture" />
+    </steps>
+  </entry>
+  <entry id="0012" noun="input" verb="route">
+    <handler type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Services.InputService12" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Strategies.InputStrategy12" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Telemetry.InputSignal12" />
+    <resource key="Input.Resource.12" culture="en-US" />
+    <steps>
+      <step order="1" action="route" />
+      <step order="2" action="validate-input" />
+      <step order="3" action="commit-input" />
+    </steps>
+  </entry>
+  <entry id="0013" noun="controller" verb="sample">
+    <handler type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Services.ControllerService13" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Strategies.ControllerStrategy13" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Telemetry.ControllerSignal13" />
+    <resource key="Controller.Resource.13" culture="en-US" />
+    <steps>
+      <step order="1" action="sample" />
+      <step order="2" action="validate-controller" />
+      <step order="3" action="commit-controller" />
+    </steps>
+  </entry>
+  <entry id="0014" noun="sensor" verb="probe">
+    <handler type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Services.SensorService14" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Strategies.SensorStrategy14" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Telemetry.SensorSignal14" />
+    <resource key="Sensor.Resource.14" culture="en-US" />
+    <steps>
+      <step order="1" action="probe" />
+      <step order="2" action="validate-sensor" />
+      <step order="3" action="commit-sensor" />
+    </steps>
+  </entry>
+  <entry id="0015" noun="bus" verb="debounce">
+    <handler type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Services.BusService15" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Strategies.BusStrategy15" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Telemetry.BusSignal15" />
+    <resource key="Bus.Resource.15" culture="en-US" />
+    <steps>
+      <step order="1" action="debounce" />
+      <step order="2" action="validate-bus" />
+      <step order="3" action="commit-bus" />
+    </steps>
+  </entry>
+  <entry id="0016" noun="signal" verb="measure">
+    <handler type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Services.SignalService16" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Strategies.SignalStrategy16" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Telemetry.SignalSignal16" />
+    <resource key="Signal.Resource.16" culture="en-US" />
+    <steps>
+      <step order="1" action="measure" />
+      <step order="2" action="validate-signal" />
+      <step order="3" action="commit-signal" />
+    </steps>
+  </entry>
+  <entry id="0017" noun="capture" verb="replay">
+    <handler type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Services.CaptureService17" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Strategies.CaptureStrategy17" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Telemetry.CaptureSignal17" />
+    <resource key="Capture.Resource.17" culture="en-US" />
+    <steps>
+      <step order="1" action="replay" />
+      <step order="2" action="validate-capture" />
+      <step order="3" action="commit-capture" />
+    </steps>
+  </entry>
+  <entry id="0018" noun="input" verb="route">
+    <handler type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Services.InputService18" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Strategies.InputStrategy18" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Telemetry.InputSignal18" />
+    <resource key="Input.Resource.18" culture="en-US" />
+    <steps>
+      <step order="1" action="route" />
+      <step order="2" action="validate-input" />
+      <step order="3" action="commit-input" />
+    </steps>
+  </entry>
+  <entry id="0019" noun="controller" verb="sample">
+    <handler type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Services.ControllerService19" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Strategies.ControllerStrategy19" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Telemetry.ControllerSignal19" />
+    <resource key="Controller.Resource.19" culture="en-US" />
+    <steps>
+      <step order="1" action="sample" />
+      <step order="2" action="validate-controller" />
+      <step order="3" action="commit-controller" />
+    </steps>
+  </entry>
+  <entry id="0020" noun="sensor" verb="probe">
+    <handler type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Services.SensorService20" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Strategies.SensorStrategy20" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Telemetry.SensorSignal20" />
+    <resource key="Sensor.Resource.20" culture="en-US" />
+    <steps>
+      <step order="1" action="probe" />
+      <step order="2" action="validate-sensor" />
+      <step order="3" action="commit-sensor" />
+    </steps>
+  </entry>
+  <entry id="0021" noun="bus" verb="debounce">
+    <handler type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Services.BusService21" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Strategies.BusStrategy21" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Telemetry.BusSignal21" />
+    <resource key="Bus.Resource.21" culture="en-US" />
+    <steps>
+      <step order="1" action="debounce" />
+      <step order="2" action="validate-bus" />
+      <step order="3" action="commit-bus" />
+    </steps>
+  </entry>
+  <entry id="0022" noun="signal" verb="measure">
+    <handler type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Services.SignalService22" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Strategies.SignalStrategy22" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Telemetry.SignalSignal22" />
+    <resource key="Signal.Resource.22" culture="en-US" />
+    <steps>
+      <step order="1" action="measure" />
+      <step order="2" action="validate-signal" />
+      <step order="3" action="commit-signal" />
+    </steps>
+  </entry>
+  <entry id="0023" noun="capture" verb="replay">
+    <handler type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Services.CaptureService23" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Strategies.CaptureStrategy23" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Telemetry.CaptureSignal23" />
+    <resource key="Capture.Resource.23" culture="en-US" />
+    <steps>
+      <step order="1" action="replay" />
+      <step order="2" action="validate-capture" />
+      <step order="3" action="commit-capture" />
+    </steps>
+  </entry>
+  <entry id="0024" noun="input" verb="route">
+    <handler type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Services.InputService24" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Strategies.InputStrategy24" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Telemetry.InputSignal24" />
+    <resource key="Input.Resource.24" culture="en-US" />
+    <steps>
+      <step order="1" action="route" />
+      <step order="2" action="validate-input" />
+      <step order="3" action="commit-input" />
+    </steps>
+  </entry>
+  <entry id="0025" noun="controller" verb="sample">
+    <handler type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Services.ControllerService25" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Strategies.ControllerStrategy25" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Telemetry.ControllerSignal25" />
+    <resource key="Controller.Resource.25" culture="en-US" />
+    <steps>
+      <step order="1" action="sample" />
+      <step order="2" action="validate-controller" />
+      <step order="3" action="commit-controller" />
+    </steps>
+  </entry>
+  <entry id="0026" noun="sensor" verb="probe">
+    <handler type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Services.SensorService26" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Strategies.SensorStrategy26" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Telemetry.SensorSignal26" />
+    <resource key="Sensor.Resource.26" culture="en-US" />
+    <steps>
+      <step order="1" action="probe" />
+      <step order="2" action="validate-sensor" />
+      <step order="3" action="commit-sensor" />
+    </steps>
+  </entry>
+  <entry id="0027" noun="bus" verb="debounce">
+    <handler type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Services.BusService27" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Strategies.BusStrategy27" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Telemetry.BusSignal27" />
+    <resource key="Bus.Resource.27" culture="en-US" />
+    <steps>
+      <step order="1" action="debounce" />
+      <step order="2" action="validate-bus" />
+      <step order="3" action="commit-bus" />
+    </steps>
+  </entry>
+  <entry id="0028" noun="signal" verb="measure">
+    <handler type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Services.SignalService28" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Strategies.SignalStrategy28" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Telemetry.SignalSignal28" />
+    <resource key="Signal.Resource.28" culture="en-US" />
+    <steps>
+      <step order="1" action="measure" />
+      <step order="2" action="validate-signal" />
+      <step order="3" action="commit-signal" />
+    </steps>
+  </entry>
+  <entry id="0029" noun="capture" verb="replay">
+    <handler type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Services.CaptureService29" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Strategies.CaptureStrategy29" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Telemetry.CaptureSignal29" />
+    <resource key="Capture.Resource.29" culture="en-US" />
+    <steps>
+      <step order="1" action="replay" />
+      <step order="2" action="validate-capture" />
+      <step order="3" action="commit-capture" />
+    </steps>
+  </entry>
+  <entry id="0030" noun="input" verb="route">
+    <handler type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Services.InputService30" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Strategies.InputStrategy30" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Telemetry.InputSignal30" />
+    <resource key="Input.Resource.30" culture="en-US" />
+    <steps>
+      <step order="1" action="route" />
+      <step order="2" action="validate-input" />
+      <step order="3" action="commit-input" />
+    </steps>
+  </entry>
+  <entry id="0031" noun="controller" verb="sample">
+    <handler type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Services.ControllerService31" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Strategies.ControllerStrategy31" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Telemetry.ControllerSignal31" />
+    <resource key="Controller.Resource.31" culture="en-US" />
+    <steps>
+      <step order="1" action="sample" />
+      <step order="2" action="validate-controller" />
+      <step order="3" action="commit-controller" />
+    </steps>
+  </entry>
+  <entry id="0032" noun="sensor" verb="probe">
+    <handler type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Services.SensorService32" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Strategies.SensorStrategy32" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Telemetry.SensorSignal32" />
+    <resource key="Sensor.Resource.32" culture="en-US" />
+    <steps>
+      <step order="1" action="probe" />
+      <step order="2" action="validate-sensor" />
+      <step order="3" action="commit-sensor" />
+    </steps>
+  </entry>
+  <entry id="0033" noun="bus" verb="debounce">
+    <handler type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Services.BusService33" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Strategies.BusStrategy33" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Telemetry.BusSignal33" />
+    <resource key="Bus.Resource.33" culture="en-US" />
+    <steps>
+      <step order="1" action="debounce" />
+      <step order="2" action="validate-bus" />
+      <step order="3" action="commit-bus" />
+    </steps>
+  </entry>
+  <entry id="0034" noun="signal" verb="measure">
+    <handler type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Services.SignalService34" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Strategies.SignalStrategy34" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Telemetry.SignalSignal34" />
+    <resource key="Signal.Resource.34" culture="en-US" />
+    <steps>
+      <step order="1" action="measure" />
+      <step order="2" action="validate-signal" />
+      <step order="3" action="commit-signal" />
+    </steps>
+  </entry>
+  <entry id="0035" noun="capture" verb="replay">
+    <handler type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Services.CaptureService35" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Strategies.CaptureStrategy35" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Telemetry.CaptureSignal35" />
+    <resource key="Capture.Resource.35" culture="en-US" />
+    <steps>
+      <step order="1" action="replay" />
+      <step order="2" action="validate-capture" />
+      <step order="3" action="commit-capture" />
+    </steps>
+  </entry>
+  <entry id="0036" noun="input" verb="route">
+    <handler type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Services.InputService36" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Strategies.InputStrategy36" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Telemetry.InputSignal36" />
+    <resource key="Input.Resource.36" culture="en-US" />
+    <steps>
+      <step order="1" action="route" />
+      <step order="2" action="validate-input" />
+      <step order="3" action="commit-input" />
+    </steps>
+  </entry>
+  <entry id="0037" noun="controller" verb="sample">
+    <handler type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Services.ControllerService37" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Strategies.ControllerStrategy37" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Telemetry.ControllerSignal37" />
+    <resource key="Controller.Resource.37" culture="en-US" />
+    <steps>
+      <step order="1" action="sample" />
+      <step order="2" action="validate-controller" />
+      <step order="3" action="commit-controller" />
+    </steps>
+  </entry>
+  <entry id="0038" noun="sensor" verb="probe">
+    <handler type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Services.SensorService38" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Strategies.SensorStrategy38" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Telemetry.SensorSignal38" />
+    <resource key="Sensor.Resource.38" culture="en-US" />
+    <steps>
+      <step order="1" action="probe" />
+      <step order="2" action="validate-sensor" />
+      <step order="3" action="commit-sensor" />
+    </steps>
+  </entry>
+  <entry id="0039" noun="bus" verb="debounce">
+    <handler type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Services.BusService39" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Strategies.BusStrategy39" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Telemetry.BusSignal39" />
+    <resource key="Bus.Resource.39" culture="en-US" />
+    <steps>
+      <step order="1" action="debounce" />
+      <step order="2" action="validate-bus" />
+      <step order="3" action="commit-bus" />
+    </steps>
+  </entry>
+  <entry id="0040" noun="signal" verb="measure">
+    <handler type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Services.SignalService40" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Strategies.SignalStrategy40" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Telemetry.SignalSignal40" />
+    <resource key="Signal.Resource.40" culture="en-US" />
+    <steps>
+      <step order="1" action="measure" />
+      <step order="2" action="validate-signal" />
+      <step order="3" action="commit-signal" />
+    </steps>
+  </entry>
+  <entry id="0041" noun="capture" verb="replay">
+    <handler type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Services.CaptureService41" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Strategies.CaptureStrategy41" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Telemetry.CaptureSignal41" />
+    <resource key="Capture.Resource.41" culture="en-US" />
+    <steps>
+      <step order="1" action="replay" />
+      <step order="2" action="validate-capture" />
+      <step order="3" action="commit-capture" />
+    </steps>
+  </entry>
+  <entry id="0042" noun="input" verb="route">
+    <handler type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Services.InputService42" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Strategies.InputStrategy42" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Telemetry.InputSignal42" />
+    <resource key="Input.Resource.42" culture="en-US" />
+    <steps>
+      <step order="1" action="route" />
+      <step order="2" action="validate-input" />
+      <step order="3" action="commit-input" />
+    </steps>
+  </entry>
+  <entry id="0043" noun="controller" verb="sample">
+    <handler type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Services.ControllerService43" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Strategies.ControllerStrategy43" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Telemetry.ControllerSignal43" />
+    <resource key="Controller.Resource.43" culture="en-US" />
+    <steps>
+      <step order="1" action="sample" />
+      <step order="2" action="validate-controller" />
+      <step order="3" action="commit-controller" />
+    </steps>
+  </entry>
+  <entry id="0044" noun="sensor" verb="probe">
+    <handler type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Services.SensorService44" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Strategies.SensorStrategy44" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Telemetry.SensorSignal44" />
+    <resource key="Sensor.Resource.44" culture="en-US" />
+    <steps>
+      <step order="1" action="probe" />
+      <step order="2" action="validate-sensor" />
+      <step order="3" action="commit-sensor" />
+    </steps>
+  </entry>
+  <entry id="0045" noun="bus" verb="debounce">
+    <handler type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Services.BusService45" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Strategies.BusStrategy45" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Telemetry.BusSignal45" />
+    <resource key="Bus.Resource.45" culture="en-US" />
+    <steps>
+      <step order="1" action="debounce" />
+      <step order="2" action="validate-bus" />
+      <step order="3" action="commit-bus" />
+    </steps>
+  </entry>
+  <entry id="0046" noun="signal" verb="measure">
+    <handler type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Services.SignalService46" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Strategies.SignalStrategy46" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Telemetry.SignalSignal46" />
+    <resource key="Signal.Resource.46" culture="en-US" />
+    <steps>
+      <step order="1" action="measure" />
+      <step order="2" action="validate-signal" />
+      <step order="3" action="commit-signal" />
+    </steps>
+  </entry>
+  <entry id="0047" noun="capture" verb="replay">
+    <handler type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Services.CaptureService47" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Strategies.CaptureStrategy47" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Telemetry.CaptureSignal47" />
+    <resource key="Capture.Resource.47" culture="en-US" />
+    <steps>
+      <step order="1" action="replay" />
+      <step order="2" action="validate-capture" />
+      <step order="3" action="commit-capture" />
+    </steps>
+  </entry>
+  <entry id="0048" noun="input" verb="route">
+    <handler type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Services.InputService48" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Strategies.InputStrategy48" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Telemetry.InputSignal48" />
+    <resource key="Input.Resource.48" culture="en-US" />
+    <steps>
+      <step order="1" action="route" />
+      <step order="2" action="validate-input" />
+      <step order="3" action="commit-input" />
+    </steps>
+  </entry>
+  <entry id="0049" noun="controller" verb="sample">
+    <handler type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Services.ControllerService49" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Strategies.ControllerStrategy49" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Telemetry.ControllerSignal49" />
+    <resource key="Controller.Resource.49" culture="en-US" />
+    <steps>
+      <step order="1" action="sample" />
+      <step order="2" action="validate-controller" />
+      <step order="3" action="commit-controller" />
+    </steps>
+  </entry>
+  <entry id="0050" noun="sensor" verb="probe">
+    <handler type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Services.SensorService50" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Strategies.SensorStrategy50" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Telemetry.SensorSignal50" />
+    <resource key="Sensor.Resource.50" culture="en-US" />
+    <steps>
+      <step order="1" action="probe" />
+      <step order="2" action="validate-sensor" />
+      <step order="3" action="commit-sensor" />
+    </steps>
+  </entry>
+  <entry id="0051" noun="bus" verb="debounce">
+    <handler type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Services.BusService51" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Strategies.BusStrategy51" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Telemetry.BusSignal51" />
+    <resource key="Bus.Resource.51" culture="en-US" />
+    <steps>
+      <step order="1" action="debounce" />
+      <step order="2" action="validate-bus" />
+      <step order="3" action="commit-bus" />
+    </steps>
+  </entry>
+  <entry id="0052" noun="signal" verb="measure">
+    <handler type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Services.SignalService52" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Strategies.SignalStrategy52" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Telemetry.SignalSignal52" />
+    <resource key="Signal.Resource.52" culture="en-US" />
+    <steps>
+      <step order="1" action="measure" />
+      <step order="2" action="validate-signal" />
+      <step order="3" action="commit-signal" />
+    </steps>
+  </entry>
+  <entry id="0053" noun="capture" verb="replay">
+    <handler type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Services.CaptureService53" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Strategies.CaptureStrategy53" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Telemetry.CaptureSignal53" />
+    <resource key="Capture.Resource.53" culture="en-US" />
+    <steps>
+      <step order="1" action="replay" />
+      <step order="2" action="validate-capture" />
+      <step order="3" action="commit-capture" />
+    </steps>
+  </entry>
+  <entry id="0054" noun="input" verb="route">
+    <handler type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Services.InputService54" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Strategies.InputStrategy54" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Telemetry.InputSignal54" />
+    <resource key="Input.Resource.54" culture="en-US" />
+    <steps>
+      <step order="1" action="route" />
+      <step order="2" action="validate-input" />
+      <step order="3" action="commit-input" />
+    </steps>
+  </entry>
+  <entry id="0055" noun="controller" verb="sample">
+    <handler type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Services.ControllerService55" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Strategies.ControllerStrategy55" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Telemetry.ControllerSignal55" />
+    <resource key="Controller.Resource.55" culture="en-US" />
+    <steps>
+      <step order="1" action="sample" />
+      <step order="2" action="validate-controller" />
+      <step order="3" action="commit-controller" />
+    </steps>
+  </entry>
+  <entry id="0056" noun="sensor" verb="probe">
+    <handler type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Services.SensorService56" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Strategies.SensorStrategy56" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Telemetry.SensorSignal56" />
+    <resource key="Sensor.Resource.56" culture="en-US" />
+    <steps>
+      <step order="1" action="probe" />
+      <step order="2" action="validate-sensor" />
+      <step order="3" action="commit-sensor" />
+    </steps>
+  </entry>
+  <entry id="0057" noun="bus" verb="debounce">
+    <handler type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Services.BusService57" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Strategies.BusStrategy57" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Telemetry.BusSignal57" />
+    <resource key="Bus.Resource.57" culture="en-US" />
+    <steps>
+      <step order="1" action="debounce" />
+      <step order="2" action="validate-bus" />
+      <step order="3" action="commit-bus" />
+    </steps>
+  </entry>
+  <entry id="0058" noun="signal" verb="measure">
+    <handler type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Services.SignalService58" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Strategies.SignalStrategy58" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Telemetry.SignalSignal58" />
+    <resource key="Signal.Resource.58" culture="en-US" />
+    <steps>
+      <step order="1" action="measure" />
+      <step order="2" action="validate-signal" />
+      <step order="3" action="commit-signal" />
+    </steps>
+  </entry>
+  <entry id="0059" noun="capture" verb="replay">
+    <handler type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Services.CaptureService59" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Strategies.CaptureStrategy59" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Telemetry.CaptureSignal59" />
+    <resource key="Capture.Resource.59" culture="en-US" />
+    <steps>
+      <step order="1" action="replay" />
+      <step order="2" action="validate-capture" />
+      <step order="3" action="commit-capture" />
+    </steps>
+  </entry>
+  <entry id="0060" noun="input" verb="route">
+    <handler type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Services.InputService60" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Strategies.InputStrategy60" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Telemetry.InputSignal60" />
+    <resource key="Input.Resource.60" culture="en-US" />
+    <steps>
+      <step order="1" action="route" />
+      <step order="2" action="validate-input" />
+      <step order="3" action="commit-input" />
+    </steps>
+  </entry>
+  <entry id="0061" noun="controller" verb="sample">
+    <handler type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Services.ControllerService61" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Strategies.ControllerStrategy61" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Telemetry.ControllerSignal61" />
+    <resource key="Controller.Resource.61" culture="en-US" />
+    <steps>
+      <step order="1" action="sample" />
+      <step order="2" action="validate-controller" />
+      <step order="3" action="commit-controller" />
+    </steps>
+  </entry>
+  <entry id="0062" noun="sensor" verb="probe">
+    <handler type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Services.SensorService62" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Strategies.SensorStrategy62" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Telemetry.SensorSignal62" />
+    <resource key="Sensor.Resource.62" culture="en-US" />
+    <steps>
+      <step order="1" action="probe" />
+      <step order="2" action="validate-sensor" />
+      <step order="3" action="commit-sensor" />
+    </steps>
+  </entry>
+  <entry id="0063" noun="bus" verb="debounce">
+    <handler type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Services.BusService63" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Strategies.BusStrategy63" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Telemetry.BusSignal63" />
+    <resource key="Bus.Resource.63" culture="en-US" />
+    <steps>
+      <step order="1" action="debounce" />
+      <step order="2" action="validate-bus" />
+      <step order="3" action="commit-bus" />
+    </steps>
+  </entry>
+  <entry id="0064" noun="signal" verb="measure">
+    <handler type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Services.SignalService64" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Strategies.SignalStrategy64" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Telemetry.SignalSignal64" />
+    <resource key="Signal.Resource.64" culture="en-US" />
+    <steps>
+      <step order="1" action="measure" />
+      <step order="2" action="validate-signal" />
+      <step order="3" action="commit-signal" />
+    </steps>
+  </entry>
+  <entry id="0065" noun="capture" verb="replay">
+    <handler type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Services.CaptureService65" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Strategies.CaptureStrategy65" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Telemetry.CaptureSignal65" />
+    <resource key="Capture.Resource.65" culture="en-US" />
+    <steps>
+      <step order="1" action="replay" />
+      <step order="2" action="validate-capture" />
+      <step order="3" action="commit-capture" />
+    </steps>
+  </entry>
+  <entry id="0066" noun="input" verb="route">
+    <handler type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Services.InputService66" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Strategies.InputStrategy66" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Telemetry.InputSignal66" />
+    <resource key="Input.Resource.66" culture="en-US" />
+    <steps>
+      <step order="1" action="route" />
+      <step order="2" action="validate-input" />
+      <step order="3" action="commit-input" />
+    </steps>
+  </entry>
+  <entry id="0067" noun="controller" verb="sample">
+    <handler type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Services.ControllerService67" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Strategies.ControllerStrategy67" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Telemetry.ControllerSignal67" />
+    <resource key="Controller.Resource.67" culture="en-US" />
+    <steps>
+      <step order="1" action="sample" />
+      <step order="2" action="validate-controller" />
+      <step order="3" action="commit-controller" />
+    </steps>
+  </entry>
+  <entry id="0068" noun="sensor" verb="probe">
+    <handler type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Services.SensorService68" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Strategies.SensorStrategy68" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Telemetry.SensorSignal68" />
+    <resource key="Sensor.Resource.68" culture="en-US" />
+    <steps>
+      <step order="1" action="probe" />
+      <step order="2" action="validate-sensor" />
+      <step order="3" action="commit-sensor" />
+    </steps>
+  </entry>
+  <entry id="0069" noun="bus" verb="debounce">
+    <handler type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Services.BusService69" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Strategies.BusStrategy69" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Telemetry.BusSignal69" />
+    <resource key="Bus.Resource.69" culture="en-US" />
+    <steps>
+      <step order="1" action="debounce" />
+      <step order="2" action="validate-bus" />
+      <step order="3" action="commit-bus" />
+    </steps>
+  </entry>
+  <entry id="0070" noun="signal" verb="measure">
+    <handler type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Services.SignalService70" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Strategies.SignalStrategy70" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector02SignalBridge.Telemetry.SignalSignal70" />
+    <resource key="Signal.Resource.70" culture="en-US" />
+    <steps>
+      <step order="1" action="measure" />
+      <step order="2" action="validate-signal" />
+      <step order="3" action="commit-signal" />
+    </steps>
+  </entry>
+</catalog>

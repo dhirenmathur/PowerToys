@@ -1,0 +1,88 @@
+CREATE TABLE IF NOT EXISTS pack_interactive_02_input_console_00 (
+    id INTEGER PRIMARY KEY,
+    pack_id TEXT NOT NULL,
+    noun TEXT NOT NULL,
+    verb TEXT NOT NULL,
+    weight INTEGER NOT NULL
+);
+
+INSERT INTO pack_interactive_02_input_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-input-console', 'input', 'route', 1);
+INSERT INTO pack_interactive_02_input_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-input-console', 'controller', 'sample', 2);
+INSERT INTO pack_interactive_02_input_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-input-console', 'sensor', 'probe', 3);
+INSERT INTO pack_interactive_02_input_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-input-console', 'bus', 'debounce', 4);
+INSERT INTO pack_interactive_02_input_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-input-console', 'signal', 'measure', 5);
+INSERT INTO pack_interactive_02_input_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-input-console', 'capture', 'replay', 6);
+INSERT INTO pack_interactive_02_input_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-input-console', 'input', 'route', 7);
+INSERT INTO pack_interactive_02_input_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-input-console', 'controller', 'sample', 8);
+INSERT INTO pack_interactive_02_input_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-input-console', 'sensor', 'probe', 9);
+INSERT INTO pack_interactive_02_input_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-input-console', 'bus', 'debounce', 10);
+INSERT INTO pack_interactive_02_input_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-input-console', 'signal', 'measure', 11);
+INSERT INTO pack_interactive_02_input_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-input-console', 'capture', 'replay', 12);
+INSERT INTO pack_interactive_02_input_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-input-console', 'input', 'route', 13);
+INSERT INTO pack_interactive_02_input_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-input-console', 'controller', 'sample', 14);
+INSERT INTO pack_interactive_02_input_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-input-console', 'sensor', 'probe', 15);
+INSERT INTO pack_interactive_02_input_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-input-console', 'bus', 'debounce', 16);
+INSERT INTO pack_interactive_02_input_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-input-console', 'signal', 'measure', 17);
+INSERT INTO pack_interactive_02_input_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-input-console', 'capture', 'replay', 1);
+INSERT INTO pack_interactive_02_input_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-input-console', 'input', 'route', 2);
+INSERT INTO pack_interactive_02_input_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-input-console', 'controller', 'sample', 3);
+INSERT INTO pack_interactive_02_input_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-input-console', 'sensor', 'probe', 4);
+INSERT INTO pack_interactive_02_input_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-input-console', 'bus', 'debounce', 5);
+INSERT INTO pack_interactive_02_input_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-input-console', 'signal', 'measure', 6);
+INSERT INTO pack_interactive_02_input_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-input-console', 'capture', 'replay', 7);
+INSERT INTO pack_interactive_02_input_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-input-console', 'input', 'route', 8);
+INSERT INTO pack_interactive_02_input_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-input-console', 'controller', 'sample', 9);
+INSERT INTO pack_interactive_02_input_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-input-console', 'sensor', 'probe', 10);
+INSERT INTO pack_interactive_02_input_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-input-console', 'bus', 'debounce', 11);
+INSERT INTO pack_interactive_02_input_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-input-console', 'signal', 'measure', 12);
+INSERT INTO pack_interactive_02_input_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-input-console', 'capture', 'replay', 13);
+INSERT INTO pack_interactive_02_input_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-input-console', 'input', 'route', 14);
+INSERT INTO pack_interactive_02_input_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-input-console', 'controller', 'sample', 15);
+INSERT INTO pack_interactive_02_input_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-input-console', 'sensor', 'probe', 16);
+INSERT INTO pack_interactive_02_input_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-input-console', 'bus', 'debounce', 17);
+INSERT INTO pack_interactive_02_input_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-input-console', 'signal', 'measure', 1);
+INSERT INTO pack_interactive_02_input_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-input-console', 'capture', 'replay', 2);
+INSERT INTO pack_interactive_02_input_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-input-console', 'input', 'route', 3);
+INSERT INTO pack_interactive_02_input_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-input-console', 'controller', 'sample', 4);
+INSERT INTO pack_interactive_02_input_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-input-console', 'sensor', 'probe', 5);
+INSERT INTO pack_interactive_02_input_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-input-console', 'bus', 'debounce', 6);
+INSERT INTO pack_interactive_02_input_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-input-console', 'signal', 'measure', 7);
+INSERT INTO pack_interactive_02_input_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-input-console', 'capture', 'replay', 8);
+INSERT INTO pack_interactive_02_input_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-input-console', 'input', 'route', 9);
+INSERT INTO pack_interactive_02_input_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-input-console', 'controller', 'sample', 10);
+INSERT INTO pack_interactive_02_input_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-input-console', 'sensor', 'probe', 11);
+INSERT INTO pack_interactive_02_input_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-input-console', 'bus', 'debounce', 12);
+INSERT INTO pack_interactive_02_input_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-input-console', 'signal', 'measure', 13);
+INSERT INTO pack_interactive_02_input_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-input-console', 'capture', 'replay', 14);
+INSERT INTO pack_interactive_02_input_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-input-console', 'input', 'route', 15);
+INSERT INTO pack_interactive_02_input_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-input-console', 'controller', 'sample', 16);
+INSERT INTO pack_interactive_02_input_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-input-console', 'sensor', 'probe', 17);
+INSERT INTO pack_interactive_02_input_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-input-console', 'bus', 'debounce', 1);
+INSERT INTO pack_interactive_02_input_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-input-console', 'signal', 'measure', 2);
+INSERT INTO pack_interactive_02_input_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-input-console', 'capture', 'replay', 3);
+INSERT INTO pack_interactive_02_input_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-input-console', 'input', 'route', 4);
+INSERT INTO pack_interactive_02_input_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-input-console', 'controller', 'sample', 5);
+INSERT INTO pack_interactive_02_input_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-input-console', 'sensor', 'probe', 6);
+INSERT INTO pack_interactive_02_input_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-input-console', 'bus', 'debounce', 7);
+INSERT INTO pack_interactive_02_input_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-input-console', 'signal', 'measure', 8);
+INSERT INTO pack_interactive_02_input_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-input-console', 'capture', 'replay', 9);
+INSERT INTO pack_interactive_02_input_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-input-console', 'input', 'route', 10);
+INSERT INTO pack_interactive_02_input_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-input-console', 'controller', 'sample', 11);
+INSERT INTO pack_interactive_02_input_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-input-console', 'sensor', 'probe', 12);
+INSERT INTO pack_interactive_02_input_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-input-console', 'bus', 'debounce', 13);
+INSERT INTO pack_interactive_02_input_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-input-console', 'signal', 'measure', 14);
+INSERT INTO pack_interactive_02_input_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-input-console', 'capture', 'replay', 15);
+INSERT INTO pack_interactive_02_input_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-input-console', 'input', 'route', 16);
+INSERT INTO pack_interactive_02_input_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-input-console', 'controller', 'sample', 17);
+INSERT INTO pack_interactive_02_input_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-input-console', 'sensor', 'probe', 1);
+INSERT INTO pack_interactive_02_input_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-input-console', 'bus', 'debounce', 2);
+INSERT INTO pack_interactive_02_input_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-input-console', 'signal', 'measure', 3);
+INSERT INTO pack_interactive_02_input_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-input-console', 'capture', 'replay', 4);
+INSERT INTO pack_interactive_02_input_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-input-console', 'input', 'route', 5);
+INSERT INTO pack_interactive_02_input_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-input-console', 'controller', 'sample', 6);
+INSERT INTO pack_interactive_02_input_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-input-console', 'sensor', 'probe', 7);
+INSERT INTO pack_interactive_02_input_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-input-console', 'bus', 'debounce', 8);
+INSERT INTO pack_interactive_02_input_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-input-console', 'signal', 'measure', 9);
+INSERT INTO pack_interactive_02_input_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-input-console', 'capture', 'replay', 10);
+INSERT INTO pack_interactive_02_input_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-input-console', 'input', 'route', 11);
+INSERT INTO pack_interactive_02_input_console_00 (pack_id, noun, verb, weight) VALUES ('interactive-02-input-console', 'controller', 'sample', 12);

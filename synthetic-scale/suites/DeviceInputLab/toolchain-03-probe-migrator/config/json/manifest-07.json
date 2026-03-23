@@ -1,0 +1,189 @@
+{
+  "packId": "toolchain-03-probe-migrator",
+  "rules": [
+    {
+      "id": "toolchain-03-probe-migrator-07-000",
+      "handler": "SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Services.ControllerService00",
+      "strategy": "SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Strategies.ControllerStrategy00",
+      "action": "sample",
+      "priority": 1,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-03-probe-migrator-07-001",
+      "handler": "SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Services.SensorService01",
+      "strategy": "SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Strategies.SensorStrategy01",
+      "action": "probe",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-03-probe-migrator-07-002",
+      "handler": "SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Services.BusService02",
+      "strategy": "SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Strategies.BusStrategy02",
+      "action": "debounce",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-03-probe-migrator-07-003",
+      "handler": "SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Services.SignalService03",
+      "strategy": "SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Strategies.SignalStrategy03",
+      "action": "measure",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-03-probe-migrator-07-004",
+      "handler": "SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Services.CaptureService04",
+      "strategy": "SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Strategies.CaptureStrategy04",
+      "action": "replay",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-03-probe-migrator-07-005",
+      "handler": "SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Services.DriverService05",
+      "strategy": "SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Strategies.DriverStrategy05",
+      "action": "synthesize",
+      "priority": 6,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-03-probe-migrator-07-006",
+      "handler": "SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Services.ControllerService06",
+      "strategy": "SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Strategies.ControllerStrategy06",
+      "action": "sample",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-03-probe-migrator-07-007",
+      "handler": "SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Services.SensorService07",
+      "strategy": "SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Strategies.SensorStrategy07",
+      "action": "probe",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-03-probe-migrator-07-008",
+      "handler": "SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Services.BusService08",
+      "strategy": "SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Strategies.BusStrategy08",
+      "action": "debounce",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-03-probe-migrator-07-009",
+      "handler": "SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Services.SignalService09",
+      "strategy": "SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Strategies.SignalStrategy09",
+      "action": "measure",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-03-probe-migrator-07-010",
+      "handler": "SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Services.CaptureService10",
+      "strategy": "SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Strategies.CaptureStrategy10",
+      "action": "replay",
+      "priority": 4,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-03-probe-migrator-07-011",
+      "handler": "SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Services.DriverService11",
+      "strategy": "SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Strategies.DriverStrategy11",
+      "action": "synthesize",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-03-probe-migrator-07-012",
+      "handler": "SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Services.ControllerService12",
+      "strategy": "SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Strategies.ControllerStrategy12",
+      "action": "sample",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-03-probe-migrator-07-013",
+      "handler": "SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Services.SensorService13",
+      "strategy": "SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Strategies.SensorStrategy13",
+      "action": "probe",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-03-probe-migrator-07-014",
+      "handler": "SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Services.BusService14",
+      "strategy": "SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Strategies.BusStrategy14",
+      "action": "debounce",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-03-probe-migrator-07-015",
+      "handler": "SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Services.SignalService15",
+      "strategy": "SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Strategies.SignalStrategy15",
+      "action": "measure",
+      "priority": 2,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-03-probe-migrator-07-016",
+      "handler": "SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Services.CaptureService16",
+      "strategy": "SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Strategies.CaptureStrategy16",
+      "action": "replay",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-03-probe-migrator-07-017",
+      "handler": "SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Services.DriverService17",
+      "strategy": "SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Strategies.DriverStrategy17",
+      "action": "synthesize",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-03-probe-migrator-07-018",
+      "handler": "SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Services.ControllerService18",
+      "strategy": "SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Strategies.ControllerStrategy18",
+      "action": "sample",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-03-probe-migrator-07-019",
+      "handler": "SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Services.SensorService19",
+      "strategy": "SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Strategies.SensorStrategy19",
+      "action": "probe",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-03-probe-migrator-07-020",
+      "handler": "SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Services.BusService20",
+      "strategy": "SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Strategies.BusStrategy20",
+      "action": "debounce",
+      "priority": 7,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-03-probe-migrator-07-021",
+      "handler": "SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Services.SignalService21",
+      "strategy": "SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Strategies.SignalStrategy21",
+      "action": "measure",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-03-probe-migrator-07-022",
+      "handler": "SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Services.CaptureService22",
+      "strategy": "SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Strategies.CaptureStrategy22",
+      "action": "replay",
+      "priority": 2,
+      "enabled": true
+    }
+  ]
+}

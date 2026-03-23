@@ -1,0 +1,783 @@
+<catalog name="connector-04-gesture-gateway-contracts-018" namespace="SyntheticScale.DeviceInputLab.Connector04GestureGateway">
+  <entry id="0000" noun="sensor" verb="probe">
+    <handler type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Services.SensorService00" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Strategies.SensorStrategy00" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Telemetry.SensorSignal00" />
+    <resource key="Sensor.Resource.00" culture="en-US" />
+    <steps>
+      <step order="1" action="probe" />
+      <step order="2" action="validate-sensor" />
+      <step order="3" action="commit-sensor" />
+    </steps>
+  </entry>
+  <entry id="0001" noun="bus" verb="debounce">
+    <handler type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Services.BusService01" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Strategies.BusStrategy01" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Telemetry.BusSignal01" />
+    <resource key="Bus.Resource.01" culture="en-US" />
+    <steps>
+      <step order="1" action="debounce" />
+      <step order="2" action="validate-bus" />
+      <step order="3" action="commit-bus" />
+    </steps>
+  </entry>
+  <entry id="0002" noun="signal" verb="measure">
+    <handler type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Services.SignalService02" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Strategies.SignalStrategy02" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Telemetry.SignalSignal02" />
+    <resource key="Signal.Resource.02" culture="en-US" />
+    <steps>
+      <step order="1" action="measure" />
+      <step order="2" action="validate-signal" />
+      <step order="3" action="commit-signal" />
+    </steps>
+  </entry>
+  <entry id="0003" noun="capture" verb="replay">
+    <handler type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Services.CaptureService03" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Strategies.CaptureStrategy03" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Telemetry.CaptureSignal03" />
+    <resource key="Capture.Resource.03" culture="en-US" />
+    <steps>
+      <step order="1" action="replay" />
+      <step order="2" action="validate-capture" />
+      <step order="3" action="commit-capture" />
+    </steps>
+  </entry>
+  <entry id="0004" noun="driver" verb="synthesize">
+    <handler type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Services.DriverService04" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Strategies.DriverStrategy04" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Telemetry.DriverSignal04" />
+    <resource key="Driver.Resource.04" culture="en-US" />
+    <steps>
+      <step order="1" action="synthesize" />
+      <step order="2" action="validate-driver" />
+      <step order="3" action="commit-driver" />
+    </steps>
+  </entry>
+  <entry id="0005" noun="latency" verb="capture">
+    <handler type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Services.LatencyService05" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Strategies.LatencyStrategy05" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Telemetry.LatencySignal05" />
+    <resource key="Latency.Resource.05" culture="en-US" />
+    <steps>
+      <step order="1" action="capture" />
+      <step order="2" action="validate-latency" />
+      <step order="3" action="commit-latency" />
+    </steps>
+  </entry>
+  <entry id="0006" noun="sensor" verb="probe">
+    <handler type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Services.SensorService06" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Strategies.SensorStrategy06" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Telemetry.SensorSignal06" />
+    <resource key="Sensor.Resource.06" culture="en-US" />
+    <steps>
+      <step order="1" action="probe" />
+      <step order="2" action="validate-sensor" />
+      <step order="3" action="commit-sensor" />
+    </steps>
+  </entry>
+  <entry id="0007" noun="bus" verb="debounce">
+    <handler type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Services.BusService07" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Strategies.BusStrategy07" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Telemetry.BusSignal07" />
+    <resource key="Bus.Resource.07" culture="en-US" />
+    <steps>
+      <step order="1" action="debounce" />
+      <step order="2" action="validate-bus" />
+      <step order="3" action="commit-bus" />
+    </steps>
+  </entry>
+  <entry id="0008" noun="signal" verb="measure">
+    <handler type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Services.SignalService08" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Strategies.SignalStrategy08" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Telemetry.SignalSignal08" />
+    <resource key="Signal.Resource.08" culture="en-US" />
+    <steps>
+      <step order="1" action="measure" />
+      <step order="2" action="validate-signal" />
+      <step order="3" action="commit-signal" />
+    </steps>
+  </entry>
+  <entry id="0009" noun="capture" verb="replay">
+    <handler type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Services.CaptureService09" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Strategies.CaptureStrategy09" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Telemetry.CaptureSignal09" />
+    <resource key="Capture.Resource.09" culture="en-US" />
+    <steps>
+      <step order="1" action="replay" />
+      <step order="2" action="validate-capture" />
+      <step order="3" action="commit-capture" />
+    </steps>
+  </entry>
+  <entry id="0010" noun="driver" verb="synthesize">
+    <handler type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Services.DriverService10" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Strategies.DriverStrategy10" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Telemetry.DriverSignal10" />
+    <resource key="Driver.Resource.10" culture="en-US" />
+    <steps>
+      <step order="1" action="synthesize" />
+      <step order="2" action="validate-driver" />
+      <step order="3" action="commit-driver" />
+    </steps>
+  </entry>
+  <entry id="0011" noun="latency" verb="capture">
+    <handler type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Services.LatencyService11" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Strategies.LatencyStrategy11" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Telemetry.LatencySignal11" />
+    <resource key="Latency.Resource.11" culture="en-US" />
+    <steps>
+      <step order="1" action="capture" />
+      <step order="2" action="validate-latency" />
+      <step order="3" action="commit-latency" />
+    </steps>
+  </entry>
+  <entry id="0012" noun="sensor" verb="probe">
+    <handler type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Services.SensorService12" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Strategies.SensorStrategy12" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Telemetry.SensorSignal12" />
+    <resource key="Sensor.Resource.12" culture="en-US" />
+    <steps>
+      <step order="1" action="probe" />
+      <step order="2" action="validate-sensor" />
+      <step order="3" action="commit-sensor" />
+    </steps>
+  </entry>
+  <entry id="0013" noun="bus" verb="debounce">
+    <handler type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Services.BusService13" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Strategies.BusStrategy13" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Telemetry.BusSignal13" />
+    <resource key="Bus.Resource.13" culture="en-US" />
+    <steps>
+      <step order="1" action="debounce" />
+      <step order="2" action="validate-bus" />
+      <step order="3" action="commit-bus" />
+    </steps>
+  </entry>
+  <entry id="0014" noun="signal" verb="measure">
+    <handler type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Services.SignalService14" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Strategies.SignalStrategy14" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Telemetry.SignalSignal14" />
+    <resource key="Signal.Resource.14" culture="en-US" />
+    <steps>
+      <step order="1" action="measure" />
+      <step order="2" action="validate-signal" />
+      <step order="3" action="commit-signal" />
+    </steps>
+  </entry>
+  <entry id="0015" noun="capture" verb="replay">
+    <handler type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Services.CaptureService15" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Strategies.CaptureStrategy15" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Telemetry.CaptureSignal15" />
+    <resource key="Capture.Resource.15" culture="en-US" />
+    <steps>
+      <step order="1" action="replay" />
+      <step order="2" action="validate-capture" />
+      <step order="3" action="commit-capture" />
+    </steps>
+  </entry>
+  <entry id="0016" noun="driver" verb="synthesize">
+    <handler type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Services.DriverService16" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Strategies.DriverStrategy16" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Telemetry.DriverSignal16" />
+    <resource key="Driver.Resource.16" culture="en-US" />
+    <steps>
+      <step order="1" action="synthesize" />
+      <step order="2" action="validate-driver" />
+      <step order="3" action="commit-driver" />
+    </steps>
+  </entry>
+  <entry id="0017" noun="latency" verb="capture">
+    <handler type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Services.LatencyService17" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Strategies.LatencyStrategy17" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Telemetry.LatencySignal17" />
+    <resource key="Latency.Resource.17" culture="en-US" />
+    <steps>
+      <step order="1" action="capture" />
+      <step order="2" action="validate-latency" />
+      <step order="3" action="commit-latency" />
+    </steps>
+  </entry>
+  <entry id="0018" noun="sensor" verb="probe">
+    <handler type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Services.SensorService18" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Strategies.SensorStrategy18" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Telemetry.SensorSignal18" />
+    <resource key="Sensor.Resource.18" culture="en-US" />
+    <steps>
+      <step order="1" action="probe" />
+      <step order="2" action="validate-sensor" />
+      <step order="3" action="commit-sensor" />
+    </steps>
+  </entry>
+  <entry id="0019" noun="bus" verb="debounce">
+    <handler type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Services.BusService19" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Strategies.BusStrategy19" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Telemetry.BusSignal19" />
+    <resource key="Bus.Resource.19" culture="en-US" />
+    <steps>
+      <step order="1" action="debounce" />
+      <step order="2" action="validate-bus" />
+      <step order="3" action="commit-bus" />
+    </steps>
+  </entry>
+  <entry id="0020" noun="signal" verb="measure">
+    <handler type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Services.SignalService20" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Strategies.SignalStrategy20" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Telemetry.SignalSignal20" />
+    <resource key="Signal.Resource.20" culture="en-US" />
+    <steps>
+      <step order="1" action="measure" />
+      <step order="2" action="validate-signal" />
+      <step order="3" action="commit-signal" />
+    </steps>
+  </entry>
+  <entry id="0021" noun="capture" verb="replay">
+    <handler type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Services.CaptureService21" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Strategies.CaptureStrategy21" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Telemetry.CaptureSignal21" />
+    <resource key="Capture.Resource.21" culture="en-US" />
+    <steps>
+      <step order="1" action="replay" />
+      <step order="2" action="validate-capture" />
+      <step order="3" action="commit-capture" />
+    </steps>
+  </entry>
+  <entry id="0022" noun="driver" verb="synthesize">
+    <handler type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Services.DriverService22" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Strategies.DriverStrategy22" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Telemetry.DriverSignal22" />
+    <resource key="Driver.Resource.22" culture="en-US" />
+    <steps>
+      <step order="1" action="synthesize" />
+      <step order="2" action="validate-driver" />
+      <step order="3" action="commit-driver" />
+    </steps>
+  </entry>
+  <entry id="0023" noun="latency" verb="capture">
+    <handler type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Services.LatencyService23" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Strategies.LatencyStrategy23" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Telemetry.LatencySignal23" />
+    <resource key="Latency.Resource.23" culture="en-US" />
+    <steps>
+      <step order="1" action="capture" />
+      <step order="2" action="validate-latency" />
+      <step order="3" action="commit-latency" />
+    </steps>
+  </entry>
+  <entry id="0024" noun="sensor" verb="probe">
+    <handler type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Services.SensorService24" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Strategies.SensorStrategy24" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Telemetry.SensorSignal24" />
+    <resource key="Sensor.Resource.24" culture="en-US" />
+    <steps>
+      <step order="1" action="probe" />
+      <step order="2" action="validate-sensor" />
+      <step order="3" action="commit-sensor" />
+    </steps>
+  </entry>
+  <entry id="0025" noun="bus" verb="debounce">
+    <handler type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Services.BusService25" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Strategies.BusStrategy25" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Telemetry.BusSignal25" />
+    <resource key="Bus.Resource.25" culture="en-US" />
+    <steps>
+      <step order="1" action="debounce" />
+      <step order="2" action="validate-bus" />
+      <step order="3" action="commit-bus" />
+    </steps>
+  </entry>
+  <entry id="0026" noun="signal" verb="measure">
+    <handler type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Services.SignalService26" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Strategies.SignalStrategy26" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Telemetry.SignalSignal26" />
+    <resource key="Signal.Resource.26" culture="en-US" />
+    <steps>
+      <step order="1" action="measure" />
+      <step order="2" action="validate-signal" />
+      <step order="3" action="commit-signal" />
+    </steps>
+  </entry>
+  <entry id="0027" noun="capture" verb="replay">
+    <handler type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Services.CaptureService27" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Strategies.CaptureStrategy27" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Telemetry.CaptureSignal27" />
+    <resource key="Capture.Resource.27" culture="en-US" />
+    <steps>
+      <step order="1" action="replay" />
+      <step order="2" action="validate-capture" />
+      <step order="3" action="commit-capture" />
+    </steps>
+  </entry>
+  <entry id="0028" noun="driver" verb="synthesize">
+    <handler type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Services.DriverService28" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Strategies.DriverStrategy28" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Telemetry.DriverSignal28" />
+    <resource key="Driver.Resource.28" culture="en-US" />
+    <steps>
+      <step order="1" action="synthesize" />
+      <step order="2" action="validate-driver" />
+      <step order="3" action="commit-driver" />
+    </steps>
+  </entry>
+  <entry id="0029" noun="latency" verb="capture">
+    <handler type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Services.LatencyService29" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Strategies.LatencyStrategy29" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Telemetry.LatencySignal29" />
+    <resource key="Latency.Resource.29" culture="en-US" />
+    <steps>
+      <step order="1" action="capture" />
+      <step order="2" action="validate-latency" />
+      <step order="3" action="commit-latency" />
+    </steps>
+  </entry>
+  <entry id="0030" noun="sensor" verb="probe">
+    <handler type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Services.SensorService30" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Strategies.SensorStrategy30" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Telemetry.SensorSignal30" />
+    <resource key="Sensor.Resource.30" culture="en-US" />
+    <steps>
+      <step order="1" action="probe" />
+      <step order="2" action="validate-sensor" />
+      <step order="3" action="commit-sensor" />
+    </steps>
+  </entry>
+  <entry id="0031" noun="bus" verb="debounce">
+    <handler type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Services.BusService31" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Strategies.BusStrategy31" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Telemetry.BusSignal31" />
+    <resource key="Bus.Resource.31" culture="en-US" />
+    <steps>
+      <step order="1" action="debounce" />
+      <step order="2" action="validate-bus" />
+      <step order="3" action="commit-bus" />
+    </steps>
+  </entry>
+  <entry id="0032" noun="signal" verb="measure">
+    <handler type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Services.SignalService32" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Strategies.SignalStrategy32" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Telemetry.SignalSignal32" />
+    <resource key="Signal.Resource.32" culture="en-US" />
+    <steps>
+      <step order="1" action="measure" />
+      <step order="2" action="validate-signal" />
+      <step order="3" action="commit-signal" />
+    </steps>
+  </entry>
+  <entry id="0033" noun="capture" verb="replay">
+    <handler type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Services.CaptureService33" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Strategies.CaptureStrategy33" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Telemetry.CaptureSignal33" />
+    <resource key="Capture.Resource.33" culture="en-US" />
+    <steps>
+      <step order="1" action="replay" />
+      <step order="2" action="validate-capture" />
+      <step order="3" action="commit-capture" />
+    </steps>
+  </entry>
+  <entry id="0034" noun="driver" verb="synthesize">
+    <handler type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Services.DriverService34" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Strategies.DriverStrategy34" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Telemetry.DriverSignal34" />
+    <resource key="Driver.Resource.34" culture="en-US" />
+    <steps>
+      <step order="1" action="synthesize" />
+      <step order="2" action="validate-driver" />
+      <step order="3" action="commit-driver" />
+    </steps>
+  </entry>
+  <entry id="0035" noun="latency" verb="capture">
+    <handler type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Services.LatencyService35" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Strategies.LatencyStrategy35" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Telemetry.LatencySignal35" />
+    <resource key="Latency.Resource.35" culture="en-US" />
+    <steps>
+      <step order="1" action="capture" />
+      <step order="2" action="validate-latency" />
+      <step order="3" action="commit-latency" />
+    </steps>
+  </entry>
+  <entry id="0036" noun="sensor" verb="probe">
+    <handler type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Services.SensorService36" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Strategies.SensorStrategy36" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Telemetry.SensorSignal36" />
+    <resource key="Sensor.Resource.36" culture="en-US" />
+    <steps>
+      <step order="1" action="probe" />
+      <step order="2" action="validate-sensor" />
+      <step order="3" action="commit-sensor" />
+    </steps>
+  </entry>
+  <entry id="0037" noun="bus" verb="debounce">
+    <handler type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Services.BusService37" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Strategies.BusStrategy37" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Telemetry.BusSignal37" />
+    <resource key="Bus.Resource.37" culture="en-US" />
+    <steps>
+      <step order="1" action="debounce" />
+      <step order="2" action="validate-bus" />
+      <step order="3" action="commit-bus" />
+    </steps>
+  </entry>
+  <entry id="0038" noun="signal" verb="measure">
+    <handler type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Services.SignalService38" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Strategies.SignalStrategy38" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Telemetry.SignalSignal38" />
+    <resource key="Signal.Resource.38" culture="en-US" />
+    <steps>
+      <step order="1" action="measure" />
+      <step order="2" action="validate-signal" />
+      <step order="3" action="commit-signal" />
+    </steps>
+  </entry>
+  <entry id="0039" noun="capture" verb="replay">
+    <handler type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Services.CaptureService39" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Strategies.CaptureStrategy39" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Telemetry.CaptureSignal39" />
+    <resource key="Capture.Resource.39" culture="en-US" />
+    <steps>
+      <step order="1" action="replay" />
+      <step order="2" action="validate-capture" />
+      <step order="3" action="commit-capture" />
+    </steps>
+  </entry>
+  <entry id="0040" noun="driver" verb="synthesize">
+    <handler type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Services.DriverService40" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Strategies.DriverStrategy40" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Telemetry.DriverSignal40" />
+    <resource key="Driver.Resource.40" culture="en-US" />
+    <steps>
+      <step order="1" action="synthesize" />
+      <step order="2" action="validate-driver" />
+      <step order="3" action="commit-driver" />
+    </steps>
+  </entry>
+  <entry id="0041" noun="latency" verb="capture">
+    <handler type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Services.LatencyService41" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Strategies.LatencyStrategy41" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Telemetry.LatencySignal41" />
+    <resource key="Latency.Resource.41" culture="en-US" />
+    <steps>
+      <step order="1" action="capture" />
+      <step order="2" action="validate-latency" />
+      <step order="3" action="commit-latency" />
+    </steps>
+  </entry>
+  <entry id="0042" noun="sensor" verb="probe">
+    <handler type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Services.SensorService42" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Strategies.SensorStrategy42" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Telemetry.SensorSignal42" />
+    <resource key="Sensor.Resource.42" culture="en-US" />
+    <steps>
+      <step order="1" action="probe" />
+      <step order="2" action="validate-sensor" />
+      <step order="3" action="commit-sensor" />
+    </steps>
+  </entry>
+  <entry id="0043" noun="bus" verb="debounce">
+    <handler type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Services.BusService43" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Strategies.BusStrategy43" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Telemetry.BusSignal43" />
+    <resource key="Bus.Resource.43" culture="en-US" />
+    <steps>
+      <step order="1" action="debounce" />
+      <step order="2" action="validate-bus" />
+      <step order="3" action="commit-bus" />
+    </steps>
+  </entry>
+  <entry id="0044" noun="signal" verb="measure">
+    <handler type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Services.SignalService44" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Strategies.SignalStrategy44" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Telemetry.SignalSignal44" />
+    <resource key="Signal.Resource.44" culture="en-US" />
+    <steps>
+      <step order="1" action="measure" />
+      <step order="2" action="validate-signal" />
+      <step order="3" action="commit-signal" />
+    </steps>
+  </entry>
+  <entry id="0045" noun="capture" verb="replay">
+    <handler type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Services.CaptureService45" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Strategies.CaptureStrategy45" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Telemetry.CaptureSignal45" />
+    <resource key="Capture.Resource.45" culture="en-US" />
+    <steps>
+      <step order="1" action="replay" />
+      <step order="2" action="validate-capture" />
+      <step order="3" action="commit-capture" />
+    </steps>
+  </entry>
+  <entry id="0046" noun="driver" verb="synthesize">
+    <handler type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Services.DriverService46" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Strategies.DriverStrategy46" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Telemetry.DriverSignal46" />
+    <resource key="Driver.Resource.46" culture="en-US" />
+    <steps>
+      <step order="1" action="synthesize" />
+      <step order="2" action="validate-driver" />
+      <step order="3" action="commit-driver" />
+    </steps>
+  </entry>
+  <entry id="0047" noun="latency" verb="capture">
+    <handler type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Services.LatencyService47" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Strategies.LatencyStrategy47" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Telemetry.LatencySignal47" />
+    <resource key="Latency.Resource.47" culture="en-US" />
+    <steps>
+      <step order="1" action="capture" />
+      <step order="2" action="validate-latency" />
+      <step order="3" action="commit-latency" />
+    </steps>
+  </entry>
+  <entry id="0048" noun="sensor" verb="probe">
+    <handler type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Services.SensorService48" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Strategies.SensorStrategy48" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Telemetry.SensorSignal48" />
+    <resource key="Sensor.Resource.48" culture="en-US" />
+    <steps>
+      <step order="1" action="probe" />
+      <step order="2" action="validate-sensor" />
+      <step order="3" action="commit-sensor" />
+    </steps>
+  </entry>
+  <entry id="0049" noun="bus" verb="debounce">
+    <handler type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Services.BusService49" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Strategies.BusStrategy49" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Telemetry.BusSignal49" />
+    <resource key="Bus.Resource.49" culture="en-US" />
+    <steps>
+      <step order="1" action="debounce" />
+      <step order="2" action="validate-bus" />
+      <step order="3" action="commit-bus" />
+    </steps>
+  </entry>
+  <entry id="0050" noun="signal" verb="measure">
+    <handler type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Services.SignalService50" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Strategies.SignalStrategy50" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Telemetry.SignalSignal50" />
+    <resource key="Signal.Resource.50" culture="en-US" />
+    <steps>
+      <step order="1" action="measure" />
+      <step order="2" action="validate-signal" />
+      <step order="3" action="commit-signal" />
+    </steps>
+  </entry>
+  <entry id="0051" noun="capture" verb="replay">
+    <handler type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Services.CaptureService51" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Strategies.CaptureStrategy51" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Telemetry.CaptureSignal51" />
+    <resource key="Capture.Resource.51" culture="en-US" />
+    <steps>
+      <step order="1" action="replay" />
+      <step order="2" action="validate-capture" />
+      <step order="3" action="commit-capture" />
+    </steps>
+  </entry>
+  <entry id="0052" noun="driver" verb="synthesize">
+    <handler type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Services.DriverService52" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Strategies.DriverStrategy52" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Telemetry.DriverSignal52" />
+    <resource key="Driver.Resource.52" culture="en-US" />
+    <steps>
+      <step order="1" action="synthesize" />
+      <step order="2" action="validate-driver" />
+      <step order="3" action="commit-driver" />
+    </steps>
+  </entry>
+  <entry id="0053" noun="latency" verb="capture">
+    <handler type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Services.LatencyService53" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Strategies.LatencyStrategy53" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Telemetry.LatencySignal53" />
+    <resource key="Latency.Resource.53" culture="en-US" />
+    <steps>
+      <step order="1" action="capture" />
+      <step order="2" action="validate-latency" />
+      <step order="3" action="commit-latency" />
+    </steps>
+  </entry>
+  <entry id="0054" noun="sensor" verb="probe">
+    <handler type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Services.SensorService54" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Strategies.SensorStrategy54" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Telemetry.SensorSignal54" />
+    <resource key="Sensor.Resource.54" culture="en-US" />
+    <steps>
+      <step order="1" action="probe" />
+      <step order="2" action="validate-sensor" />
+      <step order="3" action="commit-sensor" />
+    </steps>
+  </entry>
+  <entry id="0055" noun="bus" verb="debounce">
+    <handler type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Services.BusService55" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Strategies.BusStrategy55" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Telemetry.BusSignal55" />
+    <resource key="Bus.Resource.55" culture="en-US" />
+    <steps>
+      <step order="1" action="debounce" />
+      <step order="2" action="validate-bus" />
+      <step order="3" action="commit-bus" />
+    </steps>
+  </entry>
+  <entry id="0056" noun="signal" verb="measure">
+    <handler type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Services.SignalService56" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Strategies.SignalStrategy56" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Telemetry.SignalSignal56" />
+    <resource key="Signal.Resource.56" culture="en-US" />
+    <steps>
+      <step order="1" action="measure" />
+      <step order="2" action="validate-signal" />
+      <step order="3" action="commit-signal" />
+    </steps>
+  </entry>
+  <entry id="0057" noun="capture" verb="replay">
+    <handler type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Services.CaptureService57" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Strategies.CaptureStrategy57" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Telemetry.CaptureSignal57" />
+    <resource key="Capture.Resource.57" culture="en-US" />
+    <steps>
+      <step order="1" action="replay" />
+      <step order="2" action="validate-capture" />
+      <step order="3" action="commit-capture" />
+    </steps>
+  </entry>
+  <entry id="0058" noun="driver" verb="synthesize">
+    <handler type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Services.DriverService58" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Strategies.DriverStrategy58" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Telemetry.DriverSignal58" />
+    <resource key="Driver.Resource.58" culture="en-US" />
+    <steps>
+      <step order="1" action="synthesize" />
+      <step order="2" action="validate-driver" />
+      <step order="3" action="commit-driver" />
+    </steps>
+  </entry>
+  <entry id="0059" noun="latency" verb="capture">
+    <handler type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Services.LatencyService59" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Strategies.LatencyStrategy59" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Telemetry.LatencySignal59" />
+    <resource key="Latency.Resource.59" culture="en-US" />
+    <steps>
+      <step order="1" action="capture" />
+      <step order="2" action="validate-latency" />
+      <step order="3" action="commit-latency" />
+    </steps>
+  </entry>
+  <entry id="0060" noun="sensor" verb="probe">
+    <handler type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Services.SensorService60" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Strategies.SensorStrategy60" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Telemetry.SensorSignal60" />
+    <resource key="Sensor.Resource.60" culture="en-US" />
+    <steps>
+      <step order="1" action="probe" />
+      <step order="2" action="validate-sensor" />
+      <step order="3" action="commit-sensor" />
+    </steps>
+  </entry>
+  <entry id="0061" noun="bus" verb="debounce">
+    <handler type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Services.BusService61" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Strategies.BusStrategy61" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Telemetry.BusSignal61" />
+    <resource key="Bus.Resource.61" culture="en-US" />
+    <steps>
+      <step order="1" action="debounce" />
+      <step order="2" action="validate-bus" />
+      <step order="3" action="commit-bus" />
+    </steps>
+  </entry>
+  <entry id="0062" noun="signal" verb="measure">
+    <handler type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Services.SignalService62" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Strategies.SignalStrategy62" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Telemetry.SignalSignal62" />
+    <resource key="Signal.Resource.62" culture="en-US" />
+    <steps>
+      <step order="1" action="measure" />
+      <step order="2" action="validate-signal" />
+      <step order="3" action="commit-signal" />
+    </steps>
+  </entry>
+  <entry id="0063" noun="capture" verb="replay">
+    <handler type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Services.CaptureService63" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Strategies.CaptureStrategy63" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Telemetry.CaptureSignal63" />
+    <resource key="Capture.Resource.63" culture="en-US" />
+    <steps>
+      <step order="1" action="replay" />
+      <step order="2" action="validate-capture" />
+      <step order="3" action="commit-capture" />
+    </steps>
+  </entry>
+  <entry id="0064" noun="driver" verb="synthesize">
+    <handler type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Services.DriverService64" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Strategies.DriverStrategy64" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Telemetry.DriverSignal64" />
+    <resource key="Driver.Resource.64" culture="en-US" />
+    <steps>
+      <step order="1" action="synthesize" />
+      <step order="2" action="validate-driver" />
+      <step order="3" action="commit-driver" />
+    </steps>
+  </entry>
+  <entry id="0065" noun="latency" verb="capture">
+    <handler type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Services.LatencyService65" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Strategies.LatencyStrategy65" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Telemetry.LatencySignal65" />
+    <resource key="Latency.Resource.65" culture="en-US" />
+    <steps>
+      <step order="1" action="capture" />
+      <step order="2" action="validate-latency" />
+      <step order="3" action="commit-latency" />
+    </steps>
+  </entry>
+  <entry id="0066" noun="sensor" verb="probe">
+    <handler type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Services.SensorService66" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Strategies.SensorStrategy66" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Telemetry.SensorSignal66" />
+    <resource key="Sensor.Resource.66" culture="en-US" />
+    <steps>
+      <step order="1" action="probe" />
+      <step order="2" action="validate-sensor" />
+      <step order="3" action="commit-sensor" />
+    </steps>
+  </entry>
+  <entry id="0067" noun="bus" verb="debounce">
+    <handler type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Services.BusService67" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Strategies.BusStrategy67" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Telemetry.BusSignal67" />
+    <resource key="Bus.Resource.67" culture="en-US" />
+    <steps>
+      <step order="1" action="debounce" />
+      <step order="2" action="validate-bus" />
+      <step order="3" action="commit-bus" />
+    </steps>
+  </entry>
+  <entry id="0068" noun="signal" verb="measure">
+    <handler type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Services.SignalService68" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Strategies.SignalStrategy68" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Telemetry.SignalSignal68" />
+    <resource key="Signal.Resource.68" culture="en-US" />
+    <steps>
+      <step order="1" action="measure" />
+      <step order="2" action="validate-signal" />
+      <step order="3" action="commit-signal" />
+    </steps>
+  </entry>
+  <entry id="0069" noun="capture" verb="replay">
+    <handler type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Services.CaptureService69" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Strategies.CaptureStrategy69" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Telemetry.CaptureSignal69" />
+    <resource key="Capture.Resource.69" culture="en-US" />
+    <steps>
+      <step order="1" action="replay" />
+      <step order="2" action="validate-capture" />
+      <step order="3" action="commit-capture" />
+    </steps>
+  </entry>
+  <entry id="0070" noun="driver" verb="synthesize">
+    <handler type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Services.DriverService70" />
+    <validator type="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Strategies.DriverStrategy70" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Connector04GestureGateway.Telemetry.DriverSignal70" />
+    <resource key="Driver.Resource.70" culture="en-US" />
+    <steps>
+      <step order="1" action="synthesize" />
+      <step order="2" action="validate-driver" />
+      <step order="3" action="commit-driver" />
+    </steps>
+  </entry>
+</catalog>

@@ -1,0 +1,205 @@
+{
+  "packId": "connector-02-signal-bridge",
+  "rules": [
+    {
+      "id": "connector-02-signal-bridge-06-000",
+      "handler": "SyntheticScale.DeviceInputLab.Connector02SignalBridge.Services.InputService00",
+      "strategy": "SyntheticScale.DeviceInputLab.Connector02SignalBridge.Strategies.InputStrategy00",
+      "action": "route",
+      "priority": 1,
+      "enabled": false
+    },
+    {
+      "id": "connector-02-signal-bridge-06-001",
+      "handler": "SyntheticScale.DeviceInputLab.Connector02SignalBridge.Services.ControllerService01",
+      "strategy": "SyntheticScale.DeviceInputLab.Connector02SignalBridge.Strategies.ControllerStrategy01",
+      "action": "sample",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "connector-02-signal-bridge-06-002",
+      "handler": "SyntheticScale.DeviceInputLab.Connector02SignalBridge.Services.SensorService02",
+      "strategy": "SyntheticScale.DeviceInputLab.Connector02SignalBridge.Strategies.SensorStrategy02",
+      "action": "probe",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "connector-02-signal-bridge-06-003",
+      "handler": "SyntheticScale.DeviceInputLab.Connector02SignalBridge.Services.BusService03",
+      "strategy": "SyntheticScale.DeviceInputLab.Connector02SignalBridge.Strategies.BusStrategy03",
+      "action": "debounce",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "connector-02-signal-bridge-06-004",
+      "handler": "SyntheticScale.DeviceInputLab.Connector02SignalBridge.Services.SignalService04",
+      "strategy": "SyntheticScale.DeviceInputLab.Connector02SignalBridge.Strategies.SignalStrategy04",
+      "action": "measure",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "connector-02-signal-bridge-06-005",
+      "handler": "SyntheticScale.DeviceInputLab.Connector02SignalBridge.Services.CaptureService05",
+      "strategy": "SyntheticScale.DeviceInputLab.Connector02SignalBridge.Strategies.CaptureStrategy05",
+      "action": "replay",
+      "priority": 6,
+      "enabled": false
+    },
+    {
+      "id": "connector-02-signal-bridge-06-006",
+      "handler": "SyntheticScale.DeviceInputLab.Connector02SignalBridge.Services.InputService06",
+      "strategy": "SyntheticScale.DeviceInputLab.Connector02SignalBridge.Strategies.InputStrategy06",
+      "action": "route",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "connector-02-signal-bridge-06-007",
+      "handler": "SyntheticScale.DeviceInputLab.Connector02SignalBridge.Services.ControllerService07",
+      "strategy": "SyntheticScale.DeviceInputLab.Connector02SignalBridge.Strategies.ControllerStrategy07",
+      "action": "sample",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "connector-02-signal-bridge-06-008",
+      "handler": "SyntheticScale.DeviceInputLab.Connector02SignalBridge.Services.SensorService08",
+      "strategy": "SyntheticScale.DeviceInputLab.Connector02SignalBridge.Strategies.SensorStrategy08",
+      "action": "probe",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "connector-02-signal-bridge-06-009",
+      "handler": "SyntheticScale.DeviceInputLab.Connector02SignalBridge.Services.BusService09",
+      "strategy": "SyntheticScale.DeviceInputLab.Connector02SignalBridge.Strategies.BusStrategy09",
+      "action": "debounce",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "connector-02-signal-bridge-06-010",
+      "handler": "SyntheticScale.DeviceInputLab.Connector02SignalBridge.Services.SignalService10",
+      "strategy": "SyntheticScale.DeviceInputLab.Connector02SignalBridge.Strategies.SignalStrategy10",
+      "action": "measure",
+      "priority": 4,
+      "enabled": false
+    },
+    {
+      "id": "connector-02-signal-bridge-06-011",
+      "handler": "SyntheticScale.DeviceInputLab.Connector02SignalBridge.Services.CaptureService11",
+      "strategy": "SyntheticScale.DeviceInputLab.Connector02SignalBridge.Strategies.CaptureStrategy11",
+      "action": "replay",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "connector-02-signal-bridge-06-012",
+      "handler": "SyntheticScale.DeviceInputLab.Connector02SignalBridge.Services.InputService12",
+      "strategy": "SyntheticScale.DeviceInputLab.Connector02SignalBridge.Strategies.InputStrategy12",
+      "action": "route",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "connector-02-signal-bridge-06-013",
+      "handler": "SyntheticScale.DeviceInputLab.Connector02SignalBridge.Services.ControllerService13",
+      "strategy": "SyntheticScale.DeviceInputLab.Connector02SignalBridge.Strategies.ControllerStrategy13",
+      "action": "sample",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "connector-02-signal-bridge-06-014",
+      "handler": "SyntheticScale.DeviceInputLab.Connector02SignalBridge.Services.SensorService14",
+      "strategy": "SyntheticScale.DeviceInputLab.Connector02SignalBridge.Strategies.SensorStrategy14",
+      "action": "probe",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "connector-02-signal-bridge-06-015",
+      "handler": "SyntheticScale.DeviceInputLab.Connector02SignalBridge.Services.BusService15",
+      "strategy": "SyntheticScale.DeviceInputLab.Connector02SignalBridge.Strategies.BusStrategy15",
+      "action": "debounce",
+      "priority": 2,
+      "enabled": false
+    },
+    {
+      "id": "connector-02-signal-bridge-06-016",
+      "handler": "SyntheticScale.DeviceInputLab.Connector02SignalBridge.Services.SignalService16",
+      "strategy": "SyntheticScale.DeviceInputLab.Connector02SignalBridge.Strategies.SignalStrategy16",
+      "action": "measure",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "connector-02-signal-bridge-06-017",
+      "handler": "SyntheticScale.DeviceInputLab.Connector02SignalBridge.Services.CaptureService17",
+      "strategy": "SyntheticScale.DeviceInputLab.Connector02SignalBridge.Strategies.CaptureStrategy17",
+      "action": "replay",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "connector-02-signal-bridge-06-018",
+      "handler": "SyntheticScale.DeviceInputLab.Connector02SignalBridge.Services.InputService18",
+      "strategy": "SyntheticScale.DeviceInputLab.Connector02SignalBridge.Strategies.InputStrategy18",
+      "action": "route",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "connector-02-signal-bridge-06-019",
+      "handler": "SyntheticScale.DeviceInputLab.Connector02SignalBridge.Services.ControllerService19",
+      "strategy": "SyntheticScale.DeviceInputLab.Connector02SignalBridge.Strategies.ControllerStrategy19",
+      "action": "sample",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "connector-02-signal-bridge-06-020",
+      "handler": "SyntheticScale.DeviceInputLab.Connector02SignalBridge.Services.SensorService20",
+      "strategy": "SyntheticScale.DeviceInputLab.Connector02SignalBridge.Strategies.SensorStrategy20",
+      "action": "probe",
+      "priority": 7,
+      "enabled": false
+    },
+    {
+      "id": "connector-02-signal-bridge-06-021",
+      "handler": "SyntheticScale.DeviceInputLab.Connector02SignalBridge.Services.BusService21",
+      "strategy": "SyntheticScale.DeviceInputLab.Connector02SignalBridge.Strategies.BusStrategy21",
+      "action": "debounce",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "connector-02-signal-bridge-06-022",
+      "handler": "SyntheticScale.DeviceInputLab.Connector02SignalBridge.Services.SignalService22",
+      "strategy": "SyntheticScale.DeviceInputLab.Connector02SignalBridge.Strategies.SignalStrategy22",
+      "action": "measure",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "connector-02-signal-bridge-06-023",
+      "handler": "SyntheticScale.DeviceInputLab.Connector02SignalBridge.Services.CaptureService23",
+      "strategy": "SyntheticScale.DeviceInputLab.Connector02SignalBridge.Strategies.CaptureStrategy23",
+      "action": "replay",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "connector-02-signal-bridge-06-024",
+      "handler": "SyntheticScale.DeviceInputLab.Connector02SignalBridge.Services.InputService24",
+      "strategy": "SyntheticScale.DeviceInputLab.Connector02SignalBridge.Strategies.InputStrategy24",
+      "action": "route",
+      "priority": 4,
+      "enabled": true
+    }
+  ]
+}

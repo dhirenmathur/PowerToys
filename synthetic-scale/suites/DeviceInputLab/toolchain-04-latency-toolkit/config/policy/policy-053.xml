@@ -1,0 +1,739 @@
+<catalog name="toolchain-04-latency-toolkit-policy-053" namespace="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit">
+  <entry id="0000" noun="sensor" verb="probe">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Services.SensorService00" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Strategies.SensorStrategy00" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Telemetry.SensorSignal00" />
+    <resource key="Sensor.Resource.00" culture="en-US" />
+    <steps>
+      <step order="1" action="probe" />
+      <step order="2" action="validate-sensor" />
+      <step order="3" action="commit-sensor" />
+    </steps>
+  </entry>
+  <entry id="0001" noun="bus" verb="debounce">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Services.BusService01" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Strategies.BusStrategy01" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Telemetry.BusSignal01" />
+    <resource key="Bus.Resource.01" culture="en-US" />
+    <steps>
+      <step order="1" action="debounce" />
+      <step order="2" action="validate-bus" />
+      <step order="3" action="commit-bus" />
+    </steps>
+  </entry>
+  <entry id="0002" noun="signal" verb="measure">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Services.SignalService02" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Strategies.SignalStrategy02" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Telemetry.SignalSignal02" />
+    <resource key="Signal.Resource.02" culture="en-US" />
+    <steps>
+      <step order="1" action="measure" />
+      <step order="2" action="validate-signal" />
+      <step order="3" action="commit-signal" />
+    </steps>
+  </entry>
+  <entry id="0003" noun="capture" verb="replay">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Services.CaptureService03" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Strategies.CaptureStrategy03" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Telemetry.CaptureSignal03" />
+    <resource key="Capture.Resource.03" culture="en-US" />
+    <steps>
+      <step order="1" action="replay" />
+      <step order="2" action="validate-capture" />
+      <step order="3" action="commit-capture" />
+    </steps>
+  </entry>
+  <entry id="0004" noun="driver" verb="synthesize">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Services.DriverService04" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Strategies.DriverStrategy04" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Telemetry.DriverSignal04" />
+    <resource key="Driver.Resource.04" culture="en-US" />
+    <steps>
+      <step order="1" action="synthesize" />
+      <step order="2" action="validate-driver" />
+      <step order="3" action="commit-driver" />
+    </steps>
+  </entry>
+  <entry id="0005" noun="latency" verb="capture">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Services.LatencyService05" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Strategies.LatencyStrategy05" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Telemetry.LatencySignal05" />
+    <resource key="Latency.Resource.05" culture="en-US" />
+    <steps>
+      <step order="1" action="capture" />
+      <step order="2" action="validate-latency" />
+      <step order="3" action="commit-latency" />
+    </steps>
+  </entry>
+  <entry id="0006" noun="sensor" verb="probe">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Services.SensorService06" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Strategies.SensorStrategy06" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Telemetry.SensorSignal06" />
+    <resource key="Sensor.Resource.06" culture="en-US" />
+    <steps>
+      <step order="1" action="probe" />
+      <step order="2" action="validate-sensor" />
+      <step order="3" action="commit-sensor" />
+    </steps>
+  </entry>
+  <entry id="0007" noun="bus" verb="debounce">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Services.BusService07" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Strategies.BusStrategy07" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Telemetry.BusSignal07" />
+    <resource key="Bus.Resource.07" culture="en-US" />
+    <steps>
+      <step order="1" action="debounce" />
+      <step order="2" action="validate-bus" />
+      <step order="3" action="commit-bus" />
+    </steps>
+  </entry>
+  <entry id="0008" noun="signal" verb="measure">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Services.SignalService08" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Strategies.SignalStrategy08" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Telemetry.SignalSignal08" />
+    <resource key="Signal.Resource.08" culture="en-US" />
+    <steps>
+      <step order="1" action="measure" />
+      <step order="2" action="validate-signal" />
+      <step order="3" action="commit-signal" />
+    </steps>
+  </entry>
+  <entry id="0009" noun="capture" verb="replay">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Services.CaptureService09" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Strategies.CaptureStrategy09" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Telemetry.CaptureSignal09" />
+    <resource key="Capture.Resource.09" culture="en-US" />
+    <steps>
+      <step order="1" action="replay" />
+      <step order="2" action="validate-capture" />
+      <step order="3" action="commit-capture" />
+    </steps>
+  </entry>
+  <entry id="0010" noun="driver" verb="synthesize">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Services.DriverService10" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Strategies.DriverStrategy10" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Telemetry.DriverSignal10" />
+    <resource key="Driver.Resource.10" culture="en-US" />
+    <steps>
+      <step order="1" action="synthesize" />
+      <step order="2" action="validate-driver" />
+      <step order="3" action="commit-driver" />
+    </steps>
+  </entry>
+  <entry id="0011" noun="latency" verb="capture">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Services.LatencyService11" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Strategies.LatencyStrategy11" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Telemetry.LatencySignal11" />
+    <resource key="Latency.Resource.11" culture="en-US" />
+    <steps>
+      <step order="1" action="capture" />
+      <step order="2" action="validate-latency" />
+      <step order="3" action="commit-latency" />
+    </steps>
+  </entry>
+  <entry id="0012" noun="sensor" verb="probe">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Services.SensorService12" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Strategies.SensorStrategy12" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Telemetry.SensorSignal12" />
+    <resource key="Sensor.Resource.12" culture="en-US" />
+    <steps>
+      <step order="1" action="probe" />
+      <step order="2" action="validate-sensor" />
+      <step order="3" action="commit-sensor" />
+    </steps>
+  </entry>
+  <entry id="0013" noun="bus" verb="debounce">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Services.BusService13" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Strategies.BusStrategy13" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Telemetry.BusSignal13" />
+    <resource key="Bus.Resource.13" culture="en-US" />
+    <steps>
+      <step order="1" action="debounce" />
+      <step order="2" action="validate-bus" />
+      <step order="3" action="commit-bus" />
+    </steps>
+  </entry>
+  <entry id="0014" noun="signal" verb="measure">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Services.SignalService14" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Strategies.SignalStrategy14" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Telemetry.SignalSignal14" />
+    <resource key="Signal.Resource.14" culture="en-US" />
+    <steps>
+      <step order="1" action="measure" />
+      <step order="2" action="validate-signal" />
+      <step order="3" action="commit-signal" />
+    </steps>
+  </entry>
+  <entry id="0015" noun="capture" verb="replay">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Services.CaptureService15" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Strategies.CaptureStrategy15" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Telemetry.CaptureSignal15" />
+    <resource key="Capture.Resource.15" culture="en-US" />
+    <steps>
+      <step order="1" action="replay" />
+      <step order="2" action="validate-capture" />
+      <step order="3" action="commit-capture" />
+    </steps>
+  </entry>
+  <entry id="0016" noun="driver" verb="synthesize">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Services.DriverService16" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Strategies.DriverStrategy16" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Telemetry.DriverSignal16" />
+    <resource key="Driver.Resource.16" culture="en-US" />
+    <steps>
+      <step order="1" action="synthesize" />
+      <step order="2" action="validate-driver" />
+      <step order="3" action="commit-driver" />
+    </steps>
+  </entry>
+  <entry id="0017" noun="latency" verb="capture">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Services.LatencyService17" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Strategies.LatencyStrategy17" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Telemetry.LatencySignal17" />
+    <resource key="Latency.Resource.17" culture="en-US" />
+    <steps>
+      <step order="1" action="capture" />
+      <step order="2" action="validate-latency" />
+      <step order="3" action="commit-latency" />
+    </steps>
+  </entry>
+  <entry id="0018" noun="sensor" verb="probe">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Services.SensorService18" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Strategies.SensorStrategy18" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Telemetry.SensorSignal18" />
+    <resource key="Sensor.Resource.18" culture="en-US" />
+    <steps>
+      <step order="1" action="probe" />
+      <step order="2" action="validate-sensor" />
+      <step order="3" action="commit-sensor" />
+    </steps>
+  </entry>
+  <entry id="0019" noun="bus" verb="debounce">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Services.BusService19" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Strategies.BusStrategy19" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Telemetry.BusSignal19" />
+    <resource key="Bus.Resource.19" culture="en-US" />
+    <steps>
+      <step order="1" action="debounce" />
+      <step order="2" action="validate-bus" />
+      <step order="3" action="commit-bus" />
+    </steps>
+  </entry>
+  <entry id="0020" noun="signal" verb="measure">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Services.SignalService20" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Strategies.SignalStrategy20" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Telemetry.SignalSignal20" />
+    <resource key="Signal.Resource.20" culture="en-US" />
+    <steps>
+      <step order="1" action="measure" />
+      <step order="2" action="validate-signal" />
+      <step order="3" action="commit-signal" />
+    </steps>
+  </entry>
+  <entry id="0021" noun="capture" verb="replay">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Services.CaptureService21" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Strategies.CaptureStrategy21" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Telemetry.CaptureSignal21" />
+    <resource key="Capture.Resource.21" culture="en-US" />
+    <steps>
+      <step order="1" action="replay" />
+      <step order="2" action="validate-capture" />
+      <step order="3" action="commit-capture" />
+    </steps>
+  </entry>
+  <entry id="0022" noun="driver" verb="synthesize">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Services.DriverService22" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Strategies.DriverStrategy22" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Telemetry.DriverSignal22" />
+    <resource key="Driver.Resource.22" culture="en-US" />
+    <steps>
+      <step order="1" action="synthesize" />
+      <step order="2" action="validate-driver" />
+      <step order="3" action="commit-driver" />
+    </steps>
+  </entry>
+  <entry id="0023" noun="latency" verb="capture">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Services.LatencyService23" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Strategies.LatencyStrategy23" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Telemetry.LatencySignal23" />
+    <resource key="Latency.Resource.23" culture="en-US" />
+    <steps>
+      <step order="1" action="capture" />
+      <step order="2" action="validate-latency" />
+      <step order="3" action="commit-latency" />
+    </steps>
+  </entry>
+  <entry id="0024" noun="sensor" verb="probe">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Services.SensorService24" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Strategies.SensorStrategy24" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Telemetry.SensorSignal24" />
+    <resource key="Sensor.Resource.24" culture="en-US" />
+    <steps>
+      <step order="1" action="probe" />
+      <step order="2" action="validate-sensor" />
+      <step order="3" action="commit-sensor" />
+    </steps>
+  </entry>
+  <entry id="0025" noun="bus" verb="debounce">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Services.BusService25" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Strategies.BusStrategy25" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Telemetry.BusSignal25" />
+    <resource key="Bus.Resource.25" culture="en-US" />
+    <steps>
+      <step order="1" action="debounce" />
+      <step order="2" action="validate-bus" />
+      <step order="3" action="commit-bus" />
+    </steps>
+  </entry>
+  <entry id="0026" noun="signal" verb="measure">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Services.SignalService26" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Strategies.SignalStrategy26" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Telemetry.SignalSignal26" />
+    <resource key="Signal.Resource.26" culture="en-US" />
+    <steps>
+      <step order="1" action="measure" />
+      <step order="2" action="validate-signal" />
+      <step order="3" action="commit-signal" />
+    </steps>
+  </entry>
+  <entry id="0027" noun="capture" verb="replay">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Services.CaptureService27" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Strategies.CaptureStrategy27" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Telemetry.CaptureSignal27" />
+    <resource key="Capture.Resource.27" culture="en-US" />
+    <steps>
+      <step order="1" action="replay" />
+      <step order="2" action="validate-capture" />
+      <step order="3" action="commit-capture" />
+    </steps>
+  </entry>
+  <entry id="0028" noun="driver" verb="synthesize">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Services.DriverService28" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Strategies.DriverStrategy28" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Telemetry.DriverSignal28" />
+    <resource key="Driver.Resource.28" culture="en-US" />
+    <steps>
+      <step order="1" action="synthesize" />
+      <step order="2" action="validate-driver" />
+      <step order="3" action="commit-driver" />
+    </steps>
+  </entry>
+  <entry id="0029" noun="latency" verb="capture">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Services.LatencyService29" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Strategies.LatencyStrategy29" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Telemetry.LatencySignal29" />
+    <resource key="Latency.Resource.29" culture="en-US" />
+    <steps>
+      <step order="1" action="capture" />
+      <step order="2" action="validate-latency" />
+      <step order="3" action="commit-latency" />
+    </steps>
+  </entry>
+  <entry id="0030" noun="sensor" verb="probe">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Services.SensorService30" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Strategies.SensorStrategy30" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Telemetry.SensorSignal30" />
+    <resource key="Sensor.Resource.30" culture="en-US" />
+    <steps>
+      <step order="1" action="probe" />
+      <step order="2" action="validate-sensor" />
+      <step order="3" action="commit-sensor" />
+    </steps>
+  </entry>
+  <entry id="0031" noun="bus" verb="debounce">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Services.BusService31" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Strategies.BusStrategy31" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Telemetry.BusSignal31" />
+    <resource key="Bus.Resource.31" culture="en-US" />
+    <steps>
+      <step order="1" action="debounce" />
+      <step order="2" action="validate-bus" />
+      <step order="3" action="commit-bus" />
+    </steps>
+  </entry>
+  <entry id="0032" noun="signal" verb="measure">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Services.SignalService32" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Strategies.SignalStrategy32" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Telemetry.SignalSignal32" />
+    <resource key="Signal.Resource.32" culture="en-US" />
+    <steps>
+      <step order="1" action="measure" />
+      <step order="2" action="validate-signal" />
+      <step order="3" action="commit-signal" />
+    </steps>
+  </entry>
+  <entry id="0033" noun="capture" verb="replay">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Services.CaptureService33" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Strategies.CaptureStrategy33" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Telemetry.CaptureSignal33" />
+    <resource key="Capture.Resource.33" culture="en-US" />
+    <steps>
+      <step order="1" action="replay" />
+      <step order="2" action="validate-capture" />
+      <step order="3" action="commit-capture" />
+    </steps>
+  </entry>
+  <entry id="0034" noun="driver" verb="synthesize">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Services.DriverService34" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Strategies.DriverStrategy34" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Telemetry.DriverSignal34" />
+    <resource key="Driver.Resource.34" culture="en-US" />
+    <steps>
+      <step order="1" action="synthesize" />
+      <step order="2" action="validate-driver" />
+      <step order="3" action="commit-driver" />
+    </steps>
+  </entry>
+  <entry id="0035" noun="latency" verb="capture">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Services.LatencyService35" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Strategies.LatencyStrategy35" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Telemetry.LatencySignal35" />
+    <resource key="Latency.Resource.35" culture="en-US" />
+    <steps>
+      <step order="1" action="capture" />
+      <step order="2" action="validate-latency" />
+      <step order="3" action="commit-latency" />
+    </steps>
+  </entry>
+  <entry id="0036" noun="sensor" verb="probe">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Services.SensorService36" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Strategies.SensorStrategy36" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Telemetry.SensorSignal36" />
+    <resource key="Sensor.Resource.36" culture="en-US" />
+    <steps>
+      <step order="1" action="probe" />
+      <step order="2" action="validate-sensor" />
+      <step order="3" action="commit-sensor" />
+    </steps>
+  </entry>
+  <entry id="0037" noun="bus" verb="debounce">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Services.BusService37" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Strategies.BusStrategy37" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Telemetry.BusSignal37" />
+    <resource key="Bus.Resource.37" culture="en-US" />
+    <steps>
+      <step order="1" action="debounce" />
+      <step order="2" action="validate-bus" />
+      <step order="3" action="commit-bus" />
+    </steps>
+  </entry>
+  <entry id="0038" noun="signal" verb="measure">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Services.SignalService38" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Strategies.SignalStrategy38" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Telemetry.SignalSignal38" />
+    <resource key="Signal.Resource.38" culture="en-US" />
+    <steps>
+      <step order="1" action="measure" />
+      <step order="2" action="validate-signal" />
+      <step order="3" action="commit-signal" />
+    </steps>
+  </entry>
+  <entry id="0039" noun="capture" verb="replay">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Services.CaptureService39" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Strategies.CaptureStrategy39" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Telemetry.CaptureSignal39" />
+    <resource key="Capture.Resource.39" culture="en-US" />
+    <steps>
+      <step order="1" action="replay" />
+      <step order="2" action="validate-capture" />
+      <step order="3" action="commit-capture" />
+    </steps>
+  </entry>
+  <entry id="0040" noun="driver" verb="synthesize">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Services.DriverService40" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Strategies.DriverStrategy40" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Telemetry.DriverSignal40" />
+    <resource key="Driver.Resource.40" culture="en-US" />
+    <steps>
+      <step order="1" action="synthesize" />
+      <step order="2" action="validate-driver" />
+      <step order="3" action="commit-driver" />
+    </steps>
+  </entry>
+  <entry id="0041" noun="latency" verb="capture">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Services.LatencyService41" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Strategies.LatencyStrategy41" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Telemetry.LatencySignal41" />
+    <resource key="Latency.Resource.41" culture="en-US" />
+    <steps>
+      <step order="1" action="capture" />
+      <step order="2" action="validate-latency" />
+      <step order="3" action="commit-latency" />
+    </steps>
+  </entry>
+  <entry id="0042" noun="sensor" verb="probe">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Services.SensorService42" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Strategies.SensorStrategy42" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Telemetry.SensorSignal42" />
+    <resource key="Sensor.Resource.42" culture="en-US" />
+    <steps>
+      <step order="1" action="probe" />
+      <step order="2" action="validate-sensor" />
+      <step order="3" action="commit-sensor" />
+    </steps>
+  </entry>
+  <entry id="0043" noun="bus" verb="debounce">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Services.BusService43" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Strategies.BusStrategy43" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Telemetry.BusSignal43" />
+    <resource key="Bus.Resource.43" culture="en-US" />
+    <steps>
+      <step order="1" action="debounce" />
+      <step order="2" action="validate-bus" />
+      <step order="3" action="commit-bus" />
+    </steps>
+  </entry>
+  <entry id="0044" noun="signal" verb="measure">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Services.SignalService44" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Strategies.SignalStrategy44" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Telemetry.SignalSignal44" />
+    <resource key="Signal.Resource.44" culture="en-US" />
+    <steps>
+      <step order="1" action="measure" />
+      <step order="2" action="validate-signal" />
+      <step order="3" action="commit-signal" />
+    </steps>
+  </entry>
+  <entry id="0045" noun="capture" verb="replay">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Services.CaptureService45" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Strategies.CaptureStrategy45" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Telemetry.CaptureSignal45" />
+    <resource key="Capture.Resource.45" culture="en-US" />
+    <steps>
+      <step order="1" action="replay" />
+      <step order="2" action="validate-capture" />
+      <step order="3" action="commit-capture" />
+    </steps>
+  </entry>
+  <entry id="0046" noun="driver" verb="synthesize">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Services.DriverService46" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Strategies.DriverStrategy46" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Telemetry.DriverSignal46" />
+    <resource key="Driver.Resource.46" culture="en-US" />
+    <steps>
+      <step order="1" action="synthesize" />
+      <step order="2" action="validate-driver" />
+      <step order="3" action="commit-driver" />
+    </steps>
+  </entry>
+  <entry id="0047" noun="latency" verb="capture">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Services.LatencyService47" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Strategies.LatencyStrategy47" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Telemetry.LatencySignal47" />
+    <resource key="Latency.Resource.47" culture="en-US" />
+    <steps>
+      <step order="1" action="capture" />
+      <step order="2" action="validate-latency" />
+      <step order="3" action="commit-latency" />
+    </steps>
+  </entry>
+  <entry id="0048" noun="sensor" verb="probe">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Services.SensorService48" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Strategies.SensorStrategy48" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Telemetry.SensorSignal48" />
+    <resource key="Sensor.Resource.48" culture="en-US" />
+    <steps>
+      <step order="1" action="probe" />
+      <step order="2" action="validate-sensor" />
+      <step order="3" action="commit-sensor" />
+    </steps>
+  </entry>
+  <entry id="0049" noun="bus" verb="debounce">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Services.BusService49" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Strategies.BusStrategy49" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Telemetry.BusSignal49" />
+    <resource key="Bus.Resource.49" culture="en-US" />
+    <steps>
+      <step order="1" action="debounce" />
+      <step order="2" action="validate-bus" />
+      <step order="3" action="commit-bus" />
+    </steps>
+  </entry>
+  <entry id="0050" noun="signal" verb="measure">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Services.SignalService50" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Strategies.SignalStrategy50" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Telemetry.SignalSignal50" />
+    <resource key="Signal.Resource.50" culture="en-US" />
+    <steps>
+      <step order="1" action="measure" />
+      <step order="2" action="validate-signal" />
+      <step order="3" action="commit-signal" />
+    </steps>
+  </entry>
+  <entry id="0051" noun="capture" verb="replay">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Services.CaptureService51" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Strategies.CaptureStrategy51" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Telemetry.CaptureSignal51" />
+    <resource key="Capture.Resource.51" culture="en-US" />
+    <steps>
+      <step order="1" action="replay" />
+      <step order="2" action="validate-capture" />
+      <step order="3" action="commit-capture" />
+    </steps>
+  </entry>
+  <entry id="0052" noun="driver" verb="synthesize">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Services.DriverService52" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Strategies.DriverStrategy52" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Telemetry.DriverSignal52" />
+    <resource key="Driver.Resource.52" culture="en-US" />
+    <steps>
+      <step order="1" action="synthesize" />
+      <step order="2" action="validate-driver" />
+      <step order="3" action="commit-driver" />
+    </steps>
+  </entry>
+  <entry id="0053" noun="latency" verb="capture">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Services.LatencyService53" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Strategies.LatencyStrategy53" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Telemetry.LatencySignal53" />
+    <resource key="Latency.Resource.53" culture="en-US" />
+    <steps>
+      <step order="1" action="capture" />
+      <step order="2" action="validate-latency" />
+      <step order="3" action="commit-latency" />
+    </steps>
+  </entry>
+  <entry id="0054" noun="sensor" verb="probe">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Services.SensorService54" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Strategies.SensorStrategy54" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Telemetry.SensorSignal54" />
+    <resource key="Sensor.Resource.54" culture="en-US" />
+    <steps>
+      <step order="1" action="probe" />
+      <step order="2" action="validate-sensor" />
+      <step order="3" action="commit-sensor" />
+    </steps>
+  </entry>
+  <entry id="0055" noun="bus" verb="debounce">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Services.BusService55" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Strategies.BusStrategy55" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Telemetry.BusSignal55" />
+    <resource key="Bus.Resource.55" culture="en-US" />
+    <steps>
+      <step order="1" action="debounce" />
+      <step order="2" action="validate-bus" />
+      <step order="3" action="commit-bus" />
+    </steps>
+  </entry>
+  <entry id="0056" noun="signal" verb="measure">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Services.SignalService56" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Strategies.SignalStrategy56" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Telemetry.SignalSignal56" />
+    <resource key="Signal.Resource.56" culture="en-US" />
+    <steps>
+      <step order="1" action="measure" />
+      <step order="2" action="validate-signal" />
+      <step order="3" action="commit-signal" />
+    </steps>
+  </entry>
+  <entry id="0057" noun="capture" verb="replay">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Services.CaptureService57" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Strategies.CaptureStrategy57" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Telemetry.CaptureSignal57" />
+    <resource key="Capture.Resource.57" culture="en-US" />
+    <steps>
+      <step order="1" action="replay" />
+      <step order="2" action="validate-capture" />
+      <step order="3" action="commit-capture" />
+    </steps>
+  </entry>
+  <entry id="0058" noun="driver" verb="synthesize">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Services.DriverService58" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Strategies.DriverStrategy58" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Telemetry.DriverSignal58" />
+    <resource key="Driver.Resource.58" culture="en-US" />
+    <steps>
+      <step order="1" action="synthesize" />
+      <step order="2" action="validate-driver" />
+      <step order="3" action="commit-driver" />
+    </steps>
+  </entry>
+  <entry id="0059" noun="latency" verb="capture">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Services.LatencyService59" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Strategies.LatencyStrategy59" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Telemetry.LatencySignal59" />
+    <resource key="Latency.Resource.59" culture="en-US" />
+    <steps>
+      <step order="1" action="capture" />
+      <step order="2" action="validate-latency" />
+      <step order="3" action="commit-latency" />
+    </steps>
+  </entry>
+  <entry id="0060" noun="sensor" verb="probe">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Services.SensorService60" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Strategies.SensorStrategy60" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Telemetry.SensorSignal60" />
+    <resource key="Sensor.Resource.60" culture="en-US" />
+    <steps>
+      <step order="1" action="probe" />
+      <step order="2" action="validate-sensor" />
+      <step order="3" action="commit-sensor" />
+    </steps>
+  </entry>
+  <entry id="0061" noun="bus" verb="debounce">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Services.BusService61" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Strategies.BusStrategy61" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Telemetry.BusSignal61" />
+    <resource key="Bus.Resource.61" culture="en-US" />
+    <steps>
+      <step order="1" action="debounce" />
+      <step order="2" action="validate-bus" />
+      <step order="3" action="commit-bus" />
+    </steps>
+  </entry>
+  <entry id="0062" noun="signal" verb="measure">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Services.SignalService62" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Strategies.SignalStrategy62" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Telemetry.SignalSignal62" />
+    <resource key="Signal.Resource.62" culture="en-US" />
+    <steps>
+      <step order="1" action="measure" />
+      <step order="2" action="validate-signal" />
+      <step order="3" action="commit-signal" />
+    </steps>
+  </entry>
+  <entry id="0063" noun="capture" verb="replay">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Services.CaptureService63" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Strategies.CaptureStrategy63" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Telemetry.CaptureSignal63" />
+    <resource key="Capture.Resource.63" culture="en-US" />
+    <steps>
+      <step order="1" action="replay" />
+      <step order="2" action="validate-capture" />
+      <step order="3" action="commit-capture" />
+    </steps>
+  </entry>
+  <entry id="0064" noun="driver" verb="synthesize">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Services.DriverService64" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Strategies.DriverStrategy64" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Telemetry.DriverSignal64" />
+    <resource key="Driver.Resource.64" culture="en-US" />
+    <steps>
+      <step order="1" action="synthesize" />
+      <step order="2" action="validate-driver" />
+      <step order="3" action="commit-driver" />
+    </steps>
+  </entry>
+  <entry id="0065" noun="latency" verb="capture">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Services.LatencyService65" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Strategies.LatencyStrategy65" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Telemetry.LatencySignal65" />
+    <resource key="Latency.Resource.65" culture="en-US" />
+    <steps>
+      <step order="1" action="capture" />
+      <step order="2" action="validate-latency" />
+      <step order="3" action="commit-latency" />
+    </steps>
+  </entry>
+  <entry id="0066" noun="sensor" verb="probe">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Services.SensorService66" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Strategies.SensorStrategy66" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Telemetry.SensorSignal66" />
+    <resource key="Sensor.Resource.66" culture="en-US" />
+    <steps>
+      <step order="1" action="probe" />
+      <step order="2" action="validate-sensor" />
+      <step order="3" action="commit-sensor" />
+    </steps>
+  </entry>
+</catalog>

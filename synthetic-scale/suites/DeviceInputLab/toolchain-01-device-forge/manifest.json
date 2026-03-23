@@ -1,0 +1,118 @@
+{
+  "contract": "PackManifest",
+  "schemaVersion": "1.0",
+  "suite": "DeviceInputLab",
+  "packId": "toolchain-01-device-forge",
+  "displayName": "Toolchain 01 Device Forge",
+  "description": "Toolchain 01 Device Forge handles device telemetry, input routing, hardware experiments, and low-level drivers flows centered on device, input, controller.",
+  "archetype": "ToolchainPack",
+  "integrationMode": "isolated",
+  "sizeBudget": {
+    "targetFiles": 320,
+    "targetLines": 150000
+  },
+  "domainNouns": [
+    "Device",
+    "Input",
+    "Controller",
+    "Sensor",
+    "Bus",
+    "Signal"
+  ],
+  "behaviors": [
+    "capture",
+    "route",
+    "sample",
+    "probe",
+    "debounce",
+    "measure"
+  ],
+  "inheritanceTree": {
+    "csharp": [
+      "PackAgentBase<TContext, TResult>",
+      "ExecutionCoordinatorBase",
+      "PipelineStrategyBase<TState>"
+    ],
+    "native": [
+      "pack_runtime_state",
+      "pack_provider_vtable",
+      "pack_module_adapter"
+    ]
+  },
+  "settings": [
+    {
+      "name": "devicePolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how device data is processed during capture flows."
+    },
+    {
+      "name": "inputPolicy",
+      "type": "int",
+      "default": 13,
+      "description": "Controls how input data is processed during route flows."
+    },
+    {
+      "name": "controllerPolicy",
+      "type": "string",
+      "default": "controller",
+      "description": "Controls how controller data is processed during sample flows."
+    },
+    {
+      "name": "sensorPolicy",
+      "type": "enum",
+      "default": "SensorMode",
+      "description": "Controls how sensor data is processed during probe flows."
+    },
+    {
+      "name": "busPolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how bus data is processed during debounce flows."
+    },
+    {
+      "name": "signalPolicy",
+      "type": "int",
+      "default": 17,
+      "description": "Controls how signal data is processed during measure flows."
+    }
+  ],
+  "resources": [
+    "DeviceResource",
+    "InputResource",
+    "ControllerResource",
+    "SensorResource",
+    "BusResource",
+    "SignalResource"
+  ],
+  "dependencies": [
+    "deviceinputlab.shared.contracts",
+    "deviceinputlab.shared.telemetry"
+  ],
+  "tests": [
+    "Validate device reconciliation under capture flows",
+    "Validate input reconciliation under route flows",
+    "Validate controller reconciliation under sample flows",
+    "Validate sensor reconciliation under probe flows"
+  ],
+  "schemas": [
+    "DeviceSchema",
+    "InputSchema",
+    "ControllerSchema",
+    "SensorSchema"
+  ],
+  "generatedArtifacts": {
+    "expectedFiles": 320,
+    "targetLines": 150000,
+    "templateRef": "templates/ToolchainPack.template.json",
+    "graphStressors": [
+      "duplicate-type-names",
+      "partial-classes",
+      "generic-repositories",
+      "xaml-code-behind",
+      "com-style-idl",
+      "schema-to-code-links",
+      "test-production-mirror"
+    ]
+  }
+}

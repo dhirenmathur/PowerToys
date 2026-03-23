@@ -1,0 +1,88 @@
+CREATE TABLE IF NOT EXISTS pack_interactive_03_sensor_board_01 (
+    id INTEGER PRIMARY KEY,
+    pack_id TEXT NOT NULL,
+    noun TEXT NOT NULL,
+    verb TEXT NOT NULL,
+    weight INTEGER NOT NULL
+);
+
+INSERT INTO pack_interactive_03_sensor_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-sensor-board', 'controller', 'sample', 1);
+INSERT INTO pack_interactive_03_sensor_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-sensor-board', 'sensor', 'probe', 2);
+INSERT INTO pack_interactive_03_sensor_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-sensor-board', 'bus', 'debounce', 3);
+INSERT INTO pack_interactive_03_sensor_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-sensor-board', 'signal', 'measure', 4);
+INSERT INTO pack_interactive_03_sensor_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-sensor-board', 'capture', 'replay', 5);
+INSERT INTO pack_interactive_03_sensor_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-sensor-board', 'driver', 'synthesize', 6);
+INSERT INTO pack_interactive_03_sensor_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-sensor-board', 'controller', 'sample', 7);
+INSERT INTO pack_interactive_03_sensor_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-sensor-board', 'sensor', 'probe', 8);
+INSERT INTO pack_interactive_03_sensor_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-sensor-board', 'bus', 'debounce', 9);
+INSERT INTO pack_interactive_03_sensor_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-sensor-board', 'signal', 'measure', 10);
+INSERT INTO pack_interactive_03_sensor_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-sensor-board', 'capture', 'replay', 11);
+INSERT INTO pack_interactive_03_sensor_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-sensor-board', 'driver', 'synthesize', 12);
+INSERT INTO pack_interactive_03_sensor_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-sensor-board', 'controller', 'sample', 13);
+INSERT INTO pack_interactive_03_sensor_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-sensor-board', 'sensor', 'probe', 14);
+INSERT INTO pack_interactive_03_sensor_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-sensor-board', 'bus', 'debounce', 15);
+INSERT INTO pack_interactive_03_sensor_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-sensor-board', 'signal', 'measure', 16);
+INSERT INTO pack_interactive_03_sensor_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-sensor-board', 'capture', 'replay', 17);
+INSERT INTO pack_interactive_03_sensor_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-sensor-board', 'driver', 'synthesize', 1);
+INSERT INTO pack_interactive_03_sensor_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-sensor-board', 'controller', 'sample', 2);
+INSERT INTO pack_interactive_03_sensor_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-sensor-board', 'sensor', 'probe', 3);
+INSERT INTO pack_interactive_03_sensor_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-sensor-board', 'bus', 'debounce', 4);
+INSERT INTO pack_interactive_03_sensor_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-sensor-board', 'signal', 'measure', 5);
+INSERT INTO pack_interactive_03_sensor_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-sensor-board', 'capture', 'replay', 6);
+INSERT INTO pack_interactive_03_sensor_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-sensor-board', 'driver', 'synthesize', 7);
+INSERT INTO pack_interactive_03_sensor_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-sensor-board', 'controller', 'sample', 8);
+INSERT INTO pack_interactive_03_sensor_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-sensor-board', 'sensor', 'probe', 9);
+INSERT INTO pack_interactive_03_sensor_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-sensor-board', 'bus', 'debounce', 10);
+INSERT INTO pack_interactive_03_sensor_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-sensor-board', 'signal', 'measure', 11);
+INSERT INTO pack_interactive_03_sensor_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-sensor-board', 'capture', 'replay', 12);
+INSERT INTO pack_interactive_03_sensor_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-sensor-board', 'driver', 'synthesize', 13);
+INSERT INTO pack_interactive_03_sensor_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-sensor-board', 'controller', 'sample', 14);
+INSERT INTO pack_interactive_03_sensor_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-sensor-board', 'sensor', 'probe', 15);
+INSERT INTO pack_interactive_03_sensor_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-sensor-board', 'bus', 'debounce', 16);
+INSERT INTO pack_interactive_03_sensor_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-sensor-board', 'signal', 'measure', 17);
+INSERT INTO pack_interactive_03_sensor_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-sensor-board', 'capture', 'replay', 1);
+INSERT INTO pack_interactive_03_sensor_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-sensor-board', 'driver', 'synthesize', 2);
+INSERT INTO pack_interactive_03_sensor_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-sensor-board', 'controller', 'sample', 3);
+INSERT INTO pack_interactive_03_sensor_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-sensor-board', 'sensor', 'probe', 4);
+INSERT INTO pack_interactive_03_sensor_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-sensor-board', 'bus', 'debounce', 5);
+INSERT INTO pack_interactive_03_sensor_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-sensor-board', 'signal', 'measure', 6);
+INSERT INTO pack_interactive_03_sensor_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-sensor-board', 'capture', 'replay', 7);
+INSERT INTO pack_interactive_03_sensor_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-sensor-board', 'driver', 'synthesize', 8);
+INSERT INTO pack_interactive_03_sensor_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-sensor-board', 'controller', 'sample', 9);
+INSERT INTO pack_interactive_03_sensor_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-sensor-board', 'sensor', 'probe', 10);
+INSERT INTO pack_interactive_03_sensor_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-sensor-board', 'bus', 'debounce', 11);
+INSERT INTO pack_interactive_03_sensor_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-sensor-board', 'signal', 'measure', 12);
+INSERT INTO pack_interactive_03_sensor_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-sensor-board', 'capture', 'replay', 13);
+INSERT INTO pack_interactive_03_sensor_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-sensor-board', 'driver', 'synthesize', 14);
+INSERT INTO pack_interactive_03_sensor_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-sensor-board', 'controller', 'sample', 15);
+INSERT INTO pack_interactive_03_sensor_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-sensor-board', 'sensor', 'probe', 16);
+INSERT INTO pack_interactive_03_sensor_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-sensor-board', 'bus', 'debounce', 17);
+INSERT INTO pack_interactive_03_sensor_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-sensor-board', 'signal', 'measure', 1);
+INSERT INTO pack_interactive_03_sensor_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-sensor-board', 'capture', 'replay', 2);
+INSERT INTO pack_interactive_03_sensor_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-sensor-board', 'driver', 'synthesize', 3);
+INSERT INTO pack_interactive_03_sensor_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-sensor-board', 'controller', 'sample', 4);
+INSERT INTO pack_interactive_03_sensor_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-sensor-board', 'sensor', 'probe', 5);
+INSERT INTO pack_interactive_03_sensor_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-sensor-board', 'bus', 'debounce', 6);
+INSERT INTO pack_interactive_03_sensor_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-sensor-board', 'signal', 'measure', 7);
+INSERT INTO pack_interactive_03_sensor_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-sensor-board', 'capture', 'replay', 8);
+INSERT INTO pack_interactive_03_sensor_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-sensor-board', 'driver', 'synthesize', 9);
+INSERT INTO pack_interactive_03_sensor_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-sensor-board', 'controller', 'sample', 10);
+INSERT INTO pack_interactive_03_sensor_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-sensor-board', 'sensor', 'probe', 11);
+INSERT INTO pack_interactive_03_sensor_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-sensor-board', 'bus', 'debounce', 12);
+INSERT INTO pack_interactive_03_sensor_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-sensor-board', 'signal', 'measure', 13);
+INSERT INTO pack_interactive_03_sensor_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-sensor-board', 'capture', 'replay', 14);
+INSERT INTO pack_interactive_03_sensor_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-sensor-board', 'driver', 'synthesize', 15);
+INSERT INTO pack_interactive_03_sensor_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-sensor-board', 'controller', 'sample', 16);
+INSERT INTO pack_interactive_03_sensor_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-sensor-board', 'sensor', 'probe', 17);
+INSERT INTO pack_interactive_03_sensor_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-sensor-board', 'bus', 'debounce', 1);
+INSERT INTO pack_interactive_03_sensor_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-sensor-board', 'signal', 'measure', 2);
+INSERT INTO pack_interactive_03_sensor_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-sensor-board', 'capture', 'replay', 3);
+INSERT INTO pack_interactive_03_sensor_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-sensor-board', 'driver', 'synthesize', 4);
+INSERT INTO pack_interactive_03_sensor_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-sensor-board', 'controller', 'sample', 5);
+INSERT INTO pack_interactive_03_sensor_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-sensor-board', 'sensor', 'probe', 6);
+INSERT INTO pack_interactive_03_sensor_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-sensor-board', 'bus', 'debounce', 7);
+INSERT INTO pack_interactive_03_sensor_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-sensor-board', 'signal', 'measure', 8);
+INSERT INTO pack_interactive_03_sensor_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-sensor-board', 'capture', 'replay', 9);
+INSERT INTO pack_interactive_03_sensor_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-sensor-board', 'driver', 'synthesize', 10);
+INSERT INTO pack_interactive_03_sensor_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-sensor-board', 'controller', 'sample', 11);
+INSERT INTO pack_interactive_03_sensor_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-sensor-board', 'sensor', 'probe', 12);

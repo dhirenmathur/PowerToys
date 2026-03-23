@@ -1,0 +1,205 @@
+{
+  "packId": "connector-04-gesture-gateway",
+  "rules": [
+    {
+      "id": "connector-04-gesture-gateway-07-000",
+      "handler": "SyntheticScale.DeviceInputLab.Connector04GestureGateway.Services.SensorService00",
+      "strategy": "SyntheticScale.DeviceInputLab.Connector04GestureGateway.Strategies.SensorStrategy00",
+      "action": "probe",
+      "priority": 1,
+      "enabled": false
+    },
+    {
+      "id": "connector-04-gesture-gateway-07-001",
+      "handler": "SyntheticScale.DeviceInputLab.Connector04GestureGateway.Services.BusService01",
+      "strategy": "SyntheticScale.DeviceInputLab.Connector04GestureGateway.Strategies.BusStrategy01",
+      "action": "debounce",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-gesture-gateway-07-002",
+      "handler": "SyntheticScale.DeviceInputLab.Connector04GestureGateway.Services.SignalService02",
+      "strategy": "SyntheticScale.DeviceInputLab.Connector04GestureGateway.Strategies.SignalStrategy02",
+      "action": "measure",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-gesture-gateway-07-003",
+      "handler": "SyntheticScale.DeviceInputLab.Connector04GestureGateway.Services.CaptureService03",
+      "strategy": "SyntheticScale.DeviceInputLab.Connector04GestureGateway.Strategies.CaptureStrategy03",
+      "action": "replay",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-gesture-gateway-07-004",
+      "handler": "SyntheticScale.DeviceInputLab.Connector04GestureGateway.Services.DriverService04",
+      "strategy": "SyntheticScale.DeviceInputLab.Connector04GestureGateway.Strategies.DriverStrategy04",
+      "action": "synthesize",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-gesture-gateway-07-005",
+      "handler": "SyntheticScale.DeviceInputLab.Connector04GestureGateway.Services.LatencyService05",
+      "strategy": "SyntheticScale.DeviceInputLab.Connector04GestureGateway.Strategies.LatencyStrategy05",
+      "action": "capture",
+      "priority": 6,
+      "enabled": false
+    },
+    {
+      "id": "connector-04-gesture-gateway-07-006",
+      "handler": "SyntheticScale.DeviceInputLab.Connector04GestureGateway.Services.SensorService06",
+      "strategy": "SyntheticScale.DeviceInputLab.Connector04GestureGateway.Strategies.SensorStrategy06",
+      "action": "probe",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-gesture-gateway-07-007",
+      "handler": "SyntheticScale.DeviceInputLab.Connector04GestureGateway.Services.BusService07",
+      "strategy": "SyntheticScale.DeviceInputLab.Connector04GestureGateway.Strategies.BusStrategy07",
+      "action": "debounce",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-gesture-gateway-07-008",
+      "handler": "SyntheticScale.DeviceInputLab.Connector04GestureGateway.Services.SignalService08",
+      "strategy": "SyntheticScale.DeviceInputLab.Connector04GestureGateway.Strategies.SignalStrategy08",
+      "action": "measure",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-gesture-gateway-07-009",
+      "handler": "SyntheticScale.DeviceInputLab.Connector04GestureGateway.Services.CaptureService09",
+      "strategy": "SyntheticScale.DeviceInputLab.Connector04GestureGateway.Strategies.CaptureStrategy09",
+      "action": "replay",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-gesture-gateway-07-010",
+      "handler": "SyntheticScale.DeviceInputLab.Connector04GestureGateway.Services.DriverService10",
+      "strategy": "SyntheticScale.DeviceInputLab.Connector04GestureGateway.Strategies.DriverStrategy10",
+      "action": "synthesize",
+      "priority": 4,
+      "enabled": false
+    },
+    {
+      "id": "connector-04-gesture-gateway-07-011",
+      "handler": "SyntheticScale.DeviceInputLab.Connector04GestureGateway.Services.LatencyService11",
+      "strategy": "SyntheticScale.DeviceInputLab.Connector04GestureGateway.Strategies.LatencyStrategy11",
+      "action": "capture",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-gesture-gateway-07-012",
+      "handler": "SyntheticScale.DeviceInputLab.Connector04GestureGateway.Services.SensorService12",
+      "strategy": "SyntheticScale.DeviceInputLab.Connector04GestureGateway.Strategies.SensorStrategy12",
+      "action": "probe",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-gesture-gateway-07-013",
+      "handler": "SyntheticScale.DeviceInputLab.Connector04GestureGateway.Services.BusService13",
+      "strategy": "SyntheticScale.DeviceInputLab.Connector04GestureGateway.Strategies.BusStrategy13",
+      "action": "debounce",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-gesture-gateway-07-014",
+      "handler": "SyntheticScale.DeviceInputLab.Connector04GestureGateway.Services.SignalService14",
+      "strategy": "SyntheticScale.DeviceInputLab.Connector04GestureGateway.Strategies.SignalStrategy14",
+      "action": "measure",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-gesture-gateway-07-015",
+      "handler": "SyntheticScale.DeviceInputLab.Connector04GestureGateway.Services.CaptureService15",
+      "strategy": "SyntheticScale.DeviceInputLab.Connector04GestureGateway.Strategies.CaptureStrategy15",
+      "action": "replay",
+      "priority": 2,
+      "enabled": false
+    },
+    {
+      "id": "connector-04-gesture-gateway-07-016",
+      "handler": "SyntheticScale.DeviceInputLab.Connector04GestureGateway.Services.DriverService16",
+      "strategy": "SyntheticScale.DeviceInputLab.Connector04GestureGateway.Strategies.DriverStrategy16",
+      "action": "synthesize",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-gesture-gateway-07-017",
+      "handler": "SyntheticScale.DeviceInputLab.Connector04GestureGateway.Services.LatencyService17",
+      "strategy": "SyntheticScale.DeviceInputLab.Connector04GestureGateway.Strategies.LatencyStrategy17",
+      "action": "capture",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-gesture-gateway-07-018",
+      "handler": "SyntheticScale.DeviceInputLab.Connector04GestureGateway.Services.SensorService18",
+      "strategy": "SyntheticScale.DeviceInputLab.Connector04GestureGateway.Strategies.SensorStrategy18",
+      "action": "probe",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-gesture-gateway-07-019",
+      "handler": "SyntheticScale.DeviceInputLab.Connector04GestureGateway.Services.BusService19",
+      "strategy": "SyntheticScale.DeviceInputLab.Connector04GestureGateway.Strategies.BusStrategy19",
+      "action": "debounce",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-gesture-gateway-07-020",
+      "handler": "SyntheticScale.DeviceInputLab.Connector04GestureGateway.Services.SignalService20",
+      "strategy": "SyntheticScale.DeviceInputLab.Connector04GestureGateway.Strategies.SignalStrategy20",
+      "action": "measure",
+      "priority": 7,
+      "enabled": false
+    },
+    {
+      "id": "connector-04-gesture-gateway-07-021",
+      "handler": "SyntheticScale.DeviceInputLab.Connector04GestureGateway.Services.CaptureService21",
+      "strategy": "SyntheticScale.DeviceInputLab.Connector04GestureGateway.Strategies.CaptureStrategy21",
+      "action": "replay",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-gesture-gateway-07-022",
+      "handler": "SyntheticScale.DeviceInputLab.Connector04GestureGateway.Services.DriverService22",
+      "strategy": "SyntheticScale.DeviceInputLab.Connector04GestureGateway.Strategies.DriverStrategy22",
+      "action": "synthesize",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-gesture-gateway-07-023",
+      "handler": "SyntheticScale.DeviceInputLab.Connector04GestureGateway.Services.LatencyService23",
+      "strategy": "SyntheticScale.DeviceInputLab.Connector04GestureGateway.Strategies.LatencyStrategy23",
+      "action": "capture",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-gesture-gateway-07-024",
+      "handler": "SyntheticScale.DeviceInputLab.Connector04GestureGateway.Services.SensorService24",
+      "strategy": "SyntheticScale.DeviceInputLab.Connector04GestureGateway.Strategies.SensorStrategy24",
+      "action": "probe",
+      "priority": 4,
+      "enabled": true
+    }
+  ]
+}

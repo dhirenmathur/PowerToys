@@ -1,0 +1,157 @@
+{
+  "packId": "provider-02-device-catalog",
+  "rules": [
+    {
+      "id": "provider-02-device-catalog-01-000",
+      "handler": "SyntheticScale.DeviceInputLab.Provider02DeviceCatalog.Services.InputService00",
+      "strategy": "SyntheticScale.DeviceInputLab.Provider02DeviceCatalog.Strategies.InputStrategy00",
+      "action": "route",
+      "priority": 1,
+      "enabled": false
+    },
+    {
+      "id": "provider-02-device-catalog-01-001",
+      "handler": "SyntheticScale.DeviceInputLab.Provider02DeviceCatalog.Services.ControllerService01",
+      "strategy": "SyntheticScale.DeviceInputLab.Provider02DeviceCatalog.Strategies.ControllerStrategy01",
+      "action": "sample",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "provider-02-device-catalog-01-002",
+      "handler": "SyntheticScale.DeviceInputLab.Provider02DeviceCatalog.Services.SensorService02",
+      "strategy": "SyntheticScale.DeviceInputLab.Provider02DeviceCatalog.Strategies.SensorStrategy02",
+      "action": "probe",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "provider-02-device-catalog-01-003",
+      "handler": "SyntheticScale.DeviceInputLab.Provider02DeviceCatalog.Services.BusService03",
+      "strategy": "SyntheticScale.DeviceInputLab.Provider02DeviceCatalog.Strategies.BusStrategy03",
+      "action": "debounce",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "provider-02-device-catalog-01-004",
+      "handler": "SyntheticScale.DeviceInputLab.Provider02DeviceCatalog.Services.SignalService04",
+      "strategy": "SyntheticScale.DeviceInputLab.Provider02DeviceCatalog.Strategies.SignalStrategy04",
+      "action": "measure",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "provider-02-device-catalog-01-005",
+      "handler": "SyntheticScale.DeviceInputLab.Provider02DeviceCatalog.Services.CaptureService05",
+      "strategy": "SyntheticScale.DeviceInputLab.Provider02DeviceCatalog.Strategies.CaptureStrategy05",
+      "action": "replay",
+      "priority": 6,
+      "enabled": false
+    },
+    {
+      "id": "provider-02-device-catalog-01-006",
+      "handler": "SyntheticScale.DeviceInputLab.Provider02DeviceCatalog.Services.InputService06",
+      "strategy": "SyntheticScale.DeviceInputLab.Provider02DeviceCatalog.Strategies.InputStrategy06",
+      "action": "route",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "provider-02-device-catalog-01-007",
+      "handler": "SyntheticScale.DeviceInputLab.Provider02DeviceCatalog.Services.ControllerService07",
+      "strategy": "SyntheticScale.DeviceInputLab.Provider02DeviceCatalog.Strategies.ControllerStrategy07",
+      "action": "sample",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "provider-02-device-catalog-01-008",
+      "handler": "SyntheticScale.DeviceInputLab.Provider02DeviceCatalog.Services.SensorService08",
+      "strategy": "SyntheticScale.DeviceInputLab.Provider02DeviceCatalog.Strategies.SensorStrategy08",
+      "action": "probe",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "provider-02-device-catalog-01-009",
+      "handler": "SyntheticScale.DeviceInputLab.Provider02DeviceCatalog.Services.BusService09",
+      "strategy": "SyntheticScale.DeviceInputLab.Provider02DeviceCatalog.Strategies.BusStrategy09",
+      "action": "debounce",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "provider-02-device-catalog-01-010",
+      "handler": "SyntheticScale.DeviceInputLab.Provider02DeviceCatalog.Services.SignalService10",
+      "strategy": "SyntheticScale.DeviceInputLab.Provider02DeviceCatalog.Strategies.SignalStrategy10",
+      "action": "measure",
+      "priority": 4,
+      "enabled": false
+    },
+    {
+      "id": "provider-02-device-catalog-01-011",
+      "handler": "SyntheticScale.DeviceInputLab.Provider02DeviceCatalog.Services.CaptureService11",
+      "strategy": "SyntheticScale.DeviceInputLab.Provider02DeviceCatalog.Strategies.CaptureStrategy11",
+      "action": "replay",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "provider-02-device-catalog-01-012",
+      "handler": "SyntheticScale.DeviceInputLab.Provider02DeviceCatalog.Services.InputService12",
+      "strategy": "SyntheticScale.DeviceInputLab.Provider02DeviceCatalog.Strategies.InputStrategy12",
+      "action": "route",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "provider-02-device-catalog-01-013",
+      "handler": "SyntheticScale.DeviceInputLab.Provider02DeviceCatalog.Services.ControllerService13",
+      "strategy": "SyntheticScale.DeviceInputLab.Provider02DeviceCatalog.Strategies.ControllerStrategy13",
+      "action": "sample",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "provider-02-device-catalog-01-014",
+      "handler": "SyntheticScale.DeviceInputLab.Provider02DeviceCatalog.Services.SensorService14",
+      "strategy": "SyntheticScale.DeviceInputLab.Provider02DeviceCatalog.Strategies.SensorStrategy14",
+      "action": "probe",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "provider-02-device-catalog-01-015",
+      "handler": "SyntheticScale.DeviceInputLab.Provider02DeviceCatalog.Services.BusService15",
+      "strategy": "SyntheticScale.DeviceInputLab.Provider02DeviceCatalog.Strategies.BusStrategy15",
+      "action": "debounce",
+      "priority": 2,
+      "enabled": false
+    },
+    {
+      "id": "provider-02-device-catalog-01-016",
+      "handler": "SyntheticScale.DeviceInputLab.Provider02DeviceCatalog.Services.SignalService16",
+      "strategy": "SyntheticScale.DeviceInputLab.Provider02DeviceCatalog.Strategies.SignalStrategy16",
+      "action": "measure",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "provider-02-device-catalog-01-017",
+      "handler": "SyntheticScale.DeviceInputLab.Provider02DeviceCatalog.Services.CaptureService17",
+      "strategy": "SyntheticScale.DeviceInputLab.Provider02DeviceCatalog.Strategies.CaptureStrategy17",
+      "action": "replay",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "provider-02-device-catalog-01-018",
+      "handler": "SyntheticScale.DeviceInputLab.Provider02DeviceCatalog.Services.InputService18",
+      "strategy": "SyntheticScale.DeviceInputLab.Provider02DeviceCatalog.Strategies.InputStrategy18",
+      "action": "route",
+      "priority": 5,
+      "enabled": true
+    }
+  ]
+}

@@ -1,0 +1,205 @@
+{
+  "packId": "connector-07-capture-broker",
+  "rules": [
+    {
+      "id": "connector-07-capture-broker-00-000",
+      "handler": "SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Services.CaptureService00",
+      "strategy": "SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Strategies.CaptureStrategy00",
+      "action": "replay",
+      "priority": 1,
+      "enabled": false
+    },
+    {
+      "id": "connector-07-capture-broker-00-001",
+      "handler": "SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Services.DriverService01",
+      "strategy": "SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Strategies.DriverStrategy01",
+      "action": "synthesize",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "connector-07-capture-broker-00-002",
+      "handler": "SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Services.LatencyService02",
+      "strategy": "SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Strategies.LatencyStrategy02",
+      "action": "capture",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "connector-07-capture-broker-00-003",
+      "handler": "SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Services.ProbeService03",
+      "strategy": "SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Strategies.ProbeStrategy03",
+      "action": "route",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "connector-07-capture-broker-00-004",
+      "handler": "SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Services.GestureService04",
+      "strategy": "SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Strategies.GestureStrategy04",
+      "action": "sample",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "connector-07-capture-broker-00-005",
+      "handler": "SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Services.SequenceService05",
+      "strategy": "SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Strategies.SequenceStrategy05",
+      "action": "probe",
+      "priority": 6,
+      "enabled": false
+    },
+    {
+      "id": "connector-07-capture-broker-00-006",
+      "handler": "SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Services.CaptureService06",
+      "strategy": "SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Strategies.CaptureStrategy06",
+      "action": "replay",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "connector-07-capture-broker-00-007",
+      "handler": "SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Services.DriverService07",
+      "strategy": "SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Strategies.DriverStrategy07",
+      "action": "synthesize",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "connector-07-capture-broker-00-008",
+      "handler": "SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Services.LatencyService08",
+      "strategy": "SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Strategies.LatencyStrategy08",
+      "action": "capture",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "connector-07-capture-broker-00-009",
+      "handler": "SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Services.ProbeService09",
+      "strategy": "SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Strategies.ProbeStrategy09",
+      "action": "route",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "connector-07-capture-broker-00-010",
+      "handler": "SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Services.GestureService10",
+      "strategy": "SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Strategies.GestureStrategy10",
+      "action": "sample",
+      "priority": 4,
+      "enabled": false
+    },
+    {
+      "id": "connector-07-capture-broker-00-011",
+      "handler": "SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Services.SequenceService11",
+      "strategy": "SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Strategies.SequenceStrategy11",
+      "action": "probe",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "connector-07-capture-broker-00-012",
+      "handler": "SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Services.CaptureService12",
+      "strategy": "SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Strategies.CaptureStrategy12",
+      "action": "replay",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "connector-07-capture-broker-00-013",
+      "handler": "SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Services.DriverService13",
+      "strategy": "SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Strategies.DriverStrategy13",
+      "action": "synthesize",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "connector-07-capture-broker-00-014",
+      "handler": "SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Services.LatencyService14",
+      "strategy": "SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Strategies.LatencyStrategy14",
+      "action": "capture",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "connector-07-capture-broker-00-015",
+      "handler": "SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Services.ProbeService15",
+      "strategy": "SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Strategies.ProbeStrategy15",
+      "action": "route",
+      "priority": 2,
+      "enabled": false
+    },
+    {
+      "id": "connector-07-capture-broker-00-016",
+      "handler": "SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Services.GestureService16",
+      "strategy": "SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Strategies.GestureStrategy16",
+      "action": "sample",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "connector-07-capture-broker-00-017",
+      "handler": "SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Services.SequenceService17",
+      "strategy": "SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Strategies.SequenceStrategy17",
+      "action": "probe",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "connector-07-capture-broker-00-018",
+      "handler": "SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Services.CaptureService18",
+      "strategy": "SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Strategies.CaptureStrategy18",
+      "action": "replay",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "connector-07-capture-broker-00-019",
+      "handler": "SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Services.DriverService19",
+      "strategy": "SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Strategies.DriverStrategy19",
+      "action": "synthesize",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "connector-07-capture-broker-00-020",
+      "handler": "SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Services.LatencyService20",
+      "strategy": "SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Strategies.LatencyStrategy20",
+      "action": "capture",
+      "priority": 7,
+      "enabled": false
+    },
+    {
+      "id": "connector-07-capture-broker-00-021",
+      "handler": "SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Services.ProbeService21",
+      "strategy": "SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Strategies.ProbeStrategy21",
+      "action": "route",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "connector-07-capture-broker-00-022",
+      "handler": "SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Services.GestureService22",
+      "strategy": "SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Strategies.GestureStrategy22",
+      "action": "sample",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "connector-07-capture-broker-00-023",
+      "handler": "SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Services.SequenceService23",
+      "strategy": "SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Strategies.SequenceStrategy23",
+      "action": "probe",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "connector-07-capture-broker-00-024",
+      "handler": "SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Services.CaptureService24",
+      "strategy": "SyntheticScale.DeviceInputLab.Connector07CaptureBroker.Strategies.CaptureStrategy24",
+      "action": "replay",
+      "priority": 4,
+      "enabled": true
+    }
+  ]
+}

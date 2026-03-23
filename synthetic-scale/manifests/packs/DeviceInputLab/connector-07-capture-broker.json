@@ -1,0 +1,119 @@
+{
+  "contract": "PackManifest",
+  "schemaVersion": "1.0",
+  "suite": "DeviceInputLab",
+  "packId": "connector-07-capture-broker",
+  "displayName": "Connector 07 Capture Broker",
+  "description": "Connector 07 Capture Broker handles device telemetry, input routing, hardware experiments, and low-level drivers flows centered on capture, driver, latency.",
+  "archetype": "ConnectorPack",
+  "integrationMode": "isolated",
+  "sizeBudget": {
+    "targetFiles": 260,
+    "targetLines": 120000
+  },
+  "domainNouns": [
+    "Capture",
+    "Driver",
+    "Latency",
+    "Probe",
+    "Gesture",
+    "Sequence"
+  ],
+  "behaviors": [
+    "replay",
+    "synthesize",
+    "capture",
+    "route",
+    "sample",
+    "probe"
+  ],
+  "inheritanceTree": {
+    "csharp": [
+      "PackAgentBase<TContext, TResult>",
+      "ExecutionCoordinatorBase",
+      "PipelineStrategyBase<TState>"
+    ],
+    "native": [
+      "pack_runtime_state",
+      "pack_provider_vtable",
+      "pack_module_adapter"
+    ]
+  },
+  "settings": [
+    {
+      "name": "capturePolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how capture data is processed during replay flows."
+    },
+    {
+      "name": "driverPolicy",
+      "type": "int",
+      "default": 13,
+      "description": "Controls how driver data is processed during synthesize flows."
+    },
+    {
+      "name": "latencyPolicy",
+      "type": "string",
+      "default": "latency",
+      "description": "Controls how latency data is processed during capture flows."
+    },
+    {
+      "name": "probePolicy",
+      "type": "enum",
+      "default": "ProbeMode",
+      "description": "Controls how probe data is processed during route flows."
+    },
+    {
+      "name": "gesturePolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how gesture data is processed during sample flows."
+    },
+    {
+      "name": "sequencePolicy",
+      "type": "int",
+      "default": 17,
+      "description": "Controls how sequence data is processed during probe flows."
+    }
+  ],
+  "resources": [
+    "CaptureResource",
+    "DriverResource",
+    "LatencyResource",
+    "ProbeResource",
+    "GestureResource",
+    "SequenceResource"
+  ],
+  "dependencies": [
+    "deviceinputlab.shared.contracts",
+    "deviceinputlab.shared.telemetry",
+    "connector-06-latency-extension"
+  ],
+  "tests": [
+    "Validate capture reconciliation under replay flows",
+    "Validate driver reconciliation under synthesize flows",
+    "Validate latency reconciliation under capture flows",
+    "Validate probe reconciliation under route flows"
+  ],
+  "schemas": [
+    "CaptureSchema",
+    "DriverSchema",
+    "LatencySchema",
+    "ProbeSchema"
+  ],
+  "generatedArtifacts": {
+    "expectedFiles": 260,
+    "targetLines": 120000,
+    "templateRef": "templates/ConnectorPack.template.json",
+    "graphStressors": [
+      "duplicate-type-names",
+      "partial-classes",
+      "generic-repositories",
+      "xaml-code-behind",
+      "com-style-idl",
+      "schema-to-code-links",
+      "test-production-mirror"
+    ]
+  }
+}

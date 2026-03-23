@@ -1,0 +1,739 @@
+<catalog name="toolchain-03-probe-migrator-settings-036" namespace="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator">
+  <entry id="0000" noun="controller" verb="sample">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Services.ControllerService00" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Strategies.ControllerStrategy00" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Telemetry.ControllerSignal00" />
+    <resource key="Controller.Resource.00" culture="en-US" />
+    <steps>
+      <step order="1" action="sample" />
+      <step order="2" action="validate-controller" />
+      <step order="3" action="commit-controller" />
+    </steps>
+  </entry>
+  <entry id="0001" noun="sensor" verb="probe">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Services.SensorService01" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Strategies.SensorStrategy01" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Telemetry.SensorSignal01" />
+    <resource key="Sensor.Resource.01" culture="en-US" />
+    <steps>
+      <step order="1" action="probe" />
+      <step order="2" action="validate-sensor" />
+      <step order="3" action="commit-sensor" />
+    </steps>
+  </entry>
+  <entry id="0002" noun="bus" verb="debounce">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Services.BusService02" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Strategies.BusStrategy02" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Telemetry.BusSignal02" />
+    <resource key="Bus.Resource.02" culture="en-US" />
+    <steps>
+      <step order="1" action="debounce" />
+      <step order="2" action="validate-bus" />
+      <step order="3" action="commit-bus" />
+    </steps>
+  </entry>
+  <entry id="0003" noun="signal" verb="measure">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Services.SignalService03" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Strategies.SignalStrategy03" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Telemetry.SignalSignal03" />
+    <resource key="Signal.Resource.03" culture="en-US" />
+    <steps>
+      <step order="1" action="measure" />
+      <step order="2" action="validate-signal" />
+      <step order="3" action="commit-signal" />
+    </steps>
+  </entry>
+  <entry id="0004" noun="capture" verb="replay">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Services.CaptureService04" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Strategies.CaptureStrategy04" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Telemetry.CaptureSignal04" />
+    <resource key="Capture.Resource.04" culture="en-US" />
+    <steps>
+      <step order="1" action="replay" />
+      <step order="2" action="validate-capture" />
+      <step order="3" action="commit-capture" />
+    </steps>
+  </entry>
+  <entry id="0005" noun="driver" verb="synthesize">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Services.DriverService05" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Strategies.DriverStrategy05" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Telemetry.DriverSignal05" />
+    <resource key="Driver.Resource.05" culture="en-US" />
+    <steps>
+      <step order="1" action="synthesize" />
+      <step order="2" action="validate-driver" />
+      <step order="3" action="commit-driver" />
+    </steps>
+  </entry>
+  <entry id="0006" noun="controller" verb="sample">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Services.ControllerService06" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Strategies.ControllerStrategy06" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Telemetry.ControllerSignal06" />
+    <resource key="Controller.Resource.06" culture="en-US" />
+    <steps>
+      <step order="1" action="sample" />
+      <step order="2" action="validate-controller" />
+      <step order="3" action="commit-controller" />
+    </steps>
+  </entry>
+  <entry id="0007" noun="sensor" verb="probe">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Services.SensorService07" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Strategies.SensorStrategy07" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Telemetry.SensorSignal07" />
+    <resource key="Sensor.Resource.07" culture="en-US" />
+    <steps>
+      <step order="1" action="probe" />
+      <step order="2" action="validate-sensor" />
+      <step order="3" action="commit-sensor" />
+    </steps>
+  </entry>
+  <entry id="0008" noun="bus" verb="debounce">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Services.BusService08" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Strategies.BusStrategy08" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Telemetry.BusSignal08" />
+    <resource key="Bus.Resource.08" culture="en-US" />
+    <steps>
+      <step order="1" action="debounce" />
+      <step order="2" action="validate-bus" />
+      <step order="3" action="commit-bus" />
+    </steps>
+  </entry>
+  <entry id="0009" noun="signal" verb="measure">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Services.SignalService09" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Strategies.SignalStrategy09" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Telemetry.SignalSignal09" />
+    <resource key="Signal.Resource.09" culture="en-US" />
+    <steps>
+      <step order="1" action="measure" />
+      <step order="2" action="validate-signal" />
+      <step order="3" action="commit-signal" />
+    </steps>
+  </entry>
+  <entry id="0010" noun="capture" verb="replay">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Services.CaptureService10" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Strategies.CaptureStrategy10" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Telemetry.CaptureSignal10" />
+    <resource key="Capture.Resource.10" culture="en-US" />
+    <steps>
+      <step order="1" action="replay" />
+      <step order="2" action="validate-capture" />
+      <step order="3" action="commit-capture" />
+    </steps>
+  </entry>
+  <entry id="0011" noun="driver" verb="synthesize">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Services.DriverService11" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Strategies.DriverStrategy11" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Telemetry.DriverSignal11" />
+    <resource key="Driver.Resource.11" culture="en-US" />
+    <steps>
+      <step order="1" action="synthesize" />
+      <step order="2" action="validate-driver" />
+      <step order="3" action="commit-driver" />
+    </steps>
+  </entry>
+  <entry id="0012" noun="controller" verb="sample">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Services.ControllerService12" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Strategies.ControllerStrategy12" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Telemetry.ControllerSignal12" />
+    <resource key="Controller.Resource.12" culture="en-US" />
+    <steps>
+      <step order="1" action="sample" />
+      <step order="2" action="validate-controller" />
+      <step order="3" action="commit-controller" />
+    </steps>
+  </entry>
+  <entry id="0013" noun="sensor" verb="probe">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Services.SensorService13" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Strategies.SensorStrategy13" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Telemetry.SensorSignal13" />
+    <resource key="Sensor.Resource.13" culture="en-US" />
+    <steps>
+      <step order="1" action="probe" />
+      <step order="2" action="validate-sensor" />
+      <step order="3" action="commit-sensor" />
+    </steps>
+  </entry>
+  <entry id="0014" noun="bus" verb="debounce">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Services.BusService14" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Strategies.BusStrategy14" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Telemetry.BusSignal14" />
+    <resource key="Bus.Resource.14" culture="en-US" />
+    <steps>
+      <step order="1" action="debounce" />
+      <step order="2" action="validate-bus" />
+      <step order="3" action="commit-bus" />
+    </steps>
+  </entry>
+  <entry id="0015" noun="signal" verb="measure">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Services.SignalService15" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Strategies.SignalStrategy15" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Telemetry.SignalSignal15" />
+    <resource key="Signal.Resource.15" culture="en-US" />
+    <steps>
+      <step order="1" action="measure" />
+      <step order="2" action="validate-signal" />
+      <step order="3" action="commit-signal" />
+    </steps>
+  </entry>
+  <entry id="0016" noun="capture" verb="replay">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Services.CaptureService16" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Strategies.CaptureStrategy16" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Telemetry.CaptureSignal16" />
+    <resource key="Capture.Resource.16" culture="en-US" />
+    <steps>
+      <step order="1" action="replay" />
+      <step order="2" action="validate-capture" />
+      <step order="3" action="commit-capture" />
+    </steps>
+  </entry>
+  <entry id="0017" noun="driver" verb="synthesize">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Services.DriverService17" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Strategies.DriverStrategy17" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Telemetry.DriverSignal17" />
+    <resource key="Driver.Resource.17" culture="en-US" />
+    <steps>
+      <step order="1" action="synthesize" />
+      <step order="2" action="validate-driver" />
+      <step order="3" action="commit-driver" />
+    </steps>
+  </entry>
+  <entry id="0018" noun="controller" verb="sample">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Services.ControllerService18" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Strategies.ControllerStrategy18" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Telemetry.ControllerSignal18" />
+    <resource key="Controller.Resource.18" culture="en-US" />
+    <steps>
+      <step order="1" action="sample" />
+      <step order="2" action="validate-controller" />
+      <step order="3" action="commit-controller" />
+    </steps>
+  </entry>
+  <entry id="0019" noun="sensor" verb="probe">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Services.SensorService19" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Strategies.SensorStrategy19" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Telemetry.SensorSignal19" />
+    <resource key="Sensor.Resource.19" culture="en-US" />
+    <steps>
+      <step order="1" action="probe" />
+      <step order="2" action="validate-sensor" />
+      <step order="3" action="commit-sensor" />
+    </steps>
+  </entry>
+  <entry id="0020" noun="bus" verb="debounce">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Services.BusService20" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Strategies.BusStrategy20" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Telemetry.BusSignal20" />
+    <resource key="Bus.Resource.20" culture="en-US" />
+    <steps>
+      <step order="1" action="debounce" />
+      <step order="2" action="validate-bus" />
+      <step order="3" action="commit-bus" />
+    </steps>
+  </entry>
+  <entry id="0021" noun="signal" verb="measure">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Services.SignalService21" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Strategies.SignalStrategy21" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Telemetry.SignalSignal21" />
+    <resource key="Signal.Resource.21" culture="en-US" />
+    <steps>
+      <step order="1" action="measure" />
+      <step order="2" action="validate-signal" />
+      <step order="3" action="commit-signal" />
+    </steps>
+  </entry>
+  <entry id="0022" noun="capture" verb="replay">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Services.CaptureService22" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Strategies.CaptureStrategy22" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Telemetry.CaptureSignal22" />
+    <resource key="Capture.Resource.22" culture="en-US" />
+    <steps>
+      <step order="1" action="replay" />
+      <step order="2" action="validate-capture" />
+      <step order="3" action="commit-capture" />
+    </steps>
+  </entry>
+  <entry id="0023" noun="driver" verb="synthesize">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Services.DriverService23" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Strategies.DriverStrategy23" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Telemetry.DriverSignal23" />
+    <resource key="Driver.Resource.23" culture="en-US" />
+    <steps>
+      <step order="1" action="synthesize" />
+      <step order="2" action="validate-driver" />
+      <step order="3" action="commit-driver" />
+    </steps>
+  </entry>
+  <entry id="0024" noun="controller" verb="sample">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Services.ControllerService24" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Strategies.ControllerStrategy24" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Telemetry.ControllerSignal24" />
+    <resource key="Controller.Resource.24" culture="en-US" />
+    <steps>
+      <step order="1" action="sample" />
+      <step order="2" action="validate-controller" />
+      <step order="3" action="commit-controller" />
+    </steps>
+  </entry>
+  <entry id="0025" noun="sensor" verb="probe">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Services.SensorService25" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Strategies.SensorStrategy25" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Telemetry.SensorSignal25" />
+    <resource key="Sensor.Resource.25" culture="en-US" />
+    <steps>
+      <step order="1" action="probe" />
+      <step order="2" action="validate-sensor" />
+      <step order="3" action="commit-sensor" />
+    </steps>
+  </entry>
+  <entry id="0026" noun="bus" verb="debounce">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Services.BusService26" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Strategies.BusStrategy26" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Telemetry.BusSignal26" />
+    <resource key="Bus.Resource.26" culture="en-US" />
+    <steps>
+      <step order="1" action="debounce" />
+      <step order="2" action="validate-bus" />
+      <step order="3" action="commit-bus" />
+    </steps>
+  </entry>
+  <entry id="0027" noun="signal" verb="measure">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Services.SignalService27" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Strategies.SignalStrategy27" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Telemetry.SignalSignal27" />
+    <resource key="Signal.Resource.27" culture="en-US" />
+    <steps>
+      <step order="1" action="measure" />
+      <step order="2" action="validate-signal" />
+      <step order="3" action="commit-signal" />
+    </steps>
+  </entry>
+  <entry id="0028" noun="capture" verb="replay">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Services.CaptureService28" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Strategies.CaptureStrategy28" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Telemetry.CaptureSignal28" />
+    <resource key="Capture.Resource.28" culture="en-US" />
+    <steps>
+      <step order="1" action="replay" />
+      <step order="2" action="validate-capture" />
+      <step order="3" action="commit-capture" />
+    </steps>
+  </entry>
+  <entry id="0029" noun="driver" verb="synthesize">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Services.DriverService29" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Strategies.DriverStrategy29" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Telemetry.DriverSignal29" />
+    <resource key="Driver.Resource.29" culture="en-US" />
+    <steps>
+      <step order="1" action="synthesize" />
+      <step order="2" action="validate-driver" />
+      <step order="3" action="commit-driver" />
+    </steps>
+  </entry>
+  <entry id="0030" noun="controller" verb="sample">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Services.ControllerService30" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Strategies.ControllerStrategy30" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Telemetry.ControllerSignal30" />
+    <resource key="Controller.Resource.30" culture="en-US" />
+    <steps>
+      <step order="1" action="sample" />
+      <step order="2" action="validate-controller" />
+      <step order="3" action="commit-controller" />
+    </steps>
+  </entry>
+  <entry id="0031" noun="sensor" verb="probe">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Services.SensorService31" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Strategies.SensorStrategy31" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Telemetry.SensorSignal31" />
+    <resource key="Sensor.Resource.31" culture="en-US" />
+    <steps>
+      <step order="1" action="probe" />
+      <step order="2" action="validate-sensor" />
+      <step order="3" action="commit-sensor" />
+    </steps>
+  </entry>
+  <entry id="0032" noun="bus" verb="debounce">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Services.BusService32" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Strategies.BusStrategy32" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Telemetry.BusSignal32" />
+    <resource key="Bus.Resource.32" culture="en-US" />
+    <steps>
+      <step order="1" action="debounce" />
+      <step order="2" action="validate-bus" />
+      <step order="3" action="commit-bus" />
+    </steps>
+  </entry>
+  <entry id="0033" noun="signal" verb="measure">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Services.SignalService33" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Strategies.SignalStrategy33" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Telemetry.SignalSignal33" />
+    <resource key="Signal.Resource.33" culture="en-US" />
+    <steps>
+      <step order="1" action="measure" />
+      <step order="2" action="validate-signal" />
+      <step order="3" action="commit-signal" />
+    </steps>
+  </entry>
+  <entry id="0034" noun="capture" verb="replay">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Services.CaptureService34" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Strategies.CaptureStrategy34" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Telemetry.CaptureSignal34" />
+    <resource key="Capture.Resource.34" culture="en-US" />
+    <steps>
+      <step order="1" action="replay" />
+      <step order="2" action="validate-capture" />
+      <step order="3" action="commit-capture" />
+    </steps>
+  </entry>
+  <entry id="0035" noun="driver" verb="synthesize">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Services.DriverService35" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Strategies.DriverStrategy35" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Telemetry.DriverSignal35" />
+    <resource key="Driver.Resource.35" culture="en-US" />
+    <steps>
+      <step order="1" action="synthesize" />
+      <step order="2" action="validate-driver" />
+      <step order="3" action="commit-driver" />
+    </steps>
+  </entry>
+  <entry id="0036" noun="controller" verb="sample">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Services.ControllerService36" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Strategies.ControllerStrategy36" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Telemetry.ControllerSignal36" />
+    <resource key="Controller.Resource.36" culture="en-US" />
+    <steps>
+      <step order="1" action="sample" />
+      <step order="2" action="validate-controller" />
+      <step order="3" action="commit-controller" />
+    </steps>
+  </entry>
+  <entry id="0037" noun="sensor" verb="probe">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Services.SensorService37" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Strategies.SensorStrategy37" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Telemetry.SensorSignal37" />
+    <resource key="Sensor.Resource.37" culture="en-US" />
+    <steps>
+      <step order="1" action="probe" />
+      <step order="2" action="validate-sensor" />
+      <step order="3" action="commit-sensor" />
+    </steps>
+  </entry>
+  <entry id="0038" noun="bus" verb="debounce">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Services.BusService38" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Strategies.BusStrategy38" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Telemetry.BusSignal38" />
+    <resource key="Bus.Resource.38" culture="en-US" />
+    <steps>
+      <step order="1" action="debounce" />
+      <step order="2" action="validate-bus" />
+      <step order="3" action="commit-bus" />
+    </steps>
+  </entry>
+  <entry id="0039" noun="signal" verb="measure">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Services.SignalService39" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Strategies.SignalStrategy39" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Telemetry.SignalSignal39" />
+    <resource key="Signal.Resource.39" culture="en-US" />
+    <steps>
+      <step order="1" action="measure" />
+      <step order="2" action="validate-signal" />
+      <step order="3" action="commit-signal" />
+    </steps>
+  </entry>
+  <entry id="0040" noun="capture" verb="replay">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Services.CaptureService40" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Strategies.CaptureStrategy40" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Telemetry.CaptureSignal40" />
+    <resource key="Capture.Resource.40" culture="en-US" />
+    <steps>
+      <step order="1" action="replay" />
+      <step order="2" action="validate-capture" />
+      <step order="3" action="commit-capture" />
+    </steps>
+  </entry>
+  <entry id="0041" noun="driver" verb="synthesize">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Services.DriverService41" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Strategies.DriverStrategy41" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Telemetry.DriverSignal41" />
+    <resource key="Driver.Resource.41" culture="en-US" />
+    <steps>
+      <step order="1" action="synthesize" />
+      <step order="2" action="validate-driver" />
+      <step order="3" action="commit-driver" />
+    </steps>
+  </entry>
+  <entry id="0042" noun="controller" verb="sample">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Services.ControllerService42" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Strategies.ControllerStrategy42" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Telemetry.ControllerSignal42" />
+    <resource key="Controller.Resource.42" culture="en-US" />
+    <steps>
+      <step order="1" action="sample" />
+      <step order="2" action="validate-controller" />
+      <step order="3" action="commit-controller" />
+    </steps>
+  </entry>
+  <entry id="0043" noun="sensor" verb="probe">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Services.SensorService43" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Strategies.SensorStrategy43" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Telemetry.SensorSignal43" />
+    <resource key="Sensor.Resource.43" culture="en-US" />
+    <steps>
+      <step order="1" action="probe" />
+      <step order="2" action="validate-sensor" />
+      <step order="3" action="commit-sensor" />
+    </steps>
+  </entry>
+  <entry id="0044" noun="bus" verb="debounce">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Services.BusService44" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Strategies.BusStrategy44" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Telemetry.BusSignal44" />
+    <resource key="Bus.Resource.44" culture="en-US" />
+    <steps>
+      <step order="1" action="debounce" />
+      <step order="2" action="validate-bus" />
+      <step order="3" action="commit-bus" />
+    </steps>
+  </entry>
+  <entry id="0045" noun="signal" verb="measure">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Services.SignalService45" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Strategies.SignalStrategy45" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Telemetry.SignalSignal45" />
+    <resource key="Signal.Resource.45" culture="en-US" />
+    <steps>
+      <step order="1" action="measure" />
+      <step order="2" action="validate-signal" />
+      <step order="3" action="commit-signal" />
+    </steps>
+  </entry>
+  <entry id="0046" noun="capture" verb="replay">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Services.CaptureService46" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Strategies.CaptureStrategy46" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Telemetry.CaptureSignal46" />
+    <resource key="Capture.Resource.46" culture="en-US" />
+    <steps>
+      <step order="1" action="replay" />
+      <step order="2" action="validate-capture" />
+      <step order="3" action="commit-capture" />
+    </steps>
+  </entry>
+  <entry id="0047" noun="driver" verb="synthesize">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Services.DriverService47" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Strategies.DriverStrategy47" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Telemetry.DriverSignal47" />
+    <resource key="Driver.Resource.47" culture="en-US" />
+    <steps>
+      <step order="1" action="synthesize" />
+      <step order="2" action="validate-driver" />
+      <step order="3" action="commit-driver" />
+    </steps>
+  </entry>
+  <entry id="0048" noun="controller" verb="sample">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Services.ControllerService48" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Strategies.ControllerStrategy48" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Telemetry.ControllerSignal48" />
+    <resource key="Controller.Resource.48" culture="en-US" />
+    <steps>
+      <step order="1" action="sample" />
+      <step order="2" action="validate-controller" />
+      <step order="3" action="commit-controller" />
+    </steps>
+  </entry>
+  <entry id="0049" noun="sensor" verb="probe">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Services.SensorService49" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Strategies.SensorStrategy49" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Telemetry.SensorSignal49" />
+    <resource key="Sensor.Resource.49" culture="en-US" />
+    <steps>
+      <step order="1" action="probe" />
+      <step order="2" action="validate-sensor" />
+      <step order="3" action="commit-sensor" />
+    </steps>
+  </entry>
+  <entry id="0050" noun="bus" verb="debounce">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Services.BusService50" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Strategies.BusStrategy50" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Telemetry.BusSignal50" />
+    <resource key="Bus.Resource.50" culture="en-US" />
+    <steps>
+      <step order="1" action="debounce" />
+      <step order="2" action="validate-bus" />
+      <step order="3" action="commit-bus" />
+    </steps>
+  </entry>
+  <entry id="0051" noun="signal" verb="measure">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Services.SignalService51" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Strategies.SignalStrategy51" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Telemetry.SignalSignal51" />
+    <resource key="Signal.Resource.51" culture="en-US" />
+    <steps>
+      <step order="1" action="measure" />
+      <step order="2" action="validate-signal" />
+      <step order="3" action="commit-signal" />
+    </steps>
+  </entry>
+  <entry id="0052" noun="capture" verb="replay">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Services.CaptureService52" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Strategies.CaptureStrategy52" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Telemetry.CaptureSignal52" />
+    <resource key="Capture.Resource.52" culture="en-US" />
+    <steps>
+      <step order="1" action="replay" />
+      <step order="2" action="validate-capture" />
+      <step order="3" action="commit-capture" />
+    </steps>
+  </entry>
+  <entry id="0053" noun="driver" verb="synthesize">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Services.DriverService53" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Strategies.DriverStrategy53" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Telemetry.DriverSignal53" />
+    <resource key="Driver.Resource.53" culture="en-US" />
+    <steps>
+      <step order="1" action="synthesize" />
+      <step order="2" action="validate-driver" />
+      <step order="3" action="commit-driver" />
+    </steps>
+  </entry>
+  <entry id="0054" noun="controller" verb="sample">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Services.ControllerService54" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Strategies.ControllerStrategy54" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Telemetry.ControllerSignal54" />
+    <resource key="Controller.Resource.54" culture="en-US" />
+    <steps>
+      <step order="1" action="sample" />
+      <step order="2" action="validate-controller" />
+      <step order="3" action="commit-controller" />
+    </steps>
+  </entry>
+  <entry id="0055" noun="sensor" verb="probe">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Services.SensorService55" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Strategies.SensorStrategy55" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Telemetry.SensorSignal55" />
+    <resource key="Sensor.Resource.55" culture="en-US" />
+    <steps>
+      <step order="1" action="probe" />
+      <step order="2" action="validate-sensor" />
+      <step order="3" action="commit-sensor" />
+    </steps>
+  </entry>
+  <entry id="0056" noun="bus" verb="debounce">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Services.BusService56" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Strategies.BusStrategy56" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Telemetry.BusSignal56" />
+    <resource key="Bus.Resource.56" culture="en-US" />
+    <steps>
+      <step order="1" action="debounce" />
+      <step order="2" action="validate-bus" />
+      <step order="3" action="commit-bus" />
+    </steps>
+  </entry>
+  <entry id="0057" noun="signal" verb="measure">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Services.SignalService57" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Strategies.SignalStrategy57" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Telemetry.SignalSignal57" />
+    <resource key="Signal.Resource.57" culture="en-US" />
+    <steps>
+      <step order="1" action="measure" />
+      <step order="2" action="validate-signal" />
+      <step order="3" action="commit-signal" />
+    </steps>
+  </entry>
+  <entry id="0058" noun="capture" verb="replay">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Services.CaptureService58" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Strategies.CaptureStrategy58" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Telemetry.CaptureSignal58" />
+    <resource key="Capture.Resource.58" culture="en-US" />
+    <steps>
+      <step order="1" action="replay" />
+      <step order="2" action="validate-capture" />
+      <step order="3" action="commit-capture" />
+    </steps>
+  </entry>
+  <entry id="0059" noun="driver" verb="synthesize">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Services.DriverService59" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Strategies.DriverStrategy59" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Telemetry.DriverSignal59" />
+    <resource key="Driver.Resource.59" culture="en-US" />
+    <steps>
+      <step order="1" action="synthesize" />
+      <step order="2" action="validate-driver" />
+      <step order="3" action="commit-driver" />
+    </steps>
+  </entry>
+  <entry id="0060" noun="controller" verb="sample">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Services.ControllerService60" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Strategies.ControllerStrategy60" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Telemetry.ControllerSignal60" />
+    <resource key="Controller.Resource.60" culture="en-US" />
+    <steps>
+      <step order="1" action="sample" />
+      <step order="2" action="validate-controller" />
+      <step order="3" action="commit-controller" />
+    </steps>
+  </entry>
+  <entry id="0061" noun="sensor" verb="probe">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Services.SensorService61" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Strategies.SensorStrategy61" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Telemetry.SensorSignal61" />
+    <resource key="Sensor.Resource.61" culture="en-US" />
+    <steps>
+      <step order="1" action="probe" />
+      <step order="2" action="validate-sensor" />
+      <step order="3" action="commit-sensor" />
+    </steps>
+  </entry>
+  <entry id="0062" noun="bus" verb="debounce">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Services.BusService62" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Strategies.BusStrategy62" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Telemetry.BusSignal62" />
+    <resource key="Bus.Resource.62" culture="en-US" />
+    <steps>
+      <step order="1" action="debounce" />
+      <step order="2" action="validate-bus" />
+      <step order="3" action="commit-bus" />
+    </steps>
+  </entry>
+  <entry id="0063" noun="signal" verb="measure">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Services.SignalService63" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Strategies.SignalStrategy63" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Telemetry.SignalSignal63" />
+    <resource key="Signal.Resource.63" culture="en-US" />
+    <steps>
+      <step order="1" action="measure" />
+      <step order="2" action="validate-signal" />
+      <step order="3" action="commit-signal" />
+    </steps>
+  </entry>
+  <entry id="0064" noun="capture" verb="replay">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Services.CaptureService64" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Strategies.CaptureStrategy64" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Telemetry.CaptureSignal64" />
+    <resource key="Capture.Resource.64" culture="en-US" />
+    <steps>
+      <step order="1" action="replay" />
+      <step order="2" action="validate-capture" />
+      <step order="3" action="commit-capture" />
+    </steps>
+  </entry>
+  <entry id="0065" noun="driver" verb="synthesize">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Services.DriverService65" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Strategies.DriverStrategy65" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Telemetry.DriverSignal65" />
+    <resource key="Driver.Resource.65" culture="en-US" />
+    <steps>
+      <step order="1" action="synthesize" />
+      <step order="2" action="validate-driver" />
+      <step order="3" action="commit-driver" />
+    </steps>
+  </entry>
+  <entry id="0066" noun="controller" verb="sample">
+    <handler type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Services.ControllerService66" />
+    <validator type="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Strategies.ControllerStrategy66" />
+    <telemetry event="SyntheticScale.DeviceInputLab.Toolchain03ProbeMigrator.Telemetry.ControllerSignal66" />
+    <resource key="Controller.Resource.66" culture="en-US" />
+    <steps>
+      <step order="1" action="sample" />
+      <step order="2" action="validate-controller" />
+      <step order="3" action="commit-controller" />
+    </steps>
+  </entry>
+</catalog>

@@ -1,0 +1,189 @@
+{
+  "packId": "toolchain-04-latency-toolkit",
+  "rules": [
+    {
+      "id": "toolchain-04-latency-toolkit-08-000",
+      "handler": "SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Services.SensorService00",
+      "strategy": "SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Strategies.SensorStrategy00",
+      "action": "probe",
+      "priority": 1,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-04-latency-toolkit-08-001",
+      "handler": "SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Services.BusService01",
+      "strategy": "SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Strategies.BusStrategy01",
+      "action": "debounce",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-04-latency-toolkit-08-002",
+      "handler": "SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Services.SignalService02",
+      "strategy": "SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Strategies.SignalStrategy02",
+      "action": "measure",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-04-latency-toolkit-08-003",
+      "handler": "SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Services.CaptureService03",
+      "strategy": "SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Strategies.CaptureStrategy03",
+      "action": "replay",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-04-latency-toolkit-08-004",
+      "handler": "SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Services.DriverService04",
+      "strategy": "SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Strategies.DriverStrategy04",
+      "action": "synthesize",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-04-latency-toolkit-08-005",
+      "handler": "SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Services.LatencyService05",
+      "strategy": "SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Strategies.LatencyStrategy05",
+      "action": "capture",
+      "priority": 6,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-04-latency-toolkit-08-006",
+      "handler": "SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Services.SensorService06",
+      "strategy": "SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Strategies.SensorStrategy06",
+      "action": "probe",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-04-latency-toolkit-08-007",
+      "handler": "SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Services.BusService07",
+      "strategy": "SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Strategies.BusStrategy07",
+      "action": "debounce",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-04-latency-toolkit-08-008",
+      "handler": "SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Services.SignalService08",
+      "strategy": "SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Strategies.SignalStrategy08",
+      "action": "measure",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-04-latency-toolkit-08-009",
+      "handler": "SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Services.CaptureService09",
+      "strategy": "SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Strategies.CaptureStrategy09",
+      "action": "replay",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-04-latency-toolkit-08-010",
+      "handler": "SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Services.DriverService10",
+      "strategy": "SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Strategies.DriverStrategy10",
+      "action": "synthesize",
+      "priority": 4,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-04-latency-toolkit-08-011",
+      "handler": "SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Services.LatencyService11",
+      "strategy": "SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Strategies.LatencyStrategy11",
+      "action": "capture",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-04-latency-toolkit-08-012",
+      "handler": "SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Services.SensorService12",
+      "strategy": "SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Strategies.SensorStrategy12",
+      "action": "probe",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-04-latency-toolkit-08-013",
+      "handler": "SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Services.BusService13",
+      "strategy": "SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Strategies.BusStrategy13",
+      "action": "debounce",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-04-latency-toolkit-08-014",
+      "handler": "SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Services.SignalService14",
+      "strategy": "SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Strategies.SignalStrategy14",
+      "action": "measure",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-04-latency-toolkit-08-015",
+      "handler": "SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Services.CaptureService15",
+      "strategy": "SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Strategies.CaptureStrategy15",
+      "action": "replay",
+      "priority": 2,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-04-latency-toolkit-08-016",
+      "handler": "SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Services.DriverService16",
+      "strategy": "SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Strategies.DriverStrategy16",
+      "action": "synthesize",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-04-latency-toolkit-08-017",
+      "handler": "SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Services.LatencyService17",
+      "strategy": "SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Strategies.LatencyStrategy17",
+      "action": "capture",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-04-latency-toolkit-08-018",
+      "handler": "SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Services.SensorService18",
+      "strategy": "SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Strategies.SensorStrategy18",
+      "action": "probe",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-04-latency-toolkit-08-019",
+      "handler": "SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Services.BusService19",
+      "strategy": "SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Strategies.BusStrategy19",
+      "action": "debounce",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-04-latency-toolkit-08-020",
+      "handler": "SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Services.SignalService20",
+      "strategy": "SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Strategies.SignalStrategy20",
+      "action": "measure",
+      "priority": 7,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-04-latency-toolkit-08-021",
+      "handler": "SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Services.CaptureService21",
+      "strategy": "SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Strategies.CaptureStrategy21",
+      "action": "replay",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-04-latency-toolkit-08-022",
+      "handler": "SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Services.DriverService22",
+      "strategy": "SyntheticScale.DeviceInputLab.Toolchain04LatencyToolkit.Strategies.DriverStrategy22",
+      "action": "synthesize",
+      "priority": 2,
+      "enabled": true
+    }
+  ]
+}

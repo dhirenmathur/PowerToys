@@ -1,0 +1,119 @@
+{
+  "contract": "PackManifest",
+  "schemaVersion": "1.0",
+  "suite": "DeviceInputLab",
+  "packId": "interactive-03-sensor-board",
+  "displayName": "Interactive 03 Sensor Board",
+  "description": "Interactive 03 Sensor Board handles device telemetry, input routing, hardware experiments, and low-level drivers flows centered on controller, sensor, bus.",
+  "archetype": "InteractiveModule",
+  "integrationMode": "isolated",
+  "sizeBudget": {
+    "targetFiles": 220,
+    "targetLines": 90000
+  },
+  "domainNouns": [
+    "Controller",
+    "Sensor",
+    "Bus",
+    "Signal",
+    "Capture",
+    "Driver"
+  ],
+  "behaviors": [
+    "sample",
+    "probe",
+    "debounce",
+    "measure",
+    "replay",
+    "synthesize"
+  ],
+  "inheritanceTree": {
+    "csharp": [
+      "PackAgentBase<TContext, TResult>",
+      "ExecutionCoordinatorBase",
+      "PipelineStrategyBase<TState>"
+    ],
+    "native": [
+      "pack_runtime_state",
+      "pack_provider_vtable",
+      "pack_module_adapter"
+    ]
+  },
+  "settings": [
+    {
+      "name": "controllerPolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how controller data is processed during sample flows."
+    },
+    {
+      "name": "sensorPolicy",
+      "type": "int",
+      "default": 13,
+      "description": "Controls how sensor data is processed during probe flows."
+    },
+    {
+      "name": "busPolicy",
+      "type": "string",
+      "default": "bus",
+      "description": "Controls how bus data is processed during debounce flows."
+    },
+    {
+      "name": "signalPolicy",
+      "type": "enum",
+      "default": "SignalMode",
+      "description": "Controls how signal data is processed during measure flows."
+    },
+    {
+      "name": "capturePolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how capture data is processed during replay flows."
+    },
+    {
+      "name": "driverPolicy",
+      "type": "int",
+      "default": 17,
+      "description": "Controls how driver data is processed during synthesize flows."
+    }
+  ],
+  "resources": [
+    "ControllerResource",
+    "SensorResource",
+    "BusResource",
+    "SignalResource",
+    "CaptureResource",
+    "DriverResource"
+  ],
+  "dependencies": [
+    "deviceinputlab.shared.contracts",
+    "deviceinputlab.shared.telemetry",
+    "interactive-02-input-console"
+  ],
+  "tests": [
+    "Validate controller reconciliation under sample flows",
+    "Validate sensor reconciliation under probe flows",
+    "Validate bus reconciliation under debounce flows",
+    "Validate signal reconciliation under measure flows"
+  ],
+  "schemas": [
+    "ControllerSchema",
+    "SensorSchema",
+    "BusSchema",
+    "SignalSchema"
+  ],
+  "generatedArtifacts": {
+    "expectedFiles": 220,
+    "targetLines": 90000,
+    "templateRef": "templates/InteractiveModule.template.json",
+    "graphStressors": [
+      "duplicate-type-names",
+      "partial-classes",
+      "generic-repositories",
+      "xaml-code-behind",
+      "com-style-idl",
+      "schema-to-code-links",
+      "test-production-mirror"
+    ]
+  }
+}

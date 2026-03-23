@@ -1,0 +1,88 @@
+CREATE TABLE IF NOT EXISTS pack_interactive_05_gesture_explorer_00 (
+    id INTEGER PRIMARY KEY,
+    pack_id TEXT NOT NULL,
+    noun TEXT NOT NULL,
+    verb TEXT NOT NULL,
+    weight INTEGER NOT NULL
+);
+
+INSERT INTO pack_interactive_05_gesture_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-gesture-explorer', 'bus', 'debounce', 1);
+INSERT INTO pack_interactive_05_gesture_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-gesture-explorer', 'signal', 'measure', 2);
+INSERT INTO pack_interactive_05_gesture_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-gesture-explorer', 'capture', 'replay', 3);
+INSERT INTO pack_interactive_05_gesture_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-gesture-explorer', 'driver', 'synthesize', 4);
+INSERT INTO pack_interactive_05_gesture_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-gesture-explorer', 'latency', 'capture', 5);
+INSERT INTO pack_interactive_05_gesture_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-gesture-explorer', 'probe', 'route', 6);
+INSERT INTO pack_interactive_05_gesture_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-gesture-explorer', 'bus', 'debounce', 7);
+INSERT INTO pack_interactive_05_gesture_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-gesture-explorer', 'signal', 'measure', 8);
+INSERT INTO pack_interactive_05_gesture_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-gesture-explorer', 'capture', 'replay', 9);
+INSERT INTO pack_interactive_05_gesture_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-gesture-explorer', 'driver', 'synthesize', 10);
+INSERT INTO pack_interactive_05_gesture_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-gesture-explorer', 'latency', 'capture', 11);
+INSERT INTO pack_interactive_05_gesture_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-gesture-explorer', 'probe', 'route', 12);
+INSERT INTO pack_interactive_05_gesture_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-gesture-explorer', 'bus', 'debounce', 13);
+INSERT INTO pack_interactive_05_gesture_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-gesture-explorer', 'signal', 'measure', 14);
+INSERT INTO pack_interactive_05_gesture_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-gesture-explorer', 'capture', 'replay', 15);
+INSERT INTO pack_interactive_05_gesture_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-gesture-explorer', 'driver', 'synthesize', 16);
+INSERT INTO pack_interactive_05_gesture_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-gesture-explorer', 'latency', 'capture', 17);
+INSERT INTO pack_interactive_05_gesture_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-gesture-explorer', 'probe', 'route', 1);
+INSERT INTO pack_interactive_05_gesture_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-gesture-explorer', 'bus', 'debounce', 2);
+INSERT INTO pack_interactive_05_gesture_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-gesture-explorer', 'signal', 'measure', 3);
+INSERT INTO pack_interactive_05_gesture_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-gesture-explorer', 'capture', 'replay', 4);
+INSERT INTO pack_interactive_05_gesture_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-gesture-explorer', 'driver', 'synthesize', 5);
+INSERT INTO pack_interactive_05_gesture_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-gesture-explorer', 'latency', 'capture', 6);
+INSERT INTO pack_interactive_05_gesture_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-gesture-explorer', 'probe', 'route', 7);
+INSERT INTO pack_interactive_05_gesture_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-gesture-explorer', 'bus', 'debounce', 8);
+INSERT INTO pack_interactive_05_gesture_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-gesture-explorer', 'signal', 'measure', 9);
+INSERT INTO pack_interactive_05_gesture_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-gesture-explorer', 'capture', 'replay', 10);
+INSERT INTO pack_interactive_05_gesture_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-gesture-explorer', 'driver', 'synthesize', 11);
+INSERT INTO pack_interactive_05_gesture_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-gesture-explorer', 'latency', 'capture', 12);
+INSERT INTO pack_interactive_05_gesture_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-gesture-explorer', 'probe', 'route', 13);
+INSERT INTO pack_interactive_05_gesture_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-gesture-explorer', 'bus', 'debounce', 14);
+INSERT INTO pack_interactive_05_gesture_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-gesture-explorer', 'signal', 'measure', 15);
+INSERT INTO pack_interactive_05_gesture_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-gesture-explorer', 'capture', 'replay', 16);
+INSERT INTO pack_interactive_05_gesture_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-gesture-explorer', 'driver', 'synthesize', 17);
+INSERT INTO pack_interactive_05_gesture_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-gesture-explorer', 'latency', 'capture', 1);
+INSERT INTO pack_interactive_05_gesture_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-gesture-explorer', 'probe', 'route', 2);
+INSERT INTO pack_interactive_05_gesture_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-gesture-explorer', 'bus', 'debounce', 3);
+INSERT INTO pack_interactive_05_gesture_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-gesture-explorer', 'signal', 'measure', 4);
+INSERT INTO pack_interactive_05_gesture_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-gesture-explorer', 'capture', 'replay', 5);
+INSERT INTO pack_interactive_05_gesture_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-gesture-explorer', 'driver', 'synthesize', 6);
+INSERT INTO pack_interactive_05_gesture_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-gesture-explorer', 'latency', 'capture', 7);
+INSERT INTO pack_interactive_05_gesture_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-gesture-explorer', 'probe', 'route', 8);
+INSERT INTO pack_interactive_05_gesture_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-gesture-explorer', 'bus', 'debounce', 9);
+INSERT INTO pack_interactive_05_gesture_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-gesture-explorer', 'signal', 'measure', 10);
+INSERT INTO pack_interactive_05_gesture_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-gesture-explorer', 'capture', 'replay', 11);
+INSERT INTO pack_interactive_05_gesture_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-gesture-explorer', 'driver', 'synthesize', 12);
+INSERT INTO pack_interactive_05_gesture_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-gesture-explorer', 'latency', 'capture', 13);
+INSERT INTO pack_interactive_05_gesture_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-gesture-explorer', 'probe', 'route', 14);
+INSERT INTO pack_interactive_05_gesture_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-gesture-explorer', 'bus', 'debounce', 15);
+INSERT INTO pack_interactive_05_gesture_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-gesture-explorer', 'signal', 'measure', 16);
+INSERT INTO pack_interactive_05_gesture_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-gesture-explorer', 'capture', 'replay', 17);
+INSERT INTO pack_interactive_05_gesture_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-gesture-explorer', 'driver', 'synthesize', 1);
+INSERT INTO pack_interactive_05_gesture_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-gesture-explorer', 'latency', 'capture', 2);
+INSERT INTO pack_interactive_05_gesture_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-gesture-explorer', 'probe', 'route', 3);
+INSERT INTO pack_interactive_05_gesture_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-gesture-explorer', 'bus', 'debounce', 4);
+INSERT INTO pack_interactive_05_gesture_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-gesture-explorer', 'signal', 'measure', 5);
+INSERT INTO pack_interactive_05_gesture_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-gesture-explorer', 'capture', 'replay', 6);
+INSERT INTO pack_interactive_05_gesture_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-gesture-explorer', 'driver', 'synthesize', 7);
+INSERT INTO pack_interactive_05_gesture_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-gesture-explorer', 'latency', 'capture', 8);
+INSERT INTO pack_interactive_05_gesture_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-gesture-explorer', 'probe', 'route', 9);
+INSERT INTO pack_interactive_05_gesture_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-gesture-explorer', 'bus', 'debounce', 10);
+INSERT INTO pack_interactive_05_gesture_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-gesture-explorer', 'signal', 'measure', 11);
+INSERT INTO pack_interactive_05_gesture_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-gesture-explorer', 'capture', 'replay', 12);
+INSERT INTO pack_interactive_05_gesture_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-gesture-explorer', 'driver', 'synthesize', 13);
+INSERT INTO pack_interactive_05_gesture_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-gesture-explorer', 'latency', 'capture', 14);
+INSERT INTO pack_interactive_05_gesture_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-gesture-explorer', 'probe', 'route', 15);
+INSERT INTO pack_interactive_05_gesture_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-gesture-explorer', 'bus', 'debounce', 16);
+INSERT INTO pack_interactive_05_gesture_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-gesture-explorer', 'signal', 'measure', 17);
+INSERT INTO pack_interactive_05_gesture_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-gesture-explorer', 'capture', 'replay', 1);
+INSERT INTO pack_interactive_05_gesture_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-gesture-explorer', 'driver', 'synthesize', 2);
+INSERT INTO pack_interactive_05_gesture_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-gesture-explorer', 'latency', 'capture', 3);
+INSERT INTO pack_interactive_05_gesture_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-gesture-explorer', 'probe', 'route', 4);
+INSERT INTO pack_interactive_05_gesture_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-gesture-explorer', 'bus', 'debounce', 5);
+INSERT INTO pack_interactive_05_gesture_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-gesture-explorer', 'signal', 'measure', 6);
+INSERT INTO pack_interactive_05_gesture_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-gesture-explorer', 'capture', 'replay', 7);
+INSERT INTO pack_interactive_05_gesture_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-gesture-explorer', 'driver', 'synthesize', 8);
+INSERT INTO pack_interactive_05_gesture_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-gesture-explorer', 'latency', 'capture', 9);
+INSERT INTO pack_interactive_05_gesture_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-gesture-explorer', 'probe', 'route', 10);
+INSERT INTO pack_interactive_05_gesture_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-gesture-explorer', 'bus', 'debounce', 11);
+INSERT INTO pack_interactive_05_gesture_explorer_00 (pack_id, noun, verb, weight) VALUES ('interactive-05-gesture-explorer', 'signal', 'measure', 12);

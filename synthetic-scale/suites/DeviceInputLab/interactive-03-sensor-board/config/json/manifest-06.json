@@ -1,0 +1,117 @@
+{
+  "packId": "interactive-03-sensor-board",
+  "rules": [
+    {
+      "id": "interactive-03-sensor-board-06-000",
+      "handler": "SyntheticScale.DeviceInputLab.Interactive03SensorBoard.Services.ControllerService00",
+      "strategy": "SyntheticScale.DeviceInputLab.Interactive03SensorBoard.Strategies.ControllerStrategy00",
+      "action": "sample",
+      "priority": 1,
+      "enabled": false
+    },
+    {
+      "id": "interactive-03-sensor-board-06-001",
+      "handler": "SyntheticScale.DeviceInputLab.Interactive03SensorBoard.Services.SensorService01",
+      "strategy": "SyntheticScale.DeviceInputLab.Interactive03SensorBoard.Strategies.SensorStrategy01",
+      "action": "probe",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "interactive-03-sensor-board-06-002",
+      "handler": "SyntheticScale.DeviceInputLab.Interactive03SensorBoard.Services.BusService02",
+      "strategy": "SyntheticScale.DeviceInputLab.Interactive03SensorBoard.Strategies.BusStrategy02",
+      "action": "debounce",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "interactive-03-sensor-board-06-003",
+      "handler": "SyntheticScale.DeviceInputLab.Interactive03SensorBoard.Services.SignalService03",
+      "strategy": "SyntheticScale.DeviceInputLab.Interactive03SensorBoard.Strategies.SignalStrategy03",
+      "action": "measure",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "interactive-03-sensor-board-06-004",
+      "handler": "SyntheticScale.DeviceInputLab.Interactive03SensorBoard.Services.CaptureService04",
+      "strategy": "SyntheticScale.DeviceInputLab.Interactive03SensorBoard.Strategies.CaptureStrategy04",
+      "action": "replay",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "interactive-03-sensor-board-06-005",
+      "handler": "SyntheticScale.DeviceInputLab.Interactive03SensorBoard.Services.DriverService05",
+      "strategy": "SyntheticScale.DeviceInputLab.Interactive03SensorBoard.Strategies.DriverStrategy05",
+      "action": "synthesize",
+      "priority": 6,
+      "enabled": false
+    },
+    {
+      "id": "interactive-03-sensor-board-06-006",
+      "handler": "SyntheticScale.DeviceInputLab.Interactive03SensorBoard.Services.ControllerService06",
+      "strategy": "SyntheticScale.DeviceInputLab.Interactive03SensorBoard.Strategies.ControllerStrategy06",
+      "action": "sample",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "interactive-03-sensor-board-06-007",
+      "handler": "SyntheticScale.DeviceInputLab.Interactive03SensorBoard.Services.SensorService07",
+      "strategy": "SyntheticScale.DeviceInputLab.Interactive03SensorBoard.Strategies.SensorStrategy07",
+      "action": "probe",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "interactive-03-sensor-board-06-008",
+      "handler": "SyntheticScale.DeviceInputLab.Interactive03SensorBoard.Services.BusService08",
+      "strategy": "SyntheticScale.DeviceInputLab.Interactive03SensorBoard.Strategies.BusStrategy08",
+      "action": "debounce",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "interactive-03-sensor-board-06-009",
+      "handler": "SyntheticScale.DeviceInputLab.Interactive03SensorBoard.Services.SignalService09",
+      "strategy": "SyntheticScale.DeviceInputLab.Interactive03SensorBoard.Strategies.SignalStrategy09",
+      "action": "measure",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "interactive-03-sensor-board-06-010",
+      "handler": "SyntheticScale.DeviceInputLab.Interactive03SensorBoard.Services.CaptureService10",
+      "strategy": "SyntheticScale.DeviceInputLab.Interactive03SensorBoard.Strategies.CaptureStrategy10",
+      "action": "replay",
+      "priority": 4,
+      "enabled": false
+    },
+    {
+      "id": "interactive-03-sensor-board-06-011",
+      "handler": "SyntheticScale.DeviceInputLab.Interactive03SensorBoard.Services.DriverService11",
+      "strategy": "SyntheticScale.DeviceInputLab.Interactive03SensorBoard.Strategies.DriverStrategy11",
+      "action": "synthesize",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "interactive-03-sensor-board-06-012",
+      "handler": "SyntheticScale.DeviceInputLab.Interactive03SensorBoard.Services.ControllerService12",
+      "strategy": "SyntheticScale.DeviceInputLab.Interactive03SensorBoard.Strategies.ControllerStrategy12",
+      "action": "sample",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "interactive-03-sensor-board-06-013",
+      "handler": "SyntheticScale.DeviceInputLab.Interactive03SensorBoard.Services.SensorService13",
+      "strategy": "SyntheticScale.DeviceInputLab.Interactive03SensorBoard.Strategies.SensorStrategy13",
+      "action": "probe",
+      "priority": 7,
+      "enabled": true
+    }
+  ]
+}

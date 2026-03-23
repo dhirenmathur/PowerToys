@@ -1,0 +1,119 @@
+{
+  "contract": "PackManifest",
+  "schemaVersion": "1.0",
+  "suite": "DeviceInputLab",
+  "packId": "connector-06-latency-extension",
+  "displayName": "Connector 06 Latency Extension",
+  "description": "Connector 06 Latency Extension handles device telemetry, input routing, hardware experiments, and low-level drivers flows centered on signal, capture, driver.",
+  "archetype": "ConnectorPack",
+  "integrationMode": "isolated",
+  "sizeBudget": {
+    "targetFiles": 260,
+    "targetLines": 120000
+  },
+  "domainNouns": [
+    "Signal",
+    "Capture",
+    "Driver",
+    "Latency",
+    "Probe",
+    "Gesture"
+  ],
+  "behaviors": [
+    "measure",
+    "replay",
+    "synthesize",
+    "capture",
+    "route",
+    "sample"
+  ],
+  "inheritanceTree": {
+    "csharp": [
+      "PackAgentBase<TContext, TResult>",
+      "ExecutionCoordinatorBase",
+      "PipelineStrategyBase<TState>"
+    ],
+    "native": [
+      "pack_runtime_state",
+      "pack_provider_vtable",
+      "pack_module_adapter"
+    ]
+  },
+  "settings": [
+    {
+      "name": "signalPolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how signal data is processed during measure flows."
+    },
+    {
+      "name": "capturePolicy",
+      "type": "int",
+      "default": 13,
+      "description": "Controls how capture data is processed during replay flows."
+    },
+    {
+      "name": "driverPolicy",
+      "type": "string",
+      "default": "driver",
+      "description": "Controls how driver data is processed during synthesize flows."
+    },
+    {
+      "name": "latencyPolicy",
+      "type": "enum",
+      "default": "LatencyMode",
+      "description": "Controls how latency data is processed during capture flows."
+    },
+    {
+      "name": "probePolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how probe data is processed during route flows."
+    },
+    {
+      "name": "gesturePolicy",
+      "type": "int",
+      "default": 17,
+      "description": "Controls how gesture data is processed during sample flows."
+    }
+  ],
+  "resources": [
+    "SignalResource",
+    "CaptureResource",
+    "DriverResource",
+    "LatencyResource",
+    "ProbeResource",
+    "GestureResource"
+  ],
+  "dependencies": [
+    "deviceinputlab.shared.contracts",
+    "deviceinputlab.shared.telemetry",
+    "connector-05-probe-plugin"
+  ],
+  "tests": [
+    "Validate signal reconciliation under measure flows",
+    "Validate capture reconciliation under replay flows",
+    "Validate driver reconciliation under synthesize flows",
+    "Validate latency reconciliation under capture flows"
+  ],
+  "schemas": [
+    "SignalSchema",
+    "CaptureSchema",
+    "DriverSchema",
+    "LatencySchema"
+  ],
+  "generatedArtifacts": {
+    "expectedFiles": 260,
+    "targetLines": 120000,
+    "templateRef": "templates/ConnectorPack.template.json",
+    "graphStressors": [
+      "duplicate-type-names",
+      "partial-classes",
+      "generic-repositories",
+      "xaml-code-behind",
+      "com-style-idl",
+      "schema-to-code-links",
+      "test-production-mirror"
+    ]
+  }
+}

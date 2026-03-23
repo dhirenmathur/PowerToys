@@ -1,0 +1,189 @@
+{
+  "packId": "toolchain-02-signal-assembler",
+  "rules": [
+    {
+      "id": "toolchain-02-signal-assembler-04-000",
+      "handler": "SyntheticScale.DeviceInputLab.Toolchain02SignalAssembler.Services.InputService00",
+      "strategy": "SyntheticScale.DeviceInputLab.Toolchain02SignalAssembler.Strategies.InputStrategy00",
+      "action": "route",
+      "priority": 1,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-02-signal-assembler-04-001",
+      "handler": "SyntheticScale.DeviceInputLab.Toolchain02SignalAssembler.Services.ControllerService01",
+      "strategy": "SyntheticScale.DeviceInputLab.Toolchain02SignalAssembler.Strategies.ControllerStrategy01",
+      "action": "sample",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-02-signal-assembler-04-002",
+      "handler": "SyntheticScale.DeviceInputLab.Toolchain02SignalAssembler.Services.SensorService02",
+      "strategy": "SyntheticScale.DeviceInputLab.Toolchain02SignalAssembler.Strategies.SensorStrategy02",
+      "action": "probe",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-02-signal-assembler-04-003",
+      "handler": "SyntheticScale.DeviceInputLab.Toolchain02SignalAssembler.Services.BusService03",
+      "strategy": "SyntheticScale.DeviceInputLab.Toolchain02SignalAssembler.Strategies.BusStrategy03",
+      "action": "debounce",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-02-signal-assembler-04-004",
+      "handler": "SyntheticScale.DeviceInputLab.Toolchain02SignalAssembler.Services.SignalService04",
+      "strategy": "SyntheticScale.DeviceInputLab.Toolchain02SignalAssembler.Strategies.SignalStrategy04",
+      "action": "measure",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-02-signal-assembler-04-005",
+      "handler": "SyntheticScale.DeviceInputLab.Toolchain02SignalAssembler.Services.CaptureService05",
+      "strategy": "SyntheticScale.DeviceInputLab.Toolchain02SignalAssembler.Strategies.CaptureStrategy05",
+      "action": "replay",
+      "priority": 6,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-02-signal-assembler-04-006",
+      "handler": "SyntheticScale.DeviceInputLab.Toolchain02SignalAssembler.Services.InputService06",
+      "strategy": "SyntheticScale.DeviceInputLab.Toolchain02SignalAssembler.Strategies.InputStrategy06",
+      "action": "route",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-02-signal-assembler-04-007",
+      "handler": "SyntheticScale.DeviceInputLab.Toolchain02SignalAssembler.Services.ControllerService07",
+      "strategy": "SyntheticScale.DeviceInputLab.Toolchain02SignalAssembler.Strategies.ControllerStrategy07",
+      "action": "sample",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-02-signal-assembler-04-008",
+      "handler": "SyntheticScale.DeviceInputLab.Toolchain02SignalAssembler.Services.SensorService08",
+      "strategy": "SyntheticScale.DeviceInputLab.Toolchain02SignalAssembler.Strategies.SensorStrategy08",
+      "action": "probe",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-02-signal-assembler-04-009",
+      "handler": "SyntheticScale.DeviceInputLab.Toolchain02SignalAssembler.Services.BusService09",
+      "strategy": "SyntheticScale.DeviceInputLab.Toolchain02SignalAssembler.Strategies.BusStrategy09",
+      "action": "debounce",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-02-signal-assembler-04-010",
+      "handler": "SyntheticScale.DeviceInputLab.Toolchain02SignalAssembler.Services.SignalService10",
+      "strategy": "SyntheticScale.DeviceInputLab.Toolchain02SignalAssembler.Strategies.SignalStrategy10",
+      "action": "measure",
+      "priority": 4,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-02-signal-assembler-04-011",
+      "handler": "SyntheticScale.DeviceInputLab.Toolchain02SignalAssembler.Services.CaptureService11",
+      "strategy": "SyntheticScale.DeviceInputLab.Toolchain02SignalAssembler.Strategies.CaptureStrategy11",
+      "action": "replay",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-02-signal-assembler-04-012",
+      "handler": "SyntheticScale.DeviceInputLab.Toolchain02SignalAssembler.Services.InputService12",
+      "strategy": "SyntheticScale.DeviceInputLab.Toolchain02SignalAssembler.Strategies.InputStrategy12",
+      "action": "route",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-02-signal-assembler-04-013",
+      "handler": "SyntheticScale.DeviceInputLab.Toolchain02SignalAssembler.Services.ControllerService13",
+      "strategy": "SyntheticScale.DeviceInputLab.Toolchain02SignalAssembler.Strategies.ControllerStrategy13",
+      "action": "sample",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-02-signal-assembler-04-014",
+      "handler": "SyntheticScale.DeviceInputLab.Toolchain02SignalAssembler.Services.SensorService14",
+      "strategy": "SyntheticScale.DeviceInputLab.Toolchain02SignalAssembler.Strategies.SensorStrategy14",
+      "action": "probe",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-02-signal-assembler-04-015",
+      "handler": "SyntheticScale.DeviceInputLab.Toolchain02SignalAssembler.Services.BusService15",
+      "strategy": "SyntheticScale.DeviceInputLab.Toolchain02SignalAssembler.Strategies.BusStrategy15",
+      "action": "debounce",
+      "priority": 2,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-02-signal-assembler-04-016",
+      "handler": "SyntheticScale.DeviceInputLab.Toolchain02SignalAssembler.Services.SignalService16",
+      "strategy": "SyntheticScale.DeviceInputLab.Toolchain02SignalAssembler.Strategies.SignalStrategy16",
+      "action": "measure",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-02-signal-assembler-04-017",
+      "handler": "SyntheticScale.DeviceInputLab.Toolchain02SignalAssembler.Services.CaptureService17",
+      "strategy": "SyntheticScale.DeviceInputLab.Toolchain02SignalAssembler.Strategies.CaptureStrategy17",
+      "action": "replay",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-02-signal-assembler-04-018",
+      "handler": "SyntheticScale.DeviceInputLab.Toolchain02SignalAssembler.Services.InputService18",
+      "strategy": "SyntheticScale.DeviceInputLab.Toolchain02SignalAssembler.Strategies.InputStrategy18",
+      "action": "route",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-02-signal-assembler-04-019",
+      "handler": "SyntheticScale.DeviceInputLab.Toolchain02SignalAssembler.Services.ControllerService19",
+      "strategy": "SyntheticScale.DeviceInputLab.Toolchain02SignalAssembler.Strategies.ControllerStrategy19",
+      "action": "sample",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-02-signal-assembler-04-020",
+      "handler": "SyntheticScale.DeviceInputLab.Toolchain02SignalAssembler.Services.SensorService20",
+      "strategy": "SyntheticScale.DeviceInputLab.Toolchain02SignalAssembler.Strategies.SensorStrategy20",
+      "action": "probe",
+      "priority": 7,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-02-signal-assembler-04-021",
+      "handler": "SyntheticScale.DeviceInputLab.Toolchain02SignalAssembler.Services.BusService21",
+      "strategy": "SyntheticScale.DeviceInputLab.Toolchain02SignalAssembler.Strategies.BusStrategy21",
+      "action": "debounce",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-02-signal-assembler-04-022",
+      "handler": "SyntheticScale.DeviceInputLab.Toolchain02SignalAssembler.Services.SignalService22",
+      "strategy": "SyntheticScale.DeviceInputLab.Toolchain02SignalAssembler.Strategies.SignalStrategy22",
+      "action": "measure",
+      "priority": 2,
+      "enabled": true
+    }
+  ]
+}

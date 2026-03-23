@@ -1,0 +1,88 @@
+CREATE TABLE IF NOT EXISTS pack_interactive_04_latency_dashboard_02 (
+    id INTEGER PRIMARY KEY,
+    pack_id TEXT NOT NULL,
+    noun TEXT NOT NULL,
+    verb TEXT NOT NULL,
+    weight INTEGER NOT NULL
+);
+
+INSERT INTO pack_interactive_04_latency_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-latency-dashboard', 'sensor', 'probe', 1);
+INSERT INTO pack_interactive_04_latency_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-latency-dashboard', 'bus', 'debounce', 2);
+INSERT INTO pack_interactive_04_latency_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-latency-dashboard', 'signal', 'measure', 3);
+INSERT INTO pack_interactive_04_latency_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-latency-dashboard', 'capture', 'replay', 4);
+INSERT INTO pack_interactive_04_latency_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-latency-dashboard', 'driver', 'synthesize', 5);
+INSERT INTO pack_interactive_04_latency_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-latency-dashboard', 'latency', 'capture', 6);
+INSERT INTO pack_interactive_04_latency_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-latency-dashboard', 'sensor', 'probe', 7);
+INSERT INTO pack_interactive_04_latency_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-latency-dashboard', 'bus', 'debounce', 8);
+INSERT INTO pack_interactive_04_latency_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-latency-dashboard', 'signal', 'measure', 9);
+INSERT INTO pack_interactive_04_latency_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-latency-dashboard', 'capture', 'replay', 10);
+INSERT INTO pack_interactive_04_latency_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-latency-dashboard', 'driver', 'synthesize', 11);
+INSERT INTO pack_interactive_04_latency_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-latency-dashboard', 'latency', 'capture', 12);
+INSERT INTO pack_interactive_04_latency_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-latency-dashboard', 'sensor', 'probe', 13);
+INSERT INTO pack_interactive_04_latency_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-latency-dashboard', 'bus', 'debounce', 14);
+INSERT INTO pack_interactive_04_latency_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-latency-dashboard', 'signal', 'measure', 15);
+INSERT INTO pack_interactive_04_latency_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-latency-dashboard', 'capture', 'replay', 16);
+INSERT INTO pack_interactive_04_latency_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-latency-dashboard', 'driver', 'synthesize', 17);
+INSERT INTO pack_interactive_04_latency_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-latency-dashboard', 'latency', 'capture', 1);
+INSERT INTO pack_interactive_04_latency_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-latency-dashboard', 'sensor', 'probe', 2);
+INSERT INTO pack_interactive_04_latency_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-latency-dashboard', 'bus', 'debounce', 3);
+INSERT INTO pack_interactive_04_latency_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-latency-dashboard', 'signal', 'measure', 4);
+INSERT INTO pack_interactive_04_latency_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-latency-dashboard', 'capture', 'replay', 5);
+INSERT INTO pack_interactive_04_latency_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-latency-dashboard', 'driver', 'synthesize', 6);
+INSERT INTO pack_interactive_04_latency_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-latency-dashboard', 'latency', 'capture', 7);
+INSERT INTO pack_interactive_04_latency_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-latency-dashboard', 'sensor', 'probe', 8);
+INSERT INTO pack_interactive_04_latency_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-latency-dashboard', 'bus', 'debounce', 9);
+INSERT INTO pack_interactive_04_latency_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-latency-dashboard', 'signal', 'measure', 10);
+INSERT INTO pack_interactive_04_latency_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-latency-dashboard', 'capture', 'replay', 11);
+INSERT INTO pack_interactive_04_latency_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-latency-dashboard', 'driver', 'synthesize', 12);
+INSERT INTO pack_interactive_04_latency_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-latency-dashboard', 'latency', 'capture', 13);
+INSERT INTO pack_interactive_04_latency_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-latency-dashboard', 'sensor', 'probe', 14);
+INSERT INTO pack_interactive_04_latency_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-latency-dashboard', 'bus', 'debounce', 15);
+INSERT INTO pack_interactive_04_latency_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-latency-dashboard', 'signal', 'measure', 16);
+INSERT INTO pack_interactive_04_latency_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-latency-dashboard', 'capture', 'replay', 17);
+INSERT INTO pack_interactive_04_latency_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-latency-dashboard', 'driver', 'synthesize', 1);
+INSERT INTO pack_interactive_04_latency_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-latency-dashboard', 'latency', 'capture', 2);
+INSERT INTO pack_interactive_04_latency_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-latency-dashboard', 'sensor', 'probe', 3);
+INSERT INTO pack_interactive_04_latency_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-latency-dashboard', 'bus', 'debounce', 4);
+INSERT INTO pack_interactive_04_latency_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-latency-dashboard', 'signal', 'measure', 5);
+INSERT INTO pack_interactive_04_latency_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-latency-dashboard', 'capture', 'replay', 6);
+INSERT INTO pack_interactive_04_latency_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-latency-dashboard', 'driver', 'synthesize', 7);
+INSERT INTO pack_interactive_04_latency_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-latency-dashboard', 'latency', 'capture', 8);
+INSERT INTO pack_interactive_04_latency_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-latency-dashboard', 'sensor', 'probe', 9);
+INSERT INTO pack_interactive_04_latency_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-latency-dashboard', 'bus', 'debounce', 10);
+INSERT INTO pack_interactive_04_latency_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-latency-dashboard', 'signal', 'measure', 11);
+INSERT INTO pack_interactive_04_latency_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-latency-dashboard', 'capture', 'replay', 12);
+INSERT INTO pack_interactive_04_latency_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-latency-dashboard', 'driver', 'synthesize', 13);
+INSERT INTO pack_interactive_04_latency_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-latency-dashboard', 'latency', 'capture', 14);
+INSERT INTO pack_interactive_04_latency_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-latency-dashboard', 'sensor', 'probe', 15);
+INSERT INTO pack_interactive_04_latency_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-latency-dashboard', 'bus', 'debounce', 16);
+INSERT INTO pack_interactive_04_latency_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-latency-dashboard', 'signal', 'measure', 17);
+INSERT INTO pack_interactive_04_latency_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-latency-dashboard', 'capture', 'replay', 1);
+INSERT INTO pack_interactive_04_latency_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-latency-dashboard', 'driver', 'synthesize', 2);
+INSERT INTO pack_interactive_04_latency_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-latency-dashboard', 'latency', 'capture', 3);
+INSERT INTO pack_interactive_04_latency_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-latency-dashboard', 'sensor', 'probe', 4);
+INSERT INTO pack_interactive_04_latency_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-latency-dashboard', 'bus', 'debounce', 5);
+INSERT INTO pack_interactive_04_latency_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-latency-dashboard', 'signal', 'measure', 6);
+INSERT INTO pack_interactive_04_latency_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-latency-dashboard', 'capture', 'replay', 7);
+INSERT INTO pack_interactive_04_latency_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-latency-dashboard', 'driver', 'synthesize', 8);
+INSERT INTO pack_interactive_04_latency_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-latency-dashboard', 'latency', 'capture', 9);
+INSERT INTO pack_interactive_04_latency_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-latency-dashboard', 'sensor', 'probe', 10);
+INSERT INTO pack_interactive_04_latency_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-latency-dashboard', 'bus', 'debounce', 11);
+INSERT INTO pack_interactive_04_latency_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-latency-dashboard', 'signal', 'measure', 12);
+INSERT INTO pack_interactive_04_latency_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-latency-dashboard', 'capture', 'replay', 13);
+INSERT INTO pack_interactive_04_latency_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-latency-dashboard', 'driver', 'synthesize', 14);
+INSERT INTO pack_interactive_04_latency_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-latency-dashboard', 'latency', 'capture', 15);
+INSERT INTO pack_interactive_04_latency_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-latency-dashboard', 'sensor', 'probe', 16);
+INSERT INTO pack_interactive_04_latency_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-latency-dashboard', 'bus', 'debounce', 17);
+INSERT INTO pack_interactive_04_latency_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-latency-dashboard', 'signal', 'measure', 1);
+INSERT INTO pack_interactive_04_latency_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-latency-dashboard', 'capture', 'replay', 2);
+INSERT INTO pack_interactive_04_latency_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-latency-dashboard', 'driver', 'synthesize', 3);
+INSERT INTO pack_interactive_04_latency_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-latency-dashboard', 'latency', 'capture', 4);
+INSERT INTO pack_interactive_04_latency_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-latency-dashboard', 'sensor', 'probe', 5);
+INSERT INTO pack_interactive_04_latency_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-latency-dashboard', 'bus', 'debounce', 6);
+INSERT INTO pack_interactive_04_latency_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-latency-dashboard', 'signal', 'measure', 7);
+INSERT INTO pack_interactive_04_latency_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-latency-dashboard', 'capture', 'replay', 8);
+INSERT INTO pack_interactive_04_latency_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-latency-dashboard', 'driver', 'synthesize', 9);
+INSERT INTO pack_interactive_04_latency_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-latency-dashboard', 'latency', 'capture', 10);
+INSERT INTO pack_interactive_04_latency_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-latency-dashboard', 'sensor', 'probe', 11);
+INSERT INTO pack_interactive_04_latency_dashboard_02 (pack_id, noun, verb, weight) VALUES ('interactive-04-latency-dashboard', 'bus', 'debounce', 12);

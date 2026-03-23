@@ -1,0 +1,205 @@
+{
+  "packId": "connector-06-latency-extension",
+  "rules": [
+    {
+      "id": "connector-06-latency-extension-03-000",
+      "handler": "SyntheticScale.DeviceInputLab.Connector06LatencyExtension.Services.SignalService00",
+      "strategy": "SyntheticScale.DeviceInputLab.Connector06LatencyExtension.Strategies.SignalStrategy00",
+      "action": "measure",
+      "priority": 1,
+      "enabled": false
+    },
+    {
+      "id": "connector-06-latency-extension-03-001",
+      "handler": "SyntheticScale.DeviceInputLab.Connector06LatencyExtension.Services.CaptureService01",
+      "strategy": "SyntheticScale.DeviceInputLab.Connector06LatencyExtension.Strategies.CaptureStrategy01",
+      "action": "replay",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "connector-06-latency-extension-03-002",
+      "handler": "SyntheticScale.DeviceInputLab.Connector06LatencyExtension.Services.DriverService02",
+      "strategy": "SyntheticScale.DeviceInputLab.Connector06LatencyExtension.Strategies.DriverStrategy02",
+      "action": "synthesize",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "connector-06-latency-extension-03-003",
+      "handler": "SyntheticScale.DeviceInputLab.Connector06LatencyExtension.Services.LatencyService03",
+      "strategy": "SyntheticScale.DeviceInputLab.Connector06LatencyExtension.Strategies.LatencyStrategy03",
+      "action": "capture",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "connector-06-latency-extension-03-004",
+      "handler": "SyntheticScale.DeviceInputLab.Connector06LatencyExtension.Services.ProbeService04",
+      "strategy": "SyntheticScale.DeviceInputLab.Connector06LatencyExtension.Strategies.ProbeStrategy04",
+      "action": "route",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "connector-06-latency-extension-03-005",
+      "handler": "SyntheticScale.DeviceInputLab.Connector06LatencyExtension.Services.GestureService05",
+      "strategy": "SyntheticScale.DeviceInputLab.Connector06LatencyExtension.Strategies.GestureStrategy05",
+      "action": "sample",
+      "priority": 6,
+      "enabled": false
+    },
+    {
+      "id": "connector-06-latency-extension-03-006",
+      "handler": "SyntheticScale.DeviceInputLab.Connector06LatencyExtension.Services.SignalService06",
+      "strategy": "SyntheticScale.DeviceInputLab.Connector06LatencyExtension.Strategies.SignalStrategy06",
+      "action": "measure",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "connector-06-latency-extension-03-007",
+      "handler": "SyntheticScale.DeviceInputLab.Connector06LatencyExtension.Services.CaptureService07",
+      "strategy": "SyntheticScale.DeviceInputLab.Connector06LatencyExtension.Strategies.CaptureStrategy07",
+      "action": "replay",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "connector-06-latency-extension-03-008",
+      "handler": "SyntheticScale.DeviceInputLab.Connector06LatencyExtension.Services.DriverService08",
+      "strategy": "SyntheticScale.DeviceInputLab.Connector06LatencyExtension.Strategies.DriverStrategy08",
+      "action": "synthesize",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "connector-06-latency-extension-03-009",
+      "handler": "SyntheticScale.DeviceInputLab.Connector06LatencyExtension.Services.LatencyService09",
+      "strategy": "SyntheticScale.DeviceInputLab.Connector06LatencyExtension.Strategies.LatencyStrategy09",
+      "action": "capture",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "connector-06-latency-extension-03-010",
+      "handler": "SyntheticScale.DeviceInputLab.Connector06LatencyExtension.Services.ProbeService10",
+      "strategy": "SyntheticScale.DeviceInputLab.Connector06LatencyExtension.Strategies.ProbeStrategy10",
+      "action": "route",
+      "priority": 4,
+      "enabled": false
+    },
+    {
+      "id": "connector-06-latency-extension-03-011",
+      "handler": "SyntheticScale.DeviceInputLab.Connector06LatencyExtension.Services.GestureService11",
+      "strategy": "SyntheticScale.DeviceInputLab.Connector06LatencyExtension.Strategies.GestureStrategy11",
+      "action": "sample",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "connector-06-latency-extension-03-012",
+      "handler": "SyntheticScale.DeviceInputLab.Connector06LatencyExtension.Services.SignalService12",
+      "strategy": "SyntheticScale.DeviceInputLab.Connector06LatencyExtension.Strategies.SignalStrategy12",
+      "action": "measure",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "connector-06-latency-extension-03-013",
+      "handler": "SyntheticScale.DeviceInputLab.Connector06LatencyExtension.Services.CaptureService13",
+      "strategy": "SyntheticScale.DeviceInputLab.Connector06LatencyExtension.Strategies.CaptureStrategy13",
+      "action": "replay",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "connector-06-latency-extension-03-014",
+      "handler": "SyntheticScale.DeviceInputLab.Connector06LatencyExtension.Services.DriverService14",
+      "strategy": "SyntheticScale.DeviceInputLab.Connector06LatencyExtension.Strategies.DriverStrategy14",
+      "action": "synthesize",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "connector-06-latency-extension-03-015",
+      "handler": "SyntheticScale.DeviceInputLab.Connector06LatencyExtension.Services.LatencyService15",
+      "strategy": "SyntheticScale.DeviceInputLab.Connector06LatencyExtension.Strategies.LatencyStrategy15",
+      "action": "capture",
+      "priority": 2,
+      "enabled": false
+    },
+    {
+      "id": "connector-06-latency-extension-03-016",
+      "handler": "SyntheticScale.DeviceInputLab.Connector06LatencyExtension.Services.ProbeService16",
+      "strategy": "SyntheticScale.DeviceInputLab.Connector06LatencyExtension.Strategies.ProbeStrategy16",
+      "action": "route",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "connector-06-latency-extension-03-017",
+      "handler": "SyntheticScale.DeviceInputLab.Connector06LatencyExtension.Services.GestureService17",
+      "strategy": "SyntheticScale.DeviceInputLab.Connector06LatencyExtension.Strategies.GestureStrategy17",
+      "action": "sample",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "connector-06-latency-extension-03-018",
+      "handler": "SyntheticScale.DeviceInputLab.Connector06LatencyExtension.Services.SignalService18",
+      "strategy": "SyntheticScale.DeviceInputLab.Connector06LatencyExtension.Strategies.SignalStrategy18",
+      "action": "measure",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "connector-06-latency-extension-03-019",
+      "handler": "SyntheticScale.DeviceInputLab.Connector06LatencyExtension.Services.CaptureService19",
+      "strategy": "SyntheticScale.DeviceInputLab.Connector06LatencyExtension.Strategies.CaptureStrategy19",
+      "action": "replay",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "connector-06-latency-extension-03-020",
+      "handler": "SyntheticScale.DeviceInputLab.Connector06LatencyExtension.Services.DriverService20",
+      "strategy": "SyntheticScale.DeviceInputLab.Connector06LatencyExtension.Strategies.DriverStrategy20",
+      "action": "synthesize",
+      "priority": 7,
+      "enabled": false
+    },
+    {
+      "id": "connector-06-latency-extension-03-021",
+      "handler": "SyntheticScale.DeviceInputLab.Connector06LatencyExtension.Services.LatencyService21",
+      "strategy": "SyntheticScale.DeviceInputLab.Connector06LatencyExtension.Strategies.LatencyStrategy21",
+      "action": "capture",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "connector-06-latency-extension-03-022",
+      "handler": "SyntheticScale.DeviceInputLab.Connector06LatencyExtension.Services.ProbeService22",
+      "strategy": "SyntheticScale.DeviceInputLab.Connector06LatencyExtension.Strategies.ProbeStrategy22",
+      "action": "route",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "connector-06-latency-extension-03-023",
+      "handler": "SyntheticScale.DeviceInputLab.Connector06LatencyExtension.Services.GestureService23",
+      "strategy": "SyntheticScale.DeviceInputLab.Connector06LatencyExtension.Strategies.GestureStrategy23",
+      "action": "sample",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "connector-06-latency-extension-03-024",
+      "handler": "SyntheticScale.DeviceInputLab.Connector06LatencyExtension.Services.SignalService24",
+      "strategy": "SyntheticScale.DeviceInputLab.Connector06LatencyExtension.Strategies.SignalStrategy24",
+      "action": "measure",
+      "priority": 4,
+      "enabled": true
+    }
+  ]
+}

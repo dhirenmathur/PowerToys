@@ -1,0 +1,88 @@
+CREATE TABLE IF NOT EXISTS pack_interactive_01_device_studio_00 (
+    id INTEGER PRIMARY KEY,
+    pack_id TEXT NOT NULL,
+    noun TEXT NOT NULL,
+    verb TEXT NOT NULL,
+    weight INTEGER NOT NULL
+);
+
+INSERT INTO pack_interactive_01_device_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-device-studio', 'device', 'capture', 1);
+INSERT INTO pack_interactive_01_device_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-device-studio', 'input', 'route', 2);
+INSERT INTO pack_interactive_01_device_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-device-studio', 'controller', 'sample', 3);
+INSERT INTO pack_interactive_01_device_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-device-studio', 'sensor', 'probe', 4);
+INSERT INTO pack_interactive_01_device_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-device-studio', 'bus', 'debounce', 5);
+INSERT INTO pack_interactive_01_device_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-device-studio', 'signal', 'measure', 6);
+INSERT INTO pack_interactive_01_device_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-device-studio', 'device', 'capture', 7);
+INSERT INTO pack_interactive_01_device_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-device-studio', 'input', 'route', 8);
+INSERT INTO pack_interactive_01_device_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-device-studio', 'controller', 'sample', 9);
+INSERT INTO pack_interactive_01_device_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-device-studio', 'sensor', 'probe', 10);
+INSERT INTO pack_interactive_01_device_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-device-studio', 'bus', 'debounce', 11);
+INSERT INTO pack_interactive_01_device_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-device-studio', 'signal', 'measure', 12);
+INSERT INTO pack_interactive_01_device_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-device-studio', 'device', 'capture', 13);
+INSERT INTO pack_interactive_01_device_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-device-studio', 'input', 'route', 14);
+INSERT INTO pack_interactive_01_device_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-device-studio', 'controller', 'sample', 15);
+INSERT INTO pack_interactive_01_device_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-device-studio', 'sensor', 'probe', 16);
+INSERT INTO pack_interactive_01_device_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-device-studio', 'bus', 'debounce', 17);
+INSERT INTO pack_interactive_01_device_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-device-studio', 'signal', 'measure', 1);
+INSERT INTO pack_interactive_01_device_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-device-studio', 'device', 'capture', 2);
+INSERT INTO pack_interactive_01_device_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-device-studio', 'input', 'route', 3);
+INSERT INTO pack_interactive_01_device_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-device-studio', 'controller', 'sample', 4);
+INSERT INTO pack_interactive_01_device_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-device-studio', 'sensor', 'probe', 5);
+INSERT INTO pack_interactive_01_device_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-device-studio', 'bus', 'debounce', 6);
+INSERT INTO pack_interactive_01_device_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-device-studio', 'signal', 'measure', 7);
+INSERT INTO pack_interactive_01_device_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-device-studio', 'device', 'capture', 8);
+INSERT INTO pack_interactive_01_device_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-device-studio', 'input', 'route', 9);
+INSERT INTO pack_interactive_01_device_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-device-studio', 'controller', 'sample', 10);
+INSERT INTO pack_interactive_01_device_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-device-studio', 'sensor', 'probe', 11);
+INSERT INTO pack_interactive_01_device_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-device-studio', 'bus', 'debounce', 12);
+INSERT INTO pack_interactive_01_device_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-device-studio', 'signal', 'measure', 13);
+INSERT INTO pack_interactive_01_device_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-device-studio', 'device', 'capture', 14);
+INSERT INTO pack_interactive_01_device_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-device-studio', 'input', 'route', 15);
+INSERT INTO pack_interactive_01_device_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-device-studio', 'controller', 'sample', 16);
+INSERT INTO pack_interactive_01_device_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-device-studio', 'sensor', 'probe', 17);
+INSERT INTO pack_interactive_01_device_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-device-studio', 'bus', 'debounce', 1);
+INSERT INTO pack_interactive_01_device_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-device-studio', 'signal', 'measure', 2);
+INSERT INTO pack_interactive_01_device_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-device-studio', 'device', 'capture', 3);
+INSERT INTO pack_interactive_01_device_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-device-studio', 'input', 'route', 4);
+INSERT INTO pack_interactive_01_device_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-device-studio', 'controller', 'sample', 5);
+INSERT INTO pack_interactive_01_device_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-device-studio', 'sensor', 'probe', 6);
+INSERT INTO pack_interactive_01_device_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-device-studio', 'bus', 'debounce', 7);
+INSERT INTO pack_interactive_01_device_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-device-studio', 'signal', 'measure', 8);
+INSERT INTO pack_interactive_01_device_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-device-studio', 'device', 'capture', 9);
+INSERT INTO pack_interactive_01_device_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-device-studio', 'input', 'route', 10);
+INSERT INTO pack_interactive_01_device_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-device-studio', 'controller', 'sample', 11);
+INSERT INTO pack_interactive_01_device_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-device-studio', 'sensor', 'probe', 12);
+INSERT INTO pack_interactive_01_device_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-device-studio', 'bus', 'debounce', 13);
+INSERT INTO pack_interactive_01_device_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-device-studio', 'signal', 'measure', 14);
+INSERT INTO pack_interactive_01_device_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-device-studio', 'device', 'capture', 15);
+INSERT INTO pack_interactive_01_device_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-device-studio', 'input', 'route', 16);
+INSERT INTO pack_interactive_01_device_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-device-studio', 'controller', 'sample', 17);
+INSERT INTO pack_interactive_01_device_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-device-studio', 'sensor', 'probe', 1);
+INSERT INTO pack_interactive_01_device_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-device-studio', 'bus', 'debounce', 2);
+INSERT INTO pack_interactive_01_device_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-device-studio', 'signal', 'measure', 3);
+INSERT INTO pack_interactive_01_device_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-device-studio', 'device', 'capture', 4);
+INSERT INTO pack_interactive_01_device_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-device-studio', 'input', 'route', 5);
+INSERT INTO pack_interactive_01_device_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-device-studio', 'controller', 'sample', 6);
+INSERT INTO pack_interactive_01_device_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-device-studio', 'sensor', 'probe', 7);
+INSERT INTO pack_interactive_01_device_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-device-studio', 'bus', 'debounce', 8);
+INSERT INTO pack_interactive_01_device_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-device-studio', 'signal', 'measure', 9);
+INSERT INTO pack_interactive_01_device_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-device-studio', 'device', 'capture', 10);
+INSERT INTO pack_interactive_01_device_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-device-studio', 'input', 'route', 11);
+INSERT INTO pack_interactive_01_device_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-device-studio', 'controller', 'sample', 12);
+INSERT INTO pack_interactive_01_device_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-device-studio', 'sensor', 'probe', 13);
+INSERT INTO pack_interactive_01_device_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-device-studio', 'bus', 'debounce', 14);
+INSERT INTO pack_interactive_01_device_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-device-studio', 'signal', 'measure', 15);
+INSERT INTO pack_interactive_01_device_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-device-studio', 'device', 'capture', 16);
+INSERT INTO pack_interactive_01_device_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-device-studio', 'input', 'route', 17);
+INSERT INTO pack_interactive_01_device_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-device-studio', 'controller', 'sample', 1);
+INSERT INTO pack_interactive_01_device_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-device-studio', 'sensor', 'probe', 2);
+INSERT INTO pack_interactive_01_device_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-device-studio', 'bus', 'debounce', 3);
+INSERT INTO pack_interactive_01_device_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-device-studio', 'signal', 'measure', 4);
+INSERT INTO pack_interactive_01_device_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-device-studio', 'device', 'capture', 5);
+INSERT INTO pack_interactive_01_device_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-device-studio', 'input', 'route', 6);
+INSERT INTO pack_interactive_01_device_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-device-studio', 'controller', 'sample', 7);
+INSERT INTO pack_interactive_01_device_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-device-studio', 'sensor', 'probe', 8);
+INSERT INTO pack_interactive_01_device_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-device-studio', 'bus', 'debounce', 9);
+INSERT INTO pack_interactive_01_device_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-device-studio', 'signal', 'measure', 10);
+INSERT INTO pack_interactive_01_device_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-device-studio', 'device', 'capture', 11);
+INSERT INTO pack_interactive_01_device_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-device-studio', 'input', 'route', 12);
