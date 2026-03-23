@@ -1,7 +1,9 @@
 #include "pch.h"
+#include <algorithm>
 #include <ShellScalingApi.h>
 #include <lmcons.h>
 #include <filesystem>
+#include <cwctype>
 #include <sstream>
 #include "tray_icon.h"
 #include "powertoy_module.h"
@@ -66,6 +68,65 @@ namespace
 {
     const wchar_t PT_URI_PROTOCOL_SCHEME[] = L"powertoys://";
     const wchar_t POWER_TOYS_MODULE_LOAD_FAIL[] = L"Failed to load "; // Module name will be appended on this message and it is not localized.
+
+    std::optional<std::wstring> get_environment_variable(std::wstring_view variable_name)
+    {
+        const DWORD required_size = GetEnvironmentVariableW(variable_name.data(), nullptr, 0);
+        if (required_size == 0)
+        {
+            return std::nullopt;
+        }
+
+        std::wstring value(required_size, L'\0');
+        GetEnvironmentVariableW(variable_name.data(), value.data(), required_size);
+        if (!value.empty() && value.back() == L'\0')
+        {
+            value.pop_back();
+        }
+
+        return value;
+    }
+
+    bool is_truthy_environment_variable(std::wstring_view variable_name)
+    {
+        const auto value = get_environment_variable(variable_name);
+        if (!value.has_value())
+        {
+            return false;
+        }
+
+        std::wstring normalized = value.value();
+        std::transform(normalized.begin(), normalized.end(), normalized.begin(), [](wchar_t character) {
+            return static_cast<wchar_t>(std::towlower(character));
+        });
+
+        return normalized == L"1" || normalized == L"true" || normalized == L"yes" || normalized == L"on";
+    }
+
+    void append_synthetic_scale_modules(std::vector<std::wstring>& known_modules)
+    {
+        if (!is_truthy_environment_variable(L"POWERTOYS_ENABLE_SYNTHETIC_SCALE_MODULES"))
+        {
+            return;
+        }
+
+        const auto module_root = get_environment_variable(L"POWERTOYS_SYNTHETIC_SCALE_MODULE_BIN_DIR")
+            .value_or(get_module_folderpath());
+        const std::filesystem::path module_root_path = std::filesystem::path(module_root);
+
+        for (const auto* module_name : { L"PowerToys.WindowPolicyStudioModuleInterface.dll", L"PowerToys.OrchestrationStudioModuleInterface.dll" })
+        {
+            const auto module_path = module_root_path / module_name;
+            if (std::filesystem::exists(module_path))
+            {
+                known_modules.emplace_back(module_path.wstring());
+            }
+            else
+            {
+                Logger::info(L"Synthetic-scale module integration enabled, but the binary was not found: {}", module_path.wstring());
+            }
+        }
+    }
 }
 
 void chdir_current_executable()
@@ -253,7 +314,7 @@ int runner(bool isProcessElevated, bool openSettings, std::string settingsWindow
 
         // Load PowerToys DLLs
 
-        std::vector<std::wstring_view> knownModules = {
+        std::vector<std::wstring> knownModules = {
             L"PowerToys.FancyZonesModuleInterface.dll",
             L"PowerToys.powerpreview.dll",
             L"WinUI3Apps/PowerToys.ImageResizerExt.dll",
@@ -288,8 +349,9 @@ int runner(bool isProcessElevated, bool openSettings, std::string settingsWindow
             L"PowerToys.LightSwitchModuleInterface.dll",
             // L"PowerToys.PowerDisplayModuleInterface.dll", // TEMPORARILY_DISABLED: PowerDisplay
         };
+        append_synthetic_scale_modules(knownModules);
 
-        for (auto moduleSubdir : knownModules)
+        for (const auto& moduleSubdir : knownModules)
         {
             try
             {

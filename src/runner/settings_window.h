@@ -37,6 +37,11 @@ enum class ESettingsWindowNames
     CmdPal,
     ZoomIt,
     PowerDisplay,
+    WindowPolicyStudio,
+    OrchestrationStudio,
+    PreviewProviderFabric,
+    PaletteExtension,
+    LauncherExtensionBroker,
 };
 
 std::string ESettingsWindowNames_to_string(ESettingsWindowNames value);

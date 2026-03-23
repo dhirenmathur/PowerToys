@@ -807,6 +807,16 @@ std::string ESettingsWindowNames_to_string(ESettingsWindowNames value)
         return "ZoomIt";
     case ESettingsWindowNames::PowerDisplay:
         return "PowerDisplay";
+    case ESettingsWindowNames::WindowPolicyStudio:
+        return "WindowPolicyStudio";
+    case ESettingsWindowNames::OrchestrationStudio:
+        return "OrchestrationStudio";
+    case ESettingsWindowNames::PreviewProviderFabric:
+        return "PreviewProviderFabric";
+    case ESettingsWindowNames::PaletteExtension:
+        return "PaletteExtension";
+    case ESettingsWindowNames::LauncherExtensionBroker:
+        return "LauncherExtensionBroker";
     default:
     {
         Logger::error(L"Can't convert ESettingsWindowNames value={} to string", static_cast<int>(value));
@@ -949,6 +959,26 @@ ESettingsWindowNames ESettingsWindowNames_from_string(std::string value)
     else if (value == "PowerDisplay")
     {
         return ESettingsWindowNames::PowerDisplay;
+    }
+    else if (value == "WindowPolicyStudio")
+    {
+        return ESettingsWindowNames::WindowPolicyStudio;
+    }
+    else if (value == "OrchestrationStudio")
+    {
+        return ESettingsWindowNames::OrchestrationStudio;
+    }
+    else if (value == "PreviewProviderFabric")
+    {
+        return ESettingsWindowNames::PreviewProviderFabric;
+    }
+    else if (value == "PaletteExtension")
+    {
+        return ESettingsWindowNames::PaletteExtension;
+    }
+    else if (value == "LauncherExtensionBroker")
+    {
+        return ESettingsWindowNames::LauncherExtensionBroker;
     }
     else
     {
