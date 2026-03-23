@@ -1,0 +1,88 @@
+CREATE TABLE IF NOT EXISTS pack_interactive_01_package_studio_00 (
+    id INTEGER PRIMARY KEY,
+    pack_id TEXT NOT NULL,
+    noun TEXT NOT NULL,
+    verb TEXT NOT NULL,
+    weight INTEGER NOT NULL
+);
+
+INSERT INTO pack_interactive_01_package_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-package-studio', 'installer', 'package', 1);
+INSERT INTO pack_interactive_01_package_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-package-studio', 'package', 'repair', 2);
+INSERT INTO pack_interactive_01_package_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-package-studio', 'upgrade', 'upgrade', 3);
+INSERT INTO pack_interactive_01_package_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-package-studio', 'bundle', 'bundle', 4);
+INSERT INTO pack_interactive_01_package_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-package-studio', 'migration', 'stage', 5);
+INSERT INTO pack_interactive_01_package_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-package-studio', 'feed', 'bootstrap', 6);
+INSERT INTO pack_interactive_01_package_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-package-studio', 'installer', 'package', 7);
+INSERT INTO pack_interactive_01_package_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-package-studio', 'package', 'repair', 8);
+INSERT INTO pack_interactive_01_package_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-package-studio', 'upgrade', 'upgrade', 9);
+INSERT INTO pack_interactive_01_package_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-package-studio', 'bundle', 'bundle', 10);
+INSERT INTO pack_interactive_01_package_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-package-studio', 'migration', 'stage', 11);
+INSERT INTO pack_interactive_01_package_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-package-studio', 'feed', 'bootstrap', 12);
+INSERT INTO pack_interactive_01_package_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-package-studio', 'installer', 'package', 13);
+INSERT INTO pack_interactive_01_package_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-package-studio', 'package', 'repair', 14);
+INSERT INTO pack_interactive_01_package_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-package-studio', 'upgrade', 'upgrade', 15);
+INSERT INTO pack_interactive_01_package_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-package-studio', 'bundle', 'bundle', 16);
+INSERT INTO pack_interactive_01_package_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-package-studio', 'migration', 'stage', 17);
+INSERT INTO pack_interactive_01_package_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-package-studio', 'feed', 'bootstrap', 1);
+INSERT INTO pack_interactive_01_package_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-package-studio', 'installer', 'package', 2);
+INSERT INTO pack_interactive_01_package_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-package-studio', 'package', 'repair', 3);
+INSERT INTO pack_interactive_01_package_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-package-studio', 'upgrade', 'upgrade', 4);
+INSERT INTO pack_interactive_01_package_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-package-studio', 'bundle', 'bundle', 5);
+INSERT INTO pack_interactive_01_package_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-package-studio', 'migration', 'stage', 6);
+INSERT INTO pack_interactive_01_package_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-package-studio', 'feed', 'bootstrap', 7);
+INSERT INTO pack_interactive_01_package_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-package-studio', 'installer', 'package', 8);
+INSERT INTO pack_interactive_01_package_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-package-studio', 'package', 'repair', 9);
+INSERT INTO pack_interactive_01_package_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-package-studio', 'upgrade', 'upgrade', 10);
+INSERT INTO pack_interactive_01_package_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-package-studio', 'bundle', 'bundle', 11);
+INSERT INTO pack_interactive_01_package_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-package-studio', 'migration', 'stage', 12);
+INSERT INTO pack_interactive_01_package_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-package-studio', 'feed', 'bootstrap', 13);
+INSERT INTO pack_interactive_01_package_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-package-studio', 'installer', 'package', 14);
+INSERT INTO pack_interactive_01_package_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-package-studio', 'package', 'repair', 15);
+INSERT INTO pack_interactive_01_package_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-package-studio', 'upgrade', 'upgrade', 16);
+INSERT INTO pack_interactive_01_package_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-package-studio', 'bundle', 'bundle', 17);
+INSERT INTO pack_interactive_01_package_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-package-studio', 'migration', 'stage', 1);
+INSERT INTO pack_interactive_01_package_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-package-studio', 'feed', 'bootstrap', 2);
+INSERT INTO pack_interactive_01_package_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-package-studio', 'installer', 'package', 3);
+INSERT INTO pack_interactive_01_package_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-package-studio', 'package', 'repair', 4);
+INSERT INTO pack_interactive_01_package_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-package-studio', 'upgrade', 'upgrade', 5);
+INSERT INTO pack_interactive_01_package_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-package-studio', 'bundle', 'bundle', 6);
+INSERT INTO pack_interactive_01_package_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-package-studio', 'migration', 'stage', 7);
+INSERT INTO pack_interactive_01_package_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-package-studio', 'feed', 'bootstrap', 8);
+INSERT INTO pack_interactive_01_package_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-package-studio', 'installer', 'package', 9);
+INSERT INTO pack_interactive_01_package_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-package-studio', 'package', 'repair', 10);
+INSERT INTO pack_interactive_01_package_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-package-studio', 'upgrade', 'upgrade', 11);
+INSERT INTO pack_interactive_01_package_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-package-studio', 'bundle', 'bundle', 12);
+INSERT INTO pack_interactive_01_package_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-package-studio', 'migration', 'stage', 13);
+INSERT INTO pack_interactive_01_package_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-package-studio', 'feed', 'bootstrap', 14);
+INSERT INTO pack_interactive_01_package_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-package-studio', 'installer', 'package', 15);
+INSERT INTO pack_interactive_01_package_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-package-studio', 'package', 'repair', 16);
+INSERT INTO pack_interactive_01_package_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-package-studio', 'upgrade', 'upgrade', 17);
+INSERT INTO pack_interactive_01_package_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-package-studio', 'bundle', 'bundle', 1);
+INSERT INTO pack_interactive_01_package_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-package-studio', 'migration', 'stage', 2);
+INSERT INTO pack_interactive_01_package_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-package-studio', 'feed', 'bootstrap', 3);
+INSERT INTO pack_interactive_01_package_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-package-studio', 'installer', 'package', 4);
+INSERT INTO pack_interactive_01_package_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-package-studio', 'package', 'repair', 5);
+INSERT INTO pack_interactive_01_package_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-package-studio', 'upgrade', 'upgrade', 6);
+INSERT INTO pack_interactive_01_package_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-package-studio', 'bundle', 'bundle', 7);
+INSERT INTO pack_interactive_01_package_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-package-studio', 'migration', 'stage', 8);
+INSERT INTO pack_interactive_01_package_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-package-studio', 'feed', 'bootstrap', 9);
+INSERT INTO pack_interactive_01_package_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-package-studio', 'installer', 'package', 10);
+INSERT INTO pack_interactive_01_package_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-package-studio', 'package', 'repair', 11);
+INSERT INTO pack_interactive_01_package_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-package-studio', 'upgrade', 'upgrade', 12);
+INSERT INTO pack_interactive_01_package_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-package-studio', 'bundle', 'bundle', 13);
+INSERT INTO pack_interactive_01_package_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-package-studio', 'migration', 'stage', 14);
+INSERT INTO pack_interactive_01_package_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-package-studio', 'feed', 'bootstrap', 15);
+INSERT INTO pack_interactive_01_package_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-package-studio', 'installer', 'package', 16);
+INSERT INTO pack_interactive_01_package_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-package-studio', 'package', 'repair', 17);
+INSERT INTO pack_interactive_01_package_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-package-studio', 'upgrade', 'upgrade', 1);
+INSERT INTO pack_interactive_01_package_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-package-studio', 'bundle', 'bundle', 2);
+INSERT INTO pack_interactive_01_package_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-package-studio', 'migration', 'stage', 3);
+INSERT INTO pack_interactive_01_package_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-package-studio', 'feed', 'bootstrap', 4);
+INSERT INTO pack_interactive_01_package_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-package-studio', 'installer', 'package', 5);
+INSERT INTO pack_interactive_01_package_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-package-studio', 'package', 'repair', 6);
+INSERT INTO pack_interactive_01_package_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-package-studio', 'upgrade', 'upgrade', 7);
+INSERT INTO pack_interactive_01_package_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-package-studio', 'bundle', 'bundle', 8);
+INSERT INTO pack_interactive_01_package_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-package-studio', 'migration', 'stage', 9);
+INSERT INTO pack_interactive_01_package_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-package-studio', 'feed', 'bootstrap', 10);
+INSERT INTO pack_interactive_01_package_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-package-studio', 'installer', 'package', 11);
+INSERT INTO pack_interactive_01_package_studio_00 (pack_id, noun, verb, weight) VALUES ('interactive-01-package-studio', 'package', 'repair', 12);

@@ -1,0 +1,205 @@
+{
+  "packId": "toolchain-03-upgrade-migrator",
+  "rules": [
+    {
+      "id": "toolchain-03-upgrade-migrator-05-000",
+      "handler": "SyntheticScale.DeploymentInstaller.Toolchain03UpgradeMigrator.Services.UpgradeService00",
+      "strategy": "SyntheticScale.DeploymentInstaller.Toolchain03UpgradeMigrator.Strategies.UpgradeStrategy00",
+      "action": "upgrade",
+      "priority": 1,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-03-upgrade-migrator-05-001",
+      "handler": "SyntheticScale.DeploymentInstaller.Toolchain03UpgradeMigrator.Services.BundleService01",
+      "strategy": "SyntheticScale.DeploymentInstaller.Toolchain03UpgradeMigrator.Strategies.BundleStrategy01",
+      "action": "bundle",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-03-upgrade-migrator-05-002",
+      "handler": "SyntheticScale.DeploymentInstaller.Toolchain03UpgradeMigrator.Services.MigrationService02",
+      "strategy": "SyntheticScale.DeploymentInstaller.Toolchain03UpgradeMigrator.Strategies.MigrationStrategy02",
+      "action": "stage",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-03-upgrade-migrator-05-003",
+      "handler": "SyntheticScale.DeploymentInstaller.Toolchain03UpgradeMigrator.Services.FeedService03",
+      "strategy": "SyntheticScale.DeploymentInstaller.Toolchain03UpgradeMigrator.Strategies.FeedStrategy03",
+      "action": "bootstrap",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-03-upgrade-migrator-05-004",
+      "handler": "SyntheticScale.DeploymentInstaller.Toolchain03UpgradeMigrator.Services.ChannelService04",
+      "strategy": "SyntheticScale.DeploymentInstaller.Toolchain03UpgradeMigrator.Strategies.ChannelStrategy04",
+      "action": "mirror",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-03-upgrade-migrator-05-005",
+      "handler": "SyntheticScale.DeploymentInstaller.Toolchain03UpgradeMigrator.Services.ManifestService05",
+      "strategy": "SyntheticScale.DeploymentInstaller.Toolchain03UpgradeMigrator.Strategies.ManifestStrategy05",
+      "action": "archive",
+      "priority": 6,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-03-upgrade-migrator-05-006",
+      "handler": "SyntheticScale.DeploymentInstaller.Toolchain03UpgradeMigrator.Services.UpgradeService06",
+      "strategy": "SyntheticScale.DeploymentInstaller.Toolchain03UpgradeMigrator.Strategies.UpgradeStrategy06",
+      "action": "upgrade",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-03-upgrade-migrator-05-007",
+      "handler": "SyntheticScale.DeploymentInstaller.Toolchain03UpgradeMigrator.Services.BundleService07",
+      "strategy": "SyntheticScale.DeploymentInstaller.Toolchain03UpgradeMigrator.Strategies.BundleStrategy07",
+      "action": "bundle",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-03-upgrade-migrator-05-008",
+      "handler": "SyntheticScale.DeploymentInstaller.Toolchain03UpgradeMigrator.Services.MigrationService08",
+      "strategy": "SyntheticScale.DeploymentInstaller.Toolchain03UpgradeMigrator.Strategies.MigrationStrategy08",
+      "action": "stage",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-03-upgrade-migrator-05-009",
+      "handler": "SyntheticScale.DeploymentInstaller.Toolchain03UpgradeMigrator.Services.FeedService09",
+      "strategy": "SyntheticScale.DeploymentInstaller.Toolchain03UpgradeMigrator.Strategies.FeedStrategy09",
+      "action": "bootstrap",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-03-upgrade-migrator-05-010",
+      "handler": "SyntheticScale.DeploymentInstaller.Toolchain03UpgradeMigrator.Services.ChannelService10",
+      "strategy": "SyntheticScale.DeploymentInstaller.Toolchain03UpgradeMigrator.Strategies.ChannelStrategy10",
+      "action": "mirror",
+      "priority": 4,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-03-upgrade-migrator-05-011",
+      "handler": "SyntheticScale.DeploymentInstaller.Toolchain03UpgradeMigrator.Services.ManifestService11",
+      "strategy": "SyntheticScale.DeploymentInstaller.Toolchain03UpgradeMigrator.Strategies.ManifestStrategy11",
+      "action": "archive",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-03-upgrade-migrator-05-012",
+      "handler": "SyntheticScale.DeploymentInstaller.Toolchain03UpgradeMigrator.Services.UpgradeService12",
+      "strategy": "SyntheticScale.DeploymentInstaller.Toolchain03UpgradeMigrator.Strategies.UpgradeStrategy12",
+      "action": "upgrade",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-03-upgrade-migrator-05-013",
+      "handler": "SyntheticScale.DeploymentInstaller.Toolchain03UpgradeMigrator.Services.BundleService13",
+      "strategy": "SyntheticScale.DeploymentInstaller.Toolchain03UpgradeMigrator.Strategies.BundleStrategy13",
+      "action": "bundle",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-03-upgrade-migrator-05-014",
+      "handler": "SyntheticScale.DeploymentInstaller.Toolchain03UpgradeMigrator.Services.MigrationService14",
+      "strategy": "SyntheticScale.DeploymentInstaller.Toolchain03UpgradeMigrator.Strategies.MigrationStrategy14",
+      "action": "stage",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-03-upgrade-migrator-05-015",
+      "handler": "SyntheticScale.DeploymentInstaller.Toolchain03UpgradeMigrator.Services.FeedService15",
+      "strategy": "SyntheticScale.DeploymentInstaller.Toolchain03UpgradeMigrator.Strategies.FeedStrategy15",
+      "action": "bootstrap",
+      "priority": 2,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-03-upgrade-migrator-05-016",
+      "handler": "SyntheticScale.DeploymentInstaller.Toolchain03UpgradeMigrator.Services.ChannelService16",
+      "strategy": "SyntheticScale.DeploymentInstaller.Toolchain03UpgradeMigrator.Strategies.ChannelStrategy16",
+      "action": "mirror",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-03-upgrade-migrator-05-017",
+      "handler": "SyntheticScale.DeploymentInstaller.Toolchain03UpgradeMigrator.Services.ManifestService17",
+      "strategy": "SyntheticScale.DeploymentInstaller.Toolchain03UpgradeMigrator.Strategies.ManifestStrategy17",
+      "action": "archive",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-03-upgrade-migrator-05-018",
+      "handler": "SyntheticScale.DeploymentInstaller.Toolchain03UpgradeMigrator.Services.UpgradeService18",
+      "strategy": "SyntheticScale.DeploymentInstaller.Toolchain03UpgradeMigrator.Strategies.UpgradeStrategy18",
+      "action": "upgrade",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-03-upgrade-migrator-05-019",
+      "handler": "SyntheticScale.DeploymentInstaller.Toolchain03UpgradeMigrator.Services.BundleService19",
+      "strategy": "SyntheticScale.DeploymentInstaller.Toolchain03UpgradeMigrator.Strategies.BundleStrategy19",
+      "action": "bundle",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-03-upgrade-migrator-05-020",
+      "handler": "SyntheticScale.DeploymentInstaller.Toolchain03UpgradeMigrator.Services.MigrationService20",
+      "strategy": "SyntheticScale.DeploymentInstaller.Toolchain03UpgradeMigrator.Strategies.MigrationStrategy20",
+      "action": "stage",
+      "priority": 7,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-03-upgrade-migrator-05-021",
+      "handler": "SyntheticScale.DeploymentInstaller.Toolchain03UpgradeMigrator.Services.FeedService21",
+      "strategy": "SyntheticScale.DeploymentInstaller.Toolchain03UpgradeMigrator.Strategies.FeedStrategy21",
+      "action": "bootstrap",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-03-upgrade-migrator-05-022",
+      "handler": "SyntheticScale.DeploymentInstaller.Toolchain03UpgradeMigrator.Services.ChannelService22",
+      "strategy": "SyntheticScale.DeploymentInstaller.Toolchain03UpgradeMigrator.Strategies.ChannelStrategy22",
+      "action": "mirror",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-03-upgrade-migrator-05-023",
+      "handler": "SyntheticScale.DeploymentInstaller.Toolchain03UpgradeMigrator.Services.ManifestService23",
+      "strategy": "SyntheticScale.DeploymentInstaller.Toolchain03UpgradeMigrator.Strategies.ManifestStrategy23",
+      "action": "archive",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-03-upgrade-migrator-05-024",
+      "handler": "SyntheticScale.DeploymentInstaller.Toolchain03UpgradeMigrator.Services.UpgradeService24",
+      "strategy": "SyntheticScale.DeploymentInstaller.Toolchain03UpgradeMigrator.Strategies.UpgradeStrategy24",
+      "action": "upgrade",
+      "priority": 4,
+      "enabled": true
+    }
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "packId": "provider-05-channel-provider",
+  "rules": [
+    {
+      "id": "provider-05-channel-provider-06-000",
+      "handler": "SyntheticScale.DeploymentInstaller.Provider05ChannelProvider.Services.MigrationService00",
+      "strategy": "SyntheticScale.DeploymentInstaller.Provider05ChannelProvider.Strategies.MigrationStrategy00",
+      "action": "stage",
+      "priority": 1,
+      "enabled": false
+    },
+    {
+      "id": "provider-05-channel-provider-06-001",
+      "handler": "SyntheticScale.DeploymentInstaller.Provider05ChannelProvider.Services.FeedService01",
+      "strategy": "SyntheticScale.DeploymentInstaller.Provider05ChannelProvider.Strategies.FeedStrategy01",
+      "action": "bootstrap",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "provider-05-channel-provider-06-002",
+      "handler": "SyntheticScale.DeploymentInstaller.Provider05ChannelProvider.Services.ChannelService02",
+      "strategy": "SyntheticScale.DeploymentInstaller.Provider05ChannelProvider.Strategies.ChannelStrategy02",
+      "action": "mirror",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "provider-05-channel-provider-06-003",
+      "handler": "SyntheticScale.DeploymentInstaller.Provider05ChannelProvider.Services.ManifestService03",
+      "strategy": "SyntheticScale.DeploymentInstaller.Provider05ChannelProvider.Strategies.ManifestStrategy03",
+      "action": "archive",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "provider-05-channel-provider-06-004",
+      "handler": "SyntheticScale.DeploymentInstaller.Provider05ChannelProvider.Services.LayoutService04",
+      "strategy": "SyntheticScale.DeploymentInstaller.Provider05ChannelProvider.Strategies.LayoutStrategy04",
+      "action": "package",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "provider-05-channel-provider-06-005",
+      "handler": "SyntheticScale.DeploymentInstaller.Provider05ChannelProvider.Services.BootstrapService05",
+      "strategy": "SyntheticScale.DeploymentInstaller.Provider05ChannelProvider.Strategies.BootstrapStrategy05",
+      "action": "repair",
+      "priority": 6,
+      "enabled": false
+    },
+    {
+      "id": "provider-05-channel-provider-06-006",
+      "handler": "SyntheticScale.DeploymentInstaller.Provider05ChannelProvider.Services.MigrationService06",
+      "strategy": "SyntheticScale.DeploymentInstaller.Provider05ChannelProvider.Strategies.MigrationStrategy06",
+      "action": "stage",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "provider-05-channel-provider-06-007",
+      "handler": "SyntheticScale.DeploymentInstaller.Provider05ChannelProvider.Services.FeedService07",
+      "strategy": "SyntheticScale.DeploymentInstaller.Provider05ChannelProvider.Strategies.FeedStrategy07",
+      "action": "bootstrap",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "provider-05-channel-provider-06-008",
+      "handler": "SyntheticScale.DeploymentInstaller.Provider05ChannelProvider.Services.ChannelService08",
+      "strategy": "SyntheticScale.DeploymentInstaller.Provider05ChannelProvider.Strategies.ChannelStrategy08",
+      "action": "mirror",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "provider-05-channel-provider-06-009",
+      "handler": "SyntheticScale.DeploymentInstaller.Provider05ChannelProvider.Services.ManifestService09",
+      "strategy": "SyntheticScale.DeploymentInstaller.Provider05ChannelProvider.Strategies.ManifestStrategy09",
+      "action": "archive",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "provider-05-channel-provider-06-010",
+      "handler": "SyntheticScale.DeploymentInstaller.Provider05ChannelProvider.Services.LayoutService10",
+      "strategy": "SyntheticScale.DeploymentInstaller.Provider05ChannelProvider.Strategies.LayoutStrategy10",
+      "action": "package",
+      "priority": 4,
+      "enabled": false
+    },
+    {
+      "id": "provider-05-channel-provider-06-011",
+      "handler": "SyntheticScale.DeploymentInstaller.Provider05ChannelProvider.Services.BootstrapService11",
+      "strategy": "SyntheticScale.DeploymentInstaller.Provider05ChannelProvider.Strategies.BootstrapStrategy11",
+      "action": "repair",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "provider-05-channel-provider-06-012",
+      "handler": "SyntheticScale.DeploymentInstaller.Provider05ChannelProvider.Services.MigrationService12",
+      "strategy": "SyntheticScale.DeploymentInstaller.Provider05ChannelProvider.Strategies.MigrationStrategy12",
+      "action": "stage",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "provider-05-channel-provider-06-013",
+      "handler": "SyntheticScale.DeploymentInstaller.Provider05ChannelProvider.Services.FeedService13",
+      "strategy": "SyntheticScale.DeploymentInstaller.Provider05ChannelProvider.Strategies.FeedStrategy13",
+      "action": "bootstrap",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "provider-05-channel-provider-06-014",
+      "handler": "SyntheticScale.DeploymentInstaller.Provider05ChannelProvider.Services.ChannelService14",
+      "strategy": "SyntheticScale.DeploymentInstaller.Provider05ChannelProvider.Strategies.ChannelStrategy14",
+      "action": "mirror",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "provider-05-channel-provider-06-015",
+      "handler": "SyntheticScale.DeploymentInstaller.Provider05ChannelProvider.Services.ManifestService15",
+      "strategy": "SyntheticScale.DeploymentInstaller.Provider05ChannelProvider.Strategies.ManifestStrategy15",
+      "action": "archive",
+      "priority": 2,
+      "enabled": false
+    },
+    {
+      "id": "provider-05-channel-provider-06-016",
+      "handler": "SyntheticScale.DeploymentInstaller.Provider05ChannelProvider.Services.LayoutService16",
+      "strategy": "SyntheticScale.DeploymentInstaller.Provider05ChannelProvider.Strategies.LayoutStrategy16",
+      "action": "package",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "provider-05-channel-provider-06-017",
+      "handler": "SyntheticScale.DeploymentInstaller.Provider05ChannelProvider.Services.BootstrapService17",
+      "strategy": "SyntheticScale.DeploymentInstaller.Provider05ChannelProvider.Strategies.BootstrapStrategy17",
+      "action": "repair",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "provider-05-channel-provider-06-018",
+      "handler": "SyntheticScale.DeploymentInstaller.Provider05ChannelProvider.Services.MigrationService18",
+      "strategy": "SyntheticScale.DeploymentInstaller.Provider05ChannelProvider.Strategies.MigrationStrategy18",
+      "action": "stage",
+      "priority": 5,
+      "enabled": true
+    }
+  ]
+}

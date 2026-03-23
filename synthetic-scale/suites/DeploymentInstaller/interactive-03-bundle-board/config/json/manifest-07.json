@@ -1,0 +1,117 @@
+{
+  "packId": "interactive-03-bundle-board",
+  "rules": [
+    {
+      "id": "interactive-03-bundle-board-07-000",
+      "handler": "SyntheticScale.DeploymentInstaller.Interactive03BundleBoard.Services.UpgradeService00",
+      "strategy": "SyntheticScale.DeploymentInstaller.Interactive03BundleBoard.Strategies.UpgradeStrategy00",
+      "action": "upgrade",
+      "priority": 1,
+      "enabled": false
+    },
+    {
+      "id": "interactive-03-bundle-board-07-001",
+      "handler": "SyntheticScale.DeploymentInstaller.Interactive03BundleBoard.Services.BundleService01",
+      "strategy": "SyntheticScale.DeploymentInstaller.Interactive03BundleBoard.Strategies.BundleStrategy01",
+      "action": "bundle",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "interactive-03-bundle-board-07-002",
+      "handler": "SyntheticScale.DeploymentInstaller.Interactive03BundleBoard.Services.MigrationService02",
+      "strategy": "SyntheticScale.DeploymentInstaller.Interactive03BundleBoard.Strategies.MigrationStrategy02",
+      "action": "stage",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "interactive-03-bundle-board-07-003",
+      "handler": "SyntheticScale.DeploymentInstaller.Interactive03BundleBoard.Services.FeedService03",
+      "strategy": "SyntheticScale.DeploymentInstaller.Interactive03BundleBoard.Strategies.FeedStrategy03",
+      "action": "bootstrap",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "interactive-03-bundle-board-07-004",
+      "handler": "SyntheticScale.DeploymentInstaller.Interactive03BundleBoard.Services.ChannelService04",
+      "strategy": "SyntheticScale.DeploymentInstaller.Interactive03BundleBoard.Strategies.ChannelStrategy04",
+      "action": "mirror",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "interactive-03-bundle-board-07-005",
+      "handler": "SyntheticScale.DeploymentInstaller.Interactive03BundleBoard.Services.ManifestService05",
+      "strategy": "SyntheticScale.DeploymentInstaller.Interactive03BundleBoard.Strategies.ManifestStrategy05",
+      "action": "archive",
+      "priority": 6,
+      "enabled": false
+    },
+    {
+      "id": "interactive-03-bundle-board-07-006",
+      "handler": "SyntheticScale.DeploymentInstaller.Interactive03BundleBoard.Services.UpgradeService06",
+      "strategy": "SyntheticScale.DeploymentInstaller.Interactive03BundleBoard.Strategies.UpgradeStrategy06",
+      "action": "upgrade",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "interactive-03-bundle-board-07-007",
+      "handler": "SyntheticScale.DeploymentInstaller.Interactive03BundleBoard.Services.BundleService07",
+      "strategy": "SyntheticScale.DeploymentInstaller.Interactive03BundleBoard.Strategies.BundleStrategy07",
+      "action": "bundle",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "interactive-03-bundle-board-07-008",
+      "handler": "SyntheticScale.DeploymentInstaller.Interactive03BundleBoard.Services.MigrationService08",
+      "strategy": "SyntheticScale.DeploymentInstaller.Interactive03BundleBoard.Strategies.MigrationStrategy08",
+      "action": "stage",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "interactive-03-bundle-board-07-009",
+      "handler": "SyntheticScale.DeploymentInstaller.Interactive03BundleBoard.Services.FeedService09",
+      "strategy": "SyntheticScale.DeploymentInstaller.Interactive03BundleBoard.Strategies.FeedStrategy09",
+      "action": "bootstrap",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "interactive-03-bundle-board-07-010",
+      "handler": "SyntheticScale.DeploymentInstaller.Interactive03BundleBoard.Services.ChannelService10",
+      "strategy": "SyntheticScale.DeploymentInstaller.Interactive03BundleBoard.Strategies.ChannelStrategy10",
+      "action": "mirror",
+      "priority": 4,
+      "enabled": false
+    },
+    {
+      "id": "interactive-03-bundle-board-07-011",
+      "handler": "SyntheticScale.DeploymentInstaller.Interactive03BundleBoard.Services.ManifestService11",
+      "strategy": "SyntheticScale.DeploymentInstaller.Interactive03BundleBoard.Strategies.ManifestStrategy11",
+      "action": "archive",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "interactive-03-bundle-board-07-012",
+      "handler": "SyntheticScale.DeploymentInstaller.Interactive03BundleBoard.Services.UpgradeService12",
+      "strategy": "SyntheticScale.DeploymentInstaller.Interactive03BundleBoard.Strategies.UpgradeStrategy12",
+      "action": "upgrade",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "interactive-03-bundle-board-07-013",
+      "handler": "SyntheticScale.DeploymentInstaller.Interactive03BundleBoard.Services.BundleService13",
+      "strategy": "SyntheticScale.DeploymentInstaller.Interactive03BundleBoard.Strategies.BundleStrategy13",
+      "action": "bundle",
+      "priority": 7,
+      "enabled": true
+    }
+  ]
+}

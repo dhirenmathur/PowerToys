@@ -1,0 +1,88 @@
+CREATE TABLE IF NOT EXISTS pack_interactive_03_bundle_board_01 (
+    id INTEGER PRIMARY KEY,
+    pack_id TEXT NOT NULL,
+    noun TEXT NOT NULL,
+    verb TEXT NOT NULL,
+    weight INTEGER NOT NULL
+);
+
+INSERT INTO pack_interactive_03_bundle_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-bundle-board', 'upgrade', 'upgrade', 1);
+INSERT INTO pack_interactive_03_bundle_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-bundle-board', 'bundle', 'bundle', 2);
+INSERT INTO pack_interactive_03_bundle_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-bundle-board', 'migration', 'stage', 3);
+INSERT INTO pack_interactive_03_bundle_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-bundle-board', 'feed', 'bootstrap', 4);
+INSERT INTO pack_interactive_03_bundle_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-bundle-board', 'channel', 'mirror', 5);
+INSERT INTO pack_interactive_03_bundle_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-bundle-board', 'manifest', 'archive', 6);
+INSERT INTO pack_interactive_03_bundle_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-bundle-board', 'upgrade', 'upgrade', 7);
+INSERT INTO pack_interactive_03_bundle_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-bundle-board', 'bundle', 'bundle', 8);
+INSERT INTO pack_interactive_03_bundle_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-bundle-board', 'migration', 'stage', 9);
+INSERT INTO pack_interactive_03_bundle_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-bundle-board', 'feed', 'bootstrap', 10);
+INSERT INTO pack_interactive_03_bundle_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-bundle-board', 'channel', 'mirror', 11);
+INSERT INTO pack_interactive_03_bundle_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-bundle-board', 'manifest', 'archive', 12);
+INSERT INTO pack_interactive_03_bundle_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-bundle-board', 'upgrade', 'upgrade', 13);
+INSERT INTO pack_interactive_03_bundle_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-bundle-board', 'bundle', 'bundle', 14);
+INSERT INTO pack_interactive_03_bundle_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-bundle-board', 'migration', 'stage', 15);
+INSERT INTO pack_interactive_03_bundle_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-bundle-board', 'feed', 'bootstrap', 16);
+INSERT INTO pack_interactive_03_bundle_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-bundle-board', 'channel', 'mirror', 17);
+INSERT INTO pack_interactive_03_bundle_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-bundle-board', 'manifest', 'archive', 1);
+INSERT INTO pack_interactive_03_bundle_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-bundle-board', 'upgrade', 'upgrade', 2);
+INSERT INTO pack_interactive_03_bundle_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-bundle-board', 'bundle', 'bundle', 3);
+INSERT INTO pack_interactive_03_bundle_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-bundle-board', 'migration', 'stage', 4);
+INSERT INTO pack_interactive_03_bundle_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-bundle-board', 'feed', 'bootstrap', 5);
+INSERT INTO pack_interactive_03_bundle_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-bundle-board', 'channel', 'mirror', 6);
+INSERT INTO pack_interactive_03_bundle_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-bundle-board', 'manifest', 'archive', 7);
+INSERT INTO pack_interactive_03_bundle_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-bundle-board', 'upgrade', 'upgrade', 8);
+INSERT INTO pack_interactive_03_bundle_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-bundle-board', 'bundle', 'bundle', 9);
+INSERT INTO pack_interactive_03_bundle_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-bundle-board', 'migration', 'stage', 10);
+INSERT INTO pack_interactive_03_bundle_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-bundle-board', 'feed', 'bootstrap', 11);
+INSERT INTO pack_interactive_03_bundle_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-bundle-board', 'channel', 'mirror', 12);
+INSERT INTO pack_interactive_03_bundle_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-bundle-board', 'manifest', 'archive', 13);
+INSERT INTO pack_interactive_03_bundle_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-bundle-board', 'upgrade', 'upgrade', 14);
+INSERT INTO pack_interactive_03_bundle_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-bundle-board', 'bundle', 'bundle', 15);
+INSERT INTO pack_interactive_03_bundle_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-bundle-board', 'migration', 'stage', 16);
+INSERT INTO pack_interactive_03_bundle_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-bundle-board', 'feed', 'bootstrap', 17);
+INSERT INTO pack_interactive_03_bundle_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-bundle-board', 'channel', 'mirror', 1);
+INSERT INTO pack_interactive_03_bundle_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-bundle-board', 'manifest', 'archive', 2);
+INSERT INTO pack_interactive_03_bundle_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-bundle-board', 'upgrade', 'upgrade', 3);
+INSERT INTO pack_interactive_03_bundle_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-bundle-board', 'bundle', 'bundle', 4);
+INSERT INTO pack_interactive_03_bundle_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-bundle-board', 'migration', 'stage', 5);
+INSERT INTO pack_interactive_03_bundle_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-bundle-board', 'feed', 'bootstrap', 6);
+INSERT INTO pack_interactive_03_bundle_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-bundle-board', 'channel', 'mirror', 7);
+INSERT INTO pack_interactive_03_bundle_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-bundle-board', 'manifest', 'archive', 8);
+INSERT INTO pack_interactive_03_bundle_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-bundle-board', 'upgrade', 'upgrade', 9);
+INSERT INTO pack_interactive_03_bundle_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-bundle-board', 'bundle', 'bundle', 10);
+INSERT INTO pack_interactive_03_bundle_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-bundle-board', 'migration', 'stage', 11);
+INSERT INTO pack_interactive_03_bundle_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-bundle-board', 'feed', 'bootstrap', 12);
+INSERT INTO pack_interactive_03_bundle_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-bundle-board', 'channel', 'mirror', 13);
+INSERT INTO pack_interactive_03_bundle_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-bundle-board', 'manifest', 'archive', 14);
+INSERT INTO pack_interactive_03_bundle_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-bundle-board', 'upgrade', 'upgrade', 15);
+INSERT INTO pack_interactive_03_bundle_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-bundle-board', 'bundle', 'bundle', 16);
+INSERT INTO pack_interactive_03_bundle_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-bundle-board', 'migration', 'stage', 17);
+INSERT INTO pack_interactive_03_bundle_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-bundle-board', 'feed', 'bootstrap', 1);
+INSERT INTO pack_interactive_03_bundle_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-bundle-board', 'channel', 'mirror', 2);
+INSERT INTO pack_interactive_03_bundle_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-bundle-board', 'manifest', 'archive', 3);
+INSERT INTO pack_interactive_03_bundle_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-bundle-board', 'upgrade', 'upgrade', 4);
+INSERT INTO pack_interactive_03_bundle_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-bundle-board', 'bundle', 'bundle', 5);
+INSERT INTO pack_interactive_03_bundle_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-bundle-board', 'migration', 'stage', 6);
+INSERT INTO pack_interactive_03_bundle_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-bundle-board', 'feed', 'bootstrap', 7);
+INSERT INTO pack_interactive_03_bundle_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-bundle-board', 'channel', 'mirror', 8);
+INSERT INTO pack_interactive_03_bundle_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-bundle-board', 'manifest', 'archive', 9);
+INSERT INTO pack_interactive_03_bundle_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-bundle-board', 'upgrade', 'upgrade', 10);
+INSERT INTO pack_interactive_03_bundle_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-bundle-board', 'bundle', 'bundle', 11);
+INSERT INTO pack_interactive_03_bundle_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-bundle-board', 'migration', 'stage', 12);
+INSERT INTO pack_interactive_03_bundle_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-bundle-board', 'feed', 'bootstrap', 13);
+INSERT INTO pack_interactive_03_bundle_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-bundle-board', 'channel', 'mirror', 14);
+INSERT INTO pack_interactive_03_bundle_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-bundle-board', 'manifest', 'archive', 15);
+INSERT INTO pack_interactive_03_bundle_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-bundle-board', 'upgrade', 'upgrade', 16);
+INSERT INTO pack_interactive_03_bundle_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-bundle-board', 'bundle', 'bundle', 17);
+INSERT INTO pack_interactive_03_bundle_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-bundle-board', 'migration', 'stage', 1);
+INSERT INTO pack_interactive_03_bundle_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-bundle-board', 'feed', 'bootstrap', 2);
+INSERT INTO pack_interactive_03_bundle_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-bundle-board', 'channel', 'mirror', 3);
+INSERT INTO pack_interactive_03_bundle_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-bundle-board', 'manifest', 'archive', 4);
+INSERT INTO pack_interactive_03_bundle_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-bundle-board', 'upgrade', 'upgrade', 5);
+INSERT INTO pack_interactive_03_bundle_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-bundle-board', 'bundle', 'bundle', 6);
+INSERT INTO pack_interactive_03_bundle_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-bundle-board', 'migration', 'stage', 7);
+INSERT INTO pack_interactive_03_bundle_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-bundle-board', 'feed', 'bootstrap', 8);
+INSERT INTO pack_interactive_03_bundle_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-bundle-board', 'channel', 'mirror', 9);
+INSERT INTO pack_interactive_03_bundle_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-bundle-board', 'manifest', 'archive', 10);
+INSERT INTO pack_interactive_03_bundle_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-bundle-board', 'upgrade', 'upgrade', 11);
+INSERT INTO pack_interactive_03_bundle_board_01 (pack_id, noun, verb, weight) VALUES ('interactive-03-bundle-board', 'bundle', 'bundle', 12);

@@ -1,0 +1,88 @@
+CREATE TABLE IF NOT EXISTS pack_interactive_05_bootstrap_explorer_02 (
+    id INTEGER PRIMARY KEY,
+    pack_id TEXT NOT NULL,
+    noun TEXT NOT NULL,
+    verb TEXT NOT NULL,
+    weight INTEGER NOT NULL
+);
+
+INSERT INTO pack_interactive_05_bootstrap_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-bootstrap-explorer', 'migration', 'stage', 1);
+INSERT INTO pack_interactive_05_bootstrap_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-bootstrap-explorer', 'feed', 'bootstrap', 2);
+INSERT INTO pack_interactive_05_bootstrap_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-bootstrap-explorer', 'channel', 'mirror', 3);
+INSERT INTO pack_interactive_05_bootstrap_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-bootstrap-explorer', 'manifest', 'archive', 4);
+INSERT INTO pack_interactive_05_bootstrap_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-bootstrap-explorer', 'layout', 'package', 5);
+INSERT INTO pack_interactive_05_bootstrap_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-bootstrap-explorer', 'bootstrap', 'repair', 6);
+INSERT INTO pack_interactive_05_bootstrap_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-bootstrap-explorer', 'migration', 'stage', 7);
+INSERT INTO pack_interactive_05_bootstrap_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-bootstrap-explorer', 'feed', 'bootstrap', 8);
+INSERT INTO pack_interactive_05_bootstrap_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-bootstrap-explorer', 'channel', 'mirror', 9);
+INSERT INTO pack_interactive_05_bootstrap_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-bootstrap-explorer', 'manifest', 'archive', 10);
+INSERT INTO pack_interactive_05_bootstrap_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-bootstrap-explorer', 'layout', 'package', 11);
+INSERT INTO pack_interactive_05_bootstrap_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-bootstrap-explorer', 'bootstrap', 'repair', 12);
+INSERT INTO pack_interactive_05_bootstrap_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-bootstrap-explorer', 'migration', 'stage', 13);
+INSERT INTO pack_interactive_05_bootstrap_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-bootstrap-explorer', 'feed', 'bootstrap', 14);
+INSERT INTO pack_interactive_05_bootstrap_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-bootstrap-explorer', 'channel', 'mirror', 15);
+INSERT INTO pack_interactive_05_bootstrap_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-bootstrap-explorer', 'manifest', 'archive', 16);
+INSERT INTO pack_interactive_05_bootstrap_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-bootstrap-explorer', 'layout', 'package', 17);
+INSERT INTO pack_interactive_05_bootstrap_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-bootstrap-explorer', 'bootstrap', 'repair', 1);
+INSERT INTO pack_interactive_05_bootstrap_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-bootstrap-explorer', 'migration', 'stage', 2);
+INSERT INTO pack_interactive_05_bootstrap_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-bootstrap-explorer', 'feed', 'bootstrap', 3);
+INSERT INTO pack_interactive_05_bootstrap_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-bootstrap-explorer', 'channel', 'mirror', 4);
+INSERT INTO pack_interactive_05_bootstrap_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-bootstrap-explorer', 'manifest', 'archive', 5);
+INSERT INTO pack_interactive_05_bootstrap_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-bootstrap-explorer', 'layout', 'package', 6);
+INSERT INTO pack_interactive_05_bootstrap_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-bootstrap-explorer', 'bootstrap', 'repair', 7);
+INSERT INTO pack_interactive_05_bootstrap_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-bootstrap-explorer', 'migration', 'stage', 8);
+INSERT INTO pack_interactive_05_bootstrap_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-bootstrap-explorer', 'feed', 'bootstrap', 9);
+INSERT INTO pack_interactive_05_bootstrap_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-bootstrap-explorer', 'channel', 'mirror', 10);
+INSERT INTO pack_interactive_05_bootstrap_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-bootstrap-explorer', 'manifest', 'archive', 11);
+INSERT INTO pack_interactive_05_bootstrap_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-bootstrap-explorer', 'layout', 'package', 12);
+INSERT INTO pack_interactive_05_bootstrap_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-bootstrap-explorer', 'bootstrap', 'repair', 13);
+INSERT INTO pack_interactive_05_bootstrap_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-bootstrap-explorer', 'migration', 'stage', 14);
+INSERT INTO pack_interactive_05_bootstrap_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-bootstrap-explorer', 'feed', 'bootstrap', 15);
+INSERT INTO pack_interactive_05_bootstrap_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-bootstrap-explorer', 'channel', 'mirror', 16);
+INSERT INTO pack_interactive_05_bootstrap_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-bootstrap-explorer', 'manifest', 'archive', 17);
+INSERT INTO pack_interactive_05_bootstrap_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-bootstrap-explorer', 'layout', 'package', 1);
+INSERT INTO pack_interactive_05_bootstrap_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-bootstrap-explorer', 'bootstrap', 'repair', 2);
+INSERT INTO pack_interactive_05_bootstrap_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-bootstrap-explorer', 'migration', 'stage', 3);
+INSERT INTO pack_interactive_05_bootstrap_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-bootstrap-explorer', 'feed', 'bootstrap', 4);
+INSERT INTO pack_interactive_05_bootstrap_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-bootstrap-explorer', 'channel', 'mirror', 5);
+INSERT INTO pack_interactive_05_bootstrap_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-bootstrap-explorer', 'manifest', 'archive', 6);
+INSERT INTO pack_interactive_05_bootstrap_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-bootstrap-explorer', 'layout', 'package', 7);
+INSERT INTO pack_interactive_05_bootstrap_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-bootstrap-explorer', 'bootstrap', 'repair', 8);
+INSERT INTO pack_interactive_05_bootstrap_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-bootstrap-explorer', 'migration', 'stage', 9);
+INSERT INTO pack_interactive_05_bootstrap_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-bootstrap-explorer', 'feed', 'bootstrap', 10);
+INSERT INTO pack_interactive_05_bootstrap_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-bootstrap-explorer', 'channel', 'mirror', 11);
+INSERT INTO pack_interactive_05_bootstrap_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-bootstrap-explorer', 'manifest', 'archive', 12);
+INSERT INTO pack_interactive_05_bootstrap_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-bootstrap-explorer', 'layout', 'package', 13);
+INSERT INTO pack_interactive_05_bootstrap_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-bootstrap-explorer', 'bootstrap', 'repair', 14);
+INSERT INTO pack_interactive_05_bootstrap_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-bootstrap-explorer', 'migration', 'stage', 15);
+INSERT INTO pack_interactive_05_bootstrap_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-bootstrap-explorer', 'feed', 'bootstrap', 16);
+INSERT INTO pack_interactive_05_bootstrap_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-bootstrap-explorer', 'channel', 'mirror', 17);
+INSERT INTO pack_interactive_05_bootstrap_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-bootstrap-explorer', 'manifest', 'archive', 1);
+INSERT INTO pack_interactive_05_bootstrap_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-bootstrap-explorer', 'layout', 'package', 2);
+INSERT INTO pack_interactive_05_bootstrap_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-bootstrap-explorer', 'bootstrap', 'repair', 3);
+INSERT INTO pack_interactive_05_bootstrap_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-bootstrap-explorer', 'migration', 'stage', 4);
+INSERT INTO pack_interactive_05_bootstrap_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-bootstrap-explorer', 'feed', 'bootstrap', 5);
+INSERT INTO pack_interactive_05_bootstrap_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-bootstrap-explorer', 'channel', 'mirror', 6);
+INSERT INTO pack_interactive_05_bootstrap_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-bootstrap-explorer', 'manifest', 'archive', 7);
+INSERT INTO pack_interactive_05_bootstrap_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-bootstrap-explorer', 'layout', 'package', 8);
+INSERT INTO pack_interactive_05_bootstrap_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-bootstrap-explorer', 'bootstrap', 'repair', 9);
+INSERT INTO pack_interactive_05_bootstrap_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-bootstrap-explorer', 'migration', 'stage', 10);
+INSERT INTO pack_interactive_05_bootstrap_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-bootstrap-explorer', 'feed', 'bootstrap', 11);
+INSERT INTO pack_interactive_05_bootstrap_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-bootstrap-explorer', 'channel', 'mirror', 12);
+INSERT INTO pack_interactive_05_bootstrap_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-bootstrap-explorer', 'manifest', 'archive', 13);
+INSERT INTO pack_interactive_05_bootstrap_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-bootstrap-explorer', 'layout', 'package', 14);
+INSERT INTO pack_interactive_05_bootstrap_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-bootstrap-explorer', 'bootstrap', 'repair', 15);
+INSERT INTO pack_interactive_05_bootstrap_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-bootstrap-explorer', 'migration', 'stage', 16);
+INSERT INTO pack_interactive_05_bootstrap_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-bootstrap-explorer', 'feed', 'bootstrap', 17);
+INSERT INTO pack_interactive_05_bootstrap_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-bootstrap-explorer', 'channel', 'mirror', 1);
+INSERT INTO pack_interactive_05_bootstrap_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-bootstrap-explorer', 'manifest', 'archive', 2);
+INSERT INTO pack_interactive_05_bootstrap_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-bootstrap-explorer', 'layout', 'package', 3);
+INSERT INTO pack_interactive_05_bootstrap_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-bootstrap-explorer', 'bootstrap', 'repair', 4);
+INSERT INTO pack_interactive_05_bootstrap_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-bootstrap-explorer', 'migration', 'stage', 5);
+INSERT INTO pack_interactive_05_bootstrap_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-bootstrap-explorer', 'feed', 'bootstrap', 6);
+INSERT INTO pack_interactive_05_bootstrap_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-bootstrap-explorer', 'channel', 'mirror', 7);
+INSERT INTO pack_interactive_05_bootstrap_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-bootstrap-explorer', 'manifest', 'archive', 8);
+INSERT INTO pack_interactive_05_bootstrap_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-bootstrap-explorer', 'layout', 'package', 9);
+INSERT INTO pack_interactive_05_bootstrap_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-bootstrap-explorer', 'bootstrap', 'repair', 10);
+INSERT INTO pack_interactive_05_bootstrap_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-bootstrap-explorer', 'migration', 'stage', 11);
+INSERT INTO pack_interactive_05_bootstrap_explorer_02 (pack_id, noun, verb, weight) VALUES ('interactive-05-bootstrap-explorer', 'feed', 'bootstrap', 12);

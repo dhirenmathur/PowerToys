@@ -1,0 +1,88 @@
+CREATE TABLE IF NOT EXISTS pack_interactive_02_upgrade_console_02 (
+    id INTEGER PRIMARY KEY,
+    pack_id TEXT NOT NULL,
+    noun TEXT NOT NULL,
+    verb TEXT NOT NULL,
+    weight INTEGER NOT NULL
+);
+
+INSERT INTO pack_interactive_02_upgrade_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-upgrade-console', 'package', 'repair', 1);
+INSERT INTO pack_interactive_02_upgrade_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-upgrade-console', 'upgrade', 'upgrade', 2);
+INSERT INTO pack_interactive_02_upgrade_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-upgrade-console', 'bundle', 'bundle', 3);
+INSERT INTO pack_interactive_02_upgrade_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-upgrade-console', 'migration', 'stage', 4);
+INSERT INTO pack_interactive_02_upgrade_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-upgrade-console', 'feed', 'bootstrap', 5);
+INSERT INTO pack_interactive_02_upgrade_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-upgrade-console', 'channel', 'mirror', 6);
+INSERT INTO pack_interactive_02_upgrade_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-upgrade-console', 'package', 'repair', 7);
+INSERT INTO pack_interactive_02_upgrade_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-upgrade-console', 'upgrade', 'upgrade', 8);
+INSERT INTO pack_interactive_02_upgrade_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-upgrade-console', 'bundle', 'bundle', 9);
+INSERT INTO pack_interactive_02_upgrade_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-upgrade-console', 'migration', 'stage', 10);
+INSERT INTO pack_interactive_02_upgrade_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-upgrade-console', 'feed', 'bootstrap', 11);
+INSERT INTO pack_interactive_02_upgrade_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-upgrade-console', 'channel', 'mirror', 12);
+INSERT INTO pack_interactive_02_upgrade_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-upgrade-console', 'package', 'repair', 13);
+INSERT INTO pack_interactive_02_upgrade_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-upgrade-console', 'upgrade', 'upgrade', 14);
+INSERT INTO pack_interactive_02_upgrade_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-upgrade-console', 'bundle', 'bundle', 15);
+INSERT INTO pack_interactive_02_upgrade_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-upgrade-console', 'migration', 'stage', 16);
+INSERT INTO pack_interactive_02_upgrade_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-upgrade-console', 'feed', 'bootstrap', 17);
+INSERT INTO pack_interactive_02_upgrade_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-upgrade-console', 'channel', 'mirror', 1);
+INSERT INTO pack_interactive_02_upgrade_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-upgrade-console', 'package', 'repair', 2);
+INSERT INTO pack_interactive_02_upgrade_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-upgrade-console', 'upgrade', 'upgrade', 3);
+INSERT INTO pack_interactive_02_upgrade_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-upgrade-console', 'bundle', 'bundle', 4);
+INSERT INTO pack_interactive_02_upgrade_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-upgrade-console', 'migration', 'stage', 5);
+INSERT INTO pack_interactive_02_upgrade_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-upgrade-console', 'feed', 'bootstrap', 6);
+INSERT INTO pack_interactive_02_upgrade_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-upgrade-console', 'channel', 'mirror', 7);
+INSERT INTO pack_interactive_02_upgrade_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-upgrade-console', 'package', 'repair', 8);
+INSERT INTO pack_interactive_02_upgrade_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-upgrade-console', 'upgrade', 'upgrade', 9);
+INSERT INTO pack_interactive_02_upgrade_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-upgrade-console', 'bundle', 'bundle', 10);
+INSERT INTO pack_interactive_02_upgrade_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-upgrade-console', 'migration', 'stage', 11);
+INSERT INTO pack_interactive_02_upgrade_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-upgrade-console', 'feed', 'bootstrap', 12);
+INSERT INTO pack_interactive_02_upgrade_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-upgrade-console', 'channel', 'mirror', 13);
+INSERT INTO pack_interactive_02_upgrade_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-upgrade-console', 'package', 'repair', 14);
+INSERT INTO pack_interactive_02_upgrade_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-upgrade-console', 'upgrade', 'upgrade', 15);
+INSERT INTO pack_interactive_02_upgrade_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-upgrade-console', 'bundle', 'bundle', 16);
+INSERT INTO pack_interactive_02_upgrade_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-upgrade-console', 'migration', 'stage', 17);
+INSERT INTO pack_interactive_02_upgrade_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-upgrade-console', 'feed', 'bootstrap', 1);
+INSERT INTO pack_interactive_02_upgrade_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-upgrade-console', 'channel', 'mirror', 2);
+INSERT INTO pack_interactive_02_upgrade_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-upgrade-console', 'package', 'repair', 3);
+INSERT INTO pack_interactive_02_upgrade_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-upgrade-console', 'upgrade', 'upgrade', 4);
+INSERT INTO pack_interactive_02_upgrade_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-upgrade-console', 'bundle', 'bundle', 5);
+INSERT INTO pack_interactive_02_upgrade_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-upgrade-console', 'migration', 'stage', 6);
+INSERT INTO pack_interactive_02_upgrade_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-upgrade-console', 'feed', 'bootstrap', 7);
+INSERT INTO pack_interactive_02_upgrade_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-upgrade-console', 'channel', 'mirror', 8);
+INSERT INTO pack_interactive_02_upgrade_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-upgrade-console', 'package', 'repair', 9);
+INSERT INTO pack_interactive_02_upgrade_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-upgrade-console', 'upgrade', 'upgrade', 10);
+INSERT INTO pack_interactive_02_upgrade_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-upgrade-console', 'bundle', 'bundle', 11);
+INSERT INTO pack_interactive_02_upgrade_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-upgrade-console', 'migration', 'stage', 12);
+INSERT INTO pack_interactive_02_upgrade_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-upgrade-console', 'feed', 'bootstrap', 13);
+INSERT INTO pack_interactive_02_upgrade_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-upgrade-console', 'channel', 'mirror', 14);
+INSERT INTO pack_interactive_02_upgrade_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-upgrade-console', 'package', 'repair', 15);
+INSERT INTO pack_interactive_02_upgrade_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-upgrade-console', 'upgrade', 'upgrade', 16);
+INSERT INTO pack_interactive_02_upgrade_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-upgrade-console', 'bundle', 'bundle', 17);
+INSERT INTO pack_interactive_02_upgrade_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-upgrade-console', 'migration', 'stage', 1);
+INSERT INTO pack_interactive_02_upgrade_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-upgrade-console', 'feed', 'bootstrap', 2);
+INSERT INTO pack_interactive_02_upgrade_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-upgrade-console', 'channel', 'mirror', 3);
+INSERT INTO pack_interactive_02_upgrade_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-upgrade-console', 'package', 'repair', 4);
+INSERT INTO pack_interactive_02_upgrade_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-upgrade-console', 'upgrade', 'upgrade', 5);
+INSERT INTO pack_interactive_02_upgrade_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-upgrade-console', 'bundle', 'bundle', 6);
+INSERT INTO pack_interactive_02_upgrade_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-upgrade-console', 'migration', 'stage', 7);
+INSERT INTO pack_interactive_02_upgrade_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-upgrade-console', 'feed', 'bootstrap', 8);
+INSERT INTO pack_interactive_02_upgrade_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-upgrade-console', 'channel', 'mirror', 9);
+INSERT INTO pack_interactive_02_upgrade_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-upgrade-console', 'package', 'repair', 10);
+INSERT INTO pack_interactive_02_upgrade_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-upgrade-console', 'upgrade', 'upgrade', 11);
+INSERT INTO pack_interactive_02_upgrade_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-upgrade-console', 'bundle', 'bundle', 12);
+INSERT INTO pack_interactive_02_upgrade_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-upgrade-console', 'migration', 'stage', 13);
+INSERT INTO pack_interactive_02_upgrade_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-upgrade-console', 'feed', 'bootstrap', 14);
+INSERT INTO pack_interactive_02_upgrade_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-upgrade-console', 'channel', 'mirror', 15);
+INSERT INTO pack_interactive_02_upgrade_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-upgrade-console', 'package', 'repair', 16);
+INSERT INTO pack_interactive_02_upgrade_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-upgrade-console', 'upgrade', 'upgrade', 17);
+INSERT INTO pack_interactive_02_upgrade_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-upgrade-console', 'bundle', 'bundle', 1);
+INSERT INTO pack_interactive_02_upgrade_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-upgrade-console', 'migration', 'stage', 2);
+INSERT INTO pack_interactive_02_upgrade_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-upgrade-console', 'feed', 'bootstrap', 3);
+INSERT INTO pack_interactive_02_upgrade_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-upgrade-console', 'channel', 'mirror', 4);
+INSERT INTO pack_interactive_02_upgrade_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-upgrade-console', 'package', 'repair', 5);
+INSERT INTO pack_interactive_02_upgrade_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-upgrade-console', 'upgrade', 'upgrade', 6);
+INSERT INTO pack_interactive_02_upgrade_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-upgrade-console', 'bundle', 'bundle', 7);
+INSERT INTO pack_interactive_02_upgrade_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-upgrade-console', 'migration', 'stage', 8);
+INSERT INTO pack_interactive_02_upgrade_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-upgrade-console', 'feed', 'bootstrap', 9);
+INSERT INTO pack_interactive_02_upgrade_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-upgrade-console', 'channel', 'mirror', 10);
+INSERT INTO pack_interactive_02_upgrade_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-upgrade-console', 'package', 'repair', 11);
+INSERT INTO pack_interactive_02_upgrade_console_02 (pack_id, noun, verb, weight) VALUES ('interactive-02-upgrade-console', 'upgrade', 'upgrade', 12);

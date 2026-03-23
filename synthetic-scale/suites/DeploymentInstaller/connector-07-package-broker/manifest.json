@@ -1,0 +1,119 @@
+{
+  "contract": "PackManifest",
+  "schemaVersion": "1.0",
+  "suite": "DeploymentInstaller",
+  "packId": "connector-07-package-broker",
+  "displayName": "Connector 07 Package Broker",
+  "description": "Connector 07 Package Broker handles packaging, upgrade flows, installers, migration scripts, and distribution layouts flows centered on channel, manifest, layout.",
+  "archetype": "ConnectorPack",
+  "integrationMode": "isolated",
+  "sizeBudget": {
+    "targetFiles": 260,
+    "targetLines": 120000
+  },
+  "domainNouns": [
+    "Channel",
+    "Manifest",
+    "Layout",
+    "Bootstrap",
+    "Repair",
+    "Archive"
+  ],
+  "behaviors": [
+    "mirror",
+    "archive",
+    "package",
+    "repair",
+    "upgrade",
+    "bundle"
+  ],
+  "inheritanceTree": {
+    "csharp": [
+      "PackAgentBase<TContext, TResult>",
+      "ExecutionCoordinatorBase",
+      "PipelineStrategyBase<TState>"
+    ],
+    "native": [
+      "pack_runtime_state",
+      "pack_provider_vtable",
+      "pack_module_adapter"
+    ]
+  },
+  "settings": [
+    {
+      "name": "channelPolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how channel data is processed during mirror flows."
+    },
+    {
+      "name": "manifestPolicy",
+      "type": "int",
+      "default": 13,
+      "description": "Controls how manifest data is processed during archive flows."
+    },
+    {
+      "name": "layoutPolicy",
+      "type": "string",
+      "default": "layout",
+      "description": "Controls how layout data is processed during package flows."
+    },
+    {
+      "name": "bootstrapPolicy",
+      "type": "enum",
+      "default": "BootstrapMode",
+      "description": "Controls how bootstrap data is processed during repair flows."
+    },
+    {
+      "name": "repairPolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how repair data is processed during upgrade flows."
+    },
+    {
+      "name": "archivePolicy",
+      "type": "int",
+      "default": 17,
+      "description": "Controls how archive data is processed during bundle flows."
+    }
+  ],
+  "resources": [
+    "ChannelResource",
+    "ManifestResource",
+    "LayoutResource",
+    "BootstrapResource",
+    "RepairResource",
+    "ArchiveResource"
+  ],
+  "dependencies": [
+    "deploymentinstaller.shared.contracts",
+    "deploymentinstaller.shared.telemetry",
+    "connector-06-archive-extension"
+  ],
+  "tests": [
+    "Validate channel reconciliation under mirror flows",
+    "Validate manifest reconciliation under archive flows",
+    "Validate layout reconciliation under package flows",
+    "Validate bootstrap reconciliation under repair flows"
+  ],
+  "schemas": [
+    "ChannelSchema",
+    "ManifestSchema",
+    "LayoutSchema",
+    "BootstrapSchema"
+  ],
+  "generatedArtifacts": {
+    "expectedFiles": 260,
+    "targetLines": 120000,
+    "templateRef": "templates/ConnectorPack.template.json",
+    "graphStressors": [
+      "duplicate-type-names",
+      "partial-classes",
+      "generic-repositories",
+      "xaml-code-behind",
+      "com-style-idl",
+      "schema-to-code-links",
+      "test-production-mirror"
+    ]
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "contract": "PackManifest",
+  "schemaVersion": "1.0",
+  "suite": "DeploymentInstaller",
+  "packId": "toolchain-04-channel-toolkit",
+  "displayName": "Toolchain 04 Channel Toolkit",
+  "description": "Toolchain 04 Channel Toolkit handles packaging, upgrade flows, installers, migration scripts, and distribution layouts flows centered on bundle, migration, feed.",
+  "archetype": "ToolchainPack",
+  "integrationMode": "isolated",
+  "sizeBudget": {
+    "targetFiles": 320,
+    "targetLines": 150000
+  },
+  "domainNouns": [
+    "Bundle",
+    "Migration",
+    "Feed",
+    "Channel",
+    "Manifest",
+    "Layout"
+  ],
+  "behaviors": [
+    "bundle",
+    "stage",
+    "bootstrap",
+    "mirror",
+    "archive",
+    "package"
+  ],
+  "inheritanceTree": {
+    "csharp": [
+      "PackAgentBase<TContext, TResult>",
+      "ExecutionCoordinatorBase",
+      "PipelineStrategyBase<TState>"
+    ],
+    "native": [
+      "pack_runtime_state",
+      "pack_provider_vtable",
+      "pack_module_adapter"
+    ]
+  },
+  "settings": [
+    {
+      "name": "bundlePolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how bundle data is processed during bundle flows."
+    },
+    {
+      "name": "migrationPolicy",
+      "type": "int",
+      "default": 13,
+      "description": "Controls how migration data is processed during stage flows."
+    },
+    {
+      "name": "feedPolicy",
+      "type": "string",
+      "default": "feed",
+      "description": "Controls how feed data is processed during bootstrap flows."
+    },
+    {
+      "name": "channelPolicy",
+      "type": "enum",
+      "default": "ChannelMode",
+      "description": "Controls how channel data is processed during mirror flows."
+    },
+    {
+      "name": "manifestPolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how manifest data is processed during archive flows."
+    },
+    {
+      "name": "layoutPolicy",
+      "type": "int",
+      "default": 17,
+      "description": "Controls how layout data is processed during package flows."
+    }
+  ],
+  "resources": [
+    "BundleResource",
+    "MigrationResource",
+    "FeedResource",
+    "ChannelResource",
+    "ManifestResource",
+    "LayoutResource"
+  ],
+  "dependencies": [
+    "deploymentinstaller.shared.contracts",
+    "deploymentinstaller.shared.telemetry",
+    "toolchain-03-upgrade-migrator"
+  ],
+  "tests": [
+    "Validate bundle reconciliation under bundle flows",
+    "Validate migration reconciliation under stage flows",
+    "Validate feed reconciliation under bootstrap flows",
+    "Validate channel reconciliation under mirror flows"
+  ],
+  "schemas": [
+    "BundleSchema",
+    "MigrationSchema",
+    "FeedSchema",
+    "ChannelSchema"
+  ],
+  "generatedArtifacts": {
+    "expectedFiles": 320,
+    "targetLines": 150000,
+    "templateRef": "templates/ToolchainPack.template.json",
+    "graphStressors": [
+      "duplicate-type-names",
+      "partial-classes",
+      "generic-repositories",
+      "xaml-code-behind",
+      "com-style-idl",
+      "schema-to-code-links",
+      "test-production-mirror"
+    ]
+  }
+}

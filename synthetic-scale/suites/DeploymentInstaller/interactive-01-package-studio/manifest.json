@@ -1,0 +1,118 @@
+{
+  "contract": "PackManifest",
+  "schemaVersion": "1.0",
+  "suite": "DeploymentInstaller",
+  "packId": "interactive-01-package-studio",
+  "displayName": "Interactive 01 Package Studio",
+  "description": "Interactive 01 Package Studio handles packaging, upgrade flows, installers, migration scripts, and distribution layouts flows centered on installer, package, upgrade.",
+  "archetype": "InteractiveModule",
+  "integrationMode": "isolated",
+  "sizeBudget": {
+    "targetFiles": 220,
+    "targetLines": 90000
+  },
+  "domainNouns": [
+    "Installer",
+    "Package",
+    "Upgrade",
+    "Bundle",
+    "Migration",
+    "Feed"
+  ],
+  "behaviors": [
+    "package",
+    "repair",
+    "upgrade",
+    "bundle",
+    "stage",
+    "bootstrap"
+  ],
+  "inheritanceTree": {
+    "csharp": [
+      "PackAgentBase<TContext, TResult>",
+      "ExecutionCoordinatorBase",
+      "PipelineStrategyBase<TState>"
+    ],
+    "native": [
+      "pack_runtime_state",
+      "pack_provider_vtable",
+      "pack_module_adapter"
+    ]
+  },
+  "settings": [
+    {
+      "name": "installerPolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how installer data is processed during package flows."
+    },
+    {
+      "name": "packagePolicy",
+      "type": "int",
+      "default": 13,
+      "description": "Controls how package data is processed during repair flows."
+    },
+    {
+      "name": "upgradePolicy",
+      "type": "string",
+      "default": "upgrade",
+      "description": "Controls how upgrade data is processed during upgrade flows."
+    },
+    {
+      "name": "bundlePolicy",
+      "type": "enum",
+      "default": "BundleMode",
+      "description": "Controls how bundle data is processed during bundle flows."
+    },
+    {
+      "name": "migrationPolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how migration data is processed during stage flows."
+    },
+    {
+      "name": "feedPolicy",
+      "type": "int",
+      "default": 17,
+      "description": "Controls how feed data is processed during bootstrap flows."
+    }
+  ],
+  "resources": [
+    "InstallerResource",
+    "PackageResource",
+    "UpgradeResource",
+    "BundleResource",
+    "MigrationResource",
+    "FeedResource"
+  ],
+  "dependencies": [
+    "deploymentinstaller.shared.contracts",
+    "deploymentinstaller.shared.telemetry"
+  ],
+  "tests": [
+    "Validate installer reconciliation under package flows",
+    "Validate package reconciliation under repair flows",
+    "Validate upgrade reconciliation under upgrade flows",
+    "Validate bundle reconciliation under bundle flows"
+  ],
+  "schemas": [
+    "InstallerSchema",
+    "PackageSchema",
+    "UpgradeSchema",
+    "BundleSchema"
+  ],
+  "generatedArtifacts": {
+    "expectedFiles": 220,
+    "targetLines": 90000,
+    "templateRef": "templates/InteractiveModule.template.json",
+    "graphStressors": [
+      "duplicate-type-names",
+      "partial-classes",
+      "generic-repositories",
+      "xaml-code-behind",
+      "com-style-idl",
+      "schema-to-code-links",
+      "test-production-mirror"
+    ]
+  }
+}

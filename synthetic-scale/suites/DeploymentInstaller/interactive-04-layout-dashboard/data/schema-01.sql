@@ -1,0 +1,88 @@
+CREATE TABLE IF NOT EXISTS pack_interactive_04_layout_dashboard_01 (
+    id INTEGER PRIMARY KEY,
+    pack_id TEXT NOT NULL,
+    noun TEXT NOT NULL,
+    verb TEXT NOT NULL,
+    weight INTEGER NOT NULL
+);
+
+INSERT INTO pack_interactive_04_layout_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-layout-dashboard', 'bundle', 'bundle', 1);
+INSERT INTO pack_interactive_04_layout_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-layout-dashboard', 'migration', 'stage', 2);
+INSERT INTO pack_interactive_04_layout_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-layout-dashboard', 'feed', 'bootstrap', 3);
+INSERT INTO pack_interactive_04_layout_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-layout-dashboard', 'channel', 'mirror', 4);
+INSERT INTO pack_interactive_04_layout_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-layout-dashboard', 'manifest', 'archive', 5);
+INSERT INTO pack_interactive_04_layout_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-layout-dashboard', 'layout', 'package', 6);
+INSERT INTO pack_interactive_04_layout_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-layout-dashboard', 'bundle', 'bundle', 7);
+INSERT INTO pack_interactive_04_layout_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-layout-dashboard', 'migration', 'stage', 8);
+INSERT INTO pack_interactive_04_layout_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-layout-dashboard', 'feed', 'bootstrap', 9);
+INSERT INTO pack_interactive_04_layout_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-layout-dashboard', 'channel', 'mirror', 10);
+INSERT INTO pack_interactive_04_layout_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-layout-dashboard', 'manifest', 'archive', 11);
+INSERT INTO pack_interactive_04_layout_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-layout-dashboard', 'layout', 'package', 12);
+INSERT INTO pack_interactive_04_layout_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-layout-dashboard', 'bundle', 'bundle', 13);
+INSERT INTO pack_interactive_04_layout_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-layout-dashboard', 'migration', 'stage', 14);
+INSERT INTO pack_interactive_04_layout_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-layout-dashboard', 'feed', 'bootstrap', 15);
+INSERT INTO pack_interactive_04_layout_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-layout-dashboard', 'channel', 'mirror', 16);
+INSERT INTO pack_interactive_04_layout_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-layout-dashboard', 'manifest', 'archive', 17);
+INSERT INTO pack_interactive_04_layout_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-layout-dashboard', 'layout', 'package', 1);
+INSERT INTO pack_interactive_04_layout_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-layout-dashboard', 'bundle', 'bundle', 2);
+INSERT INTO pack_interactive_04_layout_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-layout-dashboard', 'migration', 'stage', 3);
+INSERT INTO pack_interactive_04_layout_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-layout-dashboard', 'feed', 'bootstrap', 4);
+INSERT INTO pack_interactive_04_layout_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-layout-dashboard', 'channel', 'mirror', 5);
+INSERT INTO pack_interactive_04_layout_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-layout-dashboard', 'manifest', 'archive', 6);
+INSERT INTO pack_interactive_04_layout_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-layout-dashboard', 'layout', 'package', 7);
+INSERT INTO pack_interactive_04_layout_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-layout-dashboard', 'bundle', 'bundle', 8);
+INSERT INTO pack_interactive_04_layout_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-layout-dashboard', 'migration', 'stage', 9);
+INSERT INTO pack_interactive_04_layout_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-layout-dashboard', 'feed', 'bootstrap', 10);
+INSERT INTO pack_interactive_04_layout_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-layout-dashboard', 'channel', 'mirror', 11);
+INSERT INTO pack_interactive_04_layout_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-layout-dashboard', 'manifest', 'archive', 12);
+INSERT INTO pack_interactive_04_layout_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-layout-dashboard', 'layout', 'package', 13);
+INSERT INTO pack_interactive_04_layout_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-layout-dashboard', 'bundle', 'bundle', 14);
+INSERT INTO pack_interactive_04_layout_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-layout-dashboard', 'migration', 'stage', 15);
+INSERT INTO pack_interactive_04_layout_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-layout-dashboard', 'feed', 'bootstrap', 16);
+INSERT INTO pack_interactive_04_layout_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-layout-dashboard', 'channel', 'mirror', 17);
+INSERT INTO pack_interactive_04_layout_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-layout-dashboard', 'manifest', 'archive', 1);
+INSERT INTO pack_interactive_04_layout_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-layout-dashboard', 'layout', 'package', 2);
+INSERT INTO pack_interactive_04_layout_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-layout-dashboard', 'bundle', 'bundle', 3);
+INSERT INTO pack_interactive_04_layout_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-layout-dashboard', 'migration', 'stage', 4);
+INSERT INTO pack_interactive_04_layout_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-layout-dashboard', 'feed', 'bootstrap', 5);
+INSERT INTO pack_interactive_04_layout_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-layout-dashboard', 'channel', 'mirror', 6);
+INSERT INTO pack_interactive_04_layout_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-layout-dashboard', 'manifest', 'archive', 7);
+INSERT INTO pack_interactive_04_layout_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-layout-dashboard', 'layout', 'package', 8);
+INSERT INTO pack_interactive_04_layout_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-layout-dashboard', 'bundle', 'bundle', 9);
+INSERT INTO pack_interactive_04_layout_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-layout-dashboard', 'migration', 'stage', 10);
+INSERT INTO pack_interactive_04_layout_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-layout-dashboard', 'feed', 'bootstrap', 11);
+INSERT INTO pack_interactive_04_layout_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-layout-dashboard', 'channel', 'mirror', 12);
+INSERT INTO pack_interactive_04_layout_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-layout-dashboard', 'manifest', 'archive', 13);
+INSERT INTO pack_interactive_04_layout_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-layout-dashboard', 'layout', 'package', 14);
+INSERT INTO pack_interactive_04_layout_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-layout-dashboard', 'bundle', 'bundle', 15);
+INSERT INTO pack_interactive_04_layout_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-layout-dashboard', 'migration', 'stage', 16);
+INSERT INTO pack_interactive_04_layout_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-layout-dashboard', 'feed', 'bootstrap', 17);
+INSERT INTO pack_interactive_04_layout_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-layout-dashboard', 'channel', 'mirror', 1);
+INSERT INTO pack_interactive_04_layout_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-layout-dashboard', 'manifest', 'archive', 2);
+INSERT INTO pack_interactive_04_layout_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-layout-dashboard', 'layout', 'package', 3);
+INSERT INTO pack_interactive_04_layout_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-layout-dashboard', 'bundle', 'bundle', 4);
+INSERT INTO pack_interactive_04_layout_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-layout-dashboard', 'migration', 'stage', 5);
+INSERT INTO pack_interactive_04_layout_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-layout-dashboard', 'feed', 'bootstrap', 6);
+INSERT INTO pack_interactive_04_layout_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-layout-dashboard', 'channel', 'mirror', 7);
+INSERT INTO pack_interactive_04_layout_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-layout-dashboard', 'manifest', 'archive', 8);
+INSERT INTO pack_interactive_04_layout_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-layout-dashboard', 'layout', 'package', 9);
+INSERT INTO pack_interactive_04_layout_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-layout-dashboard', 'bundle', 'bundle', 10);
+INSERT INTO pack_interactive_04_layout_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-layout-dashboard', 'migration', 'stage', 11);
+INSERT INTO pack_interactive_04_layout_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-layout-dashboard', 'feed', 'bootstrap', 12);
+INSERT INTO pack_interactive_04_layout_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-layout-dashboard', 'channel', 'mirror', 13);
+INSERT INTO pack_interactive_04_layout_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-layout-dashboard', 'manifest', 'archive', 14);
+INSERT INTO pack_interactive_04_layout_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-layout-dashboard', 'layout', 'package', 15);
+INSERT INTO pack_interactive_04_layout_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-layout-dashboard', 'bundle', 'bundle', 16);
+INSERT INTO pack_interactive_04_layout_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-layout-dashboard', 'migration', 'stage', 17);
+INSERT INTO pack_interactive_04_layout_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-layout-dashboard', 'feed', 'bootstrap', 1);
+INSERT INTO pack_interactive_04_layout_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-layout-dashboard', 'channel', 'mirror', 2);
+INSERT INTO pack_interactive_04_layout_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-layout-dashboard', 'manifest', 'archive', 3);
+INSERT INTO pack_interactive_04_layout_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-layout-dashboard', 'layout', 'package', 4);
+INSERT INTO pack_interactive_04_layout_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-layout-dashboard', 'bundle', 'bundle', 5);
+INSERT INTO pack_interactive_04_layout_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-layout-dashboard', 'migration', 'stage', 6);
+INSERT INTO pack_interactive_04_layout_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-layout-dashboard', 'feed', 'bootstrap', 7);
+INSERT INTO pack_interactive_04_layout_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-layout-dashboard', 'channel', 'mirror', 8);
+INSERT INTO pack_interactive_04_layout_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-layout-dashboard', 'manifest', 'archive', 9);
+INSERT INTO pack_interactive_04_layout_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-layout-dashboard', 'layout', 'package', 10);
+INSERT INTO pack_interactive_04_layout_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-layout-dashboard', 'bundle', 'bundle', 11);
+INSERT INTO pack_interactive_04_layout_dashboard_01 (pack_id, noun, verb, weight) VALUES ('interactive-04-layout-dashboard', 'migration', 'stage', 12);

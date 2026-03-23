@@ -1,0 +1,117 @@
+{
+  "packId": "interactive-05-bootstrap-explorer",
+  "rules": [
+    {
+      "id": "interactive-05-bootstrap-explorer-01-000",
+      "handler": "SyntheticScale.DeploymentInstaller.Interactive05BootstrapExplorer.Services.MigrationService00",
+      "strategy": "SyntheticScale.DeploymentInstaller.Interactive05BootstrapExplorer.Strategies.MigrationStrategy00",
+      "action": "stage",
+      "priority": 1,
+      "enabled": false
+    },
+    {
+      "id": "interactive-05-bootstrap-explorer-01-001",
+      "handler": "SyntheticScale.DeploymentInstaller.Interactive05BootstrapExplorer.Services.FeedService01",
+      "strategy": "SyntheticScale.DeploymentInstaller.Interactive05BootstrapExplorer.Strategies.FeedStrategy01",
+      "action": "bootstrap",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "interactive-05-bootstrap-explorer-01-002",
+      "handler": "SyntheticScale.DeploymentInstaller.Interactive05BootstrapExplorer.Services.ChannelService02",
+      "strategy": "SyntheticScale.DeploymentInstaller.Interactive05BootstrapExplorer.Strategies.ChannelStrategy02",
+      "action": "mirror",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "interactive-05-bootstrap-explorer-01-003",
+      "handler": "SyntheticScale.DeploymentInstaller.Interactive05BootstrapExplorer.Services.ManifestService03",
+      "strategy": "SyntheticScale.DeploymentInstaller.Interactive05BootstrapExplorer.Strategies.ManifestStrategy03",
+      "action": "archive",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "interactive-05-bootstrap-explorer-01-004",
+      "handler": "SyntheticScale.DeploymentInstaller.Interactive05BootstrapExplorer.Services.LayoutService04",
+      "strategy": "SyntheticScale.DeploymentInstaller.Interactive05BootstrapExplorer.Strategies.LayoutStrategy04",
+      "action": "package",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "interactive-05-bootstrap-explorer-01-005",
+      "handler": "SyntheticScale.DeploymentInstaller.Interactive05BootstrapExplorer.Services.BootstrapService05",
+      "strategy": "SyntheticScale.DeploymentInstaller.Interactive05BootstrapExplorer.Strategies.BootstrapStrategy05",
+      "action": "repair",
+      "priority": 6,
+      "enabled": false
+    },
+    {
+      "id": "interactive-05-bootstrap-explorer-01-006",
+      "handler": "SyntheticScale.DeploymentInstaller.Interactive05BootstrapExplorer.Services.MigrationService06",
+      "strategy": "SyntheticScale.DeploymentInstaller.Interactive05BootstrapExplorer.Strategies.MigrationStrategy06",
+      "action": "stage",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "interactive-05-bootstrap-explorer-01-007",
+      "handler": "SyntheticScale.DeploymentInstaller.Interactive05BootstrapExplorer.Services.FeedService07",
+      "strategy": "SyntheticScale.DeploymentInstaller.Interactive05BootstrapExplorer.Strategies.FeedStrategy07",
+      "action": "bootstrap",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "interactive-05-bootstrap-explorer-01-008",
+      "handler": "SyntheticScale.DeploymentInstaller.Interactive05BootstrapExplorer.Services.ChannelService08",
+      "strategy": "SyntheticScale.DeploymentInstaller.Interactive05BootstrapExplorer.Strategies.ChannelStrategy08",
+      "action": "mirror",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "interactive-05-bootstrap-explorer-01-009",
+      "handler": "SyntheticScale.DeploymentInstaller.Interactive05BootstrapExplorer.Services.ManifestService09",
+      "strategy": "SyntheticScale.DeploymentInstaller.Interactive05BootstrapExplorer.Strategies.ManifestStrategy09",
+      "action": "archive",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "interactive-05-bootstrap-explorer-01-010",
+      "handler": "SyntheticScale.DeploymentInstaller.Interactive05BootstrapExplorer.Services.LayoutService10",
+      "strategy": "SyntheticScale.DeploymentInstaller.Interactive05BootstrapExplorer.Strategies.LayoutStrategy10",
+      "action": "package",
+      "priority": 4,
+      "enabled": false
+    },
+    {
+      "id": "interactive-05-bootstrap-explorer-01-011",
+      "handler": "SyntheticScale.DeploymentInstaller.Interactive05BootstrapExplorer.Services.BootstrapService11",
+      "strategy": "SyntheticScale.DeploymentInstaller.Interactive05BootstrapExplorer.Strategies.BootstrapStrategy11",
+      "action": "repair",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "interactive-05-bootstrap-explorer-01-012",
+      "handler": "SyntheticScale.DeploymentInstaller.Interactive05BootstrapExplorer.Services.MigrationService12",
+      "strategy": "SyntheticScale.DeploymentInstaller.Interactive05BootstrapExplorer.Strategies.MigrationStrategy12",
+      "action": "stage",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "interactive-05-bootstrap-explorer-01-013",
+      "handler": "SyntheticScale.DeploymentInstaller.Interactive05BootstrapExplorer.Services.FeedService13",
+      "strategy": "SyntheticScale.DeploymentInstaller.Interactive05BootstrapExplorer.Strategies.FeedStrategy13",
+      "action": "bootstrap",
+      "priority": 7,
+      "enabled": true
+    }
+  ]
+}

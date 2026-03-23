@@ -1,0 +1,117 @@
+{
+  "packId": "interactive-02-upgrade-console",
+  "rules": [
+    {
+      "id": "interactive-02-upgrade-console-01-000",
+      "handler": "SyntheticScale.DeploymentInstaller.Interactive02UpgradeConsole.Services.PackageService00",
+      "strategy": "SyntheticScale.DeploymentInstaller.Interactive02UpgradeConsole.Strategies.PackageStrategy00",
+      "action": "repair",
+      "priority": 1,
+      "enabled": false
+    },
+    {
+      "id": "interactive-02-upgrade-console-01-001",
+      "handler": "SyntheticScale.DeploymentInstaller.Interactive02UpgradeConsole.Services.UpgradeService01",
+      "strategy": "SyntheticScale.DeploymentInstaller.Interactive02UpgradeConsole.Strategies.UpgradeStrategy01",
+      "action": "upgrade",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "interactive-02-upgrade-console-01-002",
+      "handler": "SyntheticScale.DeploymentInstaller.Interactive02UpgradeConsole.Services.BundleService02",
+      "strategy": "SyntheticScale.DeploymentInstaller.Interactive02UpgradeConsole.Strategies.BundleStrategy02",
+      "action": "bundle",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "interactive-02-upgrade-console-01-003",
+      "handler": "SyntheticScale.DeploymentInstaller.Interactive02UpgradeConsole.Services.MigrationService03",
+      "strategy": "SyntheticScale.DeploymentInstaller.Interactive02UpgradeConsole.Strategies.MigrationStrategy03",
+      "action": "stage",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "interactive-02-upgrade-console-01-004",
+      "handler": "SyntheticScale.DeploymentInstaller.Interactive02UpgradeConsole.Services.FeedService04",
+      "strategy": "SyntheticScale.DeploymentInstaller.Interactive02UpgradeConsole.Strategies.FeedStrategy04",
+      "action": "bootstrap",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "interactive-02-upgrade-console-01-005",
+      "handler": "SyntheticScale.DeploymentInstaller.Interactive02UpgradeConsole.Services.ChannelService05",
+      "strategy": "SyntheticScale.DeploymentInstaller.Interactive02UpgradeConsole.Strategies.ChannelStrategy05",
+      "action": "mirror",
+      "priority": 6,
+      "enabled": false
+    },
+    {
+      "id": "interactive-02-upgrade-console-01-006",
+      "handler": "SyntheticScale.DeploymentInstaller.Interactive02UpgradeConsole.Services.PackageService06",
+      "strategy": "SyntheticScale.DeploymentInstaller.Interactive02UpgradeConsole.Strategies.PackageStrategy06",
+      "action": "repair",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "interactive-02-upgrade-console-01-007",
+      "handler": "SyntheticScale.DeploymentInstaller.Interactive02UpgradeConsole.Services.UpgradeService07",
+      "strategy": "SyntheticScale.DeploymentInstaller.Interactive02UpgradeConsole.Strategies.UpgradeStrategy07",
+      "action": "upgrade",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "interactive-02-upgrade-console-01-008",
+      "handler": "SyntheticScale.DeploymentInstaller.Interactive02UpgradeConsole.Services.BundleService08",
+      "strategy": "SyntheticScale.DeploymentInstaller.Interactive02UpgradeConsole.Strategies.BundleStrategy08",
+      "action": "bundle",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "interactive-02-upgrade-console-01-009",
+      "handler": "SyntheticScale.DeploymentInstaller.Interactive02UpgradeConsole.Services.MigrationService09",
+      "strategy": "SyntheticScale.DeploymentInstaller.Interactive02UpgradeConsole.Strategies.MigrationStrategy09",
+      "action": "stage",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "interactive-02-upgrade-console-01-010",
+      "handler": "SyntheticScale.DeploymentInstaller.Interactive02UpgradeConsole.Services.FeedService10",
+      "strategy": "SyntheticScale.DeploymentInstaller.Interactive02UpgradeConsole.Strategies.FeedStrategy10",
+      "action": "bootstrap",
+      "priority": 4,
+      "enabled": false
+    },
+    {
+      "id": "interactive-02-upgrade-console-01-011",
+      "handler": "SyntheticScale.DeploymentInstaller.Interactive02UpgradeConsole.Services.ChannelService11",
+      "strategy": "SyntheticScale.DeploymentInstaller.Interactive02UpgradeConsole.Strategies.ChannelStrategy11",
+      "action": "mirror",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "interactive-02-upgrade-console-01-012",
+      "handler": "SyntheticScale.DeploymentInstaller.Interactive02UpgradeConsole.Services.PackageService12",
+      "strategy": "SyntheticScale.DeploymentInstaller.Interactive02UpgradeConsole.Strategies.PackageStrategy12",
+      "action": "repair",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "interactive-02-upgrade-console-01-013",
+      "handler": "SyntheticScale.DeploymentInstaller.Interactive02UpgradeConsole.Services.UpgradeService13",
+      "strategy": "SyntheticScale.DeploymentInstaller.Interactive02UpgradeConsole.Strategies.UpgradeStrategy13",
+      "action": "upgrade",
+      "priority": 7,
+      "enabled": true
+    }
+  ]
+}

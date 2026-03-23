@@ -1,0 +1,739 @@
+<catalog name="interactive-06-repair-control-bindings-046" namespace="SyntheticScale.DeploymentInstaller.Interactive06RepairControl">
+  <entry id="0000" noun="feed" verb="bootstrap">
+    <handler type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Services.FeedService00" />
+    <validator type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Strategies.FeedStrategy00" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Telemetry.FeedSignal00" />
+    <resource key="Feed.Resource.00" culture="en-US" />
+    <steps>
+      <step order="1" action="bootstrap" />
+      <step order="2" action="validate-feed" />
+      <step order="3" action="commit-feed" />
+    </steps>
+  </entry>
+  <entry id="0001" noun="channel" verb="mirror">
+    <handler type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Services.ChannelService01" />
+    <validator type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Strategies.ChannelStrategy01" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Telemetry.ChannelSignal01" />
+    <resource key="Channel.Resource.01" culture="en-US" />
+    <steps>
+      <step order="1" action="mirror" />
+      <step order="2" action="validate-channel" />
+      <step order="3" action="commit-channel" />
+    </steps>
+  </entry>
+  <entry id="0002" noun="manifest" verb="archive">
+    <handler type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Services.ManifestService02" />
+    <validator type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Strategies.ManifestStrategy02" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Telemetry.ManifestSignal02" />
+    <resource key="Manifest.Resource.02" culture="en-US" />
+    <steps>
+      <step order="1" action="archive" />
+      <step order="2" action="validate-manifest" />
+      <step order="3" action="commit-manifest" />
+    </steps>
+  </entry>
+  <entry id="0003" noun="layout" verb="package">
+    <handler type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Services.LayoutService03" />
+    <validator type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Strategies.LayoutStrategy03" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Telemetry.LayoutSignal03" />
+    <resource key="Layout.Resource.03" culture="en-US" />
+    <steps>
+      <step order="1" action="package" />
+      <step order="2" action="validate-layout" />
+      <step order="3" action="commit-layout" />
+    </steps>
+  </entry>
+  <entry id="0004" noun="bootstrap" verb="repair">
+    <handler type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Services.BootstrapService04" />
+    <validator type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Strategies.BootstrapStrategy04" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Telemetry.BootstrapSignal04" />
+    <resource key="Bootstrap.Resource.04" culture="en-US" />
+    <steps>
+      <step order="1" action="repair" />
+      <step order="2" action="validate-bootstrap" />
+      <step order="3" action="commit-bootstrap" />
+    </steps>
+  </entry>
+  <entry id="0005" noun="repair" verb="upgrade">
+    <handler type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Services.RepairService05" />
+    <validator type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Strategies.RepairStrategy05" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Telemetry.RepairSignal05" />
+    <resource key="Repair.Resource.05" culture="en-US" />
+    <steps>
+      <step order="1" action="upgrade" />
+      <step order="2" action="validate-repair" />
+      <step order="3" action="commit-repair" />
+    </steps>
+  </entry>
+  <entry id="0006" noun="feed" verb="bootstrap">
+    <handler type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Services.FeedService06" />
+    <validator type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Strategies.FeedStrategy06" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Telemetry.FeedSignal06" />
+    <resource key="Feed.Resource.06" culture="en-US" />
+    <steps>
+      <step order="1" action="bootstrap" />
+      <step order="2" action="validate-feed" />
+      <step order="3" action="commit-feed" />
+    </steps>
+  </entry>
+  <entry id="0007" noun="channel" verb="mirror">
+    <handler type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Services.ChannelService07" />
+    <validator type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Strategies.ChannelStrategy07" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Telemetry.ChannelSignal07" />
+    <resource key="Channel.Resource.07" culture="en-US" />
+    <steps>
+      <step order="1" action="mirror" />
+      <step order="2" action="validate-channel" />
+      <step order="3" action="commit-channel" />
+    </steps>
+  </entry>
+  <entry id="0008" noun="manifest" verb="archive">
+    <handler type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Services.ManifestService08" />
+    <validator type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Strategies.ManifestStrategy08" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Telemetry.ManifestSignal08" />
+    <resource key="Manifest.Resource.08" culture="en-US" />
+    <steps>
+      <step order="1" action="archive" />
+      <step order="2" action="validate-manifest" />
+      <step order="3" action="commit-manifest" />
+    </steps>
+  </entry>
+  <entry id="0009" noun="layout" verb="package">
+    <handler type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Services.LayoutService09" />
+    <validator type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Strategies.LayoutStrategy09" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Telemetry.LayoutSignal09" />
+    <resource key="Layout.Resource.09" culture="en-US" />
+    <steps>
+      <step order="1" action="package" />
+      <step order="2" action="validate-layout" />
+      <step order="3" action="commit-layout" />
+    </steps>
+  </entry>
+  <entry id="0010" noun="bootstrap" verb="repair">
+    <handler type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Services.BootstrapService10" />
+    <validator type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Strategies.BootstrapStrategy10" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Telemetry.BootstrapSignal10" />
+    <resource key="Bootstrap.Resource.10" culture="en-US" />
+    <steps>
+      <step order="1" action="repair" />
+      <step order="2" action="validate-bootstrap" />
+      <step order="3" action="commit-bootstrap" />
+    </steps>
+  </entry>
+  <entry id="0011" noun="repair" verb="upgrade">
+    <handler type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Services.RepairService11" />
+    <validator type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Strategies.RepairStrategy11" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Telemetry.RepairSignal11" />
+    <resource key="Repair.Resource.11" culture="en-US" />
+    <steps>
+      <step order="1" action="upgrade" />
+      <step order="2" action="validate-repair" />
+      <step order="3" action="commit-repair" />
+    </steps>
+  </entry>
+  <entry id="0012" noun="feed" verb="bootstrap">
+    <handler type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Services.FeedService12" />
+    <validator type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Strategies.FeedStrategy12" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Telemetry.FeedSignal12" />
+    <resource key="Feed.Resource.12" culture="en-US" />
+    <steps>
+      <step order="1" action="bootstrap" />
+      <step order="2" action="validate-feed" />
+      <step order="3" action="commit-feed" />
+    </steps>
+  </entry>
+  <entry id="0013" noun="channel" verb="mirror">
+    <handler type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Services.ChannelService13" />
+    <validator type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Strategies.ChannelStrategy13" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Telemetry.ChannelSignal13" />
+    <resource key="Channel.Resource.13" culture="en-US" />
+    <steps>
+      <step order="1" action="mirror" />
+      <step order="2" action="validate-channel" />
+      <step order="3" action="commit-channel" />
+    </steps>
+  </entry>
+  <entry id="0014" noun="manifest" verb="archive">
+    <handler type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Services.ManifestService14" />
+    <validator type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Strategies.ManifestStrategy14" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Telemetry.ManifestSignal14" />
+    <resource key="Manifest.Resource.14" culture="en-US" />
+    <steps>
+      <step order="1" action="archive" />
+      <step order="2" action="validate-manifest" />
+      <step order="3" action="commit-manifest" />
+    </steps>
+  </entry>
+  <entry id="0015" noun="layout" verb="package">
+    <handler type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Services.LayoutService15" />
+    <validator type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Strategies.LayoutStrategy15" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Telemetry.LayoutSignal15" />
+    <resource key="Layout.Resource.15" culture="en-US" />
+    <steps>
+      <step order="1" action="package" />
+      <step order="2" action="validate-layout" />
+      <step order="3" action="commit-layout" />
+    </steps>
+  </entry>
+  <entry id="0016" noun="bootstrap" verb="repair">
+    <handler type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Services.BootstrapService16" />
+    <validator type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Strategies.BootstrapStrategy16" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Telemetry.BootstrapSignal16" />
+    <resource key="Bootstrap.Resource.16" culture="en-US" />
+    <steps>
+      <step order="1" action="repair" />
+      <step order="2" action="validate-bootstrap" />
+      <step order="3" action="commit-bootstrap" />
+    </steps>
+  </entry>
+  <entry id="0017" noun="repair" verb="upgrade">
+    <handler type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Services.RepairService17" />
+    <validator type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Strategies.RepairStrategy17" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Telemetry.RepairSignal17" />
+    <resource key="Repair.Resource.17" culture="en-US" />
+    <steps>
+      <step order="1" action="upgrade" />
+      <step order="2" action="validate-repair" />
+      <step order="3" action="commit-repair" />
+    </steps>
+  </entry>
+  <entry id="0018" noun="feed" verb="bootstrap">
+    <handler type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Services.FeedService18" />
+    <validator type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Strategies.FeedStrategy18" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Telemetry.FeedSignal18" />
+    <resource key="Feed.Resource.18" culture="en-US" />
+    <steps>
+      <step order="1" action="bootstrap" />
+      <step order="2" action="validate-feed" />
+      <step order="3" action="commit-feed" />
+    </steps>
+  </entry>
+  <entry id="0019" noun="channel" verb="mirror">
+    <handler type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Services.ChannelService19" />
+    <validator type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Strategies.ChannelStrategy19" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Telemetry.ChannelSignal19" />
+    <resource key="Channel.Resource.19" culture="en-US" />
+    <steps>
+      <step order="1" action="mirror" />
+      <step order="2" action="validate-channel" />
+      <step order="3" action="commit-channel" />
+    </steps>
+  </entry>
+  <entry id="0020" noun="manifest" verb="archive">
+    <handler type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Services.ManifestService20" />
+    <validator type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Strategies.ManifestStrategy20" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Telemetry.ManifestSignal20" />
+    <resource key="Manifest.Resource.20" culture="en-US" />
+    <steps>
+      <step order="1" action="archive" />
+      <step order="2" action="validate-manifest" />
+      <step order="3" action="commit-manifest" />
+    </steps>
+  </entry>
+  <entry id="0021" noun="layout" verb="package">
+    <handler type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Services.LayoutService21" />
+    <validator type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Strategies.LayoutStrategy21" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Telemetry.LayoutSignal21" />
+    <resource key="Layout.Resource.21" culture="en-US" />
+    <steps>
+      <step order="1" action="package" />
+      <step order="2" action="validate-layout" />
+      <step order="3" action="commit-layout" />
+    </steps>
+  </entry>
+  <entry id="0022" noun="bootstrap" verb="repair">
+    <handler type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Services.BootstrapService22" />
+    <validator type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Strategies.BootstrapStrategy22" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Telemetry.BootstrapSignal22" />
+    <resource key="Bootstrap.Resource.22" culture="en-US" />
+    <steps>
+      <step order="1" action="repair" />
+      <step order="2" action="validate-bootstrap" />
+      <step order="3" action="commit-bootstrap" />
+    </steps>
+  </entry>
+  <entry id="0023" noun="repair" verb="upgrade">
+    <handler type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Services.RepairService23" />
+    <validator type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Strategies.RepairStrategy23" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Telemetry.RepairSignal23" />
+    <resource key="Repair.Resource.23" culture="en-US" />
+    <steps>
+      <step order="1" action="upgrade" />
+      <step order="2" action="validate-repair" />
+      <step order="3" action="commit-repair" />
+    </steps>
+  </entry>
+  <entry id="0024" noun="feed" verb="bootstrap">
+    <handler type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Services.FeedService24" />
+    <validator type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Strategies.FeedStrategy24" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Telemetry.FeedSignal24" />
+    <resource key="Feed.Resource.24" culture="en-US" />
+    <steps>
+      <step order="1" action="bootstrap" />
+      <step order="2" action="validate-feed" />
+      <step order="3" action="commit-feed" />
+    </steps>
+  </entry>
+  <entry id="0025" noun="channel" verb="mirror">
+    <handler type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Services.ChannelService25" />
+    <validator type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Strategies.ChannelStrategy25" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Telemetry.ChannelSignal25" />
+    <resource key="Channel.Resource.25" culture="en-US" />
+    <steps>
+      <step order="1" action="mirror" />
+      <step order="2" action="validate-channel" />
+      <step order="3" action="commit-channel" />
+    </steps>
+  </entry>
+  <entry id="0026" noun="manifest" verb="archive">
+    <handler type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Services.ManifestService26" />
+    <validator type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Strategies.ManifestStrategy26" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Telemetry.ManifestSignal26" />
+    <resource key="Manifest.Resource.26" culture="en-US" />
+    <steps>
+      <step order="1" action="archive" />
+      <step order="2" action="validate-manifest" />
+      <step order="3" action="commit-manifest" />
+    </steps>
+  </entry>
+  <entry id="0027" noun="layout" verb="package">
+    <handler type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Services.LayoutService27" />
+    <validator type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Strategies.LayoutStrategy27" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Telemetry.LayoutSignal27" />
+    <resource key="Layout.Resource.27" culture="en-US" />
+    <steps>
+      <step order="1" action="package" />
+      <step order="2" action="validate-layout" />
+      <step order="3" action="commit-layout" />
+    </steps>
+  </entry>
+  <entry id="0028" noun="bootstrap" verb="repair">
+    <handler type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Services.BootstrapService28" />
+    <validator type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Strategies.BootstrapStrategy28" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Telemetry.BootstrapSignal28" />
+    <resource key="Bootstrap.Resource.28" culture="en-US" />
+    <steps>
+      <step order="1" action="repair" />
+      <step order="2" action="validate-bootstrap" />
+      <step order="3" action="commit-bootstrap" />
+    </steps>
+  </entry>
+  <entry id="0029" noun="repair" verb="upgrade">
+    <handler type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Services.RepairService29" />
+    <validator type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Strategies.RepairStrategy29" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Telemetry.RepairSignal29" />
+    <resource key="Repair.Resource.29" culture="en-US" />
+    <steps>
+      <step order="1" action="upgrade" />
+      <step order="2" action="validate-repair" />
+      <step order="3" action="commit-repair" />
+    </steps>
+  </entry>
+  <entry id="0030" noun="feed" verb="bootstrap">
+    <handler type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Services.FeedService30" />
+    <validator type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Strategies.FeedStrategy30" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Telemetry.FeedSignal30" />
+    <resource key="Feed.Resource.30" culture="en-US" />
+    <steps>
+      <step order="1" action="bootstrap" />
+      <step order="2" action="validate-feed" />
+      <step order="3" action="commit-feed" />
+    </steps>
+  </entry>
+  <entry id="0031" noun="channel" verb="mirror">
+    <handler type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Services.ChannelService31" />
+    <validator type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Strategies.ChannelStrategy31" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Telemetry.ChannelSignal31" />
+    <resource key="Channel.Resource.31" culture="en-US" />
+    <steps>
+      <step order="1" action="mirror" />
+      <step order="2" action="validate-channel" />
+      <step order="3" action="commit-channel" />
+    </steps>
+  </entry>
+  <entry id="0032" noun="manifest" verb="archive">
+    <handler type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Services.ManifestService32" />
+    <validator type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Strategies.ManifestStrategy32" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Telemetry.ManifestSignal32" />
+    <resource key="Manifest.Resource.32" culture="en-US" />
+    <steps>
+      <step order="1" action="archive" />
+      <step order="2" action="validate-manifest" />
+      <step order="3" action="commit-manifest" />
+    </steps>
+  </entry>
+  <entry id="0033" noun="layout" verb="package">
+    <handler type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Services.LayoutService33" />
+    <validator type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Strategies.LayoutStrategy33" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Telemetry.LayoutSignal33" />
+    <resource key="Layout.Resource.33" culture="en-US" />
+    <steps>
+      <step order="1" action="package" />
+      <step order="2" action="validate-layout" />
+      <step order="3" action="commit-layout" />
+    </steps>
+  </entry>
+  <entry id="0034" noun="bootstrap" verb="repair">
+    <handler type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Services.BootstrapService34" />
+    <validator type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Strategies.BootstrapStrategy34" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Telemetry.BootstrapSignal34" />
+    <resource key="Bootstrap.Resource.34" culture="en-US" />
+    <steps>
+      <step order="1" action="repair" />
+      <step order="2" action="validate-bootstrap" />
+      <step order="3" action="commit-bootstrap" />
+    </steps>
+  </entry>
+  <entry id="0035" noun="repair" verb="upgrade">
+    <handler type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Services.RepairService35" />
+    <validator type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Strategies.RepairStrategy35" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Telemetry.RepairSignal35" />
+    <resource key="Repair.Resource.35" culture="en-US" />
+    <steps>
+      <step order="1" action="upgrade" />
+      <step order="2" action="validate-repair" />
+      <step order="3" action="commit-repair" />
+    </steps>
+  </entry>
+  <entry id="0036" noun="feed" verb="bootstrap">
+    <handler type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Services.FeedService36" />
+    <validator type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Strategies.FeedStrategy36" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Telemetry.FeedSignal36" />
+    <resource key="Feed.Resource.36" culture="en-US" />
+    <steps>
+      <step order="1" action="bootstrap" />
+      <step order="2" action="validate-feed" />
+      <step order="3" action="commit-feed" />
+    </steps>
+  </entry>
+  <entry id="0037" noun="channel" verb="mirror">
+    <handler type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Services.ChannelService37" />
+    <validator type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Strategies.ChannelStrategy37" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Telemetry.ChannelSignal37" />
+    <resource key="Channel.Resource.37" culture="en-US" />
+    <steps>
+      <step order="1" action="mirror" />
+      <step order="2" action="validate-channel" />
+      <step order="3" action="commit-channel" />
+    </steps>
+  </entry>
+  <entry id="0038" noun="manifest" verb="archive">
+    <handler type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Services.ManifestService38" />
+    <validator type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Strategies.ManifestStrategy38" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Telemetry.ManifestSignal38" />
+    <resource key="Manifest.Resource.38" culture="en-US" />
+    <steps>
+      <step order="1" action="archive" />
+      <step order="2" action="validate-manifest" />
+      <step order="3" action="commit-manifest" />
+    </steps>
+  </entry>
+  <entry id="0039" noun="layout" verb="package">
+    <handler type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Services.LayoutService39" />
+    <validator type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Strategies.LayoutStrategy39" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Telemetry.LayoutSignal39" />
+    <resource key="Layout.Resource.39" culture="en-US" />
+    <steps>
+      <step order="1" action="package" />
+      <step order="2" action="validate-layout" />
+      <step order="3" action="commit-layout" />
+    </steps>
+  </entry>
+  <entry id="0040" noun="bootstrap" verb="repair">
+    <handler type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Services.BootstrapService40" />
+    <validator type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Strategies.BootstrapStrategy40" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Telemetry.BootstrapSignal40" />
+    <resource key="Bootstrap.Resource.40" culture="en-US" />
+    <steps>
+      <step order="1" action="repair" />
+      <step order="2" action="validate-bootstrap" />
+      <step order="3" action="commit-bootstrap" />
+    </steps>
+  </entry>
+  <entry id="0041" noun="repair" verb="upgrade">
+    <handler type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Services.RepairService41" />
+    <validator type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Strategies.RepairStrategy41" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Telemetry.RepairSignal41" />
+    <resource key="Repair.Resource.41" culture="en-US" />
+    <steps>
+      <step order="1" action="upgrade" />
+      <step order="2" action="validate-repair" />
+      <step order="3" action="commit-repair" />
+    </steps>
+  </entry>
+  <entry id="0042" noun="feed" verb="bootstrap">
+    <handler type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Services.FeedService42" />
+    <validator type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Strategies.FeedStrategy42" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Telemetry.FeedSignal42" />
+    <resource key="Feed.Resource.42" culture="en-US" />
+    <steps>
+      <step order="1" action="bootstrap" />
+      <step order="2" action="validate-feed" />
+      <step order="3" action="commit-feed" />
+    </steps>
+  </entry>
+  <entry id="0043" noun="channel" verb="mirror">
+    <handler type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Services.ChannelService43" />
+    <validator type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Strategies.ChannelStrategy43" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Telemetry.ChannelSignal43" />
+    <resource key="Channel.Resource.43" culture="en-US" />
+    <steps>
+      <step order="1" action="mirror" />
+      <step order="2" action="validate-channel" />
+      <step order="3" action="commit-channel" />
+    </steps>
+  </entry>
+  <entry id="0044" noun="manifest" verb="archive">
+    <handler type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Services.ManifestService44" />
+    <validator type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Strategies.ManifestStrategy44" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Telemetry.ManifestSignal44" />
+    <resource key="Manifest.Resource.44" culture="en-US" />
+    <steps>
+      <step order="1" action="archive" />
+      <step order="2" action="validate-manifest" />
+      <step order="3" action="commit-manifest" />
+    </steps>
+  </entry>
+  <entry id="0045" noun="layout" verb="package">
+    <handler type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Services.LayoutService45" />
+    <validator type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Strategies.LayoutStrategy45" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Telemetry.LayoutSignal45" />
+    <resource key="Layout.Resource.45" culture="en-US" />
+    <steps>
+      <step order="1" action="package" />
+      <step order="2" action="validate-layout" />
+      <step order="3" action="commit-layout" />
+    </steps>
+  </entry>
+  <entry id="0046" noun="bootstrap" verb="repair">
+    <handler type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Services.BootstrapService46" />
+    <validator type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Strategies.BootstrapStrategy46" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Telemetry.BootstrapSignal46" />
+    <resource key="Bootstrap.Resource.46" culture="en-US" />
+    <steps>
+      <step order="1" action="repair" />
+      <step order="2" action="validate-bootstrap" />
+      <step order="3" action="commit-bootstrap" />
+    </steps>
+  </entry>
+  <entry id="0047" noun="repair" verb="upgrade">
+    <handler type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Services.RepairService47" />
+    <validator type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Strategies.RepairStrategy47" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Telemetry.RepairSignal47" />
+    <resource key="Repair.Resource.47" culture="en-US" />
+    <steps>
+      <step order="1" action="upgrade" />
+      <step order="2" action="validate-repair" />
+      <step order="3" action="commit-repair" />
+    </steps>
+  </entry>
+  <entry id="0048" noun="feed" verb="bootstrap">
+    <handler type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Services.FeedService48" />
+    <validator type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Strategies.FeedStrategy48" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Telemetry.FeedSignal48" />
+    <resource key="Feed.Resource.48" culture="en-US" />
+    <steps>
+      <step order="1" action="bootstrap" />
+      <step order="2" action="validate-feed" />
+      <step order="3" action="commit-feed" />
+    </steps>
+  </entry>
+  <entry id="0049" noun="channel" verb="mirror">
+    <handler type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Services.ChannelService49" />
+    <validator type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Strategies.ChannelStrategy49" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Telemetry.ChannelSignal49" />
+    <resource key="Channel.Resource.49" culture="en-US" />
+    <steps>
+      <step order="1" action="mirror" />
+      <step order="2" action="validate-channel" />
+      <step order="3" action="commit-channel" />
+    </steps>
+  </entry>
+  <entry id="0050" noun="manifest" verb="archive">
+    <handler type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Services.ManifestService50" />
+    <validator type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Strategies.ManifestStrategy50" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Telemetry.ManifestSignal50" />
+    <resource key="Manifest.Resource.50" culture="en-US" />
+    <steps>
+      <step order="1" action="archive" />
+      <step order="2" action="validate-manifest" />
+      <step order="3" action="commit-manifest" />
+    </steps>
+  </entry>
+  <entry id="0051" noun="layout" verb="package">
+    <handler type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Services.LayoutService51" />
+    <validator type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Strategies.LayoutStrategy51" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Telemetry.LayoutSignal51" />
+    <resource key="Layout.Resource.51" culture="en-US" />
+    <steps>
+      <step order="1" action="package" />
+      <step order="2" action="validate-layout" />
+      <step order="3" action="commit-layout" />
+    </steps>
+  </entry>
+  <entry id="0052" noun="bootstrap" verb="repair">
+    <handler type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Services.BootstrapService52" />
+    <validator type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Strategies.BootstrapStrategy52" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Telemetry.BootstrapSignal52" />
+    <resource key="Bootstrap.Resource.52" culture="en-US" />
+    <steps>
+      <step order="1" action="repair" />
+      <step order="2" action="validate-bootstrap" />
+      <step order="3" action="commit-bootstrap" />
+    </steps>
+  </entry>
+  <entry id="0053" noun="repair" verb="upgrade">
+    <handler type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Services.RepairService53" />
+    <validator type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Strategies.RepairStrategy53" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Telemetry.RepairSignal53" />
+    <resource key="Repair.Resource.53" culture="en-US" />
+    <steps>
+      <step order="1" action="upgrade" />
+      <step order="2" action="validate-repair" />
+      <step order="3" action="commit-repair" />
+    </steps>
+  </entry>
+  <entry id="0054" noun="feed" verb="bootstrap">
+    <handler type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Services.FeedService54" />
+    <validator type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Strategies.FeedStrategy54" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Telemetry.FeedSignal54" />
+    <resource key="Feed.Resource.54" culture="en-US" />
+    <steps>
+      <step order="1" action="bootstrap" />
+      <step order="2" action="validate-feed" />
+      <step order="3" action="commit-feed" />
+    </steps>
+  </entry>
+  <entry id="0055" noun="channel" verb="mirror">
+    <handler type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Services.ChannelService55" />
+    <validator type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Strategies.ChannelStrategy55" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Telemetry.ChannelSignal55" />
+    <resource key="Channel.Resource.55" culture="en-US" />
+    <steps>
+      <step order="1" action="mirror" />
+      <step order="2" action="validate-channel" />
+      <step order="3" action="commit-channel" />
+    </steps>
+  </entry>
+  <entry id="0056" noun="manifest" verb="archive">
+    <handler type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Services.ManifestService56" />
+    <validator type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Strategies.ManifestStrategy56" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Telemetry.ManifestSignal56" />
+    <resource key="Manifest.Resource.56" culture="en-US" />
+    <steps>
+      <step order="1" action="archive" />
+      <step order="2" action="validate-manifest" />
+      <step order="3" action="commit-manifest" />
+    </steps>
+  </entry>
+  <entry id="0057" noun="layout" verb="package">
+    <handler type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Services.LayoutService57" />
+    <validator type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Strategies.LayoutStrategy57" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Telemetry.LayoutSignal57" />
+    <resource key="Layout.Resource.57" culture="en-US" />
+    <steps>
+      <step order="1" action="package" />
+      <step order="2" action="validate-layout" />
+      <step order="3" action="commit-layout" />
+    </steps>
+  </entry>
+  <entry id="0058" noun="bootstrap" verb="repair">
+    <handler type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Services.BootstrapService58" />
+    <validator type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Strategies.BootstrapStrategy58" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Telemetry.BootstrapSignal58" />
+    <resource key="Bootstrap.Resource.58" culture="en-US" />
+    <steps>
+      <step order="1" action="repair" />
+      <step order="2" action="validate-bootstrap" />
+      <step order="3" action="commit-bootstrap" />
+    </steps>
+  </entry>
+  <entry id="0059" noun="repair" verb="upgrade">
+    <handler type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Services.RepairService59" />
+    <validator type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Strategies.RepairStrategy59" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Telemetry.RepairSignal59" />
+    <resource key="Repair.Resource.59" culture="en-US" />
+    <steps>
+      <step order="1" action="upgrade" />
+      <step order="2" action="validate-repair" />
+      <step order="3" action="commit-repair" />
+    </steps>
+  </entry>
+  <entry id="0060" noun="feed" verb="bootstrap">
+    <handler type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Services.FeedService60" />
+    <validator type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Strategies.FeedStrategy60" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Telemetry.FeedSignal60" />
+    <resource key="Feed.Resource.60" culture="en-US" />
+    <steps>
+      <step order="1" action="bootstrap" />
+      <step order="2" action="validate-feed" />
+      <step order="3" action="commit-feed" />
+    </steps>
+  </entry>
+  <entry id="0061" noun="channel" verb="mirror">
+    <handler type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Services.ChannelService61" />
+    <validator type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Strategies.ChannelStrategy61" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Telemetry.ChannelSignal61" />
+    <resource key="Channel.Resource.61" culture="en-US" />
+    <steps>
+      <step order="1" action="mirror" />
+      <step order="2" action="validate-channel" />
+      <step order="3" action="commit-channel" />
+    </steps>
+  </entry>
+  <entry id="0062" noun="manifest" verb="archive">
+    <handler type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Services.ManifestService62" />
+    <validator type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Strategies.ManifestStrategy62" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Telemetry.ManifestSignal62" />
+    <resource key="Manifest.Resource.62" culture="en-US" />
+    <steps>
+      <step order="1" action="archive" />
+      <step order="2" action="validate-manifest" />
+      <step order="3" action="commit-manifest" />
+    </steps>
+  </entry>
+  <entry id="0063" noun="layout" verb="package">
+    <handler type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Services.LayoutService63" />
+    <validator type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Strategies.LayoutStrategy63" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Telemetry.LayoutSignal63" />
+    <resource key="Layout.Resource.63" culture="en-US" />
+    <steps>
+      <step order="1" action="package" />
+      <step order="2" action="validate-layout" />
+      <step order="3" action="commit-layout" />
+    </steps>
+  </entry>
+  <entry id="0064" noun="bootstrap" verb="repair">
+    <handler type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Services.BootstrapService64" />
+    <validator type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Strategies.BootstrapStrategy64" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Telemetry.BootstrapSignal64" />
+    <resource key="Bootstrap.Resource.64" culture="en-US" />
+    <steps>
+      <step order="1" action="repair" />
+      <step order="2" action="validate-bootstrap" />
+      <step order="3" action="commit-bootstrap" />
+    </steps>
+  </entry>
+  <entry id="0065" noun="repair" verb="upgrade">
+    <handler type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Services.RepairService65" />
+    <validator type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Strategies.RepairStrategy65" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Telemetry.RepairSignal65" />
+    <resource key="Repair.Resource.65" culture="en-US" />
+    <steps>
+      <step order="1" action="upgrade" />
+      <step order="2" action="validate-repair" />
+      <step order="3" action="commit-repair" />
+    </steps>
+  </entry>
+  <entry id="0066" noun="feed" verb="bootstrap">
+    <handler type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Services.FeedService66" />
+    <validator type="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Strategies.FeedStrategy66" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Telemetry.FeedSignal66" />
+    <resource key="Feed.Resource.66" culture="en-US" />
+    <steps>
+      <step order="1" action="bootstrap" />
+      <step order="2" action="validate-feed" />
+      <step order="3" action="commit-feed" />
+    </steps>
+  </entry>
+</catalog>

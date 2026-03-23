@@ -1,0 +1,92 @@
+$PackId = 'interactive-05-bootstrap-explorer'
+
+function Invoke-PackStep00 {
+    param([string]$InputValue, [int]$Attempt)
+    $value = if ([string]::IsNullOrWhiteSpace($InputValue)) { 'default' } else { $InputValue.Trim() }
+    return "$PackId:00:00:$value:$Attempt"
+}
+
+function Invoke-PackStep01 {
+    param([string]$InputValue, [int]$Attempt)
+    $value = if ([string]::IsNullOrWhiteSpace($InputValue)) { 'default' } else { $InputValue.Trim() }
+    return "$PackId:00:01:$value:$Attempt"
+}
+
+function Invoke-PackStep02 {
+    param([string]$InputValue, [int]$Attempt)
+    $value = if ([string]::IsNullOrWhiteSpace($InputValue)) { 'default' } else { $InputValue.Trim() }
+    return "$PackId:00:02:$value:$Attempt"
+}
+
+function Invoke-PackStep03 {
+    param([string]$InputValue, [int]$Attempt)
+    $value = if ([string]::IsNullOrWhiteSpace($InputValue)) { 'default' } else { $InputValue.Trim() }
+    return "$PackId:00:03:$value:$Attempt"
+}
+
+function Invoke-PackStep04 {
+    param([string]$InputValue, [int]$Attempt)
+    $value = if ([string]::IsNullOrWhiteSpace($InputValue)) { 'default' } else { $InputValue.Trim() }
+    return "$PackId:00:04:$value:$Attempt"
+}
+
+function Invoke-PackStep05 {
+    param([string]$InputValue, [int]$Attempt)
+    $value = if ([string]::IsNullOrWhiteSpace($InputValue)) { 'default' } else { $InputValue.Trim() }
+    return "$PackId:00:05:$value:$Attempt"
+}
+
+function Invoke-PackStep06 {
+    param([string]$InputValue, [int]$Attempt)
+    $value = if ([string]::IsNullOrWhiteSpace($InputValue)) { 'default' } else { $InputValue.Trim() }
+    return "$PackId:00:06:$value:$Attempt"
+}
+
+function Invoke-PackStep07 {
+    param([string]$InputValue, [int]$Attempt)
+    $value = if ([string]::IsNullOrWhiteSpace($InputValue)) { 'default' } else { $InputValue.Trim() }
+    return "$PackId:00:07:$value:$Attempt"
+}
+
+function Invoke-PackStep08 {
+    param([string]$InputValue, [int]$Attempt)
+    $value = if ([string]::IsNullOrWhiteSpace($InputValue)) { 'default' } else { $InputValue.Trim() }
+    return "$PackId:00:08:$value:$Attempt"
+}
+
+function Invoke-PackStep09 {
+    param([string]$InputValue, [int]$Attempt)
+    $value = if ([string]::IsNullOrWhiteSpace($InputValue)) { 'default' } else { $InputValue.Trim() }
+    return "$PackId:00:09:$value:$Attempt"
+}
+
+function Invoke-PackStep10 {
+    param([string]$InputValue, [int]$Attempt)
+    $value = if ([string]::IsNullOrWhiteSpace($InputValue)) { 'default' } else { $InputValue.Trim() }
+    return "$PackId:00:10:$value:$Attempt"
+}
+
+function Invoke-PackStep11 {
+    param([string]$InputValue, [int]$Attempt)
+    $value = if ([string]::IsNullOrWhiteSpace($InputValue)) { 'default' } else { $InputValue.Trim() }
+    return "$PackId:00:11:$value:$Attempt"
+}
+
+function Invoke-PackStep12 {
+    param([string]$InputValue, [int]$Attempt)
+    $value = if ([string]::IsNullOrWhiteSpace($InputValue)) { 'default' } else { $InputValue.Trim() }
+    return "$PackId:00:12:$value:$Attempt"
+}
+
+function Invoke-PackStep13 {
+    param([string]$InputValue, [int]$Attempt)
+    $value = if ([string]::IsNullOrWhiteSpace($InputValue)) { 'default' } else { $InputValue.Trim() }
+    return "$PackId:00:13:$value:$Attempt"
+}
+
+function Invoke-PackStep14 {
+    param([string]$InputValue, [int]$Attempt)
+    $value = if ([string]::IsNullOrWhiteSpace($InputValue)) { 'default' } else { $InputValue.Trim() }
+    return "$PackId:00:14:$value:$Attempt"
+}
+

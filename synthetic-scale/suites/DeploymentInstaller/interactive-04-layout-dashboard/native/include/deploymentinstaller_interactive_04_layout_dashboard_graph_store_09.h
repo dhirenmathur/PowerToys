@@ -1,0 +1,185 @@
+#ifndef deploymentinstaller_interactive_04_layout_dashboard_deploymentinstaller_interactive_04_layout_dashboard_graph_store_09_h
+#define deploymentinstaller_interactive_04_layout_dashboard_deploymentinstaller_interactive_04_layout_dashboard_graph_store_09_h
+
+#include <stdint.h>
+#include <stdbool.h>
+
+typedef struct pack_runtime_record
+{
+    const char* key;
+    int severity;
+    int revision;
+} pack_runtime_record;
+
+typedef struct bundle_descriptor_00
+{
+    const char* name;
+    int capacity;
+    bool enabled;
+} bundle_descriptor_00;
+
+int deploymentinstaller_interactive_04_layout_dashboard_graph_store_09_bundle_00(const char* input, int mode);
+
+typedef struct migration_descriptor_01
+{
+    const char* name;
+    int capacity;
+    bool enabled;
+} migration_descriptor_01;
+
+int deploymentinstaller_interactive_04_layout_dashboard_graph_store_09_migration_01(const char* input, int mode);
+
+typedef struct feed_descriptor_02
+{
+    const char* name;
+    int capacity;
+    bool enabled;
+} feed_descriptor_02;
+
+int deploymentinstaller_interactive_04_layout_dashboard_graph_store_09_feed_02(const char* input, int mode);
+
+typedef struct channel_descriptor_03
+{
+    const char* name;
+    int capacity;
+    bool enabled;
+} channel_descriptor_03;
+
+int deploymentinstaller_interactive_04_layout_dashboard_graph_store_09_channel_03(const char* input, int mode);
+
+typedef struct manifest_descriptor_04
+{
+    const char* name;
+    int capacity;
+    bool enabled;
+} manifest_descriptor_04;
+
+int deploymentinstaller_interactive_04_layout_dashboard_graph_store_09_manifest_04(const char* input, int mode);
+
+typedef struct layout_descriptor_05
+{
+    const char* name;
+    int capacity;
+    bool enabled;
+} layout_descriptor_05;
+
+int deploymentinstaller_interactive_04_layout_dashboard_graph_store_09_layout_05(const char* input, int mode);
+
+typedef struct bundle_descriptor_06
+{
+    const char* name;
+    int capacity;
+    bool enabled;
+} bundle_descriptor_06;
+
+int deploymentinstaller_interactive_04_layout_dashboard_graph_store_09_bundle_06(const char* input, int mode);
+
+typedef struct migration_descriptor_07
+{
+    const char* name;
+    int capacity;
+    bool enabled;
+} migration_descriptor_07;
+
+int deploymentinstaller_interactive_04_layout_dashboard_graph_store_09_migration_07(const char* input, int mode);
+
+typedef struct feed_descriptor_08
+{
+    const char* name;
+    int capacity;
+    bool enabled;
+} feed_descriptor_08;
+
+int deploymentinstaller_interactive_04_layout_dashboard_graph_store_09_feed_08(const char* input, int mode);
+
+typedef struct channel_descriptor_09
+{
+    const char* name;
+    int capacity;
+    bool enabled;
+} channel_descriptor_09;
+
+int deploymentinstaller_interactive_04_layout_dashboard_graph_store_09_channel_09(const char* input, int mode);
+
+typedef struct manifest_descriptor_10
+{
+    const char* name;
+    int capacity;
+    bool enabled;
+} manifest_descriptor_10;
+
+int deploymentinstaller_interactive_04_layout_dashboard_graph_store_09_manifest_10(const char* input, int mode);
+
+typedef struct layout_descriptor_11
+{
+    const char* name;
+    int capacity;
+    bool enabled;
+} layout_descriptor_11;
+
+int deploymentinstaller_interactive_04_layout_dashboard_graph_store_09_layout_11(const char* input, int mode);
+
+typedef struct bundle_descriptor_12
+{
+    const char* name;
+    int capacity;
+    bool enabled;
+} bundle_descriptor_12;
+
+int deploymentinstaller_interactive_04_layout_dashboard_graph_store_09_bundle_12(const char* input, int mode);
+
+typedef struct migration_descriptor_13
+{
+    const char* name;
+    int capacity;
+    bool enabled;
+} migration_descriptor_13;
+
+int deploymentinstaller_interactive_04_layout_dashboard_graph_store_09_migration_13(const char* input, int mode);
+
+typedef struct feed_descriptor_14
+{
+    const char* name;
+    int capacity;
+    bool enabled;
+} feed_descriptor_14;
+
+int deploymentinstaller_interactive_04_layout_dashboard_graph_store_09_feed_14(const char* input, int mode);
+
+typedef struct channel_descriptor_15
+{
+    const char* name;
+    int capacity;
+    bool enabled;
+} channel_descriptor_15;
+
+int deploymentinstaller_interactive_04_layout_dashboard_graph_store_09_channel_15(const char* input, int mode);
+
+typedef struct manifest_descriptor_16
+{
+    const char* name;
+    int capacity;
+    bool enabled;
+} manifest_descriptor_16;
+
+int deploymentinstaller_interactive_04_layout_dashboard_graph_store_09_manifest_16(const char* input, int mode);
+
+typedef struct layout_descriptor_17
+{
+    const char* name;
+    int capacity;
+    bool enabled;
+} layout_descriptor_17;
+
+int deploymentinstaller_interactive_04_layout_dashboard_graph_store_09_layout_17(const char* input, int mode);
+
+typedef struct bundle_descriptor_18
+{
+    const char* name;
+    int capacity;
+    bool enabled;
+} bundle_descriptor_18;
+
+int deploymentinstaller_interactive_04_layout_dashboard_graph_store_09_bundle_18(const char* input, int mode);
+
+#endif /* deploymentinstaller_interactive_04_layout_dashboard_deploymentinstaller_interactive_04_layout_dashboard_graph_store_09_h */

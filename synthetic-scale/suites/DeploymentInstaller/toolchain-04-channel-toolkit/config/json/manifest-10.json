@@ -1,0 +1,205 @@
+{
+  "packId": "toolchain-04-channel-toolkit",
+  "rules": [
+    {
+      "id": "toolchain-04-channel-toolkit-10-000",
+      "handler": "SyntheticScale.DeploymentInstaller.Toolchain04ChannelToolkit.Services.BundleService00",
+      "strategy": "SyntheticScale.DeploymentInstaller.Toolchain04ChannelToolkit.Strategies.BundleStrategy00",
+      "action": "bundle",
+      "priority": 1,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-04-channel-toolkit-10-001",
+      "handler": "SyntheticScale.DeploymentInstaller.Toolchain04ChannelToolkit.Services.MigrationService01",
+      "strategy": "SyntheticScale.DeploymentInstaller.Toolchain04ChannelToolkit.Strategies.MigrationStrategy01",
+      "action": "stage",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-04-channel-toolkit-10-002",
+      "handler": "SyntheticScale.DeploymentInstaller.Toolchain04ChannelToolkit.Services.FeedService02",
+      "strategy": "SyntheticScale.DeploymentInstaller.Toolchain04ChannelToolkit.Strategies.FeedStrategy02",
+      "action": "bootstrap",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-04-channel-toolkit-10-003",
+      "handler": "SyntheticScale.DeploymentInstaller.Toolchain04ChannelToolkit.Services.ChannelService03",
+      "strategy": "SyntheticScale.DeploymentInstaller.Toolchain04ChannelToolkit.Strategies.ChannelStrategy03",
+      "action": "mirror",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-04-channel-toolkit-10-004",
+      "handler": "SyntheticScale.DeploymentInstaller.Toolchain04ChannelToolkit.Services.ManifestService04",
+      "strategy": "SyntheticScale.DeploymentInstaller.Toolchain04ChannelToolkit.Strategies.ManifestStrategy04",
+      "action": "archive",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-04-channel-toolkit-10-005",
+      "handler": "SyntheticScale.DeploymentInstaller.Toolchain04ChannelToolkit.Services.LayoutService05",
+      "strategy": "SyntheticScale.DeploymentInstaller.Toolchain04ChannelToolkit.Strategies.LayoutStrategy05",
+      "action": "package",
+      "priority": 6,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-04-channel-toolkit-10-006",
+      "handler": "SyntheticScale.DeploymentInstaller.Toolchain04ChannelToolkit.Services.BundleService06",
+      "strategy": "SyntheticScale.DeploymentInstaller.Toolchain04ChannelToolkit.Strategies.BundleStrategy06",
+      "action": "bundle",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-04-channel-toolkit-10-007",
+      "handler": "SyntheticScale.DeploymentInstaller.Toolchain04ChannelToolkit.Services.MigrationService07",
+      "strategy": "SyntheticScale.DeploymentInstaller.Toolchain04ChannelToolkit.Strategies.MigrationStrategy07",
+      "action": "stage",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-04-channel-toolkit-10-008",
+      "handler": "SyntheticScale.DeploymentInstaller.Toolchain04ChannelToolkit.Services.FeedService08",
+      "strategy": "SyntheticScale.DeploymentInstaller.Toolchain04ChannelToolkit.Strategies.FeedStrategy08",
+      "action": "bootstrap",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-04-channel-toolkit-10-009",
+      "handler": "SyntheticScale.DeploymentInstaller.Toolchain04ChannelToolkit.Services.ChannelService09",
+      "strategy": "SyntheticScale.DeploymentInstaller.Toolchain04ChannelToolkit.Strategies.ChannelStrategy09",
+      "action": "mirror",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-04-channel-toolkit-10-010",
+      "handler": "SyntheticScale.DeploymentInstaller.Toolchain04ChannelToolkit.Services.ManifestService10",
+      "strategy": "SyntheticScale.DeploymentInstaller.Toolchain04ChannelToolkit.Strategies.ManifestStrategy10",
+      "action": "archive",
+      "priority": 4,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-04-channel-toolkit-10-011",
+      "handler": "SyntheticScale.DeploymentInstaller.Toolchain04ChannelToolkit.Services.LayoutService11",
+      "strategy": "SyntheticScale.DeploymentInstaller.Toolchain04ChannelToolkit.Strategies.LayoutStrategy11",
+      "action": "package",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-04-channel-toolkit-10-012",
+      "handler": "SyntheticScale.DeploymentInstaller.Toolchain04ChannelToolkit.Services.BundleService12",
+      "strategy": "SyntheticScale.DeploymentInstaller.Toolchain04ChannelToolkit.Strategies.BundleStrategy12",
+      "action": "bundle",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-04-channel-toolkit-10-013",
+      "handler": "SyntheticScale.DeploymentInstaller.Toolchain04ChannelToolkit.Services.MigrationService13",
+      "strategy": "SyntheticScale.DeploymentInstaller.Toolchain04ChannelToolkit.Strategies.MigrationStrategy13",
+      "action": "stage",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-04-channel-toolkit-10-014",
+      "handler": "SyntheticScale.DeploymentInstaller.Toolchain04ChannelToolkit.Services.FeedService14",
+      "strategy": "SyntheticScale.DeploymentInstaller.Toolchain04ChannelToolkit.Strategies.FeedStrategy14",
+      "action": "bootstrap",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-04-channel-toolkit-10-015",
+      "handler": "SyntheticScale.DeploymentInstaller.Toolchain04ChannelToolkit.Services.ChannelService15",
+      "strategy": "SyntheticScale.DeploymentInstaller.Toolchain04ChannelToolkit.Strategies.ChannelStrategy15",
+      "action": "mirror",
+      "priority": 2,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-04-channel-toolkit-10-016",
+      "handler": "SyntheticScale.DeploymentInstaller.Toolchain04ChannelToolkit.Services.ManifestService16",
+      "strategy": "SyntheticScale.DeploymentInstaller.Toolchain04ChannelToolkit.Strategies.ManifestStrategy16",
+      "action": "archive",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-04-channel-toolkit-10-017",
+      "handler": "SyntheticScale.DeploymentInstaller.Toolchain04ChannelToolkit.Services.LayoutService17",
+      "strategy": "SyntheticScale.DeploymentInstaller.Toolchain04ChannelToolkit.Strategies.LayoutStrategy17",
+      "action": "package",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-04-channel-toolkit-10-018",
+      "handler": "SyntheticScale.DeploymentInstaller.Toolchain04ChannelToolkit.Services.BundleService18",
+      "strategy": "SyntheticScale.DeploymentInstaller.Toolchain04ChannelToolkit.Strategies.BundleStrategy18",
+      "action": "bundle",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-04-channel-toolkit-10-019",
+      "handler": "SyntheticScale.DeploymentInstaller.Toolchain04ChannelToolkit.Services.MigrationService19",
+      "strategy": "SyntheticScale.DeploymentInstaller.Toolchain04ChannelToolkit.Strategies.MigrationStrategy19",
+      "action": "stage",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-04-channel-toolkit-10-020",
+      "handler": "SyntheticScale.DeploymentInstaller.Toolchain04ChannelToolkit.Services.FeedService20",
+      "strategy": "SyntheticScale.DeploymentInstaller.Toolchain04ChannelToolkit.Strategies.FeedStrategy20",
+      "action": "bootstrap",
+      "priority": 7,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-04-channel-toolkit-10-021",
+      "handler": "SyntheticScale.DeploymentInstaller.Toolchain04ChannelToolkit.Services.ChannelService21",
+      "strategy": "SyntheticScale.DeploymentInstaller.Toolchain04ChannelToolkit.Strategies.ChannelStrategy21",
+      "action": "mirror",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-04-channel-toolkit-10-022",
+      "handler": "SyntheticScale.DeploymentInstaller.Toolchain04ChannelToolkit.Services.ManifestService22",
+      "strategy": "SyntheticScale.DeploymentInstaller.Toolchain04ChannelToolkit.Strategies.ManifestStrategy22",
+      "action": "archive",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-04-channel-toolkit-10-023",
+      "handler": "SyntheticScale.DeploymentInstaller.Toolchain04ChannelToolkit.Services.LayoutService23",
+      "strategy": "SyntheticScale.DeploymentInstaller.Toolchain04ChannelToolkit.Strategies.LayoutStrategy23",
+      "action": "package",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-04-channel-toolkit-10-024",
+      "handler": "SyntheticScale.DeploymentInstaller.Toolchain04ChannelToolkit.Services.BundleService24",
+      "strategy": "SyntheticScale.DeploymentInstaller.Toolchain04ChannelToolkit.Strategies.BundleStrategy24",
+      "action": "bundle",
+      "priority": 4,
+      "enabled": true
+    }
+  ]
+}

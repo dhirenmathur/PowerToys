@@ -1,0 +1,88 @@
+CREATE TABLE IF NOT EXISTS pack_interactive_06_repair_control_02 (
+    id INTEGER PRIMARY KEY,
+    pack_id TEXT NOT NULL,
+    noun TEXT NOT NULL,
+    verb TEXT NOT NULL,
+    weight INTEGER NOT NULL
+);
+
+INSERT INTO pack_interactive_06_repair_control_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-repair-control', 'feed', 'bootstrap', 1);
+INSERT INTO pack_interactive_06_repair_control_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-repair-control', 'channel', 'mirror', 2);
+INSERT INTO pack_interactive_06_repair_control_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-repair-control', 'manifest', 'archive', 3);
+INSERT INTO pack_interactive_06_repair_control_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-repair-control', 'layout', 'package', 4);
+INSERT INTO pack_interactive_06_repair_control_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-repair-control', 'bootstrap', 'repair', 5);
+INSERT INTO pack_interactive_06_repair_control_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-repair-control', 'repair', 'upgrade', 6);
+INSERT INTO pack_interactive_06_repair_control_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-repair-control', 'feed', 'bootstrap', 7);
+INSERT INTO pack_interactive_06_repair_control_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-repair-control', 'channel', 'mirror', 8);
+INSERT INTO pack_interactive_06_repair_control_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-repair-control', 'manifest', 'archive', 9);
+INSERT INTO pack_interactive_06_repair_control_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-repair-control', 'layout', 'package', 10);
+INSERT INTO pack_interactive_06_repair_control_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-repair-control', 'bootstrap', 'repair', 11);
+INSERT INTO pack_interactive_06_repair_control_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-repair-control', 'repair', 'upgrade', 12);
+INSERT INTO pack_interactive_06_repair_control_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-repair-control', 'feed', 'bootstrap', 13);
+INSERT INTO pack_interactive_06_repair_control_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-repair-control', 'channel', 'mirror', 14);
+INSERT INTO pack_interactive_06_repair_control_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-repair-control', 'manifest', 'archive', 15);
+INSERT INTO pack_interactive_06_repair_control_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-repair-control', 'layout', 'package', 16);
+INSERT INTO pack_interactive_06_repair_control_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-repair-control', 'bootstrap', 'repair', 17);
+INSERT INTO pack_interactive_06_repair_control_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-repair-control', 'repair', 'upgrade', 1);
+INSERT INTO pack_interactive_06_repair_control_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-repair-control', 'feed', 'bootstrap', 2);
+INSERT INTO pack_interactive_06_repair_control_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-repair-control', 'channel', 'mirror', 3);
+INSERT INTO pack_interactive_06_repair_control_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-repair-control', 'manifest', 'archive', 4);
+INSERT INTO pack_interactive_06_repair_control_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-repair-control', 'layout', 'package', 5);
+INSERT INTO pack_interactive_06_repair_control_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-repair-control', 'bootstrap', 'repair', 6);
+INSERT INTO pack_interactive_06_repair_control_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-repair-control', 'repair', 'upgrade', 7);
+INSERT INTO pack_interactive_06_repair_control_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-repair-control', 'feed', 'bootstrap', 8);
+INSERT INTO pack_interactive_06_repair_control_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-repair-control', 'channel', 'mirror', 9);
+INSERT INTO pack_interactive_06_repair_control_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-repair-control', 'manifest', 'archive', 10);
+INSERT INTO pack_interactive_06_repair_control_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-repair-control', 'layout', 'package', 11);
+INSERT INTO pack_interactive_06_repair_control_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-repair-control', 'bootstrap', 'repair', 12);
+INSERT INTO pack_interactive_06_repair_control_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-repair-control', 'repair', 'upgrade', 13);
+INSERT INTO pack_interactive_06_repair_control_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-repair-control', 'feed', 'bootstrap', 14);
+INSERT INTO pack_interactive_06_repair_control_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-repair-control', 'channel', 'mirror', 15);
+INSERT INTO pack_interactive_06_repair_control_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-repair-control', 'manifest', 'archive', 16);
+INSERT INTO pack_interactive_06_repair_control_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-repair-control', 'layout', 'package', 17);
+INSERT INTO pack_interactive_06_repair_control_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-repair-control', 'bootstrap', 'repair', 1);
+INSERT INTO pack_interactive_06_repair_control_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-repair-control', 'repair', 'upgrade', 2);
+INSERT INTO pack_interactive_06_repair_control_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-repair-control', 'feed', 'bootstrap', 3);
+INSERT INTO pack_interactive_06_repair_control_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-repair-control', 'channel', 'mirror', 4);
+INSERT INTO pack_interactive_06_repair_control_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-repair-control', 'manifest', 'archive', 5);
+INSERT INTO pack_interactive_06_repair_control_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-repair-control', 'layout', 'package', 6);
+INSERT INTO pack_interactive_06_repair_control_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-repair-control', 'bootstrap', 'repair', 7);
+INSERT INTO pack_interactive_06_repair_control_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-repair-control', 'repair', 'upgrade', 8);
+INSERT INTO pack_interactive_06_repair_control_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-repair-control', 'feed', 'bootstrap', 9);
+INSERT INTO pack_interactive_06_repair_control_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-repair-control', 'channel', 'mirror', 10);
+INSERT INTO pack_interactive_06_repair_control_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-repair-control', 'manifest', 'archive', 11);
+INSERT INTO pack_interactive_06_repair_control_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-repair-control', 'layout', 'package', 12);
+INSERT INTO pack_interactive_06_repair_control_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-repair-control', 'bootstrap', 'repair', 13);
+INSERT INTO pack_interactive_06_repair_control_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-repair-control', 'repair', 'upgrade', 14);
+INSERT INTO pack_interactive_06_repair_control_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-repair-control', 'feed', 'bootstrap', 15);
+INSERT INTO pack_interactive_06_repair_control_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-repair-control', 'channel', 'mirror', 16);
+INSERT INTO pack_interactive_06_repair_control_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-repair-control', 'manifest', 'archive', 17);
+INSERT INTO pack_interactive_06_repair_control_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-repair-control', 'layout', 'package', 1);
+INSERT INTO pack_interactive_06_repair_control_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-repair-control', 'bootstrap', 'repair', 2);
+INSERT INTO pack_interactive_06_repair_control_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-repair-control', 'repair', 'upgrade', 3);
+INSERT INTO pack_interactive_06_repair_control_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-repair-control', 'feed', 'bootstrap', 4);
+INSERT INTO pack_interactive_06_repair_control_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-repair-control', 'channel', 'mirror', 5);
+INSERT INTO pack_interactive_06_repair_control_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-repair-control', 'manifest', 'archive', 6);
+INSERT INTO pack_interactive_06_repair_control_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-repair-control', 'layout', 'package', 7);
+INSERT INTO pack_interactive_06_repair_control_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-repair-control', 'bootstrap', 'repair', 8);
+INSERT INTO pack_interactive_06_repair_control_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-repair-control', 'repair', 'upgrade', 9);
+INSERT INTO pack_interactive_06_repair_control_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-repair-control', 'feed', 'bootstrap', 10);
+INSERT INTO pack_interactive_06_repair_control_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-repair-control', 'channel', 'mirror', 11);
+INSERT INTO pack_interactive_06_repair_control_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-repair-control', 'manifest', 'archive', 12);
+INSERT INTO pack_interactive_06_repair_control_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-repair-control', 'layout', 'package', 13);
+INSERT INTO pack_interactive_06_repair_control_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-repair-control', 'bootstrap', 'repair', 14);
+INSERT INTO pack_interactive_06_repair_control_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-repair-control', 'repair', 'upgrade', 15);
+INSERT INTO pack_interactive_06_repair_control_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-repair-control', 'feed', 'bootstrap', 16);
+INSERT INTO pack_interactive_06_repair_control_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-repair-control', 'channel', 'mirror', 17);
+INSERT INTO pack_interactive_06_repair_control_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-repair-control', 'manifest', 'archive', 1);
+INSERT INTO pack_interactive_06_repair_control_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-repair-control', 'layout', 'package', 2);
+INSERT INTO pack_interactive_06_repair_control_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-repair-control', 'bootstrap', 'repair', 3);
+INSERT INTO pack_interactive_06_repair_control_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-repair-control', 'repair', 'upgrade', 4);
+INSERT INTO pack_interactive_06_repair_control_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-repair-control', 'feed', 'bootstrap', 5);
+INSERT INTO pack_interactive_06_repair_control_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-repair-control', 'channel', 'mirror', 6);
+INSERT INTO pack_interactive_06_repair_control_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-repair-control', 'manifest', 'archive', 7);
+INSERT INTO pack_interactive_06_repair_control_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-repair-control', 'layout', 'package', 8);
+INSERT INTO pack_interactive_06_repair_control_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-repair-control', 'bootstrap', 'repair', 9);
+INSERT INTO pack_interactive_06_repair_control_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-repair-control', 'repair', 'upgrade', 10);
+INSERT INTO pack_interactive_06_repair_control_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-repair-control', 'feed', 'bootstrap', 11);
+INSERT INTO pack_interactive_06_repair_control_02 (pack_id, noun, verb, weight) VALUES ('interactive-06-repair-control', 'channel', 'mirror', 12);

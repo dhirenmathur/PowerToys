@@ -1,0 +1,119 @@
+{
+  "contract": "PackManifest",
+  "schemaVersion": "1.0",
+  "suite": "DeploymentInstaller",
+  "packId": "connector-02-bundle-bridge",
+  "displayName": "Connector 02 Bundle Bridge",
+  "description": "Connector 02 Bundle Bridge handles packaging, upgrade flows, installers, migration scripts, and distribution layouts flows centered on package, upgrade, bundle.",
+  "archetype": "ConnectorPack",
+  "integrationMode": "isolated",
+  "sizeBudget": {
+    "targetFiles": 260,
+    "targetLines": 120000
+  },
+  "domainNouns": [
+    "Package",
+    "Upgrade",
+    "Bundle",
+    "Migration",
+    "Feed",
+    "Channel"
+  ],
+  "behaviors": [
+    "repair",
+    "upgrade",
+    "bundle",
+    "stage",
+    "bootstrap",
+    "mirror"
+  ],
+  "inheritanceTree": {
+    "csharp": [
+      "PackAgentBase<TContext, TResult>",
+      "ExecutionCoordinatorBase",
+      "PipelineStrategyBase<TState>"
+    ],
+    "native": [
+      "pack_runtime_state",
+      "pack_provider_vtable",
+      "pack_module_adapter"
+    ]
+  },
+  "settings": [
+    {
+      "name": "packagePolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how package data is processed during repair flows."
+    },
+    {
+      "name": "upgradePolicy",
+      "type": "int",
+      "default": 13,
+      "description": "Controls how upgrade data is processed during upgrade flows."
+    },
+    {
+      "name": "bundlePolicy",
+      "type": "string",
+      "default": "bundle",
+      "description": "Controls how bundle data is processed during bundle flows."
+    },
+    {
+      "name": "migrationPolicy",
+      "type": "enum",
+      "default": "MigrationMode",
+      "description": "Controls how migration data is processed during stage flows."
+    },
+    {
+      "name": "feedPolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how feed data is processed during bootstrap flows."
+    },
+    {
+      "name": "channelPolicy",
+      "type": "int",
+      "default": 17,
+      "description": "Controls how channel data is processed during mirror flows."
+    }
+  ],
+  "resources": [
+    "PackageResource",
+    "UpgradeResource",
+    "BundleResource",
+    "MigrationResource",
+    "FeedResource",
+    "ChannelResource"
+  ],
+  "dependencies": [
+    "deploymentinstaller.shared.contracts",
+    "deploymentinstaller.shared.telemetry",
+    "connector-01-installer-extension"
+  ],
+  "tests": [
+    "Validate package reconciliation under repair flows",
+    "Validate upgrade reconciliation under upgrade flows",
+    "Validate bundle reconciliation under bundle flows",
+    "Validate migration reconciliation under stage flows"
+  ],
+  "schemas": [
+    "PackageSchema",
+    "UpgradeSchema",
+    "BundleSchema",
+    "MigrationSchema"
+  ],
+  "generatedArtifacts": {
+    "expectedFiles": 260,
+    "targetLines": 120000,
+    "templateRef": "templates/ConnectorPack.template.json",
+    "graphStressors": [
+      "duplicate-type-names",
+      "partial-classes",
+      "generic-repositories",
+      "xaml-code-behind",
+      "com-style-idl",
+      "schema-to-code-links",
+      "test-production-mirror"
+    ]
+  }
+}

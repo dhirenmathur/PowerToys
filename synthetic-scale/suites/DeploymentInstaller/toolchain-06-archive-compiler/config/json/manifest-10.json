@@ -1,0 +1,205 @@
+{
+  "packId": "toolchain-06-archive-compiler",
+  "rules": [
+    {
+      "id": "toolchain-06-archive-compiler-10-000",
+      "handler": "SyntheticScale.DeploymentInstaller.Toolchain06ArchiveCompiler.Services.FeedService00",
+      "strategy": "SyntheticScale.DeploymentInstaller.Toolchain06ArchiveCompiler.Strategies.FeedStrategy00",
+      "action": "bootstrap",
+      "priority": 1,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-06-archive-compiler-10-001",
+      "handler": "SyntheticScale.DeploymentInstaller.Toolchain06ArchiveCompiler.Services.ChannelService01",
+      "strategy": "SyntheticScale.DeploymentInstaller.Toolchain06ArchiveCompiler.Strategies.ChannelStrategy01",
+      "action": "mirror",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-06-archive-compiler-10-002",
+      "handler": "SyntheticScale.DeploymentInstaller.Toolchain06ArchiveCompiler.Services.ManifestService02",
+      "strategy": "SyntheticScale.DeploymentInstaller.Toolchain06ArchiveCompiler.Strategies.ManifestStrategy02",
+      "action": "archive",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-06-archive-compiler-10-003",
+      "handler": "SyntheticScale.DeploymentInstaller.Toolchain06ArchiveCompiler.Services.LayoutService03",
+      "strategy": "SyntheticScale.DeploymentInstaller.Toolchain06ArchiveCompiler.Strategies.LayoutStrategy03",
+      "action": "package",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-06-archive-compiler-10-004",
+      "handler": "SyntheticScale.DeploymentInstaller.Toolchain06ArchiveCompiler.Services.BootstrapService04",
+      "strategy": "SyntheticScale.DeploymentInstaller.Toolchain06ArchiveCompiler.Strategies.BootstrapStrategy04",
+      "action": "repair",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-06-archive-compiler-10-005",
+      "handler": "SyntheticScale.DeploymentInstaller.Toolchain06ArchiveCompiler.Services.RepairService05",
+      "strategy": "SyntheticScale.DeploymentInstaller.Toolchain06ArchiveCompiler.Strategies.RepairStrategy05",
+      "action": "upgrade",
+      "priority": 6,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-06-archive-compiler-10-006",
+      "handler": "SyntheticScale.DeploymentInstaller.Toolchain06ArchiveCompiler.Services.FeedService06",
+      "strategy": "SyntheticScale.DeploymentInstaller.Toolchain06ArchiveCompiler.Strategies.FeedStrategy06",
+      "action": "bootstrap",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-06-archive-compiler-10-007",
+      "handler": "SyntheticScale.DeploymentInstaller.Toolchain06ArchiveCompiler.Services.ChannelService07",
+      "strategy": "SyntheticScale.DeploymentInstaller.Toolchain06ArchiveCompiler.Strategies.ChannelStrategy07",
+      "action": "mirror",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-06-archive-compiler-10-008",
+      "handler": "SyntheticScale.DeploymentInstaller.Toolchain06ArchiveCompiler.Services.ManifestService08",
+      "strategy": "SyntheticScale.DeploymentInstaller.Toolchain06ArchiveCompiler.Strategies.ManifestStrategy08",
+      "action": "archive",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-06-archive-compiler-10-009",
+      "handler": "SyntheticScale.DeploymentInstaller.Toolchain06ArchiveCompiler.Services.LayoutService09",
+      "strategy": "SyntheticScale.DeploymentInstaller.Toolchain06ArchiveCompiler.Strategies.LayoutStrategy09",
+      "action": "package",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-06-archive-compiler-10-010",
+      "handler": "SyntheticScale.DeploymentInstaller.Toolchain06ArchiveCompiler.Services.BootstrapService10",
+      "strategy": "SyntheticScale.DeploymentInstaller.Toolchain06ArchiveCompiler.Strategies.BootstrapStrategy10",
+      "action": "repair",
+      "priority": 4,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-06-archive-compiler-10-011",
+      "handler": "SyntheticScale.DeploymentInstaller.Toolchain06ArchiveCompiler.Services.RepairService11",
+      "strategy": "SyntheticScale.DeploymentInstaller.Toolchain06ArchiveCompiler.Strategies.RepairStrategy11",
+      "action": "upgrade",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-06-archive-compiler-10-012",
+      "handler": "SyntheticScale.DeploymentInstaller.Toolchain06ArchiveCompiler.Services.FeedService12",
+      "strategy": "SyntheticScale.DeploymentInstaller.Toolchain06ArchiveCompiler.Strategies.FeedStrategy12",
+      "action": "bootstrap",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-06-archive-compiler-10-013",
+      "handler": "SyntheticScale.DeploymentInstaller.Toolchain06ArchiveCompiler.Services.ChannelService13",
+      "strategy": "SyntheticScale.DeploymentInstaller.Toolchain06ArchiveCompiler.Strategies.ChannelStrategy13",
+      "action": "mirror",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-06-archive-compiler-10-014",
+      "handler": "SyntheticScale.DeploymentInstaller.Toolchain06ArchiveCompiler.Services.ManifestService14",
+      "strategy": "SyntheticScale.DeploymentInstaller.Toolchain06ArchiveCompiler.Strategies.ManifestStrategy14",
+      "action": "archive",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-06-archive-compiler-10-015",
+      "handler": "SyntheticScale.DeploymentInstaller.Toolchain06ArchiveCompiler.Services.LayoutService15",
+      "strategy": "SyntheticScale.DeploymentInstaller.Toolchain06ArchiveCompiler.Strategies.LayoutStrategy15",
+      "action": "package",
+      "priority": 2,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-06-archive-compiler-10-016",
+      "handler": "SyntheticScale.DeploymentInstaller.Toolchain06ArchiveCompiler.Services.BootstrapService16",
+      "strategy": "SyntheticScale.DeploymentInstaller.Toolchain06ArchiveCompiler.Strategies.BootstrapStrategy16",
+      "action": "repair",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-06-archive-compiler-10-017",
+      "handler": "SyntheticScale.DeploymentInstaller.Toolchain06ArchiveCompiler.Services.RepairService17",
+      "strategy": "SyntheticScale.DeploymentInstaller.Toolchain06ArchiveCompiler.Strategies.RepairStrategy17",
+      "action": "upgrade",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-06-archive-compiler-10-018",
+      "handler": "SyntheticScale.DeploymentInstaller.Toolchain06ArchiveCompiler.Services.FeedService18",
+      "strategy": "SyntheticScale.DeploymentInstaller.Toolchain06ArchiveCompiler.Strategies.FeedStrategy18",
+      "action": "bootstrap",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-06-archive-compiler-10-019",
+      "handler": "SyntheticScale.DeploymentInstaller.Toolchain06ArchiveCompiler.Services.ChannelService19",
+      "strategy": "SyntheticScale.DeploymentInstaller.Toolchain06ArchiveCompiler.Strategies.ChannelStrategy19",
+      "action": "mirror",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-06-archive-compiler-10-020",
+      "handler": "SyntheticScale.DeploymentInstaller.Toolchain06ArchiveCompiler.Services.ManifestService20",
+      "strategy": "SyntheticScale.DeploymentInstaller.Toolchain06ArchiveCompiler.Strategies.ManifestStrategy20",
+      "action": "archive",
+      "priority": 7,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-06-archive-compiler-10-021",
+      "handler": "SyntheticScale.DeploymentInstaller.Toolchain06ArchiveCompiler.Services.LayoutService21",
+      "strategy": "SyntheticScale.DeploymentInstaller.Toolchain06ArchiveCompiler.Strategies.LayoutStrategy21",
+      "action": "package",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-06-archive-compiler-10-022",
+      "handler": "SyntheticScale.DeploymentInstaller.Toolchain06ArchiveCompiler.Services.BootstrapService22",
+      "strategy": "SyntheticScale.DeploymentInstaller.Toolchain06ArchiveCompiler.Strategies.BootstrapStrategy22",
+      "action": "repair",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-06-archive-compiler-10-023",
+      "handler": "SyntheticScale.DeploymentInstaller.Toolchain06ArchiveCompiler.Services.RepairService23",
+      "strategy": "SyntheticScale.DeploymentInstaller.Toolchain06ArchiveCompiler.Strategies.RepairStrategy23",
+      "action": "upgrade",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-06-archive-compiler-10-024",
+      "handler": "SyntheticScale.DeploymentInstaller.Toolchain06ArchiveCompiler.Services.FeedService24",
+      "strategy": "SyntheticScale.DeploymentInstaller.Toolchain06ArchiveCompiler.Strategies.FeedStrategy24",
+      "action": "bootstrap",
+      "priority": 4,
+      "enabled": true
+    }
+  ]
+}

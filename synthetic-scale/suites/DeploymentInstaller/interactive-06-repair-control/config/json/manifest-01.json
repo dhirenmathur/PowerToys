@@ -1,0 +1,117 @@
+{
+  "packId": "interactive-06-repair-control",
+  "rules": [
+    {
+      "id": "interactive-06-repair-control-01-000",
+      "handler": "SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Services.FeedService00",
+      "strategy": "SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Strategies.FeedStrategy00",
+      "action": "bootstrap",
+      "priority": 1,
+      "enabled": false
+    },
+    {
+      "id": "interactive-06-repair-control-01-001",
+      "handler": "SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Services.ChannelService01",
+      "strategy": "SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Strategies.ChannelStrategy01",
+      "action": "mirror",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "interactive-06-repair-control-01-002",
+      "handler": "SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Services.ManifestService02",
+      "strategy": "SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Strategies.ManifestStrategy02",
+      "action": "archive",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "interactive-06-repair-control-01-003",
+      "handler": "SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Services.LayoutService03",
+      "strategy": "SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Strategies.LayoutStrategy03",
+      "action": "package",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "interactive-06-repair-control-01-004",
+      "handler": "SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Services.BootstrapService04",
+      "strategy": "SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Strategies.BootstrapStrategy04",
+      "action": "repair",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "interactive-06-repair-control-01-005",
+      "handler": "SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Services.RepairService05",
+      "strategy": "SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Strategies.RepairStrategy05",
+      "action": "upgrade",
+      "priority": 6,
+      "enabled": false
+    },
+    {
+      "id": "interactive-06-repair-control-01-006",
+      "handler": "SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Services.FeedService06",
+      "strategy": "SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Strategies.FeedStrategy06",
+      "action": "bootstrap",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "interactive-06-repair-control-01-007",
+      "handler": "SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Services.ChannelService07",
+      "strategy": "SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Strategies.ChannelStrategy07",
+      "action": "mirror",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "interactive-06-repair-control-01-008",
+      "handler": "SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Services.ManifestService08",
+      "strategy": "SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Strategies.ManifestStrategy08",
+      "action": "archive",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "interactive-06-repair-control-01-009",
+      "handler": "SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Services.LayoutService09",
+      "strategy": "SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Strategies.LayoutStrategy09",
+      "action": "package",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "interactive-06-repair-control-01-010",
+      "handler": "SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Services.BootstrapService10",
+      "strategy": "SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Strategies.BootstrapStrategy10",
+      "action": "repair",
+      "priority": 4,
+      "enabled": false
+    },
+    {
+      "id": "interactive-06-repair-control-01-011",
+      "handler": "SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Services.RepairService11",
+      "strategy": "SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Strategies.RepairStrategy11",
+      "action": "upgrade",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "interactive-06-repair-control-01-012",
+      "handler": "SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Services.FeedService12",
+      "strategy": "SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Strategies.FeedStrategy12",
+      "action": "bootstrap",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "interactive-06-repair-control-01-013",
+      "handler": "SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Services.ChannelService13",
+      "strategy": "SyntheticScale.DeploymentInstaller.Interactive06RepairControl.Strategies.ChannelStrategy13",
+      "action": "mirror",
+      "priority": 7,
+      "enabled": true
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "contract": "PackManifest",
+  "schemaVersion": "1.0",
+  "suite": "DeploymentInstaller",
+  "packId": "interactive-03-bundle-board",
+  "displayName": "Interactive 03 Bundle Board",
+  "description": "Interactive 03 Bundle Board handles packaging, upgrade flows, installers, migration scripts, and distribution layouts flows centered on upgrade, bundle, migration.",
+  "archetype": "InteractiveModule",
+  "integrationMode": "isolated",
+  "sizeBudget": {
+    "targetFiles": 220,
+    "targetLines": 90000
+  },
+  "domainNouns": [
+    "Upgrade",
+    "Bundle",
+    "Migration",
+    "Feed",
+    "Channel",
+    "Manifest"
+  ],
+  "behaviors": [
+    "upgrade",
+    "bundle",
+    "stage",
+    "bootstrap",
+    "mirror",
+    "archive"
+  ],
+  "inheritanceTree": {
+    "csharp": [
+      "PackAgentBase<TContext, TResult>",
+      "ExecutionCoordinatorBase",
+      "PipelineStrategyBase<TState>"
+    ],
+    "native": [
+      "pack_runtime_state",
+      "pack_provider_vtable",
+      "pack_module_adapter"
+    ]
+  },
+  "settings": [
+    {
+      "name": "upgradePolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how upgrade data is processed during upgrade flows."
+    },
+    {
+      "name": "bundlePolicy",
+      "type": "int",
+      "default": 13,
+      "description": "Controls how bundle data is processed during bundle flows."
+    },
+    {
+      "name": "migrationPolicy",
+      "type": "string",
+      "default": "migration",
+      "description": "Controls how migration data is processed during stage flows."
+    },
+    {
+      "name": "feedPolicy",
+      "type": "enum",
+      "default": "FeedMode",
+      "description": "Controls how feed data is processed during bootstrap flows."
+    },
+    {
+      "name": "channelPolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how channel data is processed during mirror flows."
+    },
+    {
+      "name": "manifestPolicy",
+      "type": "int",
+      "default": 17,
+      "description": "Controls how manifest data is processed during archive flows."
+    }
+  ],
+  "resources": [
+    "UpgradeResource",
+    "BundleResource",
+    "MigrationResource",
+    "FeedResource",
+    "ChannelResource",
+    "ManifestResource"
+  ],
+  "dependencies": [
+    "deploymentinstaller.shared.contracts",
+    "deploymentinstaller.shared.telemetry",
+    "interactive-02-upgrade-console"
+  ],
+  "tests": [
+    "Validate upgrade reconciliation under upgrade flows",
+    "Validate bundle reconciliation under bundle flows",
+    "Validate migration reconciliation under stage flows",
+    "Validate feed reconciliation under bootstrap flows"
+  ],
+  "schemas": [
+    "UpgradeSchema",
+    "BundleSchema",
+    "MigrationSchema",
+    "FeedSchema"
+  ],
+  "generatedArtifacts": {
+    "expectedFiles": 220,
+    "targetLines": 90000,
+    "templateRef": "templates/InteractiveModule.template.json",
+    "graphStressors": [
+      "duplicate-type-names",
+      "partial-classes",
+      "generic-repositories",
+      "xaml-code-behind",
+      "com-style-idl",
+      "schema-to-code-links",
+      "test-production-mirror"
+    ]
+  }
+}

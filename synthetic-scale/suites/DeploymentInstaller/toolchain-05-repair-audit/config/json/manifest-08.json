@@ -1,0 +1,205 @@
+{
+  "packId": "toolchain-05-repair-audit",
+  "rules": [
+    {
+      "id": "toolchain-05-repair-audit-08-000",
+      "handler": "SyntheticScale.DeploymentInstaller.Toolchain05RepairAudit.Services.MigrationService00",
+      "strategy": "SyntheticScale.DeploymentInstaller.Toolchain05RepairAudit.Strategies.MigrationStrategy00",
+      "action": "stage",
+      "priority": 1,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-05-repair-audit-08-001",
+      "handler": "SyntheticScale.DeploymentInstaller.Toolchain05RepairAudit.Services.FeedService01",
+      "strategy": "SyntheticScale.DeploymentInstaller.Toolchain05RepairAudit.Strategies.FeedStrategy01",
+      "action": "bootstrap",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-repair-audit-08-002",
+      "handler": "SyntheticScale.DeploymentInstaller.Toolchain05RepairAudit.Services.ChannelService02",
+      "strategy": "SyntheticScale.DeploymentInstaller.Toolchain05RepairAudit.Strategies.ChannelStrategy02",
+      "action": "mirror",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-repair-audit-08-003",
+      "handler": "SyntheticScale.DeploymentInstaller.Toolchain05RepairAudit.Services.ManifestService03",
+      "strategy": "SyntheticScale.DeploymentInstaller.Toolchain05RepairAudit.Strategies.ManifestStrategy03",
+      "action": "archive",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-repair-audit-08-004",
+      "handler": "SyntheticScale.DeploymentInstaller.Toolchain05RepairAudit.Services.LayoutService04",
+      "strategy": "SyntheticScale.DeploymentInstaller.Toolchain05RepairAudit.Strategies.LayoutStrategy04",
+      "action": "package",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-repair-audit-08-005",
+      "handler": "SyntheticScale.DeploymentInstaller.Toolchain05RepairAudit.Services.BootstrapService05",
+      "strategy": "SyntheticScale.DeploymentInstaller.Toolchain05RepairAudit.Strategies.BootstrapStrategy05",
+      "action": "repair",
+      "priority": 6,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-05-repair-audit-08-006",
+      "handler": "SyntheticScale.DeploymentInstaller.Toolchain05RepairAudit.Services.MigrationService06",
+      "strategy": "SyntheticScale.DeploymentInstaller.Toolchain05RepairAudit.Strategies.MigrationStrategy06",
+      "action": "stage",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-repair-audit-08-007",
+      "handler": "SyntheticScale.DeploymentInstaller.Toolchain05RepairAudit.Services.FeedService07",
+      "strategy": "SyntheticScale.DeploymentInstaller.Toolchain05RepairAudit.Strategies.FeedStrategy07",
+      "action": "bootstrap",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-repair-audit-08-008",
+      "handler": "SyntheticScale.DeploymentInstaller.Toolchain05RepairAudit.Services.ChannelService08",
+      "strategy": "SyntheticScale.DeploymentInstaller.Toolchain05RepairAudit.Strategies.ChannelStrategy08",
+      "action": "mirror",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-repair-audit-08-009",
+      "handler": "SyntheticScale.DeploymentInstaller.Toolchain05RepairAudit.Services.ManifestService09",
+      "strategy": "SyntheticScale.DeploymentInstaller.Toolchain05RepairAudit.Strategies.ManifestStrategy09",
+      "action": "archive",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-repair-audit-08-010",
+      "handler": "SyntheticScale.DeploymentInstaller.Toolchain05RepairAudit.Services.LayoutService10",
+      "strategy": "SyntheticScale.DeploymentInstaller.Toolchain05RepairAudit.Strategies.LayoutStrategy10",
+      "action": "package",
+      "priority": 4,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-05-repair-audit-08-011",
+      "handler": "SyntheticScale.DeploymentInstaller.Toolchain05RepairAudit.Services.BootstrapService11",
+      "strategy": "SyntheticScale.DeploymentInstaller.Toolchain05RepairAudit.Strategies.BootstrapStrategy11",
+      "action": "repair",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-repair-audit-08-012",
+      "handler": "SyntheticScale.DeploymentInstaller.Toolchain05RepairAudit.Services.MigrationService12",
+      "strategy": "SyntheticScale.DeploymentInstaller.Toolchain05RepairAudit.Strategies.MigrationStrategy12",
+      "action": "stage",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-repair-audit-08-013",
+      "handler": "SyntheticScale.DeploymentInstaller.Toolchain05RepairAudit.Services.FeedService13",
+      "strategy": "SyntheticScale.DeploymentInstaller.Toolchain05RepairAudit.Strategies.FeedStrategy13",
+      "action": "bootstrap",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-repair-audit-08-014",
+      "handler": "SyntheticScale.DeploymentInstaller.Toolchain05RepairAudit.Services.ChannelService14",
+      "strategy": "SyntheticScale.DeploymentInstaller.Toolchain05RepairAudit.Strategies.ChannelStrategy14",
+      "action": "mirror",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-repair-audit-08-015",
+      "handler": "SyntheticScale.DeploymentInstaller.Toolchain05RepairAudit.Services.ManifestService15",
+      "strategy": "SyntheticScale.DeploymentInstaller.Toolchain05RepairAudit.Strategies.ManifestStrategy15",
+      "action": "archive",
+      "priority": 2,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-05-repair-audit-08-016",
+      "handler": "SyntheticScale.DeploymentInstaller.Toolchain05RepairAudit.Services.LayoutService16",
+      "strategy": "SyntheticScale.DeploymentInstaller.Toolchain05RepairAudit.Strategies.LayoutStrategy16",
+      "action": "package",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-repair-audit-08-017",
+      "handler": "SyntheticScale.DeploymentInstaller.Toolchain05RepairAudit.Services.BootstrapService17",
+      "strategy": "SyntheticScale.DeploymentInstaller.Toolchain05RepairAudit.Strategies.BootstrapStrategy17",
+      "action": "repair",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-repair-audit-08-018",
+      "handler": "SyntheticScale.DeploymentInstaller.Toolchain05RepairAudit.Services.MigrationService18",
+      "strategy": "SyntheticScale.DeploymentInstaller.Toolchain05RepairAudit.Strategies.MigrationStrategy18",
+      "action": "stage",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-repair-audit-08-019",
+      "handler": "SyntheticScale.DeploymentInstaller.Toolchain05RepairAudit.Services.FeedService19",
+      "strategy": "SyntheticScale.DeploymentInstaller.Toolchain05RepairAudit.Strategies.FeedStrategy19",
+      "action": "bootstrap",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-repair-audit-08-020",
+      "handler": "SyntheticScale.DeploymentInstaller.Toolchain05RepairAudit.Services.ChannelService20",
+      "strategy": "SyntheticScale.DeploymentInstaller.Toolchain05RepairAudit.Strategies.ChannelStrategy20",
+      "action": "mirror",
+      "priority": 7,
+      "enabled": false
+    },
+    {
+      "id": "toolchain-05-repair-audit-08-021",
+      "handler": "SyntheticScale.DeploymentInstaller.Toolchain05RepairAudit.Services.ManifestService21",
+      "strategy": "SyntheticScale.DeploymentInstaller.Toolchain05RepairAudit.Strategies.ManifestStrategy21",
+      "action": "archive",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-repair-audit-08-022",
+      "handler": "SyntheticScale.DeploymentInstaller.Toolchain05RepairAudit.Services.LayoutService22",
+      "strategy": "SyntheticScale.DeploymentInstaller.Toolchain05RepairAudit.Strategies.LayoutStrategy22",
+      "action": "package",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-repair-audit-08-023",
+      "handler": "SyntheticScale.DeploymentInstaller.Toolchain05RepairAudit.Services.BootstrapService23",
+      "strategy": "SyntheticScale.DeploymentInstaller.Toolchain05RepairAudit.Strategies.BootstrapStrategy23",
+      "action": "repair",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "toolchain-05-repair-audit-08-024",
+      "handler": "SyntheticScale.DeploymentInstaller.Toolchain05RepairAudit.Services.MigrationService24",
+      "strategy": "SyntheticScale.DeploymentInstaller.Toolchain05RepairAudit.Strategies.MigrationStrategy24",
+      "action": "stage",
+      "priority": 4,
+      "enabled": true
+    }
+  ]
+}

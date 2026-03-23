@@ -1,0 +1,119 @@
+{
+  "contract": "PackManifest",
+  "schemaVersion": "1.0",
+  "suite": "DeploymentInstaller",
+  "packId": "connector-05-layout-plugin",
+  "displayName": "Connector 05 Layout Plugin",
+  "description": "Connector 05 Layout Plugin handles packaging, upgrade flows, installers, migration scripts, and distribution layouts flows centered on migration, feed, channel.",
+  "archetype": "ConnectorPack",
+  "integrationMode": "isolated",
+  "sizeBudget": {
+    "targetFiles": 260,
+    "targetLines": 120000
+  },
+  "domainNouns": [
+    "Migration",
+    "Feed",
+    "Channel",
+    "Manifest",
+    "Layout",
+    "Bootstrap"
+  ],
+  "behaviors": [
+    "stage",
+    "bootstrap",
+    "mirror",
+    "archive",
+    "package",
+    "repair"
+  ],
+  "inheritanceTree": {
+    "csharp": [
+      "PackAgentBase<TContext, TResult>",
+      "ExecutionCoordinatorBase",
+      "PipelineStrategyBase<TState>"
+    ],
+    "native": [
+      "pack_runtime_state",
+      "pack_provider_vtable",
+      "pack_module_adapter"
+    ]
+  },
+  "settings": [
+    {
+      "name": "migrationPolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how migration data is processed during stage flows."
+    },
+    {
+      "name": "feedPolicy",
+      "type": "int",
+      "default": 13,
+      "description": "Controls how feed data is processed during bootstrap flows."
+    },
+    {
+      "name": "channelPolicy",
+      "type": "string",
+      "default": "channel",
+      "description": "Controls how channel data is processed during mirror flows."
+    },
+    {
+      "name": "manifestPolicy",
+      "type": "enum",
+      "default": "ManifestMode",
+      "description": "Controls how manifest data is processed during archive flows."
+    },
+    {
+      "name": "layoutPolicy",
+      "type": "bool",
+      "default": "true",
+      "description": "Controls how layout data is processed during package flows."
+    },
+    {
+      "name": "bootstrapPolicy",
+      "type": "int",
+      "default": 17,
+      "description": "Controls how bootstrap data is processed during repair flows."
+    }
+  ],
+  "resources": [
+    "MigrationResource",
+    "FeedResource",
+    "ChannelResource",
+    "ManifestResource",
+    "LayoutResource",
+    "BootstrapResource"
+  ],
+  "dependencies": [
+    "deploymentinstaller.shared.contracts",
+    "deploymentinstaller.shared.telemetry",
+    "connector-04-channel-gateway"
+  ],
+  "tests": [
+    "Validate migration reconciliation under stage flows",
+    "Validate feed reconciliation under bootstrap flows",
+    "Validate channel reconciliation under mirror flows",
+    "Validate manifest reconciliation under archive flows"
+  ],
+  "schemas": [
+    "MigrationSchema",
+    "FeedSchema",
+    "ChannelSchema",
+    "ManifestSchema"
+  ],
+  "generatedArtifacts": {
+    "expectedFiles": 260,
+    "targetLines": 120000,
+    "templateRef": "templates/ConnectorPack.template.json",
+    "graphStressors": [
+      "duplicate-type-names",
+      "partial-classes",
+      "generic-repositories",
+      "xaml-code-behind",
+      "com-style-idl",
+      "schema-to-code-links",
+      "test-production-mirror"
+    ]
+  }
+}

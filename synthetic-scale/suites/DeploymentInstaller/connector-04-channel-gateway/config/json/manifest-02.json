@@ -1,0 +1,205 @@
+{
+  "packId": "connector-04-channel-gateway",
+  "rules": [
+    {
+      "id": "connector-04-channel-gateway-02-000",
+      "handler": "SyntheticScale.DeploymentInstaller.Connector04ChannelGateway.Services.BundleService00",
+      "strategy": "SyntheticScale.DeploymentInstaller.Connector04ChannelGateway.Strategies.BundleStrategy00",
+      "action": "bundle",
+      "priority": 1,
+      "enabled": false
+    },
+    {
+      "id": "connector-04-channel-gateway-02-001",
+      "handler": "SyntheticScale.DeploymentInstaller.Connector04ChannelGateway.Services.MigrationService01",
+      "strategy": "SyntheticScale.DeploymentInstaller.Connector04ChannelGateway.Strategies.MigrationStrategy01",
+      "action": "stage",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-channel-gateway-02-002",
+      "handler": "SyntheticScale.DeploymentInstaller.Connector04ChannelGateway.Services.FeedService02",
+      "strategy": "SyntheticScale.DeploymentInstaller.Connector04ChannelGateway.Strategies.FeedStrategy02",
+      "action": "bootstrap",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-channel-gateway-02-003",
+      "handler": "SyntheticScale.DeploymentInstaller.Connector04ChannelGateway.Services.ChannelService03",
+      "strategy": "SyntheticScale.DeploymentInstaller.Connector04ChannelGateway.Strategies.ChannelStrategy03",
+      "action": "mirror",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-channel-gateway-02-004",
+      "handler": "SyntheticScale.DeploymentInstaller.Connector04ChannelGateway.Services.ManifestService04",
+      "strategy": "SyntheticScale.DeploymentInstaller.Connector04ChannelGateway.Strategies.ManifestStrategy04",
+      "action": "archive",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-channel-gateway-02-005",
+      "handler": "SyntheticScale.DeploymentInstaller.Connector04ChannelGateway.Services.LayoutService05",
+      "strategy": "SyntheticScale.DeploymentInstaller.Connector04ChannelGateway.Strategies.LayoutStrategy05",
+      "action": "package",
+      "priority": 6,
+      "enabled": false
+    },
+    {
+      "id": "connector-04-channel-gateway-02-006",
+      "handler": "SyntheticScale.DeploymentInstaller.Connector04ChannelGateway.Services.BundleService06",
+      "strategy": "SyntheticScale.DeploymentInstaller.Connector04ChannelGateway.Strategies.BundleStrategy06",
+      "action": "bundle",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-channel-gateway-02-007",
+      "handler": "SyntheticScale.DeploymentInstaller.Connector04ChannelGateway.Services.MigrationService07",
+      "strategy": "SyntheticScale.DeploymentInstaller.Connector04ChannelGateway.Strategies.MigrationStrategy07",
+      "action": "stage",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-channel-gateway-02-008",
+      "handler": "SyntheticScale.DeploymentInstaller.Connector04ChannelGateway.Services.FeedService08",
+      "strategy": "SyntheticScale.DeploymentInstaller.Connector04ChannelGateway.Strategies.FeedStrategy08",
+      "action": "bootstrap",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-channel-gateway-02-009",
+      "handler": "SyntheticScale.DeploymentInstaller.Connector04ChannelGateway.Services.ChannelService09",
+      "strategy": "SyntheticScale.DeploymentInstaller.Connector04ChannelGateway.Strategies.ChannelStrategy09",
+      "action": "mirror",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-channel-gateway-02-010",
+      "handler": "SyntheticScale.DeploymentInstaller.Connector04ChannelGateway.Services.ManifestService10",
+      "strategy": "SyntheticScale.DeploymentInstaller.Connector04ChannelGateway.Strategies.ManifestStrategy10",
+      "action": "archive",
+      "priority": 4,
+      "enabled": false
+    },
+    {
+      "id": "connector-04-channel-gateway-02-011",
+      "handler": "SyntheticScale.DeploymentInstaller.Connector04ChannelGateway.Services.LayoutService11",
+      "strategy": "SyntheticScale.DeploymentInstaller.Connector04ChannelGateway.Strategies.LayoutStrategy11",
+      "action": "package",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-channel-gateway-02-012",
+      "handler": "SyntheticScale.DeploymentInstaller.Connector04ChannelGateway.Services.BundleService12",
+      "strategy": "SyntheticScale.DeploymentInstaller.Connector04ChannelGateway.Strategies.BundleStrategy12",
+      "action": "bundle",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-channel-gateway-02-013",
+      "handler": "SyntheticScale.DeploymentInstaller.Connector04ChannelGateway.Services.MigrationService13",
+      "strategy": "SyntheticScale.DeploymentInstaller.Connector04ChannelGateway.Strategies.MigrationStrategy13",
+      "action": "stage",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-channel-gateway-02-014",
+      "handler": "SyntheticScale.DeploymentInstaller.Connector04ChannelGateway.Services.FeedService14",
+      "strategy": "SyntheticScale.DeploymentInstaller.Connector04ChannelGateway.Strategies.FeedStrategy14",
+      "action": "bootstrap",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-channel-gateway-02-015",
+      "handler": "SyntheticScale.DeploymentInstaller.Connector04ChannelGateway.Services.ChannelService15",
+      "strategy": "SyntheticScale.DeploymentInstaller.Connector04ChannelGateway.Strategies.ChannelStrategy15",
+      "action": "mirror",
+      "priority": 2,
+      "enabled": false
+    },
+    {
+      "id": "connector-04-channel-gateway-02-016",
+      "handler": "SyntheticScale.DeploymentInstaller.Connector04ChannelGateway.Services.ManifestService16",
+      "strategy": "SyntheticScale.DeploymentInstaller.Connector04ChannelGateway.Strategies.ManifestStrategy16",
+      "action": "archive",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-channel-gateway-02-017",
+      "handler": "SyntheticScale.DeploymentInstaller.Connector04ChannelGateway.Services.LayoutService17",
+      "strategy": "SyntheticScale.DeploymentInstaller.Connector04ChannelGateway.Strategies.LayoutStrategy17",
+      "action": "package",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-channel-gateway-02-018",
+      "handler": "SyntheticScale.DeploymentInstaller.Connector04ChannelGateway.Services.BundleService18",
+      "strategy": "SyntheticScale.DeploymentInstaller.Connector04ChannelGateway.Strategies.BundleStrategy18",
+      "action": "bundle",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-channel-gateway-02-019",
+      "handler": "SyntheticScale.DeploymentInstaller.Connector04ChannelGateway.Services.MigrationService19",
+      "strategy": "SyntheticScale.DeploymentInstaller.Connector04ChannelGateway.Strategies.MigrationStrategy19",
+      "action": "stage",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-channel-gateway-02-020",
+      "handler": "SyntheticScale.DeploymentInstaller.Connector04ChannelGateway.Services.FeedService20",
+      "strategy": "SyntheticScale.DeploymentInstaller.Connector04ChannelGateway.Strategies.FeedStrategy20",
+      "action": "bootstrap",
+      "priority": 7,
+      "enabled": false
+    },
+    {
+      "id": "connector-04-channel-gateway-02-021",
+      "handler": "SyntheticScale.DeploymentInstaller.Connector04ChannelGateway.Services.ChannelService21",
+      "strategy": "SyntheticScale.DeploymentInstaller.Connector04ChannelGateway.Strategies.ChannelStrategy21",
+      "action": "mirror",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-channel-gateway-02-022",
+      "handler": "SyntheticScale.DeploymentInstaller.Connector04ChannelGateway.Services.ManifestService22",
+      "strategy": "SyntheticScale.DeploymentInstaller.Connector04ChannelGateway.Strategies.ManifestStrategy22",
+      "action": "archive",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-channel-gateway-02-023",
+      "handler": "SyntheticScale.DeploymentInstaller.Connector04ChannelGateway.Services.LayoutService23",
+      "strategy": "SyntheticScale.DeploymentInstaller.Connector04ChannelGateway.Strategies.LayoutStrategy23",
+      "action": "package",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "connector-04-channel-gateway-02-024",
+      "handler": "SyntheticScale.DeploymentInstaller.Connector04ChannelGateway.Services.BundleService24",
+      "strategy": "SyntheticScale.DeploymentInstaller.Connector04ChannelGateway.Strategies.BundleStrategy24",
+      "action": "bundle",
+      "priority": 4,
+      "enabled": true
+    }
+  ]
+}

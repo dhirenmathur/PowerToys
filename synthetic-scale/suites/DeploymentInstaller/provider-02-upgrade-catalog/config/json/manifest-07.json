@@ -1,0 +1,157 @@
+{
+  "packId": "provider-02-upgrade-catalog",
+  "rules": [
+    {
+      "id": "provider-02-upgrade-catalog-07-000",
+      "handler": "SyntheticScale.DeploymentInstaller.Provider02UpgradeCatalog.Services.PackageService00",
+      "strategy": "SyntheticScale.DeploymentInstaller.Provider02UpgradeCatalog.Strategies.PackageStrategy00",
+      "action": "repair",
+      "priority": 1,
+      "enabled": false
+    },
+    {
+      "id": "provider-02-upgrade-catalog-07-001",
+      "handler": "SyntheticScale.DeploymentInstaller.Provider02UpgradeCatalog.Services.UpgradeService01",
+      "strategy": "SyntheticScale.DeploymentInstaller.Provider02UpgradeCatalog.Strategies.UpgradeStrategy01",
+      "action": "upgrade",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "provider-02-upgrade-catalog-07-002",
+      "handler": "SyntheticScale.DeploymentInstaller.Provider02UpgradeCatalog.Services.BundleService02",
+      "strategy": "SyntheticScale.DeploymentInstaller.Provider02UpgradeCatalog.Strategies.BundleStrategy02",
+      "action": "bundle",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "provider-02-upgrade-catalog-07-003",
+      "handler": "SyntheticScale.DeploymentInstaller.Provider02UpgradeCatalog.Services.MigrationService03",
+      "strategy": "SyntheticScale.DeploymentInstaller.Provider02UpgradeCatalog.Strategies.MigrationStrategy03",
+      "action": "stage",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "provider-02-upgrade-catalog-07-004",
+      "handler": "SyntheticScale.DeploymentInstaller.Provider02UpgradeCatalog.Services.FeedService04",
+      "strategy": "SyntheticScale.DeploymentInstaller.Provider02UpgradeCatalog.Strategies.FeedStrategy04",
+      "action": "bootstrap",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "provider-02-upgrade-catalog-07-005",
+      "handler": "SyntheticScale.DeploymentInstaller.Provider02UpgradeCatalog.Services.ChannelService05",
+      "strategy": "SyntheticScale.DeploymentInstaller.Provider02UpgradeCatalog.Strategies.ChannelStrategy05",
+      "action": "mirror",
+      "priority": 6,
+      "enabled": false
+    },
+    {
+      "id": "provider-02-upgrade-catalog-07-006",
+      "handler": "SyntheticScale.DeploymentInstaller.Provider02UpgradeCatalog.Services.PackageService06",
+      "strategy": "SyntheticScale.DeploymentInstaller.Provider02UpgradeCatalog.Strategies.PackageStrategy06",
+      "action": "repair",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "provider-02-upgrade-catalog-07-007",
+      "handler": "SyntheticScale.DeploymentInstaller.Provider02UpgradeCatalog.Services.UpgradeService07",
+      "strategy": "SyntheticScale.DeploymentInstaller.Provider02UpgradeCatalog.Strategies.UpgradeStrategy07",
+      "action": "upgrade",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "provider-02-upgrade-catalog-07-008",
+      "handler": "SyntheticScale.DeploymentInstaller.Provider02UpgradeCatalog.Services.BundleService08",
+      "strategy": "SyntheticScale.DeploymentInstaller.Provider02UpgradeCatalog.Strategies.BundleStrategy08",
+      "action": "bundle",
+      "priority": 2,
+      "enabled": true
+    },
+    {
+      "id": "provider-02-upgrade-catalog-07-009",
+      "handler": "SyntheticScale.DeploymentInstaller.Provider02UpgradeCatalog.Services.MigrationService09",
+      "strategy": "SyntheticScale.DeploymentInstaller.Provider02UpgradeCatalog.Strategies.MigrationStrategy09",
+      "action": "stage",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "provider-02-upgrade-catalog-07-010",
+      "handler": "SyntheticScale.DeploymentInstaller.Provider02UpgradeCatalog.Services.FeedService10",
+      "strategy": "SyntheticScale.DeploymentInstaller.Provider02UpgradeCatalog.Strategies.FeedStrategy10",
+      "action": "bootstrap",
+      "priority": 4,
+      "enabled": false
+    },
+    {
+      "id": "provider-02-upgrade-catalog-07-011",
+      "handler": "SyntheticScale.DeploymentInstaller.Provider02UpgradeCatalog.Services.ChannelService11",
+      "strategy": "SyntheticScale.DeploymentInstaller.Provider02UpgradeCatalog.Strategies.ChannelStrategy11",
+      "action": "mirror",
+      "priority": 5,
+      "enabled": true
+    },
+    {
+      "id": "provider-02-upgrade-catalog-07-012",
+      "handler": "SyntheticScale.DeploymentInstaller.Provider02UpgradeCatalog.Services.PackageService12",
+      "strategy": "SyntheticScale.DeploymentInstaller.Provider02UpgradeCatalog.Strategies.PackageStrategy12",
+      "action": "repair",
+      "priority": 6,
+      "enabled": true
+    },
+    {
+      "id": "provider-02-upgrade-catalog-07-013",
+      "handler": "SyntheticScale.DeploymentInstaller.Provider02UpgradeCatalog.Services.UpgradeService13",
+      "strategy": "SyntheticScale.DeploymentInstaller.Provider02UpgradeCatalog.Strategies.UpgradeStrategy13",
+      "action": "upgrade",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "provider-02-upgrade-catalog-07-014",
+      "handler": "SyntheticScale.DeploymentInstaller.Provider02UpgradeCatalog.Services.BundleService14",
+      "strategy": "SyntheticScale.DeploymentInstaller.Provider02UpgradeCatalog.Strategies.BundleStrategy14",
+      "action": "bundle",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "id": "provider-02-upgrade-catalog-07-015",
+      "handler": "SyntheticScale.DeploymentInstaller.Provider02UpgradeCatalog.Services.MigrationService15",
+      "strategy": "SyntheticScale.DeploymentInstaller.Provider02UpgradeCatalog.Strategies.MigrationStrategy15",
+      "action": "stage",
+      "priority": 2,
+      "enabled": false
+    },
+    {
+      "id": "provider-02-upgrade-catalog-07-016",
+      "handler": "SyntheticScale.DeploymentInstaller.Provider02UpgradeCatalog.Services.FeedService16",
+      "strategy": "SyntheticScale.DeploymentInstaller.Provider02UpgradeCatalog.Strategies.FeedStrategy16",
+      "action": "bootstrap",
+      "priority": 3,
+      "enabled": true
+    },
+    {
+      "id": "provider-02-upgrade-catalog-07-017",
+      "handler": "SyntheticScale.DeploymentInstaller.Provider02UpgradeCatalog.Services.ChannelService17",
+      "strategy": "SyntheticScale.DeploymentInstaller.Provider02UpgradeCatalog.Strategies.ChannelStrategy17",
+      "action": "mirror",
+      "priority": 4,
+      "enabled": true
+    },
+    {
+      "id": "provider-02-upgrade-catalog-07-018",
+      "handler": "SyntheticScale.DeploymentInstaller.Provider02UpgradeCatalog.Services.PackageService18",
+      "strategy": "SyntheticScale.DeploymentInstaller.Provider02UpgradeCatalog.Strategies.PackageStrategy18",
+      "action": "repair",
+      "priority": 5,
+      "enabled": true
+    }
+  ]
+}

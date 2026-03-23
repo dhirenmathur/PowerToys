@@ -1,0 +1,761 @@
+<catalog name="provider-01-package-provider-snapshots-023" namespace="SyntheticScale.DeploymentInstaller.Provider01PackageProvider">
+  <entry id="0000" noun="installer" verb="package">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Services.InstallerService00" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Strategies.InstallerStrategy00" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Telemetry.InstallerSignal00" />
+    <resource key="Installer.Resource.00" culture="en-US" />
+    <steps>
+      <step order="1" action="package" />
+      <step order="2" action="validate-installer" />
+      <step order="3" action="commit-installer" />
+    </steps>
+  </entry>
+  <entry id="0001" noun="package" verb="repair">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Services.PackageService01" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Strategies.PackageStrategy01" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Telemetry.PackageSignal01" />
+    <resource key="Package.Resource.01" culture="en-US" />
+    <steps>
+      <step order="1" action="repair" />
+      <step order="2" action="validate-package" />
+      <step order="3" action="commit-package" />
+    </steps>
+  </entry>
+  <entry id="0002" noun="upgrade" verb="upgrade">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Services.UpgradeService02" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Strategies.UpgradeStrategy02" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Telemetry.UpgradeSignal02" />
+    <resource key="Upgrade.Resource.02" culture="en-US" />
+    <steps>
+      <step order="1" action="upgrade" />
+      <step order="2" action="validate-upgrade" />
+      <step order="3" action="commit-upgrade" />
+    </steps>
+  </entry>
+  <entry id="0003" noun="bundle" verb="bundle">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Services.BundleService03" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Strategies.BundleStrategy03" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Telemetry.BundleSignal03" />
+    <resource key="Bundle.Resource.03" culture="en-US" />
+    <steps>
+      <step order="1" action="bundle" />
+      <step order="2" action="validate-bundle" />
+      <step order="3" action="commit-bundle" />
+    </steps>
+  </entry>
+  <entry id="0004" noun="migration" verb="stage">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Services.MigrationService04" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Strategies.MigrationStrategy04" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Telemetry.MigrationSignal04" />
+    <resource key="Migration.Resource.04" culture="en-US" />
+    <steps>
+      <step order="1" action="stage" />
+      <step order="2" action="validate-migration" />
+      <step order="3" action="commit-migration" />
+    </steps>
+  </entry>
+  <entry id="0005" noun="feed" verb="bootstrap">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Services.FeedService05" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Strategies.FeedStrategy05" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Telemetry.FeedSignal05" />
+    <resource key="Feed.Resource.05" culture="en-US" />
+    <steps>
+      <step order="1" action="bootstrap" />
+      <step order="2" action="validate-feed" />
+      <step order="3" action="commit-feed" />
+    </steps>
+  </entry>
+  <entry id="0006" noun="installer" verb="package">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Services.InstallerService06" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Strategies.InstallerStrategy06" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Telemetry.InstallerSignal06" />
+    <resource key="Installer.Resource.06" culture="en-US" />
+    <steps>
+      <step order="1" action="package" />
+      <step order="2" action="validate-installer" />
+      <step order="3" action="commit-installer" />
+    </steps>
+  </entry>
+  <entry id="0007" noun="package" verb="repair">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Services.PackageService07" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Strategies.PackageStrategy07" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Telemetry.PackageSignal07" />
+    <resource key="Package.Resource.07" culture="en-US" />
+    <steps>
+      <step order="1" action="repair" />
+      <step order="2" action="validate-package" />
+      <step order="3" action="commit-package" />
+    </steps>
+  </entry>
+  <entry id="0008" noun="upgrade" verb="upgrade">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Services.UpgradeService08" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Strategies.UpgradeStrategy08" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Telemetry.UpgradeSignal08" />
+    <resource key="Upgrade.Resource.08" culture="en-US" />
+    <steps>
+      <step order="1" action="upgrade" />
+      <step order="2" action="validate-upgrade" />
+      <step order="3" action="commit-upgrade" />
+    </steps>
+  </entry>
+  <entry id="0009" noun="bundle" verb="bundle">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Services.BundleService09" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Strategies.BundleStrategy09" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Telemetry.BundleSignal09" />
+    <resource key="Bundle.Resource.09" culture="en-US" />
+    <steps>
+      <step order="1" action="bundle" />
+      <step order="2" action="validate-bundle" />
+      <step order="3" action="commit-bundle" />
+    </steps>
+  </entry>
+  <entry id="0010" noun="migration" verb="stage">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Services.MigrationService10" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Strategies.MigrationStrategy10" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Telemetry.MigrationSignal10" />
+    <resource key="Migration.Resource.10" culture="en-US" />
+    <steps>
+      <step order="1" action="stage" />
+      <step order="2" action="validate-migration" />
+      <step order="3" action="commit-migration" />
+    </steps>
+  </entry>
+  <entry id="0011" noun="feed" verb="bootstrap">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Services.FeedService11" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Strategies.FeedStrategy11" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Telemetry.FeedSignal11" />
+    <resource key="Feed.Resource.11" culture="en-US" />
+    <steps>
+      <step order="1" action="bootstrap" />
+      <step order="2" action="validate-feed" />
+      <step order="3" action="commit-feed" />
+    </steps>
+  </entry>
+  <entry id="0012" noun="installer" verb="package">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Services.InstallerService12" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Strategies.InstallerStrategy12" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Telemetry.InstallerSignal12" />
+    <resource key="Installer.Resource.12" culture="en-US" />
+    <steps>
+      <step order="1" action="package" />
+      <step order="2" action="validate-installer" />
+      <step order="3" action="commit-installer" />
+    </steps>
+  </entry>
+  <entry id="0013" noun="package" verb="repair">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Services.PackageService13" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Strategies.PackageStrategy13" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Telemetry.PackageSignal13" />
+    <resource key="Package.Resource.13" culture="en-US" />
+    <steps>
+      <step order="1" action="repair" />
+      <step order="2" action="validate-package" />
+      <step order="3" action="commit-package" />
+    </steps>
+  </entry>
+  <entry id="0014" noun="upgrade" verb="upgrade">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Services.UpgradeService14" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Strategies.UpgradeStrategy14" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Telemetry.UpgradeSignal14" />
+    <resource key="Upgrade.Resource.14" culture="en-US" />
+    <steps>
+      <step order="1" action="upgrade" />
+      <step order="2" action="validate-upgrade" />
+      <step order="3" action="commit-upgrade" />
+    </steps>
+  </entry>
+  <entry id="0015" noun="bundle" verb="bundle">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Services.BundleService15" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Strategies.BundleStrategy15" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Telemetry.BundleSignal15" />
+    <resource key="Bundle.Resource.15" culture="en-US" />
+    <steps>
+      <step order="1" action="bundle" />
+      <step order="2" action="validate-bundle" />
+      <step order="3" action="commit-bundle" />
+    </steps>
+  </entry>
+  <entry id="0016" noun="migration" verb="stage">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Services.MigrationService16" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Strategies.MigrationStrategy16" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Telemetry.MigrationSignal16" />
+    <resource key="Migration.Resource.16" culture="en-US" />
+    <steps>
+      <step order="1" action="stage" />
+      <step order="2" action="validate-migration" />
+      <step order="3" action="commit-migration" />
+    </steps>
+  </entry>
+  <entry id="0017" noun="feed" verb="bootstrap">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Services.FeedService17" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Strategies.FeedStrategy17" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Telemetry.FeedSignal17" />
+    <resource key="Feed.Resource.17" culture="en-US" />
+    <steps>
+      <step order="1" action="bootstrap" />
+      <step order="2" action="validate-feed" />
+      <step order="3" action="commit-feed" />
+    </steps>
+  </entry>
+  <entry id="0018" noun="installer" verb="package">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Services.InstallerService18" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Strategies.InstallerStrategy18" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Telemetry.InstallerSignal18" />
+    <resource key="Installer.Resource.18" culture="en-US" />
+    <steps>
+      <step order="1" action="package" />
+      <step order="2" action="validate-installer" />
+      <step order="3" action="commit-installer" />
+    </steps>
+  </entry>
+  <entry id="0019" noun="package" verb="repair">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Services.PackageService19" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Strategies.PackageStrategy19" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Telemetry.PackageSignal19" />
+    <resource key="Package.Resource.19" culture="en-US" />
+    <steps>
+      <step order="1" action="repair" />
+      <step order="2" action="validate-package" />
+      <step order="3" action="commit-package" />
+    </steps>
+  </entry>
+  <entry id="0020" noun="upgrade" verb="upgrade">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Services.UpgradeService20" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Strategies.UpgradeStrategy20" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Telemetry.UpgradeSignal20" />
+    <resource key="Upgrade.Resource.20" culture="en-US" />
+    <steps>
+      <step order="1" action="upgrade" />
+      <step order="2" action="validate-upgrade" />
+      <step order="3" action="commit-upgrade" />
+    </steps>
+  </entry>
+  <entry id="0021" noun="bundle" verb="bundle">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Services.BundleService21" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Strategies.BundleStrategy21" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Telemetry.BundleSignal21" />
+    <resource key="Bundle.Resource.21" culture="en-US" />
+    <steps>
+      <step order="1" action="bundle" />
+      <step order="2" action="validate-bundle" />
+      <step order="3" action="commit-bundle" />
+    </steps>
+  </entry>
+  <entry id="0022" noun="migration" verb="stage">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Services.MigrationService22" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Strategies.MigrationStrategy22" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Telemetry.MigrationSignal22" />
+    <resource key="Migration.Resource.22" culture="en-US" />
+    <steps>
+      <step order="1" action="stage" />
+      <step order="2" action="validate-migration" />
+      <step order="3" action="commit-migration" />
+    </steps>
+  </entry>
+  <entry id="0023" noun="feed" verb="bootstrap">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Services.FeedService23" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Strategies.FeedStrategy23" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Telemetry.FeedSignal23" />
+    <resource key="Feed.Resource.23" culture="en-US" />
+    <steps>
+      <step order="1" action="bootstrap" />
+      <step order="2" action="validate-feed" />
+      <step order="3" action="commit-feed" />
+    </steps>
+  </entry>
+  <entry id="0024" noun="installer" verb="package">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Services.InstallerService24" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Strategies.InstallerStrategy24" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Telemetry.InstallerSignal24" />
+    <resource key="Installer.Resource.24" culture="en-US" />
+    <steps>
+      <step order="1" action="package" />
+      <step order="2" action="validate-installer" />
+      <step order="3" action="commit-installer" />
+    </steps>
+  </entry>
+  <entry id="0025" noun="package" verb="repair">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Services.PackageService25" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Strategies.PackageStrategy25" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Telemetry.PackageSignal25" />
+    <resource key="Package.Resource.25" culture="en-US" />
+    <steps>
+      <step order="1" action="repair" />
+      <step order="2" action="validate-package" />
+      <step order="3" action="commit-package" />
+    </steps>
+  </entry>
+  <entry id="0026" noun="upgrade" verb="upgrade">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Services.UpgradeService26" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Strategies.UpgradeStrategy26" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Telemetry.UpgradeSignal26" />
+    <resource key="Upgrade.Resource.26" culture="en-US" />
+    <steps>
+      <step order="1" action="upgrade" />
+      <step order="2" action="validate-upgrade" />
+      <step order="3" action="commit-upgrade" />
+    </steps>
+  </entry>
+  <entry id="0027" noun="bundle" verb="bundle">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Services.BundleService27" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Strategies.BundleStrategy27" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Telemetry.BundleSignal27" />
+    <resource key="Bundle.Resource.27" culture="en-US" />
+    <steps>
+      <step order="1" action="bundle" />
+      <step order="2" action="validate-bundle" />
+      <step order="3" action="commit-bundle" />
+    </steps>
+  </entry>
+  <entry id="0028" noun="migration" verb="stage">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Services.MigrationService28" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Strategies.MigrationStrategy28" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Telemetry.MigrationSignal28" />
+    <resource key="Migration.Resource.28" culture="en-US" />
+    <steps>
+      <step order="1" action="stage" />
+      <step order="2" action="validate-migration" />
+      <step order="3" action="commit-migration" />
+    </steps>
+  </entry>
+  <entry id="0029" noun="feed" verb="bootstrap">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Services.FeedService29" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Strategies.FeedStrategy29" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Telemetry.FeedSignal29" />
+    <resource key="Feed.Resource.29" culture="en-US" />
+    <steps>
+      <step order="1" action="bootstrap" />
+      <step order="2" action="validate-feed" />
+      <step order="3" action="commit-feed" />
+    </steps>
+  </entry>
+  <entry id="0030" noun="installer" verb="package">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Services.InstallerService30" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Strategies.InstallerStrategy30" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Telemetry.InstallerSignal30" />
+    <resource key="Installer.Resource.30" culture="en-US" />
+    <steps>
+      <step order="1" action="package" />
+      <step order="2" action="validate-installer" />
+      <step order="3" action="commit-installer" />
+    </steps>
+  </entry>
+  <entry id="0031" noun="package" verb="repair">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Services.PackageService31" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Strategies.PackageStrategy31" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Telemetry.PackageSignal31" />
+    <resource key="Package.Resource.31" culture="en-US" />
+    <steps>
+      <step order="1" action="repair" />
+      <step order="2" action="validate-package" />
+      <step order="3" action="commit-package" />
+    </steps>
+  </entry>
+  <entry id="0032" noun="upgrade" verb="upgrade">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Services.UpgradeService32" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Strategies.UpgradeStrategy32" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Telemetry.UpgradeSignal32" />
+    <resource key="Upgrade.Resource.32" culture="en-US" />
+    <steps>
+      <step order="1" action="upgrade" />
+      <step order="2" action="validate-upgrade" />
+      <step order="3" action="commit-upgrade" />
+    </steps>
+  </entry>
+  <entry id="0033" noun="bundle" verb="bundle">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Services.BundleService33" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Strategies.BundleStrategy33" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Telemetry.BundleSignal33" />
+    <resource key="Bundle.Resource.33" culture="en-US" />
+    <steps>
+      <step order="1" action="bundle" />
+      <step order="2" action="validate-bundle" />
+      <step order="3" action="commit-bundle" />
+    </steps>
+  </entry>
+  <entry id="0034" noun="migration" verb="stage">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Services.MigrationService34" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Strategies.MigrationStrategy34" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Telemetry.MigrationSignal34" />
+    <resource key="Migration.Resource.34" culture="en-US" />
+    <steps>
+      <step order="1" action="stage" />
+      <step order="2" action="validate-migration" />
+      <step order="3" action="commit-migration" />
+    </steps>
+  </entry>
+  <entry id="0035" noun="feed" verb="bootstrap">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Services.FeedService35" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Strategies.FeedStrategy35" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Telemetry.FeedSignal35" />
+    <resource key="Feed.Resource.35" culture="en-US" />
+    <steps>
+      <step order="1" action="bootstrap" />
+      <step order="2" action="validate-feed" />
+      <step order="3" action="commit-feed" />
+    </steps>
+  </entry>
+  <entry id="0036" noun="installer" verb="package">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Services.InstallerService36" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Strategies.InstallerStrategy36" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Telemetry.InstallerSignal36" />
+    <resource key="Installer.Resource.36" culture="en-US" />
+    <steps>
+      <step order="1" action="package" />
+      <step order="2" action="validate-installer" />
+      <step order="3" action="commit-installer" />
+    </steps>
+  </entry>
+  <entry id="0037" noun="package" verb="repair">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Services.PackageService37" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Strategies.PackageStrategy37" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Telemetry.PackageSignal37" />
+    <resource key="Package.Resource.37" culture="en-US" />
+    <steps>
+      <step order="1" action="repair" />
+      <step order="2" action="validate-package" />
+      <step order="3" action="commit-package" />
+    </steps>
+  </entry>
+  <entry id="0038" noun="upgrade" verb="upgrade">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Services.UpgradeService38" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Strategies.UpgradeStrategy38" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Telemetry.UpgradeSignal38" />
+    <resource key="Upgrade.Resource.38" culture="en-US" />
+    <steps>
+      <step order="1" action="upgrade" />
+      <step order="2" action="validate-upgrade" />
+      <step order="3" action="commit-upgrade" />
+    </steps>
+  </entry>
+  <entry id="0039" noun="bundle" verb="bundle">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Services.BundleService39" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Strategies.BundleStrategy39" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Telemetry.BundleSignal39" />
+    <resource key="Bundle.Resource.39" culture="en-US" />
+    <steps>
+      <step order="1" action="bundle" />
+      <step order="2" action="validate-bundle" />
+      <step order="3" action="commit-bundle" />
+    </steps>
+  </entry>
+  <entry id="0040" noun="migration" verb="stage">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Services.MigrationService40" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Strategies.MigrationStrategy40" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Telemetry.MigrationSignal40" />
+    <resource key="Migration.Resource.40" culture="en-US" />
+    <steps>
+      <step order="1" action="stage" />
+      <step order="2" action="validate-migration" />
+      <step order="3" action="commit-migration" />
+    </steps>
+  </entry>
+  <entry id="0041" noun="feed" verb="bootstrap">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Services.FeedService41" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Strategies.FeedStrategy41" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Telemetry.FeedSignal41" />
+    <resource key="Feed.Resource.41" culture="en-US" />
+    <steps>
+      <step order="1" action="bootstrap" />
+      <step order="2" action="validate-feed" />
+      <step order="3" action="commit-feed" />
+    </steps>
+  </entry>
+  <entry id="0042" noun="installer" verb="package">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Services.InstallerService42" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Strategies.InstallerStrategy42" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Telemetry.InstallerSignal42" />
+    <resource key="Installer.Resource.42" culture="en-US" />
+    <steps>
+      <step order="1" action="package" />
+      <step order="2" action="validate-installer" />
+      <step order="3" action="commit-installer" />
+    </steps>
+  </entry>
+  <entry id="0043" noun="package" verb="repair">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Services.PackageService43" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Strategies.PackageStrategy43" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Telemetry.PackageSignal43" />
+    <resource key="Package.Resource.43" culture="en-US" />
+    <steps>
+      <step order="1" action="repair" />
+      <step order="2" action="validate-package" />
+      <step order="3" action="commit-package" />
+    </steps>
+  </entry>
+  <entry id="0044" noun="upgrade" verb="upgrade">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Services.UpgradeService44" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Strategies.UpgradeStrategy44" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Telemetry.UpgradeSignal44" />
+    <resource key="Upgrade.Resource.44" culture="en-US" />
+    <steps>
+      <step order="1" action="upgrade" />
+      <step order="2" action="validate-upgrade" />
+      <step order="3" action="commit-upgrade" />
+    </steps>
+  </entry>
+  <entry id="0045" noun="bundle" verb="bundle">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Services.BundleService45" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Strategies.BundleStrategy45" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Telemetry.BundleSignal45" />
+    <resource key="Bundle.Resource.45" culture="en-US" />
+    <steps>
+      <step order="1" action="bundle" />
+      <step order="2" action="validate-bundle" />
+      <step order="3" action="commit-bundle" />
+    </steps>
+  </entry>
+  <entry id="0046" noun="migration" verb="stage">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Services.MigrationService46" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Strategies.MigrationStrategy46" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Telemetry.MigrationSignal46" />
+    <resource key="Migration.Resource.46" culture="en-US" />
+    <steps>
+      <step order="1" action="stage" />
+      <step order="2" action="validate-migration" />
+      <step order="3" action="commit-migration" />
+    </steps>
+  </entry>
+  <entry id="0047" noun="feed" verb="bootstrap">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Services.FeedService47" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Strategies.FeedStrategy47" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Telemetry.FeedSignal47" />
+    <resource key="Feed.Resource.47" culture="en-US" />
+    <steps>
+      <step order="1" action="bootstrap" />
+      <step order="2" action="validate-feed" />
+      <step order="3" action="commit-feed" />
+    </steps>
+  </entry>
+  <entry id="0048" noun="installer" verb="package">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Services.InstallerService48" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Strategies.InstallerStrategy48" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Telemetry.InstallerSignal48" />
+    <resource key="Installer.Resource.48" culture="en-US" />
+    <steps>
+      <step order="1" action="package" />
+      <step order="2" action="validate-installer" />
+      <step order="3" action="commit-installer" />
+    </steps>
+  </entry>
+  <entry id="0049" noun="package" verb="repair">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Services.PackageService49" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Strategies.PackageStrategy49" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Telemetry.PackageSignal49" />
+    <resource key="Package.Resource.49" culture="en-US" />
+    <steps>
+      <step order="1" action="repair" />
+      <step order="2" action="validate-package" />
+      <step order="3" action="commit-package" />
+    </steps>
+  </entry>
+  <entry id="0050" noun="upgrade" verb="upgrade">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Services.UpgradeService50" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Strategies.UpgradeStrategy50" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Telemetry.UpgradeSignal50" />
+    <resource key="Upgrade.Resource.50" culture="en-US" />
+    <steps>
+      <step order="1" action="upgrade" />
+      <step order="2" action="validate-upgrade" />
+      <step order="3" action="commit-upgrade" />
+    </steps>
+  </entry>
+  <entry id="0051" noun="bundle" verb="bundle">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Services.BundleService51" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Strategies.BundleStrategy51" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Telemetry.BundleSignal51" />
+    <resource key="Bundle.Resource.51" culture="en-US" />
+    <steps>
+      <step order="1" action="bundle" />
+      <step order="2" action="validate-bundle" />
+      <step order="3" action="commit-bundle" />
+    </steps>
+  </entry>
+  <entry id="0052" noun="migration" verb="stage">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Services.MigrationService52" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Strategies.MigrationStrategy52" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Telemetry.MigrationSignal52" />
+    <resource key="Migration.Resource.52" culture="en-US" />
+    <steps>
+      <step order="1" action="stage" />
+      <step order="2" action="validate-migration" />
+      <step order="3" action="commit-migration" />
+    </steps>
+  </entry>
+  <entry id="0053" noun="feed" verb="bootstrap">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Services.FeedService53" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Strategies.FeedStrategy53" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Telemetry.FeedSignal53" />
+    <resource key="Feed.Resource.53" culture="en-US" />
+    <steps>
+      <step order="1" action="bootstrap" />
+      <step order="2" action="validate-feed" />
+      <step order="3" action="commit-feed" />
+    </steps>
+  </entry>
+  <entry id="0054" noun="installer" verb="package">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Services.InstallerService54" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Strategies.InstallerStrategy54" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Telemetry.InstallerSignal54" />
+    <resource key="Installer.Resource.54" culture="en-US" />
+    <steps>
+      <step order="1" action="package" />
+      <step order="2" action="validate-installer" />
+      <step order="3" action="commit-installer" />
+    </steps>
+  </entry>
+  <entry id="0055" noun="package" verb="repair">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Services.PackageService55" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Strategies.PackageStrategy55" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Telemetry.PackageSignal55" />
+    <resource key="Package.Resource.55" culture="en-US" />
+    <steps>
+      <step order="1" action="repair" />
+      <step order="2" action="validate-package" />
+      <step order="3" action="commit-package" />
+    </steps>
+  </entry>
+  <entry id="0056" noun="upgrade" verb="upgrade">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Services.UpgradeService56" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Strategies.UpgradeStrategy56" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Telemetry.UpgradeSignal56" />
+    <resource key="Upgrade.Resource.56" culture="en-US" />
+    <steps>
+      <step order="1" action="upgrade" />
+      <step order="2" action="validate-upgrade" />
+      <step order="3" action="commit-upgrade" />
+    </steps>
+  </entry>
+  <entry id="0057" noun="bundle" verb="bundle">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Services.BundleService57" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Strategies.BundleStrategy57" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Telemetry.BundleSignal57" />
+    <resource key="Bundle.Resource.57" culture="en-US" />
+    <steps>
+      <step order="1" action="bundle" />
+      <step order="2" action="validate-bundle" />
+      <step order="3" action="commit-bundle" />
+    </steps>
+  </entry>
+  <entry id="0058" noun="migration" verb="stage">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Services.MigrationService58" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Strategies.MigrationStrategy58" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Telemetry.MigrationSignal58" />
+    <resource key="Migration.Resource.58" culture="en-US" />
+    <steps>
+      <step order="1" action="stage" />
+      <step order="2" action="validate-migration" />
+      <step order="3" action="commit-migration" />
+    </steps>
+  </entry>
+  <entry id="0059" noun="feed" verb="bootstrap">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Services.FeedService59" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Strategies.FeedStrategy59" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Telemetry.FeedSignal59" />
+    <resource key="Feed.Resource.59" culture="en-US" />
+    <steps>
+      <step order="1" action="bootstrap" />
+      <step order="2" action="validate-feed" />
+      <step order="3" action="commit-feed" />
+    </steps>
+  </entry>
+  <entry id="0060" noun="installer" verb="package">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Services.InstallerService60" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Strategies.InstallerStrategy60" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Telemetry.InstallerSignal60" />
+    <resource key="Installer.Resource.60" culture="en-US" />
+    <steps>
+      <step order="1" action="package" />
+      <step order="2" action="validate-installer" />
+      <step order="3" action="commit-installer" />
+    </steps>
+  </entry>
+  <entry id="0061" noun="package" verb="repair">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Services.PackageService61" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Strategies.PackageStrategy61" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Telemetry.PackageSignal61" />
+    <resource key="Package.Resource.61" culture="en-US" />
+    <steps>
+      <step order="1" action="repair" />
+      <step order="2" action="validate-package" />
+      <step order="3" action="commit-package" />
+    </steps>
+  </entry>
+  <entry id="0062" noun="upgrade" verb="upgrade">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Services.UpgradeService62" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Strategies.UpgradeStrategy62" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Telemetry.UpgradeSignal62" />
+    <resource key="Upgrade.Resource.62" culture="en-US" />
+    <steps>
+      <step order="1" action="upgrade" />
+      <step order="2" action="validate-upgrade" />
+      <step order="3" action="commit-upgrade" />
+    </steps>
+  </entry>
+  <entry id="0063" noun="bundle" verb="bundle">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Services.BundleService63" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Strategies.BundleStrategy63" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Telemetry.BundleSignal63" />
+    <resource key="Bundle.Resource.63" culture="en-US" />
+    <steps>
+      <step order="1" action="bundle" />
+      <step order="2" action="validate-bundle" />
+      <step order="3" action="commit-bundle" />
+    </steps>
+  </entry>
+  <entry id="0064" noun="migration" verb="stage">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Services.MigrationService64" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Strategies.MigrationStrategy64" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Telemetry.MigrationSignal64" />
+    <resource key="Migration.Resource.64" culture="en-US" />
+    <steps>
+      <step order="1" action="stage" />
+      <step order="2" action="validate-migration" />
+      <step order="3" action="commit-migration" />
+    </steps>
+  </entry>
+  <entry id="0065" noun="feed" verb="bootstrap">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Services.FeedService65" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Strategies.FeedStrategy65" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Telemetry.FeedSignal65" />
+    <resource key="Feed.Resource.65" culture="en-US" />
+    <steps>
+      <step order="1" action="bootstrap" />
+      <step order="2" action="validate-feed" />
+      <step order="3" action="commit-feed" />
+    </steps>
+  </entry>
+  <entry id="0066" noun="installer" verb="package">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Services.InstallerService66" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Strategies.InstallerStrategy66" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Telemetry.InstallerSignal66" />
+    <resource key="Installer.Resource.66" culture="en-US" />
+    <steps>
+      <step order="1" action="package" />
+      <step order="2" action="validate-installer" />
+      <step order="3" action="commit-installer" />
+    </steps>
+  </entry>
+  <entry id="0067" noun="package" verb="repair">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Services.PackageService67" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Strategies.PackageStrategy67" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Telemetry.PackageSignal67" />
+    <resource key="Package.Resource.67" culture="en-US" />
+    <steps>
+      <step order="1" action="repair" />
+      <step order="2" action="validate-package" />
+      <step order="3" action="commit-package" />
+    </steps>
+  </entry>
+  <entry id="0068" noun="upgrade" verb="upgrade">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Services.UpgradeService68" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Strategies.UpgradeStrategy68" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider01PackageProvider.Telemetry.UpgradeSignal68" />
+    <resource key="Upgrade.Resource.68" culture="en-US" />
+    <steps>
+      <step order="1" action="upgrade" />
+      <step order="2" action="validate-upgrade" />
+      <step order="3" action="commit-upgrade" />
+    </steps>
+  </entry>
+</catalog>

@@ -1,0 +1,761 @@
+<catalog name="provider-03-layout-resolver-settings-036" namespace="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver">
+  <entry id="0000" noun="upgrade" verb="upgrade">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Services.UpgradeService00" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Strategies.UpgradeStrategy00" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Telemetry.UpgradeSignal00" />
+    <resource key="Upgrade.Resource.00" culture="en-US" />
+    <steps>
+      <step order="1" action="upgrade" />
+      <step order="2" action="validate-upgrade" />
+      <step order="3" action="commit-upgrade" />
+    </steps>
+  </entry>
+  <entry id="0001" noun="bundle" verb="bundle">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Services.BundleService01" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Strategies.BundleStrategy01" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Telemetry.BundleSignal01" />
+    <resource key="Bundle.Resource.01" culture="en-US" />
+    <steps>
+      <step order="1" action="bundle" />
+      <step order="2" action="validate-bundle" />
+      <step order="3" action="commit-bundle" />
+    </steps>
+  </entry>
+  <entry id="0002" noun="migration" verb="stage">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Services.MigrationService02" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Strategies.MigrationStrategy02" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Telemetry.MigrationSignal02" />
+    <resource key="Migration.Resource.02" culture="en-US" />
+    <steps>
+      <step order="1" action="stage" />
+      <step order="2" action="validate-migration" />
+      <step order="3" action="commit-migration" />
+    </steps>
+  </entry>
+  <entry id="0003" noun="feed" verb="bootstrap">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Services.FeedService03" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Strategies.FeedStrategy03" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Telemetry.FeedSignal03" />
+    <resource key="Feed.Resource.03" culture="en-US" />
+    <steps>
+      <step order="1" action="bootstrap" />
+      <step order="2" action="validate-feed" />
+      <step order="3" action="commit-feed" />
+    </steps>
+  </entry>
+  <entry id="0004" noun="channel" verb="mirror">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Services.ChannelService04" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Strategies.ChannelStrategy04" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Telemetry.ChannelSignal04" />
+    <resource key="Channel.Resource.04" culture="en-US" />
+    <steps>
+      <step order="1" action="mirror" />
+      <step order="2" action="validate-channel" />
+      <step order="3" action="commit-channel" />
+    </steps>
+  </entry>
+  <entry id="0005" noun="manifest" verb="archive">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Services.ManifestService05" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Strategies.ManifestStrategy05" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Telemetry.ManifestSignal05" />
+    <resource key="Manifest.Resource.05" culture="en-US" />
+    <steps>
+      <step order="1" action="archive" />
+      <step order="2" action="validate-manifest" />
+      <step order="3" action="commit-manifest" />
+    </steps>
+  </entry>
+  <entry id="0006" noun="upgrade" verb="upgrade">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Services.UpgradeService06" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Strategies.UpgradeStrategy06" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Telemetry.UpgradeSignal06" />
+    <resource key="Upgrade.Resource.06" culture="en-US" />
+    <steps>
+      <step order="1" action="upgrade" />
+      <step order="2" action="validate-upgrade" />
+      <step order="3" action="commit-upgrade" />
+    </steps>
+  </entry>
+  <entry id="0007" noun="bundle" verb="bundle">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Services.BundleService07" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Strategies.BundleStrategy07" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Telemetry.BundleSignal07" />
+    <resource key="Bundle.Resource.07" culture="en-US" />
+    <steps>
+      <step order="1" action="bundle" />
+      <step order="2" action="validate-bundle" />
+      <step order="3" action="commit-bundle" />
+    </steps>
+  </entry>
+  <entry id="0008" noun="migration" verb="stage">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Services.MigrationService08" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Strategies.MigrationStrategy08" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Telemetry.MigrationSignal08" />
+    <resource key="Migration.Resource.08" culture="en-US" />
+    <steps>
+      <step order="1" action="stage" />
+      <step order="2" action="validate-migration" />
+      <step order="3" action="commit-migration" />
+    </steps>
+  </entry>
+  <entry id="0009" noun="feed" verb="bootstrap">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Services.FeedService09" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Strategies.FeedStrategy09" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Telemetry.FeedSignal09" />
+    <resource key="Feed.Resource.09" culture="en-US" />
+    <steps>
+      <step order="1" action="bootstrap" />
+      <step order="2" action="validate-feed" />
+      <step order="3" action="commit-feed" />
+    </steps>
+  </entry>
+  <entry id="0010" noun="channel" verb="mirror">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Services.ChannelService10" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Strategies.ChannelStrategy10" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Telemetry.ChannelSignal10" />
+    <resource key="Channel.Resource.10" culture="en-US" />
+    <steps>
+      <step order="1" action="mirror" />
+      <step order="2" action="validate-channel" />
+      <step order="3" action="commit-channel" />
+    </steps>
+  </entry>
+  <entry id="0011" noun="manifest" verb="archive">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Services.ManifestService11" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Strategies.ManifestStrategy11" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Telemetry.ManifestSignal11" />
+    <resource key="Manifest.Resource.11" culture="en-US" />
+    <steps>
+      <step order="1" action="archive" />
+      <step order="2" action="validate-manifest" />
+      <step order="3" action="commit-manifest" />
+    </steps>
+  </entry>
+  <entry id="0012" noun="upgrade" verb="upgrade">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Services.UpgradeService12" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Strategies.UpgradeStrategy12" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Telemetry.UpgradeSignal12" />
+    <resource key="Upgrade.Resource.12" culture="en-US" />
+    <steps>
+      <step order="1" action="upgrade" />
+      <step order="2" action="validate-upgrade" />
+      <step order="3" action="commit-upgrade" />
+    </steps>
+  </entry>
+  <entry id="0013" noun="bundle" verb="bundle">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Services.BundleService13" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Strategies.BundleStrategy13" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Telemetry.BundleSignal13" />
+    <resource key="Bundle.Resource.13" culture="en-US" />
+    <steps>
+      <step order="1" action="bundle" />
+      <step order="2" action="validate-bundle" />
+      <step order="3" action="commit-bundle" />
+    </steps>
+  </entry>
+  <entry id="0014" noun="migration" verb="stage">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Services.MigrationService14" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Strategies.MigrationStrategy14" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Telemetry.MigrationSignal14" />
+    <resource key="Migration.Resource.14" culture="en-US" />
+    <steps>
+      <step order="1" action="stage" />
+      <step order="2" action="validate-migration" />
+      <step order="3" action="commit-migration" />
+    </steps>
+  </entry>
+  <entry id="0015" noun="feed" verb="bootstrap">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Services.FeedService15" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Strategies.FeedStrategy15" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Telemetry.FeedSignal15" />
+    <resource key="Feed.Resource.15" culture="en-US" />
+    <steps>
+      <step order="1" action="bootstrap" />
+      <step order="2" action="validate-feed" />
+      <step order="3" action="commit-feed" />
+    </steps>
+  </entry>
+  <entry id="0016" noun="channel" verb="mirror">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Services.ChannelService16" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Strategies.ChannelStrategy16" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Telemetry.ChannelSignal16" />
+    <resource key="Channel.Resource.16" culture="en-US" />
+    <steps>
+      <step order="1" action="mirror" />
+      <step order="2" action="validate-channel" />
+      <step order="3" action="commit-channel" />
+    </steps>
+  </entry>
+  <entry id="0017" noun="manifest" verb="archive">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Services.ManifestService17" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Strategies.ManifestStrategy17" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Telemetry.ManifestSignal17" />
+    <resource key="Manifest.Resource.17" culture="en-US" />
+    <steps>
+      <step order="1" action="archive" />
+      <step order="2" action="validate-manifest" />
+      <step order="3" action="commit-manifest" />
+    </steps>
+  </entry>
+  <entry id="0018" noun="upgrade" verb="upgrade">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Services.UpgradeService18" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Strategies.UpgradeStrategy18" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Telemetry.UpgradeSignal18" />
+    <resource key="Upgrade.Resource.18" culture="en-US" />
+    <steps>
+      <step order="1" action="upgrade" />
+      <step order="2" action="validate-upgrade" />
+      <step order="3" action="commit-upgrade" />
+    </steps>
+  </entry>
+  <entry id="0019" noun="bundle" verb="bundle">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Services.BundleService19" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Strategies.BundleStrategy19" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Telemetry.BundleSignal19" />
+    <resource key="Bundle.Resource.19" culture="en-US" />
+    <steps>
+      <step order="1" action="bundle" />
+      <step order="2" action="validate-bundle" />
+      <step order="3" action="commit-bundle" />
+    </steps>
+  </entry>
+  <entry id="0020" noun="migration" verb="stage">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Services.MigrationService20" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Strategies.MigrationStrategy20" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Telemetry.MigrationSignal20" />
+    <resource key="Migration.Resource.20" culture="en-US" />
+    <steps>
+      <step order="1" action="stage" />
+      <step order="2" action="validate-migration" />
+      <step order="3" action="commit-migration" />
+    </steps>
+  </entry>
+  <entry id="0021" noun="feed" verb="bootstrap">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Services.FeedService21" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Strategies.FeedStrategy21" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Telemetry.FeedSignal21" />
+    <resource key="Feed.Resource.21" culture="en-US" />
+    <steps>
+      <step order="1" action="bootstrap" />
+      <step order="2" action="validate-feed" />
+      <step order="3" action="commit-feed" />
+    </steps>
+  </entry>
+  <entry id="0022" noun="channel" verb="mirror">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Services.ChannelService22" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Strategies.ChannelStrategy22" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Telemetry.ChannelSignal22" />
+    <resource key="Channel.Resource.22" culture="en-US" />
+    <steps>
+      <step order="1" action="mirror" />
+      <step order="2" action="validate-channel" />
+      <step order="3" action="commit-channel" />
+    </steps>
+  </entry>
+  <entry id="0023" noun="manifest" verb="archive">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Services.ManifestService23" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Strategies.ManifestStrategy23" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Telemetry.ManifestSignal23" />
+    <resource key="Manifest.Resource.23" culture="en-US" />
+    <steps>
+      <step order="1" action="archive" />
+      <step order="2" action="validate-manifest" />
+      <step order="3" action="commit-manifest" />
+    </steps>
+  </entry>
+  <entry id="0024" noun="upgrade" verb="upgrade">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Services.UpgradeService24" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Strategies.UpgradeStrategy24" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Telemetry.UpgradeSignal24" />
+    <resource key="Upgrade.Resource.24" culture="en-US" />
+    <steps>
+      <step order="1" action="upgrade" />
+      <step order="2" action="validate-upgrade" />
+      <step order="3" action="commit-upgrade" />
+    </steps>
+  </entry>
+  <entry id="0025" noun="bundle" verb="bundle">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Services.BundleService25" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Strategies.BundleStrategy25" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Telemetry.BundleSignal25" />
+    <resource key="Bundle.Resource.25" culture="en-US" />
+    <steps>
+      <step order="1" action="bundle" />
+      <step order="2" action="validate-bundle" />
+      <step order="3" action="commit-bundle" />
+    </steps>
+  </entry>
+  <entry id="0026" noun="migration" verb="stage">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Services.MigrationService26" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Strategies.MigrationStrategy26" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Telemetry.MigrationSignal26" />
+    <resource key="Migration.Resource.26" culture="en-US" />
+    <steps>
+      <step order="1" action="stage" />
+      <step order="2" action="validate-migration" />
+      <step order="3" action="commit-migration" />
+    </steps>
+  </entry>
+  <entry id="0027" noun="feed" verb="bootstrap">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Services.FeedService27" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Strategies.FeedStrategy27" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Telemetry.FeedSignal27" />
+    <resource key="Feed.Resource.27" culture="en-US" />
+    <steps>
+      <step order="1" action="bootstrap" />
+      <step order="2" action="validate-feed" />
+      <step order="3" action="commit-feed" />
+    </steps>
+  </entry>
+  <entry id="0028" noun="channel" verb="mirror">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Services.ChannelService28" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Strategies.ChannelStrategy28" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Telemetry.ChannelSignal28" />
+    <resource key="Channel.Resource.28" culture="en-US" />
+    <steps>
+      <step order="1" action="mirror" />
+      <step order="2" action="validate-channel" />
+      <step order="3" action="commit-channel" />
+    </steps>
+  </entry>
+  <entry id="0029" noun="manifest" verb="archive">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Services.ManifestService29" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Strategies.ManifestStrategy29" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Telemetry.ManifestSignal29" />
+    <resource key="Manifest.Resource.29" culture="en-US" />
+    <steps>
+      <step order="1" action="archive" />
+      <step order="2" action="validate-manifest" />
+      <step order="3" action="commit-manifest" />
+    </steps>
+  </entry>
+  <entry id="0030" noun="upgrade" verb="upgrade">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Services.UpgradeService30" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Strategies.UpgradeStrategy30" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Telemetry.UpgradeSignal30" />
+    <resource key="Upgrade.Resource.30" culture="en-US" />
+    <steps>
+      <step order="1" action="upgrade" />
+      <step order="2" action="validate-upgrade" />
+      <step order="3" action="commit-upgrade" />
+    </steps>
+  </entry>
+  <entry id="0031" noun="bundle" verb="bundle">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Services.BundleService31" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Strategies.BundleStrategy31" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Telemetry.BundleSignal31" />
+    <resource key="Bundle.Resource.31" culture="en-US" />
+    <steps>
+      <step order="1" action="bundle" />
+      <step order="2" action="validate-bundle" />
+      <step order="3" action="commit-bundle" />
+    </steps>
+  </entry>
+  <entry id="0032" noun="migration" verb="stage">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Services.MigrationService32" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Strategies.MigrationStrategy32" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Telemetry.MigrationSignal32" />
+    <resource key="Migration.Resource.32" culture="en-US" />
+    <steps>
+      <step order="1" action="stage" />
+      <step order="2" action="validate-migration" />
+      <step order="3" action="commit-migration" />
+    </steps>
+  </entry>
+  <entry id="0033" noun="feed" verb="bootstrap">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Services.FeedService33" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Strategies.FeedStrategy33" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Telemetry.FeedSignal33" />
+    <resource key="Feed.Resource.33" culture="en-US" />
+    <steps>
+      <step order="1" action="bootstrap" />
+      <step order="2" action="validate-feed" />
+      <step order="3" action="commit-feed" />
+    </steps>
+  </entry>
+  <entry id="0034" noun="channel" verb="mirror">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Services.ChannelService34" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Strategies.ChannelStrategy34" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Telemetry.ChannelSignal34" />
+    <resource key="Channel.Resource.34" culture="en-US" />
+    <steps>
+      <step order="1" action="mirror" />
+      <step order="2" action="validate-channel" />
+      <step order="3" action="commit-channel" />
+    </steps>
+  </entry>
+  <entry id="0035" noun="manifest" verb="archive">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Services.ManifestService35" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Strategies.ManifestStrategy35" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Telemetry.ManifestSignal35" />
+    <resource key="Manifest.Resource.35" culture="en-US" />
+    <steps>
+      <step order="1" action="archive" />
+      <step order="2" action="validate-manifest" />
+      <step order="3" action="commit-manifest" />
+    </steps>
+  </entry>
+  <entry id="0036" noun="upgrade" verb="upgrade">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Services.UpgradeService36" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Strategies.UpgradeStrategy36" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Telemetry.UpgradeSignal36" />
+    <resource key="Upgrade.Resource.36" culture="en-US" />
+    <steps>
+      <step order="1" action="upgrade" />
+      <step order="2" action="validate-upgrade" />
+      <step order="3" action="commit-upgrade" />
+    </steps>
+  </entry>
+  <entry id="0037" noun="bundle" verb="bundle">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Services.BundleService37" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Strategies.BundleStrategy37" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Telemetry.BundleSignal37" />
+    <resource key="Bundle.Resource.37" culture="en-US" />
+    <steps>
+      <step order="1" action="bundle" />
+      <step order="2" action="validate-bundle" />
+      <step order="3" action="commit-bundle" />
+    </steps>
+  </entry>
+  <entry id="0038" noun="migration" verb="stage">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Services.MigrationService38" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Strategies.MigrationStrategy38" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Telemetry.MigrationSignal38" />
+    <resource key="Migration.Resource.38" culture="en-US" />
+    <steps>
+      <step order="1" action="stage" />
+      <step order="2" action="validate-migration" />
+      <step order="3" action="commit-migration" />
+    </steps>
+  </entry>
+  <entry id="0039" noun="feed" verb="bootstrap">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Services.FeedService39" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Strategies.FeedStrategy39" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Telemetry.FeedSignal39" />
+    <resource key="Feed.Resource.39" culture="en-US" />
+    <steps>
+      <step order="1" action="bootstrap" />
+      <step order="2" action="validate-feed" />
+      <step order="3" action="commit-feed" />
+    </steps>
+  </entry>
+  <entry id="0040" noun="channel" verb="mirror">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Services.ChannelService40" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Strategies.ChannelStrategy40" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Telemetry.ChannelSignal40" />
+    <resource key="Channel.Resource.40" culture="en-US" />
+    <steps>
+      <step order="1" action="mirror" />
+      <step order="2" action="validate-channel" />
+      <step order="3" action="commit-channel" />
+    </steps>
+  </entry>
+  <entry id="0041" noun="manifest" verb="archive">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Services.ManifestService41" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Strategies.ManifestStrategy41" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Telemetry.ManifestSignal41" />
+    <resource key="Manifest.Resource.41" culture="en-US" />
+    <steps>
+      <step order="1" action="archive" />
+      <step order="2" action="validate-manifest" />
+      <step order="3" action="commit-manifest" />
+    </steps>
+  </entry>
+  <entry id="0042" noun="upgrade" verb="upgrade">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Services.UpgradeService42" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Strategies.UpgradeStrategy42" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Telemetry.UpgradeSignal42" />
+    <resource key="Upgrade.Resource.42" culture="en-US" />
+    <steps>
+      <step order="1" action="upgrade" />
+      <step order="2" action="validate-upgrade" />
+      <step order="3" action="commit-upgrade" />
+    </steps>
+  </entry>
+  <entry id="0043" noun="bundle" verb="bundle">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Services.BundleService43" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Strategies.BundleStrategy43" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Telemetry.BundleSignal43" />
+    <resource key="Bundle.Resource.43" culture="en-US" />
+    <steps>
+      <step order="1" action="bundle" />
+      <step order="2" action="validate-bundle" />
+      <step order="3" action="commit-bundle" />
+    </steps>
+  </entry>
+  <entry id="0044" noun="migration" verb="stage">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Services.MigrationService44" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Strategies.MigrationStrategy44" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Telemetry.MigrationSignal44" />
+    <resource key="Migration.Resource.44" culture="en-US" />
+    <steps>
+      <step order="1" action="stage" />
+      <step order="2" action="validate-migration" />
+      <step order="3" action="commit-migration" />
+    </steps>
+  </entry>
+  <entry id="0045" noun="feed" verb="bootstrap">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Services.FeedService45" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Strategies.FeedStrategy45" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Telemetry.FeedSignal45" />
+    <resource key="Feed.Resource.45" culture="en-US" />
+    <steps>
+      <step order="1" action="bootstrap" />
+      <step order="2" action="validate-feed" />
+      <step order="3" action="commit-feed" />
+    </steps>
+  </entry>
+  <entry id="0046" noun="channel" verb="mirror">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Services.ChannelService46" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Strategies.ChannelStrategy46" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Telemetry.ChannelSignal46" />
+    <resource key="Channel.Resource.46" culture="en-US" />
+    <steps>
+      <step order="1" action="mirror" />
+      <step order="2" action="validate-channel" />
+      <step order="3" action="commit-channel" />
+    </steps>
+  </entry>
+  <entry id="0047" noun="manifest" verb="archive">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Services.ManifestService47" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Strategies.ManifestStrategy47" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Telemetry.ManifestSignal47" />
+    <resource key="Manifest.Resource.47" culture="en-US" />
+    <steps>
+      <step order="1" action="archive" />
+      <step order="2" action="validate-manifest" />
+      <step order="3" action="commit-manifest" />
+    </steps>
+  </entry>
+  <entry id="0048" noun="upgrade" verb="upgrade">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Services.UpgradeService48" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Strategies.UpgradeStrategy48" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Telemetry.UpgradeSignal48" />
+    <resource key="Upgrade.Resource.48" culture="en-US" />
+    <steps>
+      <step order="1" action="upgrade" />
+      <step order="2" action="validate-upgrade" />
+      <step order="3" action="commit-upgrade" />
+    </steps>
+  </entry>
+  <entry id="0049" noun="bundle" verb="bundle">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Services.BundleService49" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Strategies.BundleStrategy49" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Telemetry.BundleSignal49" />
+    <resource key="Bundle.Resource.49" culture="en-US" />
+    <steps>
+      <step order="1" action="bundle" />
+      <step order="2" action="validate-bundle" />
+      <step order="3" action="commit-bundle" />
+    </steps>
+  </entry>
+  <entry id="0050" noun="migration" verb="stage">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Services.MigrationService50" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Strategies.MigrationStrategy50" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Telemetry.MigrationSignal50" />
+    <resource key="Migration.Resource.50" culture="en-US" />
+    <steps>
+      <step order="1" action="stage" />
+      <step order="2" action="validate-migration" />
+      <step order="3" action="commit-migration" />
+    </steps>
+  </entry>
+  <entry id="0051" noun="feed" verb="bootstrap">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Services.FeedService51" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Strategies.FeedStrategy51" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Telemetry.FeedSignal51" />
+    <resource key="Feed.Resource.51" culture="en-US" />
+    <steps>
+      <step order="1" action="bootstrap" />
+      <step order="2" action="validate-feed" />
+      <step order="3" action="commit-feed" />
+    </steps>
+  </entry>
+  <entry id="0052" noun="channel" verb="mirror">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Services.ChannelService52" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Strategies.ChannelStrategy52" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Telemetry.ChannelSignal52" />
+    <resource key="Channel.Resource.52" culture="en-US" />
+    <steps>
+      <step order="1" action="mirror" />
+      <step order="2" action="validate-channel" />
+      <step order="3" action="commit-channel" />
+    </steps>
+  </entry>
+  <entry id="0053" noun="manifest" verb="archive">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Services.ManifestService53" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Strategies.ManifestStrategy53" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Telemetry.ManifestSignal53" />
+    <resource key="Manifest.Resource.53" culture="en-US" />
+    <steps>
+      <step order="1" action="archive" />
+      <step order="2" action="validate-manifest" />
+      <step order="3" action="commit-manifest" />
+    </steps>
+  </entry>
+  <entry id="0054" noun="upgrade" verb="upgrade">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Services.UpgradeService54" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Strategies.UpgradeStrategy54" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Telemetry.UpgradeSignal54" />
+    <resource key="Upgrade.Resource.54" culture="en-US" />
+    <steps>
+      <step order="1" action="upgrade" />
+      <step order="2" action="validate-upgrade" />
+      <step order="3" action="commit-upgrade" />
+    </steps>
+  </entry>
+  <entry id="0055" noun="bundle" verb="bundle">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Services.BundleService55" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Strategies.BundleStrategy55" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Telemetry.BundleSignal55" />
+    <resource key="Bundle.Resource.55" culture="en-US" />
+    <steps>
+      <step order="1" action="bundle" />
+      <step order="2" action="validate-bundle" />
+      <step order="3" action="commit-bundle" />
+    </steps>
+  </entry>
+  <entry id="0056" noun="migration" verb="stage">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Services.MigrationService56" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Strategies.MigrationStrategy56" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Telemetry.MigrationSignal56" />
+    <resource key="Migration.Resource.56" culture="en-US" />
+    <steps>
+      <step order="1" action="stage" />
+      <step order="2" action="validate-migration" />
+      <step order="3" action="commit-migration" />
+    </steps>
+  </entry>
+  <entry id="0057" noun="feed" verb="bootstrap">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Services.FeedService57" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Strategies.FeedStrategy57" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Telemetry.FeedSignal57" />
+    <resource key="Feed.Resource.57" culture="en-US" />
+    <steps>
+      <step order="1" action="bootstrap" />
+      <step order="2" action="validate-feed" />
+      <step order="3" action="commit-feed" />
+    </steps>
+  </entry>
+  <entry id="0058" noun="channel" verb="mirror">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Services.ChannelService58" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Strategies.ChannelStrategy58" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Telemetry.ChannelSignal58" />
+    <resource key="Channel.Resource.58" culture="en-US" />
+    <steps>
+      <step order="1" action="mirror" />
+      <step order="2" action="validate-channel" />
+      <step order="3" action="commit-channel" />
+    </steps>
+  </entry>
+  <entry id="0059" noun="manifest" verb="archive">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Services.ManifestService59" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Strategies.ManifestStrategy59" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Telemetry.ManifestSignal59" />
+    <resource key="Manifest.Resource.59" culture="en-US" />
+    <steps>
+      <step order="1" action="archive" />
+      <step order="2" action="validate-manifest" />
+      <step order="3" action="commit-manifest" />
+    </steps>
+  </entry>
+  <entry id="0060" noun="upgrade" verb="upgrade">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Services.UpgradeService60" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Strategies.UpgradeStrategy60" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Telemetry.UpgradeSignal60" />
+    <resource key="Upgrade.Resource.60" culture="en-US" />
+    <steps>
+      <step order="1" action="upgrade" />
+      <step order="2" action="validate-upgrade" />
+      <step order="3" action="commit-upgrade" />
+    </steps>
+  </entry>
+  <entry id="0061" noun="bundle" verb="bundle">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Services.BundleService61" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Strategies.BundleStrategy61" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Telemetry.BundleSignal61" />
+    <resource key="Bundle.Resource.61" culture="en-US" />
+    <steps>
+      <step order="1" action="bundle" />
+      <step order="2" action="validate-bundle" />
+      <step order="3" action="commit-bundle" />
+    </steps>
+  </entry>
+  <entry id="0062" noun="migration" verb="stage">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Services.MigrationService62" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Strategies.MigrationStrategy62" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Telemetry.MigrationSignal62" />
+    <resource key="Migration.Resource.62" culture="en-US" />
+    <steps>
+      <step order="1" action="stage" />
+      <step order="2" action="validate-migration" />
+      <step order="3" action="commit-migration" />
+    </steps>
+  </entry>
+  <entry id="0063" noun="feed" verb="bootstrap">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Services.FeedService63" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Strategies.FeedStrategy63" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Telemetry.FeedSignal63" />
+    <resource key="Feed.Resource.63" culture="en-US" />
+    <steps>
+      <step order="1" action="bootstrap" />
+      <step order="2" action="validate-feed" />
+      <step order="3" action="commit-feed" />
+    </steps>
+  </entry>
+  <entry id="0064" noun="channel" verb="mirror">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Services.ChannelService64" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Strategies.ChannelStrategy64" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Telemetry.ChannelSignal64" />
+    <resource key="Channel.Resource.64" culture="en-US" />
+    <steps>
+      <step order="1" action="mirror" />
+      <step order="2" action="validate-channel" />
+      <step order="3" action="commit-channel" />
+    </steps>
+  </entry>
+  <entry id="0065" noun="manifest" verb="archive">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Services.ManifestService65" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Strategies.ManifestStrategy65" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Telemetry.ManifestSignal65" />
+    <resource key="Manifest.Resource.65" culture="en-US" />
+    <steps>
+      <step order="1" action="archive" />
+      <step order="2" action="validate-manifest" />
+      <step order="3" action="commit-manifest" />
+    </steps>
+  </entry>
+  <entry id="0066" noun="upgrade" verb="upgrade">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Services.UpgradeService66" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Strategies.UpgradeStrategy66" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Telemetry.UpgradeSignal66" />
+    <resource key="Upgrade.Resource.66" culture="en-US" />
+    <steps>
+      <step order="1" action="upgrade" />
+      <step order="2" action="validate-upgrade" />
+      <step order="3" action="commit-upgrade" />
+    </steps>
+  </entry>
+  <entry id="0067" noun="bundle" verb="bundle">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Services.BundleService67" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Strategies.BundleStrategy67" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Telemetry.BundleSignal67" />
+    <resource key="Bundle.Resource.67" culture="en-US" />
+    <steps>
+      <step order="1" action="bundle" />
+      <step order="2" action="validate-bundle" />
+      <step order="3" action="commit-bundle" />
+    </steps>
+  </entry>
+  <entry id="0068" noun="migration" verb="stage">
+    <handler type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Services.MigrationService68" />
+    <validator type="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Strategies.MigrationStrategy68" />
+    <telemetry event="SyntheticScale.DeploymentInstaller.Provider03LayoutResolver.Telemetry.MigrationSignal68" />
+    <resource key="Migration.Resource.68" culture="en-US" />
+    <steps>
+      <step order="1" action="stage" />
+      <step order="2" action="validate-migration" />
+      <step order="3" action="commit-migration" />
+    </steps>
+  </entry>
+</catalog>
